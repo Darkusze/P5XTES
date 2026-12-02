@@ -8,7 +8,7 @@
 **P5XTES Patcher** es un proyecto fan-made diseñado como un ecosistema integral para Persona 5: The Phantom X (P5X). Originalmente enfocado en la traducción al español, ha evolucionado hasta convertirse en una herramienta de gestión completa que permite instalar mods visuales, personalizar el nombre del protagonista, ocultar elementos de la interfaz (UI/ID) y gestionar la configuración técnica del juego de forma sencilla mediante plugins como BepInEx y XUnity.AutoTranslator.
 
 ## ¿Por qué este proyecto?
-La versión global de Persona 5: The Phantom X fue lanzada únicamente en inglés, lo que dificulta que los jugadores hispanohablantes disfruten de la narrativa. Este proyecto busca eliminar esa barrera, permitiendo a todos sumergirse en la experiencia completa del juego sin frustraciones idiomáticas. Además, entendemos que la configuración técnica puede ser compleja, por lo que P5XTES Patcher centraliza todas las herramientas necesarias para personalizar tu experiencia y mejorar la calidad de vida dentro del juego de manera accesible y segura.
+​El lanzamiento de Persona 5: The Phantom X en su versión global llegó únicamente en inglés, lo que dificulta disfrutar de su historia a buena parte de la comunidad hispanohablante. Este proyecto nace para derribar esa barrera y que puedas vivir la experiencia completa sin frustraciones por el idioma. A su vez, como configurar mods a mano puede ser tedioso, P5XTES Patcher reúne en un solo lugar todo lo que necesitas para traducir el juego, aplicar mejoras visuales y ajustar tu experiencia de forma sencilla y segura.
 
 ## ¿Qué mejoramos?
 *   Alcance: Ya no defines el proyecto solo como una "traducción", sino como un ecosistema integral.
