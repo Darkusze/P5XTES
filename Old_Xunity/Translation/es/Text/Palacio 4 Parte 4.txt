@@ -1,0 +1,64 @@
++--Historia--+
+
+
+
+
+
+
+
+
+
+
+
+
++--UI--+
+
+
+
+
+
+
+
++--En Palacio--+
+
+
+
+
+
+
+
+
+
+
+
+
++--Evento--+
+The final phase of Chapter 4: The Masks We Wear is out! Continue through the main story and earn rewards!=¡Ya salió la fase final del Capítulo 4: Las máscaras que usamos! ¡Sigue con la historia principal y gana recompensas!
+Complete missions to earn rewards!=¡Completa misiones para ganar recompensas!
+
+You have not completed the prerequisite main story content. The mission details may include spoilers. Do you want to continue?=No has completado el contenido necesario de la historia principal. Los detalles de la misión podrían contener spoilers.\n¿Quieres continuar?
+
+r:"^Reinfiltrate the fourth Palace \((\d+)/(\d+)\)$"="Vuelve a infiltrarte en el cuarto Palacio ($1/$2)"
+r:"^Reach the VIP area of the fourth Palace \((\d+)/(\d+)\)$"="Llega al área VIP del cuarto Palacio ($1/$2)"
+r:"^Watch Daichi's press conference \((\d+)/(\d+)\)$"="Mira la conferencia de prensa de Daichi ($1/$2)"
+r:"^Defeat the ruler of the fourth Palace \((\d+)/(\d+)\)$"="Derrota al gobernante del cuarto Palacio ($1/$2)"
+r:"^Reach the child's bedroom in the fourth Palace \((\d+)/(\d+)\)$"="Llega al cuarto dormitorio del cuarto Palacio ($1/$2)"
+r:"^Participate in the school festival \((\d+)/(\d+)\)$"="Participa en el festival escolar ($1/$2)"
+r:"^Watch the conclusion \((\d+)/(\d+)\)$"="Mira el desenlace ($1/$2)"
+r:"^Reach the upper office area of the Publishing House \((\d+)/(\d+)\)$"="Llega al área de la oficina superior de la Editorial ($1/$2)"
+r:"^Reach the concert area of the fourth Palace \((\d+)/(\d+)\)$"="Llega al área del concierto del cuarto Palacio ($1/$2)"
+r:"^Go to Path of Kaitul \((\d+)/(\d+)\)$"="Ve al Camino de Kaitul ($1/$2)"
+r:"^Witness the fourth Phantom Thief's awakening \((\d+)/(\d+)\)$"="Presencia el despertar del cuarto Ladrón Fantasma ($1/$2)"
+r:"^Rescue Mr\. Yamanashi \((\d+)/(\d+)\)$"="Rescata al Sr. Yamanashi ($1/$2)"
+
+<color\=#FFFC40>Most Wanted Phantom Idol Contracts Event Reward Details</color>\nBy obtaining 5★ Tenebre Shoki and Gunslinger Shun from contracts and meeting the requisite conditions (obtaining a combined total of 1-5 of either character), you can earn 5★ Shun/Shoki Select Tickets as an event reward.\nThe event rewards can be claimed from the event page.\n\n*Please check the event page for more details.\n*The number of obtained characters is shared between chance and target contracts.\n*Unclaimed rewards will be sent to your Inbox after the event ends.\n\n<color\=#FFFC40>Most Wanted Phantom Idol Contracts Event Reward Contents:</color>\n5★ Shun/Shoki Select Ticket\nCan be used to select and obtain either 5★ Tenebre Shoki or 5★ Gunslinger Shun.\n\n<color\=#FFFC40>Silent Pistol Arms Deals Event Reward Details</color>\nBy obtaining Spada della Vita and Frontier Justice from Arms Deals and meeting the requisite conditions (obtaining a combined total of 1-2 of either weapon), you can earn a Shun/Shoki Weapon Case as an event reward.\nThe event reward can be claimed from the event page.\n\n*Please check the event page for more details.\nUnclaimed rewards will be sent to your Inbox after the event ends.\n\n<color\=#FFFC40>Silent Pistol Arms Deals Event Reward Contents:</color>\nShun/Shoki Weapon Case\nCan be used to select and obtain either 5★ Spada della Vita or 5★ Frontier Justice.\n=<color\=#FFFC40>Detalles de Recompensa del Evento Contratos de Ídolos Fantasma Más Buscados</color>\nAl obtener a Shoki de las Tinieblas de 5★ y Shun Pistolero de 5★ en los contratos y cumplir con las condiciones requeridas (obtener un total combinado de 1 a 5 de cualquiera de los dos personajes), puedes ganar Tickets de Selección de Shun/Shoki de 5★ como recompensa del evento.\nLas recompensas del evento se pueden reclamar desde la página del evento.\n\n*Consulta la página del evento para obtener más detalles.\n*La cantidad de personajes obtenidos se comparte entre los contratos de azar y los de destino.\n*Las recompensas no reclamadas se enviarán a tu Bandeja de Entrada una vez finalizado el evento.\n\n<color\=#FFFC40>Contenido de Recompensa del Evento Contratos de Ídolos Fantasma Más Buscados:</color>\nTicket de Selección de Shun/Shoki de 5★\nSe puede usar para seleccionar y obtener a Shoki de las Tinieblas de 5★ o a Shun Pistolero de 5★.\n\n<color\=#FFFC40>Detalles de Recompensa del Evento Tratos de Armas de Pistola Silenciosa</color>\nAl obtener Spada della Vita y Justicia Fronteriza en Tratos de Armas y cumplir con las condiciones requeridas (obtener un total combinado de 1 a 2 de cualquiera de las dos armas), puedes ganar un Estuche de Armas de Shun/Shoki como recompensa del evento.\nLa recompensa del evento se puede reclamar desde la página del evento.\n\n*Consulta la página del evento para obtener más detalles.\nLas recompensas no reclamadas se enviarán a tu Bandeja de Entrada una vez finalizado el evento.\n\n<color\=#FFFC40>Contenido de Recompensa del Evento Tratos de Armas de Pistola Silenciosa:</color>\nEstuche de Armas de Shun/Shoki\nSe puede usar para seleccionar y obtener Spada della Vita de 5★ o Justicia Fronteriza de 5★.\n
+
+
+
+
++--Escuela NPC--+
+So many things have\nbeen crazy hard\nlately...=Hay tantas cosas que han sido muy difíciles últimamente...
+I should do a club.\nI'm always free\nafter school...=Debería hacer un club.\nSiempre estoy libre después de la escuela...
+I saw the theater\nrehearsal and it\nlooked pretty good!=¡Vi el ensayo del teatro y tenía muy buena pinta!
+It's almost time\nfor the culture\nfestival...=Ya casi es hora del festival cultural...
+This suuucks... I\nwish school would\nbe over already...=Esto apesta... Desearía que la escuela ya hubiera terminado...

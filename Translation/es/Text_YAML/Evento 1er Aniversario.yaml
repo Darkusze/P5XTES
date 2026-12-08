@@ -1,0 +1,1583 @@
+# Archivo migrado desde: Evento 1er Aniversario.txt
+entradas:
+
+  # ==========================================
+  # Historia
+  # ==========================================
+  - o: "*sigh* I can't believe we're going to\nMementos even though it's a holiday..."
+    t: "*Suspiro* No puedo creer que tengamos que ir a Mementos incluso en un día festivo..."
+  - o: "It has to be done, Motoha. This is our duty\nas Phantom Thieves, after all."
+    t: "Es necesario hacerlo, Motoha. A fin de cuentas, es nuestro deber como Ladrones Fantasma."
+  - o: "Hoo. As you are all aware, some strange\nchanges have been occurring within\nMementos..."
+    t: "Hoo. Como ya sabrán, se han estado produciendo algunas alteraciones muy extrañas dentro de Mementos..."
+  - o: "There is ample precedent for such problems\ncausing an effect on reality, as well."
+    t: "Además, existen bastantes precedentes de que este tipo de anomalías terminen afectando al mundo real."
+  - o: "Therefore, we must conduct a routine patrol\nof Mementos and confirm any signs of such\ndisturbances."
+    t: "Por lo tanto, debemos realizar un patrullaje rutinaria en Mementos para verificar si hay rastros de dichos disturbios."
+  - o: "I don't think this'll solve all our\nproblems... but it beats sittin' round doin'\nnothin', at least."
+    t: "No creo que esto solucione la vida... pero al menos es mejor que quedarnos de brazos cruzados sin hacer nada."
+  - o: "I get that... but why do we have to do it on\nour day off?"
+    t: "Entiendo eso... pero ¿por qué tiene que ser justo en nuestro día libre?"
+  - o: "Well, we all tend to be busy after school,\nand it's hard to get everyone together."
+    t: "Bueno, solemos estar muy ocupados después de clases y es complicado reunirnos todos."
+  - o: "We don't know when our schedules will next\nalign, so I believe it's best to do this\nwhile we can."
+    t: "No sabemos cuándo volverán a coincidir nuestros horarios, así que lo mejor es aprovechar mientras podamos."
+  - o: "I wanted a day off too..."
+    t: "<size=28>Yo también quería descansar hoy...</size>"
+  - o: "Riko's right."
+    t: "<size=28>Riko tiene toda la razón.</size>"
+  - o: "Ugh... I can't argue with that. If {{A}}\nsays so too, I guess I've got no choice."
+    t: "Ugh... No puedo discutir eso. Si {{A}} también lo dice, supongo que no tengo de otra."
+  - o: "All right, let's just get in there and get\nthis over with!"
+    t: "¡Muy bien, entremos de una vez y acabemos con esto!"
+  - o: "By the way, Shun... why are you in your\nuniform on a holiday?"
+    t: "Por cierto, Shun... ¿por qué traes puesto el uniforme en tu día libre?"
+  - o: "Huh? Well, Katayama-san was sayin' that back\nin the day, students always wore their\nuniforms when they went out..."
+    t: "¿Eh? Es que Katayama-san decía que antes, los estudiantes siempre usaban su uniforme cuando salían..."
+  - o: "Are you serious!? Today's a day off, right!?\nYou've gotta wear your own clothes on a day\noff!"
+    t: "¡¿Es en serio?! ¡Hoy es día libre! ¡En un día de descanso tienes que usar ropa casual!"
+  - o: "Who asked you? I'll do whatever I want!"
+    t: "¿A ti quién te preguntó? ¡Yo me visto como se me antoje!"
+  - o: "For what it's worth, school regulations\nencourage students to wear their uniforms\nwhen going out, even on holidays."
+    t: |-
+      De hecho, el reglamento escolar sugiere que los estudiantes usen el uniforme al salir a la calle,
+      incluso en días festivos.
+  - o: "It's not compulsory, but as the disciplinary\ncommittee chair, perhaps I should also be in\nuniform today..."
+    t: "No es obligatorio, pero como presidenta del comité disciplinario, quizá yo también debí haber traído el uniforme hoy..."
+  - o: "Whaaat? You're way too serious, Riko. I don't\nthink anyone sticks to school rules like\nthat. Besides Shun here."
+    t: "¡¿Quééé?! Eres demasiado seria, Riko. No creo que nadie siga las reglas de la escuela de esa forma. Bueno, aparte de Shun, claro."
+  - o: "Hoom... Your distinct lack of caution is\nconcerning."
+    t: "Hoom... Su evidente falta de precaución es preocupante."
+  - o: "In case you have forgotten, Mementos remains\na dangerous place where Shadows lurk."
+    t: "Por si lo han olvidado, Mementos sigue siendo un lugar peligroso donde acechan las Sombras."
+  - o: "If you make one wrong step, your very life\ncould be in danger, yes?"
+    t: "Si dan un paso en falso, sus propias vidas podrían correr peligro, ¿entendido?"
+  - o: "No, I didn't forget... It's just that we've\ngone there so many times, I'm kinda used to\nit by now."
+    t: "No, no se me olvidó... Es solo que hemos ido tantas veces que ya me acostumbré."
+  - o: "Yeah. I was plenty nervous the first time we\nfired up the Meta-Nav, but not these days."
+    t: "Sí. Yo estaba supernervioso la primera vez que usamos el Navegador del Metaverso, pero ahora ya no."
+  - o: "Right? Back then, I never knew what was gonna\njump out at us in there..."
+    t: "¿Verdad? Al principio nunca sabías qué te iba a salir de la nada ahí adentro..."
+  - o: "But I don't think anything would surprise me\nanymore."
+    t: "Pero a estas alturas ya nada me sorprendería."
+  - o: "Same."
+    t: "Opino lo mismo."
+  - o: "That's why I fear your familiarity may lead\nto carelessness..."
+    t: "Por eso mismo temo que tanta confianza los lleve a cometer una imprudencia..."
+  - o: "Let's put it aside for now, Lufel. I\nunderstand your concern, but..."
+    t: "Dejemos eso de lado por ahora, Lufel. Entiendo tu preocupación, pero..."
+  - o: "We've gained experience, and going into\nbattle with a calm mind is certainly not a\nbad thing."
+    t: "Hemos acumulado experiencia, y entrar al combate con la mente fría definitivamente no es algo malo."
+  - o: "If anything happens, I'm here."
+    t: "Si algo llega a pasar, yo estaré aquí."
+  - o: "Don't worry about them."
+    t: "No te preocupes por ellos."
+  - o: "Right. Perhaps I went too far. I apologize."
+    t: |-
+      Está bien. Quizá me excedí con mis palabras.
+      Les pido una disculpa.
+  - o: "It's fine, it's totally fine! I know you\ndidn't mean anything by it."
+    t: |-
+      ¡No te preocupes, no pasa nada! Sé que
+      no lo dijiste con mala intención.
+  - o: "Yeah, people do say it's dangerous to get too\ncomfortable... I'll be sure to keep that in\nmind."
+    t: |-
+      Sí, es verdad que el exceso de confianza
+      es peligroso... Lo tendré muy en cuenta.
+  - o: "Well, I think that settles things. Now then,\nLeader, shall we?"
+    t: |-
+      Bueno, creo que con eso queda todo aclarado.
+      Y bien, Líder, ¿nos ponemos en marcha?
+  - o: "1st Anniversary"
+    t: "1.º aniversario"
+  - o: "Okay, let's get to it. How do we wanna split\nup the teams, Leader?"
+    t: |-
+      De acuerdo, manos a la obra. ¿Cómo quieres
+      que dividamos los grupos, Líder?
+  - o: "Flip a coin?"
+    t: "<size=26>¿Tiramos una moneda al aire?</size>"
+  - o: "I'll let Wind choose."
+    t: "Dejaré que Wind decida."
+  - o: "Understood. Let's consider everyone's\nindividual abilities while maintaining a\nbalance of combat power."
+    t: "Entendido. Consideremos las facultades de cada uno para mantener un equilibrio en nuestra fuerza de combate."
+  - o: "All right, Wind! Thanks so much!"
+    t: "¡Excelente, Wind! ¡Muchísimas gracias!"
+  - o: "Now that the teams are decided, next we must\nchoose where to investigate. Last time, we\nwere..."
+    t: "Ahora que se definieron los grupos, lo siguiente es elegir la dónde investigar. La última vez nos quedamos en..."
+  - o: "Wait. I'm detecting Shadows. They're\napproaching our position."
+    t: |-
+      Esperen. Detecto la presencia de Sombras.
+      Se están aproximando a nuestra posición.
+  - o: "Hoo... How many?"
+    t: "Hoo... ¿Cuántas son?"
+  - o: "I'm picking up two... no, three. But they\ndon't seem terribly strong..."
+    t: "Detecto dos... no, tres presencias. Aunque no parece que sean enemigos muy poderosos..."
+  - o: "I'll trust Wind's judgment, then. Let's turn\nthe tables on 'em!"
+    t: |-
+      En ese caso, confío en el criterio de Wind.
+      ¡Hay que emboscarlas antes de que reaccionen!
+  - o: "Wh-Wh-Wh-What the hell!?"
+    t: "¡¿P-P-Pero qué demonios...?!"
+  - o: "They're so bright! I can hardly look at them!"
+    t: "¡Brillan muchísimo! ¡Casi ni puedo verlas!"
+  - o: "Weren't you just saying that nothing would\nsurprise you anymore...?"
+    t: "¿Y no decías que a estas alturas ya nada te sorprendería...?"
+  - o: "This appears to be a type of Shadow we've\nnever encountered before... Everyone, on your\nguard!"
+    t: "Parece ser una clase de Sombra que jamás habíamos visto... ¡Todos, en guardia!"
+  - o: "These Shadows are fine."
+    t: "<size=22>Con estas Sombras no hay de qué preocuparse.</size>"
+  - o: "If it isn't Besa's favorite challenger! Your\ntiming couldn't be besa!"
+    t: |-
+      ¡Pero si es el retador favorito de Besa!
+      ¡Tu llegada no podría ser más besa!
+  - o: "Huh? What? What're they talking about?\nWonder, do you... know this Shadow?"
+    t: |-
+      ¿Eh? ¿Qué? ¿De qué están hablando?
+      Wonder, ¿tú... conoces a esta Sombra?
+  - o: "Besa is Besa! Besa the besa the Metaverse!"
+    t: "¡Besa es Besa! ¡Besa el besa del Metaverso!"
+  - o: "Besa the besa the... what? I'm having trouble\nkeeping up... Is Besa his name?"
+    t: "Besa, besa... ¿qué? Me cuesta mucho seguirle el hilo... ¿Acaso Besa es su nombre?"
+  - o: "I suppose you could call it... branding?"
+    t: "Supongo que podríamos llamarlo... ¿su sello personal?"
+  - o: "Could someone tell me what's goin' on? Wonder\nand Cattle, are you two friends with this\nShadow?"
+    t: |-
+      ¡¿Alguien me puede explicar qué pasa aquí?!
+      Wonder, Cattle, ¡¿ustedes dos son amigos de esta Sombra?!
+  - o: "I wouldn't go that far... but they're not an\nenemy."
+    t: "Yo no diría tanto... pero al menos no es un enemigo."
+  - o: "Besa has been looking all over for you,\nchallenger! Come with Besa!"
+    t: |-
+      ¡Besa te ha estado buscando por todos lados,
+      retador! ¡Acompaña a Besa!
+  - o: "Wait just a moment. What on earth is this\nabout? Has some sort of disturbance occurred\nin Mementos?"
+    t: "Un momento, por favor. ¡¿De qué demonios se trata todo esto?! ¿Acaso ocurrió algún disturbio en Mementos?"
+  - o: "Oh, it's nothing of the sort! But Besa\nrequires the challenger's assistance!"
+    t: "¡Oh, para nada! ¡Es solo que Besa necesita la ayuda de nuestro gran retador!"
+  - o: "Assistance?"
+    t: "¿Ayuda?"
+  - o: "Please tell me what's going on..."
+    t: "Por favor, explíquenme qué está pasando..."
+  - o: "Of course, Besa will explain all the bes-ics.\nBut it's too dangerous here."
+    t: "Por supuesto, Besa les explicará todo lo bes-encial. Pero este lugar es demasiado peligroso."
+  - o: "Besa knows a much besa place where we can\ntalk safely! Come with Besa!"
+    t: "¡Besa conoce un sitio mucho más besa donde podremos hablar seguros! ¡Sigan a Besa!"
+  - o: "What is this guy talkin' about...? He'd besa\nstart makin' sense, or..."
+    t: "¿De qué demonios habla este sujeto...? Más bes-tará que empiece a hablar claro, o si no..."
+  - o: "Soy! Now you're doing it too!"
+    t: "¡¿Shun?! ¡¿Ahora tú también estás hablando así?!"
+  - o: "Wha—!? I didn't even notice!"
+    t: "¡¿Qué...?! ¡Ni siquiera me di cuenta!"
+  - o: "We'd besa follow Besa."
+    t: "Sería lo bes-tial seguir a Besa."
+  - o: "We'd better follow them."
+    t: "Más vale que lo sigamos."
+  - o: "If you say so, then it's probably safe...\nOkay, got it!"
+    t: |-
+      Si tú lo dices, entonces debe ser seguro...
+      ¡De acuerdo, entendido!
+  - o: "Barely started our patrol and we're already\ngettin' dragged into somethin' weird..."
+    t: "Apenas comenzamos el patrullaje y ya nos están arrastrando a algo muy extraño..."
+  - o: "All done discussing? Then we besa get a move\non!"
+    t: "¡¿Ya terminaron su bes-cusión?! ¡Entonces más bes-tará que nos pongamos en marcha!"
+  - o: "Here we are! This place is much besa. Now\nyou can relax!"
+    t: "¡Aquí estamos! Este sitio es mucho más bes-tial. ¡Ahora ya pueden relajarse!"
+  - o: "Wait, no, we're totally surrounded by\nShadows! How're we supposed to relax!?"
+    t: "¡Un momento, no! ¡Estamos rodeados de Sombras por todos lados! ¡¿Cómo se supone que nos vamos a relajar?!"
+  - o: "But... I don't sense any aggressive intent.\nWhat is all this?"
+    t: |-
+      Aunque... no percibo ninguna intención hostil.
+      ¿De qué se trata todo esto?
+  - o: "These Shadows are merely here to spectate.\nThey are not our foes."
+    t: |-
+      Estas Sombras solo están aquí como espectadores.
+      No son nuestros enemigos.
+  - o: "Spectate...?"
+    t: "¡¿Espectadores...?!"
+  - o: "I told everyone about my first\nmeeting with Besa and how I\ncompeted in his game show..."
+    t: |-
+      Les platiqué a todos sobre mi
+      primer encuentro con Besa y cómo
+      competí en su programa de desafíos...
+  - o: "Shadows producing a TV show for other\nShadows...? Uhh... I have several\nquestions..."
+    t: "¿Sombras produciendo un programa de televisión para otras Sombras...? Esto... tengo muchas preguntas al respecto..."
+  - o: "It's not unusual to see Shadows working in a\nPalace to serve its ruler... so perhaps it's\nthe same sort of thing?"
+    t: "No es raro ver Sombras trabajando dentro de un Palacio para servir a su dueño... así que quizá se trate de algo similar."
+  - o: "Your guess is as good as mine, but that may\nindeed be the case."
+    t: "Estoy tan intrigado como tú, pero bien podría ser el caso."
+  - o: "We've visited this particular location a\nnumber of times, but a Palace ruler has never\nbeen made apparent."
+    t: "Hemos visitado esta zona en específico varias veces, pero jamás se ha manifestado el dueño de un Palacio."
+  - o: "Huh... So these Shadows are just a total\nmystery then..."
+    t: "¿Eh...? O sea que estas Sombras son un misterio absoluto entonces..."
+  - o: "Hang on, Wonder! You knew about this place\nthe whole time and never said anythin'?"
+    t: "¡Espera, Wonder! ¡¿Sabías de este sitio todo este tiempo y nunca nos dijiste nada?!"
+  - o: "Shun's got a point! Didn't we promise not to\nkeep anything secret from our fellow Phantom\nThieves!?"
+    t: "¡Shun tiene razón! ¡¿Acaso no prometimos de no guardar secretos a nuestros compañeros Ladrones Fantasma?!"
+  - o: "...Did we make a promise like that?"
+    t: "...¿De verdad hicimos una promesa así?"
+  - o: "It was never our intention to hide anything\nfrom all of you. However..."
+    t: |-
+      Nunca fue nuestra intención ocultarles nada.
+      Sin embargo...
+  - o: "I do apologize for not mentioning this."
+    t: "Les pido una disculpa por no haberlo comentado antes."
+  - o: "So... should Besa explain Besa's plan now?"
+    t: "Entonces... ¿ya puede Besa explicar el bes-plán de Besa?"
+  - o: "Ah, sorry. Go right ahead."
+    t: "Ah, lo siento. Adelante, por favor."
+  - o: "Before that, Besa would like to extend Besa's\nsincerest thanks to you, challenger!"
+    t: "¡Antes que nada, Besa quiere expresarle su más sincero agradecimiento al retador!"
+  - o: "After your appearance, ratings have been besa\nthan ever, and the audience just can't get\nenough!"
+    t: "¡Desde tu aparición, el rating televisivo ha estado más bes-tial que nunca y el público no para de pedir más!"
+  - o: "Which is why for this program, Besa organized\na special thank-you celebration for Besa's\nfavorite challenger!"
+    t: "¡Por eso, para este programa, Besa organizó una fiesta especial de agradecimiento para el retador consentido de Besa!"
+  - o: "A special celebration...?"
+    t: "¿Una celebración especial...?"
+  - o: "That's right! We call it..."
+    t: "¡Así es! ¡Lo llamamos...!"
+  - o: "The Phantom Thieves' Appreciation Festival\nMassive Metaverse Bake-Off Celebration!"
+    t: "¡El Festival de repostería masiva del Metaverso en agradecimiento a los Ladrones Fantasma!"
+  - o: "M-Massive Metaverse... Bake-Off...?"
+    t: "M-¿Repostería masiva... del Metaverso...?"
+  - o: "I... believe that's what they said..."
+    t: "Creo... que eso fue lo que dijo..."
+  - o: "Could you be more specific?"
+    t: "¿Podrías darnos más detalles?"
+  - o: "As the name suggests, Besa will show Besa's\ngratitude to our challenger with the biggest\ncake the Metaverse has ever seen!"
+    t: "¡Tal como el nombre lo indica, Besa le mostrará su Besa gratitud a nuestro retador con el pastel más grande que se haya visto en el Metaverso!"
+  - o: "That cake is sure to look great on camera,\nand we'll be filming every step of the\nprocess!"
+    t: "¡Ese pastel se verá espectacular en pantalla y grabaremos cada paso del proceso de producción!"
+  - o: "You're filming this...? You mean, like, for\nTV...?"
+    t: "¡¿Van a grabar esto...?! ¿Quieres decir que es para la televisión...?"
+  - o: "Not gonna lie, I was on board as soon as they\nmentioned a huge cake!"
+    t: "¡No les voy a mentir! ¡A mí me convencieron en cuanto dijeron \"un pastel enorme\"!"
+  - o: "The name is a bit long... And you called it\nan \"Appreciation Festival\" and a\n\"Celebration\"..."
+    t: "El nombre es demasiado largo... Además, lo llamaste \"Festival de agradecimiento\" y \"Celebración\"..."
+  - o: "Isn't that redundant? Those words essentially\nmean the same thing."
+    t: "¿No es redundante? En esencia, ambas palabras significan exactamente lo mismo."
+  - o: "Besa thinks it's besa not to worry about it."
+    t: "Besa cree que es besa no mortificarse por eso."
+  - o: "I get that you wanna make a big cake, but\nwhaddaya need our help for?"
+    t: "Entiendo que quieras preparar un pastel gigante, pero ¿para qué necesitas nuestra ayuda?"
+  - o: "How does Besa say this...? Making a massive\ncake was harder than Besa realized..."
+    t: "¿Cómo podría explicarlo Besa...? Hornear un pastel tan masivo resultó ser más Besa de lo pensado..."
+  - o: "With the staff's help, we managed to create\nthe base..."
+    t: "Con el apoyo del personal logramos armar la base..."
+  - o: "...but most of them fainted from exhaustion\nbefore they could even get started on the\ndecorations."
+    t: "...pero la mayoría se desmayó por el cansancio antes de poder empezar con la decoración."
+  - o: "I suppose that's one way of showing their\nappreciation..."
+    t: "Supongo que esa es una forma muy extrema de demostrar su aprecio..."
+  - o: "Man, showbiz is brutal, human or Shadow..."
+    t: "Vaya, el mundo del espectáculo es cruel, sin importar si eres humano o Sombra..."
+  - o: "At this rate, Besa can't finish the show...\nAnd that's where you come in, challenger!"
+    t: |-
+      ¡A este paso Besa no podrá terminar el programa!
+      ¡Y ahí es donde entras tú, mi querido retador!
+  - o: "Hoom? What do you mean?"
+    t: "Hoom... ¿A qué te refieres con eso?"
+  - o: "Besa made some slight alterations to the\nproduction script and added audience\nparticipation!"
+    t: "¡Besa le hizo unos pequeños bes-cambios al guion de producción e incluyó la participación del público!"
+  - o: "So the Shadows in the audience are gonna help\nus make this cake?"
+    t: "¿O sea que las Sombras del público nos van a ayudar a preparar este pastel?"
+  - o: "Correct! And that is why Besa needs your help\nto make this program the besa it can be!"
+    t: "¡Es correcto! ¡Y por eso Besa necesita tu ayuda para que este programa sea lo más Besa posible!"
+  - o: "With our ever-popular challenger here to\nspice things up, the audience will surely\nwant in as well!"
+    t: "¡Con nuestro retador estrella aquí para encender el ambiente, el público también querrá unirse!"
+  - o: "Okay, I get that part... but you said this\nwas to show your appreciation for Wonder and\nthe rest of us, right?"
+    t: "De acuerdo, entiendo esa parte... pero dijiste que esto era para demostrarnos tu aprecio a Wonder y a los demás, ¿no?"
+  - o: "So why do we gotta make our own cake? How\ndoes that make any sense?"
+    t: "Entonces, ¿por qué tenemos que cocinar nuestro propio pastel? ¡Eso no tiene el menor sentido!"
+  - o: "Well, I am kinda curious about a TV show made\nby Shadows..."
+    t: "Bueno, la verdad me da bastante curiosidad ver un programa hecho por Sombras..."
+  - o: "...And there's also that huge cake!"
+    t: "¡...y además está el asunto del pastel enorme!"
+  - o: "I suspect one of those things is a greater\nmotivator than the other..."
+    t: "Sospecho que uno de esos motivos tiene mucho más peso que el otro..."
+  - o: "I can't say I'm not curious as well... but I\nwill leave the decision to our leader."
+    t: "No puedo negar que a mí también me intriga... pero dejaré la decisión final en manos de nuestro líder."
+  - o: "Yeah. I sure as hell don't know the first\nthing about makin' a TV show, so I'll let you\nmake the call."
+    t: "Sí. Yo no tengo la más remota idea de cómo hacer un programa de televisión, así que tú decides."
+  - o: "If it won't take too long..."
+    t: "<size=28>Siempre y cuando no nos tome demasiado tiempo...</size>"
+  - o: "Ooh... So you accept!? Besa expected nothing\nless from the challenger!"
+    t: "¡Oh...! ¡¿Entonces aceptas?! ¡Besa no esperaba menos de nuestro gran retador!"
+  - o: "This show is guaranteed to be a smash hit!"
+    t: "¡Este programa está garantizado a ser un éxito rotundo!"
+  - o: "Now that that's settled, without further\ndelay..."
+    t: "Ahora que todo quedó decidido, y sin más preámbulos..."
+  - o: "Let the Phantom Thieves' Appreciation\nFestival Massive Metaverse Bake-Off\nCelebration... begin!"
+    t: "¡Que de inicio el Festival de repostería masiva del Metaverso en agradecimiento a los Ladrones Fantasma!"
+  - o: "You're really sticking with that name!?"
+    t: "¡¿En serio te vas a quedar con ese nombre?!"
+  - o: "Is that SERIOUSLY the besa you could come up\nwith!?"
+    t: "¡¿De verdad es la idea más besa que se te pudo ocurrir?!"
+
+  # Día 3
+
+  - o: "Whoa! Lookin' good so far!"
+    t: "¡Guau! ¡Hasta ahora se ve espectacular!"
+  - o: "Yes... Although it's a really big cake. How\nmany people do you suppose this would serve?"
+    t: |-
+      Sí... aunque es un pastel enorme. ¿Para cuántas
+      personas crees que daría?
+  - o: "We sure couldn't finish somethin' like this\non our own..."
+    t: "Definitivamente no podríamos acabarnos algo así nosotros solos..."
+  - o: "According to Besa, it seems we are currently\nat around 50% completion."
+    t: "Según Besa, parece que actualmente llevamos alrededor del 50% de progreso."
+  - o: "Hoohoo... Once it's done, I believe this cake\nwill be rather \"lit,\" as they say!"
+    t: "Hoohoo... ¡Una vez que quede terminado, creo que este pastel estará bastante \"cool\", como dicen!"
+  - o: "\"Lit\"...? Ahahaha! Lufel, where'd you even\nhear something like that?"
+    t: "¿\"Cool\"...? ¡Ajajaja! Lufel, ¡¿de dónde rayos sacaste una expresión así?!"
+  - o: "What's wrong with \"lit\"...!?"
+    t: "¡¿Y qué tiene de malo decir \"cool\"...?!"
+  - o: "To be honest, I had my doubts at first, but\neverything has gone rather smoothly."
+    t: |-
+      Para ser sincera, al principio tenía mis dudas,
+      pero todo ha salido bastante bien.
+  - o: "I know, right? When I heard we'd be on TV, I\nwas pretty nervous..."
+    t: "¿Verdad? Cuando me enteré de que saldríamos en televisión, me puse supernerviosa..."
+  - o: "But it's been so much fun that I completely\nforgot all about my nerves!"
+    t: "¡Pero ha sido tan divertido que me olvidé por completo de los nervios!"
+  - o: "The audience response has been quite\npositive, as well. You seem rather popular\nalready, Closer."
+    t: "La respuesta del público también ha sido muy positiva. Por lo visto ya eres muy popular, Closer."
+  - o: "Huh? I-I am...?"
+    t: "¿Eh? ¡¿Y-Yo...?!"
+  - o: "You ain't doin' too bad yourself, Wind. That\nbit you did earlier was great."
+    t: |-
+      Tú tampoco lo estás haciendo nada mal, Wind.
+      Esa parte que hiciste antes estuvo genial.
+  - o: "Earlier? You mean the game I played against\nWonder?"
+    t: "¿Hace rato? ¿Te refieres a la partida que jugué contra Wonder?"
+  - o: "Yeah, when you two were competin' to see who\ncould solve the puzzles the fastest."
+    t: "Sí, cuando ustedes dos estaban compitiendo para ver quién resolvía los acertijos más rápido."
+  - o: "Oh, yeah, I saw that one too! I had no idea\nwho was gonna win in the end!"
+    t: "¡Ah, sí, yo también lo vi! ¡No tenía la más remota idea de quién iba a ganar al final!"
+  - o: "It was a super close match! You could tell\nthe audience was really into it,as well!"
+    t: "¡Estuvo sumamente reñido! ¡Y se notaba que el público estaba supermetido en el juego!"
+  - o: "Really? Well, I'm glad everyone enjoyed it."
+    t: "¿En serio? Bueno, me alegra que todos lo hayan disfrutado."
+  - o: "Let's have a rematch."
+    t: "Exijo la revancha."
+  - o: "I won't lose next time."
+    t: "No voy a perder la próxima vez."
+  - o: "Hehe... I accept your challenge."
+    t: "Jeje... Acepto tu desafío."
+  - o: "Hoom... It's good to see you all having fun."
+    t: "Hoom... Me alegra ver que todos se están divirtiendo."
+  - o: "Speaking of which... I think Soy has\nattracted some rather dedicated fans of his\nown."
+    t: "Hablando de eso... creo que Soy ya se ganó a sus propios fanáticos incondicionales."
+  - o: "Seriously? Why would they choose me...?\nThey're only gonna be disappointed..."
+    t: "¡¿En serio?! ¿Y por qué a mí...? Lo único que van a llevarse es una decepción..."
+  - o: "Challengers! Thank you so much for coming!"
+    t: "¡Queridos retadores! ¡Muchísimas gracias por venir!"
+  - o: "Hey there, Besa! We're ready to give it our\nall again today!"
+    t: "¡Hola, Besa! ¡Hoy también estamos listos para darlo todo!"
+  - o: "The pleasure is all Besa's!"
+    t: "¡Al contrario! ¡El placer es todo de Besa!"
+  - o: "As you can see, thanks to your efforts, our giant cake is coming along quite nicely!"
+    t: "Como pueden ver, ¡gracias a sus esfuerzos, nuestro pastel gigante va viento en popa!"
+  - o: "This is the home stretch! Don't give up now!"
+    t: "¡Ya estamos en la recta final! ¡No se rindan ahora!"
+  - o: "Yeah, we got this. We've made it this far, so we're gonna see it through to the end."
+    t: "Sí, pan comido. Ya llegamos hasta aquí, así que vamos a terminar el trabajo."
+  - o: "That's right. I'm looking forward to seeing the final product."
+    t: "Así es. Ya quiero ver cómo quedará el producto final."
+  - o: "I want to pick out the colors."
+    t: "<size=28>Yo quiero elegir los colores.</size>"
+  - o: "I want to choose the decorations."
+    t: "<size=28>Yo quiero elegir los adornos.</size>"
+  - o: "Let's make cake ramen."
+    t: "<size=28>Preparemos un pastel de ramen.</size>"
+  - o: "Of course. A colorful cake would look better on TV."
+    t: "Por supuesto. Un pastel lleno de color se verá mucho mejor en la televisión."
+  - o: "What're you lookin' at me for? I don't have a recipe for that yet!"
+    t: "¡¿Y por qué me miran a mí?! ¡Todavía no tengo una receta para algo así!"
+  - o: "...Yet?"
+    t: "...¿Todavía?"
+  - o: "Besa get ready for our next program! Stay tuned, everyone!"
+    t: |-
+      ¡Besa se preparará para el próximo programa!
+      ¡No se lo pierdan!
+  - o: "Besa seems as busy as ever..."
+    t: "Besa parece tan ocupado como siempre..."
+  - o: "Sure does. We've gotta give this our besa—I mean, our best too!"
+    t: "¡Vaya que sí! ¡Nosotros también tenemos que dar nuestro besa— digo, ¡lo mejor de nosotros!"
+  - o: "Something wrong, Wind?"
+    t: "¿Pasa algo malo, Wind?"
+  - o: "Ah... No, it's nothing important. I just was wondering..."
+    t: "Ah... No, no es nada importante. Es solo que me estaba preguntando..."
+  - o: "Why do you think Besa is so intent on putting this production together?"
+    t: "¿Por qué creen que Besa esté tan empeñado en sacar adelante esta producción?"
+  - o: "Now that you mention it, it does make me curious... Wonder, do you know anything about that?"
+    t: |-
+      Ahora que lo mencionas, sí me da curiosidad...
+      Wonder, ¿tú sabes algo al respecto?
+  - o: "I dunno."
+    t: "Ni idea."
+  - o: "Maybe I do, maybe I don't..."
+    t: "Tal vez sí, tal vez no..."
+  - o: "Darn... How about you, Cattle?"
+    t: "Qué mal... ¿Y tú qué opinas, Cattle?"
+  - o: "No... I'm afraid I can't shed any light on the matter, either."
+    t: "No... Me temo que yo tampoco puedo aclarar este misterio."
+  - o: "However, as Besa continues producing this show, more Shadows are drawn to remain in the audience here..."
+    t: "Sin embargo, mientras Besa siga produciendo este programa, más Sombras se quedarán atrapadas aquí como público..."
+  - o: "...which, I suppose, indirectly prevents desires from being stolen."
+    t: "...lo cual supongo que, de forma indirecta, evíta que sigan robando los deseos."
+  - o: "Huh... So if the show was cancelled, all those Shadows would leave the studio..."
+    t: "Vaya... O sea que si cancelan el programa, todas esas Sombras se irían del estudio..."
+  - o: "And they'd just be prowlin' round Mementos like any other old Shadow."
+    t: "Y regresarían a deambular por Mementos como cualquier otra Sombra común y corriente."
+  - o: "Could it be... that Besa is preventing the Shadows from ending up like that?"
+    t: "¿Será posible... que Besa esté evitando que las Sombras terminen así?"
+  - o: "I cannot say for certain. It's possible Besa has no such intentions, and it's merely an unintended side effect."
+    t: "No podría asegurarlo. Quizá Besa no tenga esa intención y solo sea un efecto secundario accidental."
+  - o: "Either way, I believe it's safe to say that Besa's goals are aligned with our own."
+    t: "De cualquier forma, es un hecho que las metas de Besa coinciden con las nuestras."
+  - o: "If that's the case, then we've definitely gotta knock it out of the park!"
+    t: "¡Si ese es el caso, entonces definitivamente tenemos que lucirnos en el escenario!"
+  - o: "Yes. If we can have fun and avoid combat, I think that's the most ideal outcome."
+    t: "Sí. Si podemos divertirnos y evitar los combates, creo que es el escenario más ideal para todos."
+  - o: "Okay! Let's show 'em how the Phantom Thieves do things!"
+    t: "¡Muy bien! ¡Hay que demostrarles cómo hacen las cosas los Ladrones Fantasma!"
+  - o: "Hoohoo... As seasoned challengers, we can't allow ourselves to be upstaged, Wonder."
+    t: "Hoohoo... Como retadores veteranos, no podemos dejar que nos roben el protagonismo, Wonder."
+  - o: "Everybody worked together to\nmake the program a success..."
+    t: |-
+      Todos trabajaron en equipo para que
+      el programa fuera un rotundo éxito...
+  - o: "I can't wait until this giant\ncake is finally finished..."
+    t: |-
+      Ya quiero que este pastel gigante quede
+      terminado de una vez por todas...
+
+  # Día 9-10
+
+  - o: "Whoa... It's incredible..."
+    t: "¡Guau!... Es increíble..."
+  - o: "Just looking at it makes my mouth water! This\nis the result of all our hard work!"
+    t: |-
+      ¡De solo verlo se me hace agua la boca!
+      ¡Este es el resultado de todo nuestro esfuerzo!
+  - o: "Yes. I'm glad we managed to successfully\nfinish it."
+    t: "Sí. Qué alegría que hayamos logrado terminarlo con éxito."
+  - o: "Only one thing left..."
+    t: "Solo queda una última cosa..."
+  - o: "It's not done yet."
+    t: "Aún no está terminado."
+  - o: "That's right! This cake just needs one more\nthing to make it even besa... Time for the\nfinishing touch!"
+    t: |-
+      ¡Exacto! ¡A este pastel solo le falta una cosa para que sea aún más besa...!
+      ¡Es hora del toque final!
+  - o: "Finishing touch...?"
+    t: "¿El toque final...?"
+  - o: "Abesalutely! All this cake needs is...\ncandles!"
+    t: "¡Absolutamente! ¡Todo lo que este pastel necesita son... velas!"
+  - o: "Now, just stick those candles wherever you\nlike, and we'll light them all together!"
+    t: "¡Ahora pongan esas velas donde más les guste y las encenderemos todos juntos!"
+  - o: "Uh... Is it someone's birthday? Why do we\nneed candles?"
+    t: |-
+      Este... ¿Es el cumpleaños de alguien?
+      ¿Para qué queremos velas?
+  - o: "It's fine. It's besa not to worry about it."
+    t: "No pasa nada. Es bes-favorable no pensar en ello."
+  - o: "Now even Wind is saying it!? I never would\nhave imagined!"
+    t: "¡¿Hasta Wind se contagió con eso?! ¡Jamás me lo hubiera imaginado!"
+  - o: "Hoo... I don't believe I can reach it on my\nown. Some assistance, Wonder?"
+    t: |-
+      Hoo... No creo que pueda alcanzarlo yo solo.
+      ¿Me echas una mano, Wonder?
+  - o: "Everyone worked together to\nplace and light the candles..."
+    t: |-
+      Todos trabajaron en equipo
+      para colocar y encender
+      las velas...
+  - o: "This cake... It's simply... Besamazing!"
+    t: "Este pastel... Es simplemente... ¡bes-asombroso!"
+  - o: "Yes! We did it, guys!"
+    t: "¡Sí! ¡Lo logramos, muchachos!"
+  - o: "I wasn't sure how this was gonna go at\nfirst... but it ended up bein' pretty fun."
+    t: |-
+      Al principio no estaba seguro de cómo saldría esto...
+      pero al final terminó siendo bastante divertido.
+  - o: "I agree. It was quite an unusual experience\nto be cheered on by Shadows for a change..."
+    t: "Estoy de acuerdo. Fue una experiencia muy extraña que las Sombras nos apoyaran para variar..."
+  - o: "Now, challengers! As promised, you may enjoy\nthis cake to your heart's content!"
+    t: "¡Y ahora, retadores! ¡Como prometí, pueden disfrutar de este pastel hasta saciarse!"
+  - o: "Finally!"
+    t: "¡Por fin!"
+  - o: "All right, time to dig in! I don't even know\nwhere to start!"
+    t: "¡Muy bien, a comer se ha dicho! ¡Ni siquiera sé por dónde empezar!"
+  - o: "Is something the matter, Soy?"
+    t: "¿Pasa algo malo, Soy?"
+  - o: "Well, it's probably a bit late to askin',\nbut..."
+    t: "Bueno, sé que ya es un poco tarde para andar preguntando esto, pero..."
+  - o: "Is this thing actually... safe to eat?"
+    t: "¿Esta cosa de verdad... se podrá comer?"
+  - o: "We've got no idea what it's made out of, or\nif it's even a real cake in the first place."
+    t: "No tenemos idea de qué está hecho, o si para empezar es un pastel de verdad."
+  - o: "I don't think it's real."
+    t: "No creo que sea real."
+  - o: "Is it a cognitive cake...?"
+    t: "¿Será un pastel cognitivo...?"
+  - o: "Come to think of it, the cake had already\nbeen made by the time we arrived on this\nprogram..."
+    t: "Ahora que lo pienso, el pastel ya estaba aquí cuando entramos a grabar este programa..."
+  - o: "Supposing this cake is simply a cognitive\nmanifestation, what would happen if we ate\nit?"
+    t: "Suponiendo que este pastel sea una simple manifestación cognitiva, ¿qué pasaría si nos lo comemos?"
+  - o: "Hoom... Frankly, even I could not hazard a\nguess."
+    t: "Hoom... Francamente, ni yo mismo me atrevería a dar un pronóstico."
+  - o: "I cannot say for certain that it is, strictly\nspeaking, safe to consume."
+    t: "No puedo asegurar que sea, en el sentido estricto de la palabra, un objeto seguro de consumir."
+  - o: "Maybe we shouldn't..."
+    t: "Mejor no nos arriesguemos..."
+  - o: "Are we overthinking this?"
+    t: "<size=24>¿No le estaremos dando demasiadas vueltas?</size>"
+  - o: "Wonder's right! You're all worrying too much!"
+    t: "¡Wonder tiene razón! ¡Se están preocupando demasiado por nada!"
+  - o: "I understand how you feel, but if there's\neven the slightest risk, we should abstain."
+    t: "Entiendo su postura, pero si existe el más mínimo riesgo, lo mejor será abstenernos."
+  - o: "Yeah. If we end up with cognitive food\npoisonin', we don't even know if regular\nmedicine's gonna have any effect."
+    t: "Exacto. Si nos da una intoxicación alimentaria cognitiva, quién sabe si la medicina normal vaya a hacernos efecto."
+  - o: "Whaaat? Aww, man..."
+    t: "¡¿Quéee?! No inventes... Qué mal."
+  - o: "It's regrettable, but that's the situation we\nfind ourselves in."
+    t: "Es una lástima, pero esa es la realidad en la que nos encontramos."
+  - o: "We'll let everybody else enjoy it."
+    t: "Dejaremos que los demás lo disfruten."
+  - o: "We appreciate the gesture."
+    t: "Agradecemos el gesto de todos modos."
+  - o: "Besa is sorry to hear that..."
+    t: "Es una bes-tima escuchar eso..."
+  - o: "Besa will share this cake with Besa's\nhardworking staff and lovely audience!"
+    t: "¡Besa compartirá este pastel con el bes-forzado equipo y el encantador público de Besa!"
+  - o: "Good. We put a lot of love into it, so be\nsure to enjoy it."
+    t: |-
+      Qué bueno. Le pusimos mucho cariño, así que
+      asegúrense de disfrutarlo.
+  - o: "But before everyone digs in, let's take a\nmoment to appreciate all our hard work."
+    t: |-
+      Pero antes de que todos le hinquen el diente,
+      tómense un momento para contemplar el fruto
+      de nuestro esfuerzo.
+  - o: "*sigh* After all that... I didn't even get a\nsingle bite!"
+    t: |-
+      *Suspiro*... Después de todo lo que hicimos,
+      ¡ni siquiera pude probar un solo bocado!
+  - o: "The sight of this giant cake\nwill be forever engraved in my\nmemory..."
+    t: |-
+      La imagen de este pastel gigante
+      quedará grabada para siempre
+      en mi memoria...
+  - o: "Maybe if it was smaller, I\ncould've at least displayed it\nsomewhere..."
+    t: |-
+      A lo mejor, si fuera más chico,
+      al menos lo hubiera exhibido
+      en algún sitio...
+  - o: "Now then, as difficult as it is to say\ngoodbye, we had best be on our way."
+    t: |-
+      En fin, por más que nos cueste despedirnos,
+      lo mejor será que nos pongamos en marcha.
+  - o: "I guess you're right. If we stick around any\nlonger, I'll only be filled with even more\nregret..."
+    t: "Supongo que tienes razón. Si nos quedamosmás tiempo, solo me va a dar más remordimiento..."
+  - o: "Give it up already, would ya?"
+    t: "¡Ya supéralo de una vez, ¿quieres?!"
+  - o: "Thank you, challengers! You've made this\nproduction the besa the best!"
+    t: "¡Muchísimas gracias, retadores! ¡Hicieron que esta producción fuera la bes-tialidad, lo máximo de lo máximo!"
+  - o: "Hoo... What is it, Wonder?"
+    t: "Hoo... ¿Qué ocurre, Wonder?"
+  - o: "You all go on ahead."
+    t: "Adelántense ustedes."
+  - o: "I just need to do one last thing."
+    t: "Tengo que hacer una última cosa."
+  - o: "...I see. Understood."
+    t: "...Ya veo. Entendido."
+  - o: "What is it? Some unfinished besaness,\nperhaps?"
+    t: "¿De qué se trata? ¿Acaso nos quedó algún bes-gocio pendiente?"
+  - o: "You have a question? Besa is all ears!"
+    t: "¿Tienes alguna duda? ¡Besa es todo oídos!"
+  - o: "Why are you producing this show?"
+    t: "¿Por qué estás produciendo este programa?"
+  - o: "What exactly is your goal?"
+    t: "¿Cuál es exactamente tu objetivo?"
+  - o: "Actually... even Besa cannot say for sure."
+    t: "La verdad... ni el mismo Besa lo sabe con certeza."
+  - o: "Besa supposes that Besa just wants to see\neveryone enjoy the show that Besa created..."
+    t: "Besa solo supone que quiere ver a todos disfrutar del bes-táculo que Besa creó..."
+  - o: "Count me in for the next challenge."
+    t: "Cuenten conmigo para el próximo desafío."
+  - o: "Then keep up the good work."
+    t: "Entonces sigan haciendo un buen trabajo."
+  - o: "Thank you! Besa can't besalieve it! Come back\nany time!"
+    t: "¡Muchas gracias! ¡Besa no se lo puede bes-creer! ¡Vuelvan cuando quieran!"
+  - o: "It seems we've made it back safely. Good work\nas always, everyone."
+    t: |-
+      Parece que logramos regresar a salvo.
+      Excelente trabajo hoy, muchachos.
+  - o: "Same to you, Senpai."
+    t: "Igualmente para usted, Senpai."
+  - o: "*sigh* I really wanted to eat that cake..."
+    t: "*Suspiro*... De verdad me quedé con muchísimas ganas de probar ese pastel..."
+  - o: "We heard you the first time..."
+    t: "Ya te escuchamos desde la primera vez..."
+  - o: "But it just looked so good..."
+    t: "Es que en serio se veía delicioso..."
+  - o: "I know! Seeing as we're all here, why don't\nwe go and get a real cake somewhere?"
+    t: "¡Ya sé! Ya que andamos todos juntos, ¿por qué no vamos a comprarnos un pastel de verdad a algún lado?"
+  - o: "Huh? You mean, right now?"
+    t: "¿Eh? ¿O sea, ahora mismo?"
+  - o: "Yeah! It'll be, like... our TV show\nproduction wrap party! What do you think?"
+    t: |-
+      ¡Sí! ¡Sería algo así como nuestra fiesta de fin de rodaje del programa de televisión!
+      ¿Qué opinan?
+  - o: "I suppose I could, but... how about everybody\nelse?"
+    t: "Por mí está bien, pero... ¿qué dicen los demás?"
+  - o: "Fine by me. I've gotta agree with Motoha,\nthat cake did look good."
+    t: "Acepto. Tengo que darle la razón a Motoha, ese pastel sí que se veía muy tentador."
+  - o: "You'll hear no objections from me. Besides,\nyou all put in a good effort today, even on a\nholiday."
+    t: "No habrá ninguna objeción de mi parte. Además, todos hicieron un gran esfuerzo hoy, considerando que es un día festivo."
+  - o: "Such dedication is worthy of recognition.\nWhat do you say, Leader?"
+    t: |-
+      Semejante dedicación es digna de reconocerse.
+      ¿Tú qué opinas, Líder?
+  - o: "I've got no other plans."
+    t: "No tengo otros planes."
+  - o: "Time for a cake party!"
+    t: "¡Hora de comer pastel!"
+  - o: "Yesss! So, where should we go?"
+    t: "¡Súper! Entonces, ¿adónde deberíamos ir?"
+  - o: "Hold up. Goin' out to eat's fine and all, but\nhow about we try makin' one ourselves?"
+    t: "¡Momento! Salir a comer está bien y todo, pero... ¿qué tal si intentamos preparar uno nosotros mismos?"
+  - o: "If we start now, we can probably have it\nready by tonight. There's a recipe I've been\nwantin' to try."
+    t: "Si empezamos ahora, seguro lo tenemos listo para esta noche. Hay una receta que he estado queriendo probar."
+  - o: "Okay, but... what kind of recipe? It's not\ncake ramen, is it...?"
+    t: "A ver, pero... ¿qué clase de receta? No será un \"ramen de pastel\", ¿verdad...?"
+  - o: "That's a bit much, even for him..."
+    t: "Eso ya es una exageración, incluso para él..."
+  - o: "Of course not! It ain't cake ramen..."
+    t: "¡Claro que no! No es un \"ramen de pastel\"..."
+  - o: "I'm talkin' about ramen cake!"
+    t: "¡Estoy hablando de un \"pastel de ramen\"!"
+  - o: "That's the same thing! No way! I refuse!"
+    t: |-
+      ¡Es exactamente lo mismo! ¡Ni hablar!
+      ¡Me niego rotundamente!
+  - o: "It ain't the same thing at all! I'm not\ntalkin' about a ramen-flavored cake here..."
+    t: "¡Para nada es lo mismo! No me refiero a un pastel con sabor a ramen, ¿eh...?"
+  - o: "It's a ramen-shaped cake!"
+    t: "¡Es un pastel con forma de ramen!"
+  - o: "Ramen... shaped...?"
+    t: "¿Con forma... de ramen...?"
+  - o: "Yeah, that's right. First, I make the noodles\noutta—"
+    t: "¡Sí, exacto! Primero hago los fideos con—"
+  - o: "No thanks, that's enough! Just a regular cake\nis fine! Right, Riko-senpai?"
+    t: "¡No, gracias, ya fue suficiente! ¡Un pastel común y corriente está perfecto! ¿Verdad, Riko-senpai?"
+  - o: "Right... Although, I am a little curious\nabout Shun's idea..."
+    t: "Tienes razón... Aunque... debo admitir que me da un poco de curiosidad la idea de Shun..."
+  - o: "Good grief... Always so rambunctious."
+    t: "Ay, por Dios... Siempre tan alborotados."
+  - o: "I like it this way."
+    t: "Me gusta que sea así."
+  - o: "But it's fine by me."
+    t: "Pero por mí está bien."
+  - o: "Well, I can't say I dislike it either."
+    t: "Bueno, tampoco puedo decir que me desagrade."
+  - o: "In that case, let's have {{A}} decide! Whaddaya say? You up for some ramen cake!?"
+    t: |-
+      En ese caso, ¡que decida {{A}}! ¿Qué dices?
+      ¡¿Te animas a probar el pastel de ramen?!
+  - o: "Wouldn't you rather just have a normal cake,\n{{A}}!?"
+    t: |-
+      ¡¿A poco no prefieres un pastel común y corriente,
+      {{A}}?!
+  - o: "Why don't we have both?"
+    t: "¿Por qué no nos quedamos con ambos?"
+  - o: "Hoohoo... Whatever choice you make here, I\neagerly await the outcome."
+    t: "Hoohoo... Cualquiera que sea la elección que tomes aquí, esperaré el resultado con mucha curiosidad."
+  - o: "I feel like many challenges\nare still yet to come..."
+    t: |-
+      Siento que todavía quedan
+      muchos desafíos por delante...
+  - o: "But I'll focus on the one\nright in front of me for\nnow..."
+    t: |-
+      Pero me voy a enfocar en
+      el que tengo justo enfrente
+      por ahora...
+
+
+  # ==========================================
+  # Historia Evento Collab Hatsune Miku
+  # ==========================================
+  - o: "We're all here. Is everyone ready?"
+    t: "Ya estamos todos aquí. ¿Están listos?"
+  - o: "I'm set."
+    t: "Estoy listo."
+  - o: "Me too! I'm ready to go whenever!"
+    t: "¡Yo también! ¡Estoy lista para ir cuando quieras!"
+  - o: "By the way, this gonna be your first time\nexplorin' Mementos, Shoki?"
+    t: "Por cierto, ¿esta va a ser tu primera vez explorando Mementos, Shoki?"
+  - o: "Guess so. I've been to Mementos a few times\nnow, but this is my first real search\nmission."
+    t: "Supongo que sí. Ya he entrado a Mementos unas cuantas veces, pero esta es mi primera misión de búsqueda real."
+  - o: "I'll protect you, Shoki."
+    t: "Te protegeré, Shoki."
+  - o: "Then let's be extra cautious."
+    t: "Entonces, seamos muy cautelosos."
+  - o: "Yeah. You'll probably be nervous at first,\nbut don't be afraid to rely on us. All right,\nShoki?"
+    t: |-
+      Sí. Al principio seguro estarás nervioso,
+      pero no dudes en apoyarte en nosotros.
+      ¿De acuerdo, Shoki?
+  - o: "That's right. I'll provide as much support as\npossible with Chiyome."
+    t: |-
+      Así es. Les daré todo el soporte que pueda
+      con la ayuda de Chiyome.
+  - o: "Grazie! I'll probably be dead weight at\nfirst, but I'm counting on you guys."
+    t: |-
+      ¡Grazie! Al principio seguro seré un estorbo,
+      pero quedo en sus manos, muchachos.
+  - o: "What do you say, Leader? Shall we activate\nthe Metaverse Navigator?"
+    t: |-
+      ¿Tú qué dices, Líder? ¿Iniciamos el
+      Navegador del Metaverso?
+  - o: "*gasp* That voice..."
+    t: "*jadeo* Esa voz..."
+  - o: "I've heard this before too. Isn't she super\nfamous?"
+    t: |-
+      Yo también he escuchado esa voz antes.
+      ¿A poco no es superfamosa?
+  - o: "Yeah. The Virtual Singer..."
+    t: "Sí. Es la cantante virtual..."
+  - o: "Look, there she is! It's Hatsune Miku!"
+    t: "¡Oh my goto! ¡Es Hatsune Miku!"
+
+
+  # ==========================================
+  # UI
+  # ==========================================
+  - o: "1st Anniversary {{A}} Reward"
+    t: "Recompensa del Fiesta de 1.º Aniversario"
+  - o: "Valid until: Jul 29, 2026 08:59 AM"
+    t: "Válido hasta el 29 de julio de 2026 a las 08:59 AM."
+  - o: "Obtained by clearing 1st Anniversary {{A}} missions."
+    t: "Obtenido al completar las misiones Fiesta de 1.º aniversario"
+  - o: "On Jun 25, 2026, you had some unclaimed rewards from 1st Anniversary {{A}}. They have been delivered directly to you via this message."
+    t: "El 25 de junio de 2026, tenías algunas recompensas sin reclamar del Fiesta de 1.º aniversario. Han sido entregadas directamente a ti a través de este mensaje."
+  - o: "Wish Candy"
+    t: "Dulce Deseo"
+  - o: "Gift Wish"
+    t: "Deseo de Regalo"
+  - o: "Rewards will be sent to your inbox."
+    t: "Las recompensas se enviarán a tu buzón de correo."
+  - o: "Character"
+    t: "Personaje"
+  - o: "1 Big Thank You"
+    t: "Un Enorme Agradecimiento"
+  - o: "Do you want to select this option?\nIt cannot be changed later."
+    t: |-
+      ¿Quieres seleccionar esta opción?
+      No se podrá cambiar más adelante.
+  - o: "Gift: Medals"
+    t: "Regalo: Medallas"
+  - o: "Gift: Revelations"
+    t: "Regalo: Revelaciones"
+  - o: "Gift: Rewrite"
+    t: "Regalo: Reescritura"
+  - o: "Gift: Venus"
+    t: "Regalo: Venus"
+  - o: "First Surprise"
+    t: "Primera Sorpresa"
+  - o: "Special 5★ Thief Select Ticket 2"
+    t: "Boleto especial de selección de Ladrón Fantasma de 5★ II"
+  - o: "1st Anni Gift"
+    t: "Regalo de 1.º Aniversario"
+  - r: "^Collect ([\\d,]+) of Marthym's Stamps \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Colecciona $1 sellos de Marthym ($2/$3)"
+  - o: "Scratch-Offs"
+    t: "Rasca y gana"
+  - o: "Daily scratch-offs left:"
+    t: "Rasca y gana diarios restantes hoy:"
+  - o: "Your wish from the 1st Anniversary {{A}} was granted, and has been delivered to you via this message."
+    t: "Tu deseo de la Fiesta de 1.º aniversario fue concedido y se ha entregado a través de este mensaje."
+  - o: "Log in for 12 days to receive <size=66><sprite=19></size> x10 and <size=66><sprite=21></size> x5"
+    t: "Inicia sesión durante 12 días para recibir<size=66><sprite=19></size> x10 y <size=66><sprite=21></size> x5"
+  - o: "Daily"
+    t: "Diario"
+  - o: "Season"
+    t: "Temporada"
+  - o: "Scratch-Off Pack"
+    t: "Paquete Raspable"
+  - o: "A scratch-off pack containing 1 scratch-off. There are 5 possible scratch-offs to obtain."
+    t: "Un paquete de rasca y gana que contiene 1 boleto para rascar. Hay 5 posibles boletos para rascar que puedes obtener."
+  - o: "Rewind"
+    t: "Rebobinar"
+  - o: "Voting results will be sent to your Inbox within 1 week after the event ends."
+    t: "Los resultados de la votación se enviarán a tu buzón de correo en un plazo de una semana tras la finalización del evento."
+  - o: "Collect a set of scratch-offs to open a gift.\nLet's get scratching!"
+    t: |-
+      Completa una colección de rasca y gana para abrir un regalo.
+      ¡A rascar se ha dicho!
+  - o: "For the best gameplay experience, this event is recommended for players who have witnessed the fourth Phantom Thief's awakening."
+    t: "Para disfrutar de una experiencia de juego óptima, se recomienda participar en este evento tras haber presenciado el despertar del cuarto Ladrón Fantasma."
+  - o: "The collab event Miracle Concert is now on. Would you like to change the music in the Music Player to collab music?"
+    t: "Comenzó el evento de colaboración Concierto Milagroso. ¿Quieres cambiar la Música del Reproductor a las canciones de la colaboración?"
+  - o: "The music in the Music Player has been changed."
+    t: "La música en el Reproductor de Música ha sido cambiada."
+  - o: "Deployed Equipo: "
+    t: "Equipo desplegado:"
+  - o: "Highest Difficulty"
+    t: "Dificultad Máxima"
+  - r: "^Do you want to trade Anni 5★ Thief Select Ticket x(\\d+) for (.+?) x(\\d+)\\?\\s*$"
+    t: "¿Quieres intercambiar el Ticket de selección de Ladrón de 5★ de Aniversario x$1 por $2 x$3?"
+  - o: "Do you want to trade Anni 5★ Thief Select Ticket x1 for Seaside Tomoko x1?"
+    t: "¿Quieres intercambiar el Ticket de selección de Ladrón de 5★ de Aniversario x1 Tomoko Veraniega x1?"
+  - o: "Do you want to trade Anni 5★ Thief Select Ticket x1 for Tropical Motoha x1?"
+    t: "¿Quieres intercambiar el Ticket de selección de Ladrón de 5★ de Aniversario x1 Tropical Motoha x1?"
+  - o: "Do you want to trade Anni 5★ Thief Select Ticket x1 for Frostgale Kotone x1?"
+    t: "¿Quieres intercambiar el Ticket de selección de Ladrón de 5★ de Aniversario x1 Kotone Vientogélido x1?"
+  - o: "Hoohoo! I didn't expect to see such a brilliant performance!"
+    t: "¡No esperaba ver una actuación tan brillante!"
+  - o: "Scratch-Off Packs"
+    t: "Paquetes de Rasca y Gana"
+  - o: "Available for a limited time!"
+    t: "¡Por tiempo limitado!"
+  - r: "^1st Anniversary Countdown:  (\\d+) d (\\d+) h\\s*$"
+    t: "Cuenta regresiva para el 1.º aniversario:  $1 d $2 h"
+  - o: "Take the Cake"
+    t: "Toma el Pastel"
+  - o: "Receive the anniversary cake with the current customizations?"
+    t: "¿Recibir el pastel de aniversario con las personalizaciones actuales?"
+  - o: "The 1st Anniversary Cake will be created using the current design.\nAfter creating your cake, it can be placed in the Thieves Den.\nPlease note, you can only create one cake during the event."
+    t: "El pastel del primer aniversario se creará con el diseño actual. Después de hacer tu pastel, lo puedes poner en la Guarida de los Ladrones. Ojo, solo puedes hacer un pastel durante el evento."
+
+
+  # ==========================================
+  # Tutoriales
+  # ==========================================
+
+  - o: "1st Anniversary {{A}}"
+    t: "Fiesta de 1.º aniversario"
+
+  - o: "<color=#FF423F>1st Anniversary {{A}}</color> has now begun!\nBy completing <color=#FF423F>missions</color>, you can collect <color=#FF423F>Wish Candies</color> and celebrate our 1st anniversary! As you celebrate more, you can receive exciting rewards. Try your hand at <color=#FF423F>decorating a cake</color> to create your own custom <color=#FF423F>cake statue</color>."
+    t: |-
+      ¡Ya comenzó la <color=#FF423F>Fiesta de 1.º aniversario</color>!
+      Al completar <color=#FF423F>misiones</color>, podrás juntar <color=#FF423F>Caramelos de los Deseos</color> y festejar nuestro primer año. Entre más celebres, recibirás recompensas increíbles. ¡Diviértete <color=#FF423F>decorando un pastel</color> para crear tu propia <color=#FF423F>estatua de pastel</color> personalizada!
+
+  - o: "During the <color=#FF423F>1st Anniversary {{A}}</color>, you can earn <color=#FF423F>Gift Wishes</color> based on the number of days you log in."
+    t: "Durante la <color=#FF423F>Fiesta de 1.º aniversario</color>, podrás obtener <color=#FF423F>deseos de regalo</color> según los días que inicies sesión."
+
+  - o: "You can spend a wish gift to select a gift from the tabs.\nThe selected gift will be sent to your Inbox. You can only select 1 item from each of the Gift I and Gift II tabs.\nSelections cannot be changed once made."
+    t: |-
+      Puedes canjear un deseo de regalo para elegir un obsequio de las pestañas.
+      El objeto seleccionado se enviará a tu buzón de correo. Solo puedes elegir 1 artículo de cada pestaña (Regalo I y Regalo II). Ten en cuenta que las selecciones no se podrán modificar.
+  - o: "Select 1 (Long press for details)"
+    t: "Selecciona 1 (Mantén presionado para ver detalles)"
+  - o: "Select <color=#ff3b37>Decorate Cake</color>."
+    t: "Selecciona <color=#ff3b37>Decorar pastel</color>."
+
+  - o: "Use a variety of decorations to create your own original cake.\nYou can customize the cake's base, borders, decorations, toppers, and candles.\nSome customizations are only unlocked by progressing through missions in <color=#FF423F>1st Anniversary {{A}}</color>."
+    t: |-
+      Utiliza una gran variedad de adornos para crear tu propio pastel original.
+      Podrás personalizar la base, los bordes, los arreglos, los adornos superiores y las velas.
+      Algunos elementos solo se desbloquearán al progresar en las misiones de la <color=#FF423F>Fiesta de 1.º aniversario</color>.
+
+  - o: "You can place your one-of-a-kind cake in the Thieves Den as <color=#FF423F>cake décor</color>.\nTo receive the cake, you need to meet the daily login requirements for the <color=#FF423F>1st Anniversary {{A}}</color> event.\nPlease note that you cannot change the cake after you receive it."
+    t: |-
+      Puedes colocar tu pastel exclusivo en la Guarida de los Ladrones como <color=#FF423F>decoración de pastel</color>.
+      Para reclamarlo, debes cumplir con los requisitos de inicio de sesión diario del evento <color=#FF423F>Fiesta de 1.º aniversario</color>.
+      Recuerda que no podrás realizar modificaciones después de recibirlo.
+
+  - o: "You can also decorate it <color=#ff3b37>randomly</color>."
+    t: "También puedes decorarlo de forma <color=#ff3b37>aleatoria</color>."
+
+  - o: "Choose a <color=#ff3b37>decoration</color>."
+    t: "Elige una <color=#ff3b37>decoración</color>."
+
+  - o: "<color=#ff3b37>Save</color> your cake design."
+    t: "<color=#ff3b37>Guardar</color> el diseño de tu pastel."
+
+  - o: "Hide scratch-offs in chat after daily limit has been reached."
+    t: "Ocultar los de rasca y gana en el chat tras alcanzar el límite diario."
+  - o: "The <color=#FF423F>Scratch-Off</color> event is now open!\nYou can earn <color=#FF423F>scratch-off packs</color> from <color=#FF423F>1st Anniversary {{A}}</color> missions and Rewind.\nYou can send scratch-off packs to other players via chat. Each pack contains 1 random scratch-off."
+    t: |-
+      ¡Ya comenzó el evento <color=#FF423F>Rasca y gana</color>!
+      Podrás obtener <color=#FF423F>paquetes de rasca y gana</color> en las misiones de la <color=#FF423F>Fiesta de 1.º aniversario</color> y en Rebote.
+      Puedes enviar estos paquetes a otros jugadores a través del chat. ¡Cada paquete contiene 1 tarjeta aleatoria!
+
+  - o: "<color=#FFD145>Event Introduction</color>\nComplete missions to receive wish candies. As you gain candy, your total on the Mission screen will increase, allowing you to earn rewards. You can also obtain gift wishes and other rewards from 1st Anniversary {{A}}, including event stories. Please note that after you have watched an event story, <color=#FFD145>it cannot be viewed again</color>.\n\n<color=#FFD145>Gift Wishes</color>\nPress the Gift button to select the gifts that you want. To select your gifts, you must first earn gift wishes. These gifts will be delivered to your inbox when the event ends.\nOnce you have made your wish, it cannot be changed, so please choose carefully.\n\n<color=#FFD145>Decorating Cakes</color>\nDuring the event, press the Decorate Cake button to design your own cake. Choose the base, piping, decorations, toppers, and candles to create a cake like no other. Your original cake design can be placed in the Thieves Den as a statue. Once completed, the design cannot be changed, so please choose carefully."
+    t: |-
+      <color=#FFD145>Introducción del evento</color>
+      Completa misiones para obtener caramelos de los deseos. A medida que los consigas, tu progreso aumentará en la pantalla de misiones, lo que te permitirá reclamar diversas recompensas. También podrás conseguir deseos de regalo y otros premios en la Fiesta de 1.º aniversario, incluyendo las historias del evento. Ten en cuenta que, una vez que hayas disfrutado de una historia del evento, <color=#FFD145>no podrás volver a verla</color>.
+      
+      <color=#FFD145>Deseos de regalo</color>
+      Presiona el botón de "Regalo" para elegir los obsequios que prefieras. Para poder seleccionarlos, primero deberás conseguir deseos de regalo. Estos premios se enviarán directamente a tu buzón de correo cuando finalice el evento.
+      Una vez que hayas confirmado tu deseo, este no podrá modificarse, así que elige con cuidado.
+      
+      <color=#FFD145>Decoración de pasteles</color>
+      Durante el evento, presiona el botón de "Decorar pastel" para diseñar tu propio pastel personalizado. Elige la base, el estilo de las duyas, los arreglos, los adornos superiores y las velas para crear una pieza única. El diseño original de tu pastel se podrá colocar en la Guarida de los Ladrones como una estatua decorativa. Una vez completado, el diseño no se podrá cambiar, así que elige con cuidado.
+
+  - o: "<color=#FFD145>Event Rules</color>\nDuring the event, you can win presents by collecting scratch-offs. There are 5 kinds of scratch-offs, featuring Lufel, Motoha Arai, Shun Kano, Riko Tanemura, and Shoki Ikenami. You can open 1 present for every 5 scratch-offs you collect. You can also check the list of presents under Rewards. Rewards can also be earned by completing limited-time quests that are available during the event.\n\n<color=#FFD145>Scratch-Off Packs</color>\nDuring the event, you can send packs to other players via the chat or Companio channel. Each pack contains 1 random scratch-off. You can receive up to 5 packs per day, for a maximum of 40 packs total. Scratch-off-related items will become unusable after the event ends."
+    t: |-
+      <color=#FFD145>Reglas del evento</color>
+      Durante el evento, podrás ganar obsequios al coleccionar tarjetas de rasca y gana. Existen 5 tipos de tarjetas, correspondientes a Lufel, Motoha Arai, Shun Kano, Riko Tanemura y Shoki Ikenami. Podrás abrir 1 obsequio por cada 5 tarjetas de rasca y gana que consigas. Puedes consultar la lista de obsequios en la sección de "Recompensas". También podrás obtener premios al completar las misiones de tiempo limitado que estarán disponibles durante el evento.
+      
+      <color=#FFD145>Paquetes de rasca y gana</color>
+      Durante el evento, podrás enviar paquetes a otros jugadores a través del chat o del canal de Companio. Cada paquete contiene 1 tarjeta de rasca y gana aleatoria. Puedes recibir hasta 5 paquetes al día, con un límite máximo de 40 paquetes en total. Ten en cuenta que todos los objetos relacionados con el rasca y gana dejarán de ser útiles una vez finalizado el evento.
+
+  - o: "Anniversary Shop"
+    t: "Tienda de Aniversario"
+  - o: "<color=#FFD145>Event Rules</color>\nDuring the 1st Anniversary, a special anniversary shop will be available, featuring special limited-time items that can only be purchased once."
+    t: |-
+      <color=#FFD145>Reglas del evento</color>
+      Durante el 1.º aniversario, estará disponible una tienda especial de aniversario que contará con objetos exclusivos de tiempo limitado que solo se podrán comprar una vez.
+  - o: "Purchase Rewards"
+    t: "Recompensas de Compra"
+  - o: "<color=#FFD145>Event Rules</color>\nBy purchasing items from the Shop during the event, you can obtain Marthym's Stamps. Based on how many of these stamps you earn, you can receive various rewards.\nPlease keep in mind that your Marthym's Stamp total will be reset after the event ends."
+    t: |-
+      <color=#FFD145>Reglas del evento</color>
+      Al comprar objetos en la tienda durante el evento, podrás obtener sellos de Marthym. Según la cantidad de sellos que consigas, recibirás diversas recompensas.
+      Por favor, ten en cuenta que tu total de sellos de Marthym se restablecerá por completo una vez finalizado el evento.
+
+  - o: "<color=#FFD145>Event Rules</color>\nDuring the event, you can open your personalized Anniversary memories.\nAfter you're done viewing your rewind, you can share your Anniversary memories.\n\n<color=#FFD145>Event Rewards</color>\nDuring the event, you can obtain event rewards when you view and share your rewind."
+    t: |-
+      <color=#FFD145>Reglas del evento</color>
+      Durante el evento, podrás abrir tus recuerdos de aniversario personalizados.
+      Una vez que termines de ver tu Rebobinado, podrás compartir tus recuerdos de aniversario.
+      
+      <color=#FFD145>Recompensas del evento</color>
+      Durante el evento, podrás obtener recompensas especiales al ver y compartir tu Rebobinado.
+
+
+  # ==========================================
+  # Tutoriales Hatsune Miku evento
+  # ==========================================
+  - o: "<color=#FFD145>Event Introduction</color>\nThe special event includes 7 sub-events: Let the Show Begin, Boss Battle, Play That Future Sound, Let the Sound Resound, Perfect Harmony, Missions, and Miku Merch.\n\n<color=#FFD145>Event Duration</color>\nThis is a limited-time event.\n\n<color=#FFD145>Let the Show Begin</color>\nEnjoy the collab story.\n\n<color=#FFD145>Boss Battle</color>\nDefeat the boss to earn rewards.\n\n<color=#FFD145>Play That Future Sound</color>\nPlay limited-time collab songs.\n\n<color=#FFD145>Let the Sound Resound</color>\nComplete event goals to earn limited commemorative rewards.\n\n<color=#FFD145>Perfect Harmony</color>\nLog in daily to claim login bonuses. Rewards will be unlocked sequentially according to your cumulative login days, and rewards for the day will refresh at 8 PM UTC.\n\n<color=#FFD145>Missions</color>\nComplete set goals to earn a variety of rewards.\n\n<color=#FFD145>Miku Merch</color>\nTrade Miku Points for a variety of items.\nWhen the event ends, the Exchange Shop will be closed and all unused Miku Points will be converted into Konpaku Gems."
+    t: |-
+      <color=#FFD145>Introducción del evento</color>
+      El evento especial incluye 7 subeventos: Comience el Espectáculo, Batallas de Jefe, Reproduce Ese Sonido Del Futuro, Que el Sonido Resuene, Armonía Perfecta, misiones y la Tienda de intercambio de Miku.
+      
+      <color=#FFD145>Duración del evento</color>
+      Este es un evento de tiempo limitado.
+      
+      <color=#FFD145>Comience el Espectáculo</color>
+      Disfruta de la historia de la colaboración.
+      
+      <color=#FFD145>Batallas de Jefe</color>
+      Derrota al jefe para obtener recompensas.
+      
+      <color=#FFD145>Reproduce Ese Sonido Del Futuro</color>
+      Disfruta de las canciones exclusivas de la colaboración por tiempo limitado.
+      
+      <color=#FFD145>Que El Sonido Resuene</color>
+      Completa los objetivos del evento para obtener recompensas conmemorativas de edición limitada.
+      
+      <color=#FFD145>Armonía Perfecta</color>
+      Inicia sesión diariamente para reclamar las bonificaciones correspondientes. Las recompensas se desbloquearán de forma secuencial según tus días acumulados y los premios diarios se restablecerán a las 8:00 p. m. UTC.
+      
+      <color=#FFD145>Misiones</color>
+      Completa los objetivos establecidos para obtener una gran variedad de recompensas.
+      
+      <color=#FFD145>Productos de Miku</color>
+      Canjea tus puntos Miku por diversos objetos de la tienda.
+      Ten en cuenta que, cuando finalice el evento, la Tienda de Intercambio se cerrará y todos los puntos Miku que no hayas utilizado se convertirán en Gemas Konpaku.
+
+  - o: "Play That Future Sound"
+    t: "Reproduce Ese Sonido Del Futuro"
+  - o: "<color=#FFD145>How to Play</color>\nWhen you start playing, notes will descend from the top of the screen. Press the notes in time with the line to earn points.\nYellow notes require a single press, while green notes need to be held down.\n\n<color=#FFD145>Platforms</color>\nEasy and Hard difficulties can be played with smartphones, PC, and gamepads.\n\n<color=#FFD145>Score</color>\nThere are four ratings based on timing accuracy: Perfect, Great, Good, and Miss.\nPlaying in time will continue your combo. The longer the combo, the higher the score for each note.\nGetting a Miss will break your combo.\n\n<color=#FFD145>Fever Mode</color>\nAs you continue playing, you will enter Fever Mode.\nDuring Fever Mode, your score will increase significantly.\nFever mode will continue as long as your combo is not broken.\n\n<color=#FFD145>Unlocking Difficulties</color>\nTo unlock the next difficulty, you need to achieve a B rating or higher on the current difficulty."
+    t: |-
+      <color=#FFD145>Cómo jugar</color>
+      Al iniciar la partida, las notas descenderán desde la parte superior de la pantalla. Presiona las notas justo a tiempo cuando pasen por la línea para ganar puntos.
+      Las notas amarillas solo requieren un toque, mientras que las notas verdes se deben mantener presionadas.
+      
+      <color=#FFD145>Plataformas</color>
+      Las dificultades fácil y difícil se pueden jugar en teléfonos, PC y controles de juego.
+      
+      <color=#FFD145>Puntuación</color>
+      Existen cuatro precisiones de ritmo para calificar tus toques:  Perfecto, Excelente, Bueno y Fallido.
+      Presionar las notas a tiempo mantendrá tu combo. Entre más largo sea el combo, mayor será la puntuación que otorgue cada nota.
+      Obtener un Miss romperá tu combo por completo.
+      
+      <color=#FFD145>Modo Fiebre</color>
+      Si mantienes una buena precisión, activarás el Fever Mode.
+      Durante el Fever Mode, tu puntuación aumentará de forma significativa.
+      Este modo se mantendrá activo siempre y cuando no rompas tu combo.
+      
+      <color=#FFD145>Desbloqueo de dificultades</color>
+      Para desbloquear la siguiente dificultad, necesitas obtener una calificación de rango B o superior en la dificultad actual.
+
+  - o: "Let the Sound Resound"
+    t: "Que el Sonido Resuene"
+  - o: "<color=#FFD145>Event Rules</color>\nDuring the event, if you obtain the new character Hatsune Miku from signing the Chance or Targeted The First Sound from the Future Most Wanted Contract, you can receive rewards for raising her Awareness Level.\nCertain event missions can only be completed by obtaining Hatsune Miku."
+    t: |-
+      <color=#FFD145>Reglas del evento</color>
+      Durante el evento, si obtienes al nuevo personaje Hatsune Miku al firmar el Contrato de Más Buscado de Oportunidad o Buscado El Primer Sonido Del Futuro, podrás recibir recompensas por aumentar su nivel de Conciencia.
+      Ciertas misiones del evento solo se pueden completar al obtener a Hatsune Miku.
+
+
+  # ==========================================
+  # Hatsune Miku Shibuya NPC
+  # ==========================================
+  - o: "Hatsune Miku's\npretty cute, huh?"
+    t: "Hatsune Miku es supertierna, ¿a poco no?"
+  - o: "Miku's concert\nlivestream had\nmad views!"
+    t: |-
+      ¡La transmisión en vivo del concierto de Miku
+      tuvo una cantidad brutal de vistas!
+  - o: "So many Miku ads!\nIs this heaven?"
+    t: |-
+      ¡Hay tantos anuncios de Miku!
+      ¡¿Acaso esto es el cielo?!
+  - o: "Miku's new video\nalready has a\nmillion views."
+    t: |-
+      El nuevo video de Miku ya alcanzó
+      el millón de reproducciones.
+  - o: "Hatsune Miku feels\nlike something\nfrom the future."
+    t: |-
+      Hatsune Miku de verdad se siente
+      como alguien salida del futuro.
+  - o: "They're playing\nMiku vids by the\nbig crosswalk!"
+    t: |-
+      ¡Están pasando videos de Miku en las pantallas
+      del gran cruce peatonal!
+  - o: "Her songs just\nstick in your head.\nShe's amazing..."
+    t: |-
+      Sus canciones son sumamente pegajosas.
+      Es simplemente increíble...
+  - o: "Everyone wants pics\nof Miku's billboard.\nWhat a queen!"
+    t: |-
+      Todos quieren tomarle fotos al cartel
+      de Miku. ¡Es toda una reina!
+  - o: "Miku's dances are\nso in right now!"
+    t: |-
+      ¡Las coreografías de Miku están muy de moda
+      ahora mismo!
+  - o: "People from abroad\ncame to see Miku's\nbillboard!"
+    t: |-
+      ¡Vino gente del extranjero solo para ver
+      el cartel de Miku!
+  - o: "So many Miku ads!\nIs this heaven?"
+    t: |-
+      ¡Hay tantos anuncios de Miku!
+      ¿Es esto el cielo?
+  - o: "Have you heard\nHatsune Miku's\nnew song?"
+    t: |-
+      ¿Ya escuchaste la nueva
+      canción de Hatsune Miku?
+  - o: "My whole class is\nobsessed with Miku.\nBut so am I..."
+    t: |-
+      Todo mi salón está obsesionado
+      con Miku. Pero yo también...
+  - o: "My friend has this\nconcert-exclusive\nMiku merch..."
+    t: |-
+      Un amigo tiene producto de Miku
+      exclusiva de un concierto...
+  - o: "I listen to Miku on\nmy way to and from\nschool."
+    t: |-
+      Escucho a Miku de camino a la escuela
+      y también de regreso.
+  - o: "Miku-chan...\nShe's so cute!"
+    t: |-
+      ¡Miku-chan...!
+      ¡Es tan linda!
+  - o: "Let's do karaoke\nafter school, but\nonly Miku songs!"
+    t: |-
+      ¡Vamos al karaoke saliendo de clases,
+      ¡pero solo cantaremos canciones de Miku!
+  - o: "Finally got tickets\nto a Miku concert!\nI can't wait!"
+    t: |-
+      ¡Por fin conseguí boletos para
+      un concierto de Miku! ¡Ya quiero que sea!
+  - o: "My parent knows\na lot of Miku's\nolder songs."
+    t: |-
+      Mis papás se saben un montón
+      de las canciones viejitas de Miku.
+  - o: "Think they'd let us\ndo a Miku song in\nmusic class?"
+    t: |-
+      ¿Creen que nos dejen tocar una canción
+      de Miku en la clase de música?
+  - o: "Even my teacher's\nheard Miku! She's a\nhousehold name."
+    t: |-
+      ¡Hasta mi profesor conoce a Miku!
+      Ya es famosísima en todos lados.
+  - o: "I did a swing cover\nof a Miku song at\nthe jazz bar!"
+    t: |-
+      ¡Toqué una versión swing de una canción
+      de Miku en el bar de jazz!
+  - o: "Even the cafe's\nplaying Miku. She's\nsuper popular."
+    t: |-
+      Hasta en la cafetería están poniendo
+      a Miku. Es increíblemente popular.
+  - o: "Found a Miku shirt\nat that store!\nLucky me!"
+    t: |-
+      ¡Encontré una camiseta de Miku
+      en esa tienda! ¡Qué buena suerte!
+  - o: "I saw Miku posters\nall over the\nkaraoke place!"
+    t: |-
+      ¡Vi pósteres de Miku por todos lados
+      en el karaoke!
+  - o: "Miku's new hit song\nwas inspired by\nKichijoji!"
+    t: |-
+      ¡El nuevo éxito de Miku estuvo inspirado
+      en Kichijoji!
+  - o: "Mama! I heard Miku\nplaying in the\nsupermarket!"
+    t: |-
+      ¡Mamá! ¡Escuché una canción de Miku
+      en el supermercado!
+  - o: "Listening to Miku\nhelps me unwind\nafter work."
+    t: |-
+      Escuchar a Miku me ayuda a relajarme
+      después del trabajo.
+  - o: "My grandma knows\nwho Hatsune Miku is!"
+    t: |-
+      ¡Hasta mi abuela sabe quién es
+      Hatsune Miku!
+  - o: "Miku songs are\neverywhere these\ndays!"
+    t: |-
+      ¡Las canciones de Miku están por todos lados
+      estos días!
+  - o: "My grandchild just\nloves Hatsune\nMiku-chan!"
+    t: |-
+      ¡A mi nieta le fascina Hatsune
+      Miku-chan!
+  - o: "Wonder if there'll\nbe Miku posters in\nShinjuku too."
+    t: |-
+      Me pregunto si también habrá pósteres
+      de Miku en Shinjuku...
+  - o: "I love Hatsune\nMiku too!"
+    t: "¡Hatsune Miku es mi viejaaa!"
+  - o: "Just passed by a\ngirl who looks like\nHatsune Miku."
+    t: |-
+      Acabo de pasar junto a una chica
+      que se parece muchísimo a Hatsune Miku.
+  - o: "My daughter loves\nMiku! She showed me\nher new song."
+    t: |-
+      A mi hija le fascina Miku.
+      Me enseñó su nueva canción.
+  - o: "I know this song!\nHatsune Miku,\nright?"
+    t: |-
+      ¡Conozco esta canción!
+      Es de Hatsune Miku, ¿verdad?
+  - o: "People are already\ncosplaying Miku's\nnew outfit."
+    t: "La gente ya está haciendo cosplay del nuevo atuendo de Miku."
+  - o: "The limited-edition\nMiku figure already\nsold out..."
+    t: "La figura Miku de edición limitada ya se agotó..."
+  - o: "I decorated my bag\nwith Miku merch!\nIt's perfect!"
+    t: "¡Decoré mi bolso con cosas de Miku! ¡Es perfecto!"
+  - o: "I saw vans painted\nlike Miku and took\nsome pics!"
+    t: "¡Vi unas furgonetas pintadas como Miku y saqué fotos!"
+  - o: "Miku-chan's\nsoooo cute!"
+    t: "Miku-chan es súper linda."
+  - o: "Did you see Miku's\nnew outfit? She is\ntoo cute!"
+    t: |-
+      ¡¿Viste el nuevo atuendo de Miku?!
+      ¡Está hermosísima!
+  - o: "I saw Miku on the\njumbo-screen! It\nwas awesome!"
+    t: |-
+      ¡Vi a Miku en la pantalla gigante!
+      ¡Estuvo increíble!
+  - o: "I love seeing Miku\nposters everywhere!"
+    t: |-
+      ¡Me encanta ver pósters de Miku
+      por todos lados!
+  - o: "They were playing a\nMiku song in that\nshop!"
+    t: |-
+      ¡Estaban poniendo una canción de Miku
+      en esa tienda!
+  - o: "I get so excited\nhearing Miku songs\naround town!"
+    t: |-
+      ¡Me emociono muchísimo al escuchar canciones
+      de Miku por toda la ciudad!
+  - o: "You know that\nnew hit song?\nMiku sings that."
+    t: |-
+      ¿Conoces ese nuevo éxito del que todos hablan?
+      ¡Miku es quien lo canta!
+  - o: "She's like\nrealer than real.\nSo cool..."
+    t: |-
+      Es como si fuera más real que la realidad misma.
+      ¡Qué genial!
+  - o: "That concert? Best\nthing I've ever\nseen. Period."
+    t: |-
+      ¡¿Ese concierto?! Lo mejor que he visto
+      en toda mi vida. Y punto.
+  - o: "I watch Miku dance\nvideos for hours\non loop."
+    t: |-
+      Me la paso viendo videos de Miku bailando
+      por horas en bucle.
+  - o: "I'm so jelly.\nI wanna see Miku in\nconcert too!"
+    t: |-
+      ¡Qué envidia! ¡Yo también quiero ver
+      a Miku en concierto!
+
+
+  # ==========================================
+  # Tienda Marthyns
+  # ==========================================
+  - o: "Anni Revelations Set"
+    t: "Paquete de revelaciones de aniversario"
+  - o: "On Stage"
+    t: "En el escenario"
+  - o: "Melodious Space"
+    t: "Espacio melódico"
+  - o: "Virtual Voice"
+    t: "Voz virtual"
+  - o: "Digital Diva"
+    t: "Diva digital"
+  - o: "Miracle Concert"
+    t: "Concierto Milagroso"
+  - o: "Anni Platinum Set"
+    t: "Paquete de platino de aniversario"
+  - o: "Anni Theme Set"
+    t: "Paquete Temático de Aniversario"
+  - o: "Miku Theme Set"
+    t: "Paquete Temático de Miku"
+  - o: "Anniversary Cake"
+    t: "Pastel de Aniversario"
+  - o: "Jáno-chic"
+    t: "Estilo Jánico"
+
+
+  # ==========================================
+  # Evento Pastel Aniversario
+  # ==========================================
+  - r: "^Cake (\\d+)\\s*$"
+    t: "Pastel $1"
+  - r: "^Stand (\\d+)\\s*$"
+    t: "Soporte $1"
+  - o: "Bottom"
+    t: "Inferior"
+  - o: "Decorating Cakes"
+    t: "Decoración de Pasteles"
+  - o: "Melon Cream"
+    t: "Crema de Melón"
+  - o: "Mango Cream"
+    t: "Crema de Mango"
+  - o: "Blueberry Cream"
+    t: "Crema de Arándanos"
+  - o: "Peach Cream"
+    t: "Crema de Durazno"
+  - o: "Coffee Cream"
+    t: "Crema de Café"
+  - o: "Cherry Cream"
+    t: "Crema de Cereza"
+  - o: "Middle"
+    t: "Intermedio"
+  - o: "Top"
+    t: "Superior"
+  - o: "Candles"
+    t: "Velas"
+  - o: "Toppers"
+    t: "Adornos Superiores"
+  - o: "Borders"
+    t: "Bordes"
+  - o: "Base"
+    t: "Base"
+  - o: "Decorative Icing"
+    t: "Glaseado Decorativo"
+  - o: "Buttercream Piping"
+    t: "Decoración de Crema de Mantequilla"
+  - o: "Chocolate Drip"
+    t: "Goteo de Chocolate"
+  - o: "Cream Piping"
+    t: "Decoración con Crema"
+  - o: "No Topping"
+    t: "Sin Adorno Superior"
+  - o: "Ganache"
+    t: "Ganache"
+  - o: "Cupcake"
+    t: "Cupcake"
+  - o: "Blueberry Mousse"
+    t: "Mousse de Arándano"
+  - o: "Curly Balloons"
+    t: "Globos Rizados"
+  - o: "Cocoa Star Sticks"
+    t: "Varitas de Estrellas de Chocolate"
+  - o: "Mint Chocolate Candy Jar"
+    t: "Frasco de Caramelos de Menta con Chocolate"
+  - o: "Orange Ice Cream"
+    t: "Helado de Naranja"
+  - o: "Two-Toned Tart"
+    t: "Tarta Bicolor"
+  - o: "Shining Starry Night"
+    t: "Noche Estrellada Brillante"
+  - o: "Caramel Star Trail"
+    t: "Estela de Estrellas de Caramelo"
+  - o: "Colorful Star Balloons"
+    t: "Globos de Estrellas Coloridos"
+  - o: "Jelly Balloon Clusters"
+    t: "Ramilletes de Globos de Gelatina"
+  - o: "Starlight Oath"
+    t: "Juramento Estelar"
+  - o: "Big Anniversary Gift"
+    t: "Regalo Grande de Aniversario"
+  - o: "Chocolate Comet"
+    t: "Cometa de Chocolate"
+  - o: "Small Anniversary Gift"
+    t: "Regalo Pequeño de Aniversario"
+  - o: "Chocolate Mint Candy Jar"
+    t: "Frasco de caramelos de menta con chocolate"
+  - o: "Crunchy Truffle Stars"
+    t: "Estrellas de Trufa Crujientes"
+  - o: "Celebratory Ribbons"
+    t: "Cintas Conmemorativas"
+  - o: "Gilded Crown"
+    t: "Corona Dorada"
+  - o: "Shining Stars"
+    t: "Estrellas Brillantes"
+  - o: "Radiant Future"
+    t: "Futuro Radiante"
+  - o: "1st Anniversary Thanks"
+    t: "Feliz Aniversario Gracias."
+  - o: "Colored Star Garland"
+    t: "Guirnalda de Estrellas de Color"
+  - o: "Wonder & Ren"
+    t: "Wonder y Ren"
+  - o: "No Topper"
+    t: "No Topper"
+  - o: "Strawberry Macaron"
+    t: "Macaron de Fresa"
+
+
+  # ==========================================
+  # Rasca y Gana
+  # ==========================================
+  - o: "Immediately earn a scratch<sprite=15 tint=1>off!"
+    t: "¡Consigue un rasca y gana<sprite=15 tint=1> al instante!"
+  - o: "Do you want to send 1 scratch-off pack?"
+    t: "¿Quieres enviar 1 paquete de rasca y gana?"
+  - r: "^(.+?): Scratch-Off Packs\\s*$"
+    t: "$1: Paquetes de rasca y gana"
+  - o: "Motoha Scratch-Off"
+    t: "Rasca y gana de Motoha"
+  - o: "Riko Scratch-Off"
+    t: "Rasca y gana de Riko"
+  - o: "Shoki Scratch-Off"
+    t: "Rasca y gana de Shoki"
+  - o: "Lufel Scratch-Off"
+    t: "Rasca y gana de Lufel"
+  - o: "Shun Scratch-Off"
+    t: "Rasca y gana de Shun"
+  - r: "^Claimed: (\\d+)/(\\d+)\\s*$"
+    t: "Reclamado: $1/$2"
+  - o: "Today's maximum claims have been reached."
+    t: "Se alcanzó el límite máximo de reclamos para hoy."
+  - o: "All scratch-offs claimed."
+    t: "Se reclamaron todas las tarjetas de rasca y gana."
+  - o: "How to obtain scratch-off packs:"
+    t: "Cómo obtener paquetes de rasca y gana:"
+  - o: "Current maximum unlocks:"
+    t: "Límite máximo actual de desbloqueos:"
+  - o: "You do not have all 5 kinds of scratch-offs. Collect them by sharing or opening packs."
+    t: "No tienes los 5 tipos de tarjetas de rasca y gana. Colecciónalas compartiendo o abriendo paquetes."
+  - o: "Required: "
+    t: "Requerido:"
+  - o: "You: Scratch-Off Packs"
+    t: "Tus paquetes de rasca y gana:"
+  - r: "^Send (\\d+) scratch-off packs \\((\\d+)\\/(\\d+)\\)\\s*$"
+    t: "Enviar $1 paquetes de rasca y gana ($2/$3)"
+
+
+  # ==========================================
+  # Rebobinado
+  # ==========================================
+  - o: "Would you like to stop watching your rewind?\nYou will be able to watch your rewind again.\nAfter you've finished viewing, you can share your rewind to receive rewards."
+    t: |-
+      ¿Quieres salir de la retrospectiva?
+      Podrás volver a ver tu Rebobinado en otro momento.
+      Una vez que termines de verlo, podrás compartir tu Rebobinado para recibir recompensas.
+
+  - r: "^So far you have forged contracts with <color=#FF423F>(\\d+) Phantom Thieves and Phantom Idols</color>\\.\\nAmong them, <color=#FF423F>(.+?)</color> have become your most powerful allies, with total ratings of <color=#FF423F>([\\d、]+)</color>\\. No matter what dangers may come, you know these allies will have your back\\.\\s*$"
+    t: |-
+      Hasta ahora has forjado contratos con <color=#FF423F>$1 Ladrones Fantasma e ídolos Fantasma</color>.
+      Entre ellos, <color=#FF423F>$2</color> se han convertido en tus aliados más poderosos, con calificaciones totales de <color=#FF423F>$3</color>. No importa qué peligros se presenten, sabes que estos aliados te respaldarán.
+
+  - r: "^In this world where desires have been stolen\\.\\.\\.\\n?you have formed bonds with <color=#FF423F>(\\d+) Accomplices</color>\\. Among them, you became <color=#FF423F>Close Friends</color> with <color=#FF423F>(\\d+)</color> and <color=#FF423F>Soulmates</color> with <color=#FF423F>(\\d+)</color>\\.\\n?Your deepest bonds are with <color=#FF423F>(.+?)</color>\\.\\.\\. forging powerful connections at <color=#FF423F>Ranks ([\\d、]+)</color>\\.\\s*$"
+    t: |-
+      En este mundo donde los deseos han sido robados...
+      has formado vínculos con <color=#FF423F>$1 cómplices</color>. Entre ellos, te volviste <color=#FF423F>Amigos cercanos</color> de <color=#FF423F>$2</color> y <color=#FF423F>Almas gemelas</color> de <color=#FF423F>$3</color>.
+      Tus vínculos más profundos son con <color=#FF423F>$4</color>... forjando conexiones poderosas en los <color=#FF423F>Rangos $5</color>.
+
+  - o: "Strong Enemies"
+    t: "Enemigos Poderosos"
+  - r: "^The Phantom Thieves have fought countless battles against fearsome foes\\.\\nAs of Version ([\\d\\.]+), the most dangerous of these has been <color=#FF423F>Shadow Katayama</color>, forcing <color=#FF423F>(\\d+)</color>% of Phantom Thieves to succumb to her rage\\.\\nAnd in <color=#FF423F>Recollections</color>, when facing <color=#FF423F>Shadow Akashi</color> in battle, <color=#FF423F>(\\d+)</color>% of Phantom Thieves became part of his gluttonous feast\\.\\s*$"
+    t: |-
+      Los Ladrones Fantasma han librado innumerables batallas contra adversarios temibles.
+      A partir de la versión $1, el rival más peligroso de todos ha sido la <color=#FF423F>Sombra de Katayama</color>, lo que provocó que el <color=#FF423F>$2</color>% de los Ladrones Fantasma sucumbiera ante su furia.
+      Y en el modo <color=#FF423F>Recuerdos</color>, al enfrentar a la <color=#FF423F>Sombra de Akashi</color> en combate, el <color=#FF423F>$3</color>% de los Ladrones Fantasma terminó formando parte de su glotón festín.
+
+  - r: "^The city is filled with boundless opportunities and experiences\\.\\nAmong the many options for part-time jobs, the crêpe shop proved to be the favorite\\.\\nThe most popular accomplice was (.+?)\\.\\s*$"
+    t: |-
+      La ciudad está llena de oportunidades y experiencias infinitas.
+      Entre las muchas opciones de trabajos a tiempo parcial, la crepería demostró ser la favorita.
+      El cómplice más popular fue $1.
+
+  - r: "^The <color=#FF423F>crane games</color> at the arcades are stocked with plushies\\.\\n\\nThe super rare plushie that was won the most often was the <color=#FF423F>(.+?)</color>, with <color=#FF423F>(\\d+)%</color> of players hee-ho-owning this plushie\\.\\s*$"
+    t: |-
+      Las <color=#FF423F>Máquinas de Gancho</color> de los recreativos están llenos de peluches.
+      
+      El peluche súper raro que más veces se ganó fue el <color=#FF423F>$1</color>, con un <color=#FF423F>$2%</color> de jugadores que se adueñaron de él con un hee-ho.
+
+  - r: "^You've played <color=#FF423F>Tycoon</color> (\\d+) times, and won <color=#FF423F>(\\d+)</color> times\\.\\nYou managed to earn a grand total of <color=#FF423F>(\\d+)</color> Tycoon Points\\.\\s*$"
+    t: |-
+      Has jugado al <color=#FF423F>Magnate</color> $1 veces y has ganado <color=#FF423F>$2</color> veces.
+      Lograste ganar un gran total de <color=#FF423F>$3</color> puntos de Magnate.
+
+  - o: "Awards"
+    t: "Premios"
+  - r: "^The most discovered award was <color=#EF0000>Urban Art Appreciation</color>, found by <color=#EF0000>(\\d+)%</color> of players\\.\\nThe rarest award was <color=#EF0000>Chirp Chirp</color>, found by only <color=#EF0000>(\\d+)%</color> of players\\.\\s*$"
+    t: |-
+      El premio más descubierto fue <color=#EF0000>Apreciación del Arte Urbano</color>, encontrado por el <color=#EF0000>$1%</color> de los jugadores.
+      El premio más raro fue <color=#EF0000>Pío, Pío</color>, encontrado por solo el <color=#EF0000>$2%</color> de los jugadores.
+
+  - o: "P5R Collab"
+    t: "Colaboración P5R"
+  - r: "^In the <color=#EF0000>P5R event</color>, numerous Phantom Thieves faced off against strong opponents\\.\\n\\nIn battle against <color=#EF0000>Dancer of Dreams</color>, <color=#EF0000>(\\d+)%</color> of Phantom Thieves rose to victory\\.\\nWhile in <color=#EF0000>Monstrous Entity</color>, <color=#EF0000>(\\d+)%</color> came out on top\\.\\s*$"
+    t: |-
+      En el <color=#EF0000>evento de P5R</color>, numerosos Ladrones Fantasma se enfrentaron a oponentes poderosos.
+      
+      En batalla contra <color=#EF0000>Bailarín de los Sueños</color>, el <color=#EF0000>$1%</color> de los ladrones Fantasma se alzó con la victoria.
+      Mientras que en <color=#EF0000>Entidad Monstruosa</color>, el <color=#EF0000>$2%</color> salió victorioso.
+
+  - r: "^On <color=#EF0000>Valentine's Day</color>, many players shared special moments with their certain someones\\.\\n<color=#EF0000>(.+?)</color> was the most popular, with \\n?<color=#EF0000>(\\d+)%</color> of players receiving her special chocolate\\.\\s*$"
+    t: |-
+      En el <color=#EF0000>Día de San Valentín</color>, muchos jugadores compartieron momentos especiales con su persona ideal.
+      <color=#EF0000>$1</color> fue la más popular, con un 
+      <color=#EF0000>$2%</color> de los jugadores recibiendo su chocolate especial.
+
+  - o: "Thank you for your continued support of Persona5: The Phantom X. We're thrilled to celebrate our first anniversary with you, as we couldn't have reached this milestone without you. We are truly grateful to everyone who has journeyed alongside Wonder and our cast of unique characters, helping bring their story to life.\nNow, we enter the second year of P5X. Everyone on the team is working hard to deliver an even more fun and exciting experience, so we hope you'll look forward to the future that awaits Wonder and his companions!"
+    t: |-
+      Gracias por tu continuo apoyo a Persona5: The Phantom X. Nos emociona muchísimo celebrar nuestro primer aniversario contigo, ya que no habríamos alcanzado este gran hito sin tu ayuda. Estamos profundamente agradecidos con cada persona que ha viajado al lado de Wonder y nuestro elenco de personajes únicos, ayudando a darle vida a su historia.
+      Ahora entramos al segundo año de P5X. Todo el equipo está trabajando arduamente para ofrecer una experiencia todavía más divertida y emocionante, ¡así que esperamos que sigas con entusiasmo el futuro que le aguarda a Wonder y a sus compañeros!
+      
+      Nota del traductor: ¡Hola! Yo también quería agradecerles de corazón por apoyar mi trabajo. De igual forma, agradezco muchísimo a las personas que me siguen desde el inicio hasta el día de hoy. Sin ustedes, no tendría esa enorme motivación para seguir traduciendo este proyecto. Espero que disfruten de mis traducciones y me sigan acompañando a lo largo de este viaje. ¡Igualmente deseo un feliz aniversario, P5X!
+
+  - r: "^Since you awakened your abilities as a Persona-user on <color=#FEC431>([\\d\\/]+)</color>, <color=#FF423F>(\\d+)</color> days have passed\\.\\.\\.\\nStill, you continue to fight for a world being sapped of desire, with <color=#FEC431>(\\d+)</color> accomplices at your side\\.\\s*$"
+    t: |-
+      Desde que despertaste tus habilidades como usuario de Persona el <color=#FEC431>$1</color>, han pasado <color=#FF423F>$2</color> días...
+      Aún así, sigues luchando por un mundo despojado de sus deseos, con <color=#FEC431>$3</color> cómplices a tu lado.
+
+
+  # ==========================================
+  # Evento Hatsune Miku
+  # ==========================================
+  - o: "Miku Point"
+    t: "Punto Miku"
+  - o: "Valid until: Jul 15, 2026 08:59 AM"
+    t: "Válido hasta: 15 de julio de 2026, 08:59 AM"
+  - o: "Support points exclusive to Hatsune Miku's live show. Can be exchanged at Miku Merch to purchase exclusive merchandise."
+    t: "Puntos de apoyo exclusivos del concierto en vivo de Hatsune Miku. Se pueden intercambiar en Productos de Miku para comprar mercancía exclusiva."
+  - o: "Obtainable from Miracle Concert. Can be exchanged for various items at the Exchange Shop."
+    t: "Se obtiene del Concierto Milagroso. Se puede intercambiar por varios artículos en la Tienda de Intercambio."
+  - r: "^Play Spring Storm on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca Spring Storm en dificultad DiFÍCIL ($1/$2)"
+  - r: "^Score ([A-Z]) or higher for Spring Storm on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Obtén un rango $1 o superior en Spring Storm en dificultad FáCIL ($2/$3)"
+  - r: "^Play Ghost Rule on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca Ghost Rule en dificultad DiFÍCIL ($1/$2)"
+  - r: "^Score ([A-Z]) or higher for Ghost Rule on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Obtén un rango $1 o superior en Ghost Rule en dificultad FáCIL ($2/$3)"
+  - r: "^Watch the collab story in Let the Show Begin \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Mira la historia de la colaboración en Comience el Espectáculo ($1/$2)"
+  - r: "^Score ([A-Z]) or higher for Heaven \\(ATOLS Remix\\) on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Obtén un rango $1 o superior en Heaven (ATOLS Remix) en dificultad FáCIL ($2/$3)"
+  - r: "^Score ([A-Z]) or higher for Play-With-Fire on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Obtén un rango $1 o superior en Play-With-Fire\"en dificultad FáCIL ($2/$3)"
+  - r: "^Play Play-With-Fire on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca Play-With-Fire en dificultad DiFÍCIL ($1/$2)"
+  - r: "^Play all songs from Play That Future Sound on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca todas las canciones de Reproduce Ese Sonido Del Futuro en dificultad DiFÍCIL ($1/$2)"
+  - r: "^Play Marionette Dancer on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca Marionette Dancer en dificultad DiFÍCIL ($1/$2)"
+  - r: "^Score ([A-Z]) or higher for Marionette Dancer on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Obtén un rango $1 o superior en Marionette Dancer en dificultad FáCIL ($2/$3)"
+  - r: "^Score ([A-Z]) or higher for (.+?) on EaSY difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Consigue un puntaje $1 o superior para $2 en dificultad FáCIL ($3/$4)"
+  - r: "^Play (.+?) on HaRD difficulty \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Toca $1 en dificultad DiFÍCIL ($2/$3)"
+  - r: "^Achieve ([A-Z]) rating on previous difficulty level to unlock\\.\\s*$"
+    t: "Consigue una calificación $1 en el nivel de dificultad anterior para desbloquear."
+  - r: "^Clear Boss Battle on difficulty (\\d+) \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa la batalla de jefe en dificultad $1 ($2/$3)"
+  - r: "^Awarded for clearing Boss Battle on difficulty (\\d+) in Miracle Concert\\.\\s*$"
+    t: "Se otorga por completar la batalla de jefe en dificultad $1 en Concierto Milagroso."
+
+  - r: "^Miracle Concert (\\d+)\\s*$"
+    t: "Concierto Milagroso $1"
+  - r: "^Lyrics: (.+?) Music: (.+?)\\s*$"
+    t: "Letra: $1 | Música: $2"
+  - r: "^Music: (.+?)\\s*$"
+    t: "Música: $1"
+  - r: "^Lyrics: (.+?)\\s*$"
+    t: "Letra: $1"
+  - o: "Heaven feat. Hatsune Miku (ATOLS Remix)"
+    t: "Heaven feat. Hatsune Miku (Remix de ATOLS)"
+  - o: "Hologram Player"
+    t: "Reproductor Holográfico"
+  - o: "Obtainable from the event \"Miracle Concert\". Can be displayed in your home."
+    t: "Se obtiene del evento \"Concierto Milagroso\". Se puede mostrar en tu hogar."
+  - o: "Future Sound"
+    t: "Futuro Sonido"
+  - o: "Awarded from the limited-time event Let the Sound Resound. Can be set as your profile design."
+    t: "Obtenido del evento de tiempo limitado, Que el Sonido Resuene se puede establecer como diseño de tu perfil."
+  - o: "Hatsune Miku Avatar"
+    t: "Avatar de Hatsune Miku"
+  - o: "Wallpaper"
+    t: "Fondo de Pantalla"
+  - o: "Miku's Music"
+    t: "La Música de Miku"
+  - o: "Awarded from the limited-time event Let the Sound Resound."
+    t: "Obtenido del evento por tiempo limitado, Que el Sonido Resuene."
+  - o: "Resonating Heart"
+    t: "Corazón Resonante"
+  - o: "Awarded for playing Play That Future Sound in Miracle Concert."
+    t: "Otorgado por tocar Play That Future Sound en Concierto Milagroso."
+
+  # Combate Jefe
+
+  - o: "1. Ame-no-Uzume grants Miko's Bell to Phantom Thieves, providing them with buffs. When a Phantom Thief activates a Highlight or Theurgy, Miko's Bell will be transferred to them.\n2. Ame-no-Uzume summons Ame-no-Uzume, and activates Dance at Ama-no-Iwato together with summoned Ame-no-Uzumes. Immediately afterward, Ame-no-Uzume will activate Founding Art, restoring HP based on the remaining HP of summoned Ame-no-Uzumes. Ame-no-Uzume will prioritize attacking Phantom Thieves with Miko's Bell, and inflict Kagura Dancer on targets.\n3. When Ame-no-Uzume enters its second phase, it will transfer Miko's Bell to itself and become Frenzied, frequently spending its own HP to activate Frenzied Dance at Ama-no-Iwato on Phantom Thieves, dealing heavy damage. Additionally, Ame-no-Uzume's final damage dealt increases when attacking Phantom Thieves not in the Kagura Dancer state, and damage taken from these Thieves is greatly decreased. Having the Kagura Dancer state will nullify this effect."
+    t: |-
+      1. Ame-no-Uzume otorga Cascabel de Miko a los Ladrones Fantasma, lo que les proporciona mejoras. Cuando un Ladrón Fantasma activa un Highlight o Teúrgia, el Cascabel de Miko se transferirá a él.
+      2. Ame-no-Uzume invoca a Ame-no-Uzumes y activa Danza en Ama-no-Iwato junto con las Ame-no-Uzumes invocadas. Inmediatamente después, Ame-no-Uzume activará Arte Fundacional, lo que restaura PS en función de los PS restantes de las Ame-no-Uzumes invocadas. Ame-no-Uzume dará prioridad a atacar a los Ladrones Fantasma que tengan el Cascabel de Miko e infligirá Bailarina Kagura a los objetivos.
+      3. Cuando Ame-no-Uzume entra en su segunda fase, se transferirá el Cascabel de Miko a sí misma y entrará en Frenesí, consumiendo con frecuencia sus propios PS para activar Danza Frenética en Ama-no-Iwato sobre los Ladrones Fantasma, lo que inflige un gran daño. Además, el daño final infligido de Ame-no-Uzume aumenta al atacar a Ladrones Fantasma que no estén en el estado de Bailarina Kagura, y el daño recibido de estos Ladrones disminuye considerablemente. Tener el estado de Bailarina Kagura anulará este efecto.
+
+  - o: "Miko's Bell"
+    t: "Cascabel de Miko"
+  - o: "Reticent Rejection"
+    t: "Rechazo Reticente"
+  - o: "Dance at Ama-no-Iwato"
+    t: "Danza en el Ama-no-Iwato"
+  - o: "Kagura Dancer"
+    t: "Bailarina de Kagura"
+  - o: "Founding Art"
+    t: "Arte Fundacional"
+  - o: "Joined in dance with Ame-no-Uzume."
+    t: "Te uniste a la danza con Ame-no-Uzume."
+  - o: "Frenzied Dance at Ama-no-Iwato"
+    t: "Danza frenética en el Ama-no-Iwato"
+  - r: "^Miko's Bell was transferred to <color=#FF0000>(.+?)</color>!\\s*$"
+    t: "¡La Cascabel de Miko fue transferida a <color=#FF0000>$1</color>!"
+  - o: "M<color=#000000>i</color>ko's Bell"
+    t: "C<color=#000000>a</color>scabel de Miko"
+  - o: "R<color=#000000>e</color>ticent Rejection"
+    t: "R<color=#000000>e</color>chazo Reticente"
+  - o: "K<color=#000000>a</color>gura Dancer"
+    t: "K<color=#000000>a</color>ilarina de Kagura"
+  - r: "^Increase final dmg dealt and decrease final dmg taken by (\\d+)%\\.\\s*$"
+    t: "Aumenta el daño final infligido y reduce el daño final recibido en un $1%."
+  - o: "Increase final dmg dealt to targets without Kagura Dancer, and greatly decrease final dmg taken."
+    t: "Aumenta el daño final infligido a los objetivos sin la Bailarina Kagura y reduce drásticamente el daño final recibido."
+  - r: "^When summoned ([^\\n]+?) is present, decrease final dmg taken by (\\d+)%\\.\\s*$"
+    t: "Cuando la $1 invocada está presente, reduce el daño final recibido en un $2%."
+  - r: "^Increase Highlight final dmg amplification by (\\d+)%\\.\\s*$"
+    t: "Aumenta la amplificación de daño final de Highlight en un $1%."
+  - r: "^Increase Theurgy final dmg amplification by (\\d+)%\\.\\s*$"
+    t: "Aumenta la amplificación de daño final de Teúrgia en un $1%."
+
+  # Efectos Jefe
+  - o: "Ame-no-Uzume and summoned Ame-no-Uzume have increased max HP."
+    t: "Ame-no-Uzume y las invocaciones de Ame-no-Uzume tienen un máximo de PS aumentado."
+  - o: "When Ame-no-Uzume is Frenzied, damage taken from Phantom Thieves without Kagura Dancer is reflected."
+    t: "Cuando Ame-no-Uzume tiene el estado Frenesí, se refleja el daño recibido por los Ladrones Fantasma que no posean el efecto Bailarina Kagura."
+  - o: "When summoned Ame-no-Uzume is present, final damage taken is decreased."
+    t: "Cuando se invoca Ame-no-Uzume, el daño final recibido se reduce."
+  - o: "When Ame-no-Uzume is Frenzied and takes damage from Phantom Thieves without Kagura Dancer, its final damage is increased. Stacks up to 5 times."
+    t: "Cuando Ame-no-Uzume tiene el estado Frenesí y recibe daño de Ladrones Fantasma que no posean el efecto Bailarina Kagura, el daño final que recibe aumenta. Se acumula hasta 5 veces."
+  - o: "At the start of turn 4 when Ame-no-Uzume is Frenzied, Kagura Dancer is removed from all Phantom Thieves."
+    t: "Al inicio del turno 4, si Ame-no-Uzume está bajo estado Frenesí, se elimina Bailarina Kagura de todos los ladrones Fantasma."

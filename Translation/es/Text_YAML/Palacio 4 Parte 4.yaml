@@ -1,0 +1,668 @@
+# Archivo migrado desde: Palacio 4 Parte 4.txt
+entradas:
+
+  # ==========================================
+  # Historia
+  # ==========================================
+  - o: "Finally, the Festival"
+    t: "¡Por fin, el Festival!"
+    
+  - o: "Tomorrow is finally the school festival. Before sending the calling card, the Phantom Thieves must steal Shimotsuna's voice recorder..."
+    t: "¡Por fin mañana es el festival escolar! Antes de enviar el Aviso, los Ladrones Fantasma deben robar la grabadora de voz de Shimotsuna..."
+
+  - o: "Wow! It's really starting to feel like a\nfestival around here!"
+    t: "¡Guau! ¡De verdad se siente como si ya\nempezara el festival por aquí!"
+  - o: "But I guess that's a given since tomorrow's\nthe big day!"
+    t: "¡Pero supongo que es obvio, ya que mañana\nes el gran día!"
+  - o: "Oh! Hey, {{A}}!"
+    t: "¡Oh! ¡Oye, {{A}}!"
+  - o: "Heyyy! You getting ready for the festival\ntoo, Tomoko?"
+    t: "¡Heeey! ¿Tú también te estás preparando\npara el festival, Tomoko?"
+  - o: "Yup! I'm on my way to pick up some more tape,\nconstruction paper, and anything else we ran\nout of."
+    t: "¡Sí! Voy de camino a comprar más cinta,\npapel de colores y cualquier otra cosa\nque se nos haya acabado."
+  - o: "What was your class doing again?"
+    t: "¿Qué era lo que estaba haciendo tu clase?"
+  - o: "We're running a yakisoba shop!"
+    t: "¡Vamos a poner un puesto de yakisoba!"
+  - o: "Kano-kun's really going the extra mile!\nOriginally we were just going to use a\nstore-bought sauce..."
+    t: "¡Kano-kun se está esforzando muchísimo!\nAl principio solo íbamos a usar una\nsalsa comprada..."
+  - o: "...but he mixed together some broth and chili\npeppers and stuff to make this really\ndelicious, original sauce!"
+    t: "...¡pero mezcló caldo con chiles y todo\neso para hacer esta salsa original\nque está riquísima!"
+  - o: "Yeah! You know, I used to think he was kind\nof scary, but once I got to know him, I\nrealized he's not like that at all!"
+    t: "¡Sí! Sabes, antes pensaba que era un\npoco intimidante, pero en cuanto lo conocí,\n¡me di cuenta de que no es para nada así!"
+    
+    #C1
+  - o: "{{A}}'s good people."
+    t: "{{A}} es buena gente."
+  - o: "He really is. Today he was saying that since\nhe'll be busy with the play tomorrow..."
+    t: "De verdad lo es. Hoy decía que como\nmañana va a estar ocupado con la obra..."
+
+    #C2
+  - o: "He's just shy."
+    t: "Solo es tímido."
+  - o: "Hehe, I can see that. Today he was saying\nthat since he'll be busy with the play\ntomorrow..."
+    t: "Jeje, ya me lo imagino. Hoy decía\nque como mañana va a estar ocupado\ncon la obra..."
+
+    #C3
+  - o: "He's basically our mom."
+    t: "Básicamente es nuestra mami."
+  - o: "Your mom!? Really?"
+    t: "¡¿Tu mami?! ¿En serio?"
+  - o: "Well, I guess he is sort of motherly. Today\nhe was saying that since he'll be busy with\nthe play tomorrow..."
+    t: "Bueno, supongo que es algo maternal.\nHoy decía que como mañana va a estar\nocupado con la obra..."
+  - o: "Seeing him like that, I can't say the role\ndoesn't suit him, hehe."
+    t: "Viéndolo así, no puedo decir que\nel papel no le quede bien, jeje."
+
+  - o: "...he's going to do everything he can to get\nus ready before then. He's chopping up a\nmountain of cabbages as we speak."
+    t: "...va a hacer todo lo que pueda para dejarnos\nlistos antes de eso. Justo ahora está\npicando una montaña de repollos."
+  - o: "Way to go, {{A}}! He really does thrive in the\nkitchen."
+    t: "¡Así se hace, {{A}}! De verdad se le da\nde maravilla la cocina."
+  - o: "Your class is doing a haunted house, right?"
+    t: "Tu clase va a hacer una casa embrujada, ¿verdad?"
+  - o: "That's right! A school festival classic!"
+    t: "¡Así es! ¡Un clásico de los festivales escolares!"
+  - o: "But we really just put up blackout curtains\nand have people walk through a dark maze."
+    t: "Pero lo que hacemos es poner cortinas oscuras\ny que la gente pase por un laberinto a oscuras."
+  - o: "We don't have anyone playing ghosts either.\nOverall nothing super exciting."
+    t: "Tampoco tenemos a nadie disfrazado de fantasma.\nEn general, nada del otro mundo."
+  - o: "Ahaha. It seems like a lot of classes are\nlike that this year."
+    t: "Jaja. Parece que muchas clases son\nasí este año."
+  - o: '"Just bring in a bunch of manga from home,\nrearrange the desks, and call it a manga\ncafé!" kind of thing.'
+    t: '"¡Solo trae un montón de manga de tu casa,\nreacomoda los bancos y listo, ya tienes un\ncafé de manga!", algo así.'
+  - o: "It's like people are trying not to put in any\neffort. A lot of kids are saying they plan to\nskip tomorrow too."
+    t: "Es como si la gente no quisiera esforzarse\nnada. Muchos chicos dicen que también\nplanean faltar mañana."
+  - o: "Yeah... It was like that when we were\nrecruiting for the play."
+    t: "Sí... Así era cuando estábamos\nreclutando para la obra."
+  - o: "Compared to last year, a lot\nof the festival attractions\nare pretty lacking..."
+    t: "Comparado con el año pasado,\nmuchas de las atracciones del\nfestival están bastante flojas..."
+  - o: "Is this another effect of the\nstudents' desires being\nstolen?"
+    t: "¿Será que esto es otro efecto\nde que les estén robando los\ndeseos a los estudiantes?"
+  - o: "I guess that means what our class is doing is\npretty elaborate!"
+    t: "¡Supongo que eso significa que lo que está\nhaciendo nuestro salón es bastante elaborado!"
+  - o: "I hope you two will come try Kano-kun's\noriginal yakisoba tomorrow!"
+    t: "¡Espero que los dos vengan a probar el\nyakisoba original de Kano-kun mañana!"
+  - o: "It'd be our pleasure."
+    t: "Será un placer."
+  - o: "Count on it."
+    t: "Cuenta con ello."
+  - o: "We'll try."
+    t: "Lo intentaremos."
+  - o: "Girl from Class 2-D"
+    t: "Chica de la clase 2-D"
+  - o: "Tomoko! Did you get the stuff yet!?"
+    t: "¡Tomoko! ¿Ya conseguiste las cosas?"
+  - o: "Oh fudge! Sorry! I'm leaving now!"
+    t: "¡Ay, no! ¡Perdón! ¡Ya me voy!"
+  - o: "See you later then, {{A}}, {{B}}-kun!"
+    t: "¡Nos vemos luego entonces, {{A}}, {{B}}-kun!"
+  - o: "Welp, guess we should get shopping for our\nclass's stuff too."
+    t: "Bueno, supongo que nosotros también deberíamos\nir de compras por las cosas de nuestra clase."
+  - o: "Let's see, black tape, a roll of black\npaper..."
+    t: "A ver, cinta negra, un rollo de papel\nnegro..."
+  - o: "Who could that be...? Oh, it's Shoki!"
+    t: "¿Quién podrá ser...? ¡Ah, es Shoki!"
+  - o: "How is festival prep going?\nWe can't use the gym today,\nright?"
+    t: "¿Cómo van los preparativos\ndel festival? Hoy no podemos\nusar el gimnasio, ¿verdad?"
+  - o: "Yeah, so we can't hold\nrehearsal today."
+    t: "Sí, así que hoy no podemos\nhacer el ensayo."
+  - o: "We're also pretty busy setting\nup our class's attraction."
+    t: "También estamos muy ocupados\nmontando la atracción de nuestro salón."
+  - o: "Got it. I'll keep working on\nthe calling card in the\nmeantime."
+    t: "Entendido. Mientras tanto,\nseguiré trabajando en el\nAviso."
+  - o: "By the way, how is Aran doing?"
+    t: "Por cierto, ¿cómo sigue Aran?"
+  - o: "I heard she was released from\nthe hospital, but she wasn't\nin school today."
+    t: "Escuché que ya le dieron el alta\ndel hospital, pero hoy no vino\na la escuela."
+  - o: "It seems she'll be recovering\nat home for a while, so she\nwon't make it to the festival."
+    t: "Parece que se va a recuperar\nen casa un tiempo, así que no\npodrá venir al festival."
+  - o: "That's too bad. She worked so\nhard on the show with us..."
+    t: "Qué lástima. Se esforzó tanto\nen la obra con nosotros..."
+  - o: "Without her help, our sorry\nasses never coulda pulled it\noff."
+    t: "Sin su ayuda, nuestros pobres\ntraseros jamás lo habrían\nlogrado."
+  - o: "Could we get someone to video\nit so Aran can watch it later?"
+    t: "¿Podríamos pedirle a alguien que\nlo grabe para que Aran lo vea luego?"
+  - o: "Ms. Katayama said she's going\nto film it for the school's\nrecords."
+    t: "La profesora Katayama dijo que\nlo va a grabar para los archivos\nde la escuela."
+  - o: "I'll find out if we can get a\ncopy."
+    t: "Averiguaré si nos puede dar una\ncopia."
+  - o: "So Aran can't come tomorrow... But if they\nreleased her from the hospital, it can't have\nbeen anything serious, right? Thank god!"
+    t: "Así que Aran no puede venir mañana... Pero si ya le dieron el alta, no debe haber sido nada serio, ¿verdad? ¡Menos mal!"
+
+  #C1
+  - o: "Let's bring Aran the video."
+    t: "Llevemos el video a Aran."
+  - o: "Sounds good! We'll have to put on a\nperformance that'll make her proud."
+    t: "¡Me parece bien! Tendremos que dar una\nfunción de la que se sienta orgullosa."
+
+  #C2
+  - o: "Let's visit her after the festival."
+    t: "Visitémosla después del festival."
+  - o: "Yeah! I guess we have to deal with the\nfestival and Shimotsuna first..."
+    t: "¡Sí! Supongo que primero tenemos que encargarnos del festival y de Shimotsuna..."
+  - o: "But once all that's over, let's bring a video\nof the play to Aran's place so she can watch\nit!"
+    t: "Pero una vez que todo eso termine, ¡llevemos un video de la obra a casa de Aran para que pueda verlo!"
+
+  - o: "First things first, though—we've got a\nhaunted house to make!"
+    t: "Pero primero lo primero: ¡tenemos que\nhacer una casa embrujada!"
+  - o: "After buying supplies, we\nhelped our class set up for\nthe festival."
+    t: "Después de comprar los suministros,\nayudamos a nuestro grupo a prepararse\npara el festival."
+  - o: "Reaaady, Lufeeel? Come get iiit!"
+    t: "¿Estás listooo, Lufeeel? ¡Ven por él!"
+  - o: "Here I come!"
+    t: "¡Ahí voy!"
+  - o: "C'mon! You might as well be standing still!\nAgain, faster!"
+    t: "¡Vamos! ¡Más vale que te muevas!\n¡Otra vez, más rápido!"
+  - o: "Ngh! How do you like this then!?"
+    t: "¡Ngh! ¡¿Qué te parece esto?!"
+  - o: "Hey, Lufeeel! What are you stopping for? You\nhaven't grabbed it even once!"
+    t: "¡Oye, Lufeeel! ¿Por qué te detienes?\n¡Ni siquiera lo has agarrado una sola vez!"
+  - o: "How can I possibly get to it with you moving\naround so much!?"
+    t: "¡¿Cómo se supone que llegue hasta ahí\nsi no paras de moverte tanto?!"
+  - o: "Is this plan really gonna work?"
+    t: "¿De verdad va a funcionar este plan?"
+  - o: "Shoki and I have already planned how to get\nShimotsuna to take out her voice recorder."
+    t: "Shoki y yo ya planeamos cómo hacer\nque Shimotsuna saque su grabadora de voz."
+  - o: "Whether or not we can manage to break it\nafter that is..."
+    t: "Si logramos romperla o no después\nde eso es..."
+
+  #C1  
+  - o: "It's all up to {{A}}."
+    t: "Todo depende de {{A}}."
+
+  #C2
+  - o: "We'll just have to keep practicing."
+    t: "Solo tendremos que seguir practicando."
+
+  - o: "Yes. We should have {{A}} keep working on it.\nBut just in case, I'll think of a contingency\nplan."
+    t: "Sí. Deberíamos hacer que {{A}} siga trabajando\nen eso. Pero por si acaso, pensaré en un\nplan de contingencia."
+  - o: "Thanks, Senpai. Countin' on ya."
+    t: "Gracias, Senpai. Cuento contigo."
+  - o: "By the way, how's the calling card comin'\nalong?"
+    t: "Por cierto, ¿cómo va lo del Aviso?"
+  - o: "Shoki is working on the message. As for the\nmethod of delivery..."
+    t: "Shoki está trabajando en el mensaje.\nEn cuanto al método de entrega..."
+  - o: "I was thinking we could send it in a mass\nemail to all the magazines Shubunsha\npublishes."
+    t: "Estaba pensando que podríamos enviarlo\npor correo masivo a todas las revistas\nque publica Shubunsha."
+  - o: "Including Bakuro Weekly, of course."
+    t: "Incluyendo la Bakuro Weekly, por supuesto."
+  - o: "If the same message gets sent to every\neditorial department, Shubunsha can't ignore\nit. They'll likely confront Shimotsuna."
+    t: "Si el mismo mensaje se envía a todos los\ndepartamentos editoriales, Shubunsha no podrá\nignorarlo. Lo más probable es que confronten a Shimotsuna."
+  - o: "Sure it's not exactly flashy, but I think it\nwill take her down a peg at the office where\nshe's been abusing her power ad nauseum."
+    t: "Claro que no es precisamente algo llamativo,\npero creo que con esto le bajaremos los humos\nen la oficina, donde ha estado abusando de su poder hasta el cansancio."
+  - o: "So you're thinkin' she'll definitely get the\nmessage that way. Kinda worryin' we can't\nconfirm that for ourselves though."
+    t: "Así que crees que de esa forma le va a llegar\nel mensaje. Aunque me preocupa un poco que\nno podamos confirmarlo por nuestra cuenta."
+  - o: "Don'tcha think it'd be cool to do a big\nreveal when Shimotsuna comes to the festival\ninstead?"
+    t: "¿No crees que sería genial hacer una gran\nrevelación cuando Shimotsuna venga al\nfestival en su lugar?"
+  - o: "We can't. If we did something at our school\nfestival..."
+    t: "No podemos. Si hiciéramos algo en nuestro\nfestival escolar..."
+  - o: "...it would be like announcing to the world\nthat the Phantom Thieves are connected to\nKokatsu Academy."
+    t: "...sería como anunciarle al mundo que\nlos Ladrones Fantasma tienen conexión\ncon la Academia Kokatsu."
+  - o: "Oh yeah, I didn't even think a that... Sorry,\nbad idea."
+    t: "Ah, es cierto, ni siquiera había pensado\nen eso... Perdón, mala idea."
+  - o: "Whatever the method, sending the calling card\nwill have to wait until after we've done\nsomething about that voice recorder."
+    t: "Sea cual sea el método, enviar el Aviso\ntendrá que esperar hasta que hayamos hecho\nalgo con esa grabadora de voz."
+
+    #C1
+  - o: "So we send it after the festival."
+    t: "Entonces lo mandamos después del festival."
+  - o: "Yeah, sounds like plan!"
+    t: "¡Sí, me parece un buen plan!"
+
+    #C2
+  - o: "Let's focus on the festival then."
+    t: "Entonces enfoquémonos en el festival."
+  - o: "Haha, sounds good! We got the big show to\ndeal with after all!"
+    t: "Jaja, ¡me parece bien! ¡Después de todo, tenemos que encargarnos del gran espectáculo!"
+
+  - o: "All right, I'll help out with training too!\nCome at me, {{A}}!"
+    t: "¡Está bien, yo también ayudaré con el entrenamiento!\n¡Ven hacia mí, {{A}}!"
+  - o: "W-Wait... I have no energy left... Might we\ntake a break soon?"
+    t: "E-Espera... ya no me queda energía...\n¿Podríamos tomar un descanso pronto?"
+  - o: "Not yet! Come on, ten more sets! Let's go,\nlet's go, let's go, {{A}}! You can do this!"
+    t: "¡Todavía no! ¡Vamos, diez series más!\n¡Dale, dale, dale, {{A}}! ¡Tú puedes!"
+  - o: "Okay, here we go now! Say it with me! One,\ntwo... gooo team!"
+    t: "¡Muy bien, aquí vamos! ¡Digan conmigo!\nUno, dos... ¡vaaaamos equipo!"
+  - o: "Stop pushing your \"just try harder\" dogma on\nto me! In this day and age, that kind of\nthinking is, uh... bad!"
+    t: "¡Deja de imponerme tu dogma de \"solo esfuérzate\nmás\"! En estos tiempos, ese tipo de\npensamiento es, eh... ¡malo!"
+  - o: "BREAK TIME! No matter what you say, I am\ntaking a break! {{A}}, Riko, assist me!!!"
+    t: "¡TIEMPO DE DESCANSO! Digas lo que digas,\n¡me voy a tomar un descanso! ¡¡{{A}}, Riko, ayúdenme!!"
+  - o: "We let {{A}} take a long\nbreak, then continued training\nuntil sundown..."
+    t: "Dejamos que {{A}} se tomara un\nlargo descanso y luego seguimos\nentrenando hasta el atardecer..."
+
+
+  - o: "Ciao! You guys really pulled out all the\nstops! The welcome sign looks great!"
+    t: "Ciao! ¡De verdad se lucieron!\n¡El letrero de bienvenida se ve genial!"
+  - o: "Hello, Shoki. Welcome to Kokatsu Academy's\nschool festival."
+    t: "Hola, Shoki. Bienvenido al festival escolar\nde la Academia Kokatsu."
+  - o: "Our show is in the afternoon, so until then,\nfeel free to enjoy the rest of the festival."
+    t: "Nuestra función es por la tarde, así que mientras tanto,\nsiéntete libre de disfrutar el resto del festival."
+  - o: "I wish I could join you, but I'm afraid I\nhave disciplinary committee responsibilities\nto attend to..."
+    t: "Me encantaría acompañarlos, pero me temo\nque tengo responsabilidades en el comité\nde disciplina a las que debo atender..."
+  - o: "Oh, that sounds tough. By the way, where's\n{{A}}?"
+    t: "Ay, eso suena pesado. Por cierto,\n¿dónde está {{A}}?"
+  - o: "{{A}}'s on cooking duty for his class's\nrestaurant right now!"
+    t: "¡{{A}} está encargado de la cocina\nen el restaurante de su clase justo ahora!"
+  - o: "So {{A}} and I will be showing you around\nfor now!"
+    t: "Así que {{A}} y yo te mostraremos\nel lugar por ahora."
+  - o: "Grazie! In that case, let's start with\nchecking out {{A}}'s restaurant!"
+    t: "Grazie! En ese caso, ¡empecemos\nconociendo el restaurante de {{A}}!"
+  - o: "Go to room 2-D"
+    t: "Ve al salón 2-D"
+  - o: "Welcome! Ah, {{A}}! And {{B}}-kun too!\nAnd this is..."
+    t: "¡Bienvenido! ¡Ah, {{A}}! ¡Y {{B}}-kun también!\nY este es..."
+  - o: "Wait, are you... {{A}}-san!?"
+    t: "Espera, ¡¿tú eres... {{A}}-san?!"
+  - o: "Excited Female Student"
+    t: "Estudiante Emocionada"
+  - o: "Aaah! It's really you! {{A}}! You're\nso cool!"
+    t: "¡Aaah! ¡De verdad eres tú! ¡{{A}}!\n¡Eres genial!"
+  - o: "Loud Student"
+    t: "Estudiante Ruidosa"
+  - o: "You're in the play today, right!? I'm totally\ngoing to see it!"
+    t: "Sales en la obra hoy, ¿verdad?\n¡Voy a verla sin falta!"
+  - o: "U-Uh, yes. Thank you! Everyone worked really\nhard on it, so I think it will be a great\nshow!"
+    t: "E-Eh, sí. ¡Gracias! Todos se esforzaron\nmuchísimo en ella, ¡así que creo que\nserá una gran función!"
+  - o: "Yooo, Shoki! You're here! Sit anywhere ya\nlike!"
+    t: "¡Ey, Shoki! ¡Ya estás aquí!\n¡Siéntate donde quieras!"
+  - o: "Would you guys give Shoki some space? You're\ncrowdin' him!"
+    t: "¿Podrían darle algo de espacio a Shoki? ¡Lo están rodeando!"
+  - o: "Wha— Who put you in charge, Kano!? And why\nare you calling Ikenami-kun by his first\nname? Are you two friends or something?"
+    t: "¿Qué—? ¡¿Quién te puso a cargo, Kano?! ¿Y por qué estás llamando a Ikenami-kun por su nombre? ¿Son amigos o algo así?"
+  - o: "Si! {{A}} and I are best pals. Isn't that\nright, {{B}}?"
+    t: "Sí! {{A}} y yo somos mejores amigos. ¿No es así, {{B}}?"
+  - o: "Yeah! We're two peas in a pod!"
+    t: "¡Claro! ¡Somos como dos gotas de agua!"
+
+    #C1
+  - o: "I'm a pea too..."
+    t: "Yo también soy una gota..."
+  - o: "Oh, I'm sorry! Of course you're my best pal\ntoo, {{A}}."
+    t: "¡Ay, perdón! Claro que tú también eres mi mejor amigo, {{A}}."
+  - o: "Yes, yes, we're all great friends... But\nthat's not what we came here for!"
+    t: "Sí, sí, todos somos grandes amigos... ¡Pero no vinimos para eso!"
+  - o: "Yakisoba! {{A}}, can we get five yakisobas?\nThree are for me!"
+    t: "¡Yakisoba! {{A}}, ¿podemos pedir cinco yakisobas? ¡Tres son para mí!"
+
+    #C2
+  - o: "Can we just eat now please?"
+    t: "¿Podemos comer ya, por favor?"
+  - o: "Oh, that's right. I came here to try your\nyakisoba, {{A}}!"
+    t: "Ah, es cierto. Vine aquí para probar su\nyakisoba, {{A}}!"
+  - o: "All right, you got it! I'll whip that up in a\njiff!"
+    t: "¡Muy bien, cuenta con ello! ¡Te lo preparo en un segundo!"
+  - o: "Oh, {{A}}! I want three for myself! So that's\nfive yakisobas all together, please and thank\nyou!"
+    t: "¡Oh, {{A}}! ¡Yo quiero tres! ¡Entonces serían cinco yakisobas en total, por favor y gracias!"
+
+  - o: "Buono! Buonissimo!"
+    t: "Buono! Buonissimo!"
+  - o: "What the heck!? This is amazing! Way too good\nfor just a school festival!"
+    t: "¡¿Pero qué demonios?! ¡Esto es increíble! ¡Está demasiado bueno para ser solo de un festival escolar!"
+  - o: "It's sooooo good! You could totally sell this\nat a restaurant!"
+    t: "¡Está demasiado bueno! ¡Podrías vender esto en un restaurante sin problemas!"
+
+    #C1
+  - o: "It tastes incredible."
+    t: "Sabe increíble."
+
+    #C2
+  - o: "You really taste the bonito flakes!"
+    t: "¡De verdad se sienten las hojuelas de bonito!"
+
+    #C3
+  - o: "Buono!"
+    t: "Buono!"
+
+  - o: "Heheh, thank you! I used bonito stock in the\nsauce to bring out the flavor!"
+    t: "Jeje, ¡gracias! ¡Usé caldo de bonito en la salsa para resaltar el sabor!"
+  - o: "Hoo... It smells so enticing... {{A}}, let\nme have some too."
+    t: "Uff... Huele tan bien... {{A}}, déjame probar un poco también."
+  - o: "Shh! {{A}}, you can't come out now! People\nwill freak if they see an owl in here."
+    t: "¡Shh! {{A}}, ¡no puedes salir ahora! La gente se va a asustar si ve un búho aquí adentro."
+  - o: "I'll buy you one for later, okay?"
+    t: "Te compraré uno para más tarde, ¿está bien?"
+  - o: "Ngh... I suppose that will do..."
+    t: "Mgh... Supongo que con eso basta..."
+  - o: "I'm gonna be on break soon, so I'll come walk\naround with y'all."
+    t: "Pronto tendré mi descanso, así que iré a caminar con todos ustedes."
+  - o: "Ahhh, that was so good... I'm totally stuffed..."
+    t: "Ahhh, estuvo buenísimo... Estoy llenísima..."
+  - o: "Well yeah, you ate three of 'em... Seriously,\nhow do you even fit it all in there?"
+    t: "Bueno, pues claro, te comiste tres... En serio, ¿cómo es que te cabe todo eso ahí dentro?"
+  - o: "No sweat! I'll burn it off walking around! On\nthat note, where to next?"
+    t: "¡No hay problema! ¡Lo quemaré caminando por ahí! Por cierto, ¿a dónde vamos ahora?"
+  - o: "Oh, well, what did you and {{A}}'s class\nmake?"
+    t: "Ah, bueno, ¿qué hicieron tú y la clase de {{A}}?"
+  - o: "We're the haunted house. It's not really that\nfun, but... do you wanna try it?"
+    t: "Lo nuestro es una casa embrujada. No es que sea tan divertida, pero... ¿quieres probarla?"
+  - o: "It's not fun? Uh... what's the point then?"
+    t: "¿No es divertido? Eh... ¿entonces qué sentido tiene?"
+  - o: "Haha! Come on, a half-baked haunted house is\npart of what makes school festivals so\ncharming. Let's check it out!"
+    t: "¡Jaja! ¡Vamos! Una casa embrujada a medias es parte de lo que hace que los festivales escolares sean tan encantadores. ¡Vamos a verla!"
+  - o: "Wow, it's pitch black in here. I can barely\nsee a thing."
+    t: "Vaya, está todo oscuro aquí adentro. Casi no puedo ver nada."
+  - o: "There's supposed to be a passageway for us to\nwalk through, but I really can't see\nanything..."
+    t: "Se supone que hay un pasaje para caminar, pero de verdad no puedo ver nada..."
+
+    #C1
+  - o: "Feel for a wall to the right"
+    t: "Busca una pared a la derecha"
+
+    #C2
+  - o: "Feel for a wall to the left"
+    t: "Busca una pared a la izquierda"
+
+    #C3
+  - o: "Go straight"
+    t: "Sigue derecho"
+
+  - o: "Agh! Something touched me!"
+    t: "¡Ah! ¡Algo me tocó!"
+  - o: "Wait, that you, {{A}}? Knock it off, man."
+    t: "Espera, ¿ese eres tú, {{A}}? Ya deja de jugar, amigo."
+  - o: "That was actually pretty scary, huh? Even\nwithout something jumping out at us..."
+    t: "La verdad es que dio bastante miedo, ¿no? Incluso sin que algo nos saltara encima..."
+  - o: "I suppose darkness on its own is enough to\nevoke fear. You learn something new every\nday!"
+    t: "Supongo que la oscuridad de por sí es suficiente para dar miedo. ¡Cada día se aprende algo nuevo!"
+  - o: "So, where should we head next? I wouldn't\nmind checking out the club displays."
+    t: "Entonces, ¿hacia dónde vamos ahora? No me molestaría ir a ver las exhibiciones de los clubes."
+  - o: "That was so fun! I think we've seen all there\nis to see in the building."
+    t: "¡Eso fue muy divertido! Creo que ya vimos todo lo que había para ver en el edificio."
+  - o: "We still have about an hour left before the\nshow. Should we grab a little lunch, then\nhead to the gym?"
+    t: "Todavía nos queda como una hora antes de la función. ¿Comemos algo rápido y luego vamos al gimnasio?"
+  - o: "Lunch? You just had yakisoba! Three plates of\nit, in fact!"
+    t: "¿Almorzar? ¡Si apenas comiste yakisoba! ¡Tres platos, de hecho!"
+  - o: "Huh? I did?"
+    t: "¿Eh? ¿En serio?"
+  - o: "The hell!? You tryin' to forget you ate so\nyou can eat more!?"
+    t: "¡¿Qué rayos?! ¡¿Estás intentando olvidar que comiste para poder comer más?!"
+  - o: "Ooh, it's Riko-senpai!"
+    t: "¡Oh, es Riko-senpai!"
+  - o: "\"I got to go on break early. Do you all want\nto have lunch together?\""
+    t: "\"Tengo que tomar mi descanso temprano. ¿Quieren ir a almorzar todos juntos?\""
+  - o: "Oh, that sounds great!"
+    t: "¡Oh, eso suena genial!"
+  - o: "She said she's over by the shoe lockers! I'll\ngo get her!"
+    t: "¡Dijo que está por los casilleros de los zapatos! ¡Iré por ella!"
+  - o: "So does she just have a bottomless pit where\nher stomach should be? Whatever, I'm hungry\nnow too. What should we eat?"
+    t: "Entonces, ¿acaso tiene un pozo sin fondo donde debería estar su estómago? Como sea, yo también tengo hambre ahora. ¿Qué vamos a comer?"
+
+    #C2
+  - o: "Anything but yakisoba."
+    t: "Cualquier cosa menos yakisoba."
+    
+  - o: "Haha, I guess we did just have that!"
+    t: "Jaja, ¡supongo que acabamos de comer eso!"
+  - o: "But it was so good, I want Riko to try it. And honestly, I'd like to eat it again too."
+    t: "Pero estaba tan bueno que quiero que Riko lo pruebe. Y la verdad, a mí también me gustaría volver a comerlo."
+  - o: "If ya love it that much, I'll make it again\nsometime!"
+    t: "Si tanto te gustó, ¡algún día lo volveré a preparar!"
+  - o: "Really!? I'm so lucky to have a best friend\nlike you, {{A}}!"
+    t: "¡¿En serio?! ¡Qué suerte tengo de tener un mejor amigo como tú, {{A}}!"
+  - o: "Haha! Anyway, let's figure out what to eat\nonce Senpai and {{A}} get back."
+    t: "¡Jaja! Como sea, hay que ver qué vamos a comer una vez que Senpai y {{A}} regresen."
+  - o: "They seem to be takin' their sweet time\nthough..."
+    t: "Aunque parece que se están tomando su tiempo..."
+  - o: "The shoe lockers ain't that far from here. I\nwonder what's takin' so long."
+    t: "Los casilleros de los zapatos no están tan lejos de aquí. Me pregunto qué estará tardando tanto."
+    
+    #C1
+  - o: "Let's check on them."
+    t: "Vamos a ver cómo están."
+
+    #C2
+  - o: "Maybe they got held up by someone?"
+    t: "¿Tal vez alguien los detuvo?"
+
+    #C3
+  - o: "Maybe they're buying snacks?"
+    t: "¿Tal vez estén comprando algo de comer?"
+
+  - o: "Would you just back off!?"
+    t: "¡¿Puedes retroceder de una vez?!"
+  - o: "Obnoxious Guy"
+    t: "Tipo Odioso"
+  - o: "What? She's the one who came up to me? Ain't that right, girlie?"
+    t: "¿Qué? ¿Ella fue la que se me acercó? ¿O no es así, bombón?"
+  - o: "All I said was that there's a no-smoking\npolicy. I already told you where the smoking\narea is, so—"
+    t: "Solo dije que está prohibido fumar. Ya le dije dónde está el área de fumadores, así que—"
+  - o: "I can't find it by myself. You show me where\nit is. You can show me around your festival\nwhile you're at it."
+    t: "No puedo encontrarlo por mi cuenta. Muéstrame dónde está. De paso, podrías mostrarme el festival."
+  - o: "C'mon, I've gotta kill some time here\nsomehow. Isn't it the students' job to make\nsure visitors have fun?"
+    t: "¡Vamos! Tengo que pasar el rato aquí de alguna forma. ¿No es trabajo de los estudiantes asegurarse de que los visitantes se diviertan?"
+  - o: "We're busy! Come on, Senpai, let's just\nignore this guy and go!"
+    t: "¡Estamos ocupadas! ¡Vamos, Senpai, mejor ignoremos a este tipo y vámonos!"
+  - o: "Hey! I'm talking to Black-Haired Beauty over\nhere! Butt out, twerp!"
+    t: "¡Oye! ¡Le estoy hablando a la belleza de cabello negro de aquí! ¡No te metas, mocosa!"
+  - o: "The hell you think you're doin', you\nbastard!?"
+    t: "¡¿Qué diablos crees que estás haciendo, maldito?!"
+  - o: "Ghh!?"
+    t: "¡¿Ghh?!"
+  - o: "Wh-Who the fuck are you?"
+    t: "¿Q-Quién carajos eres tú?"
+  - o: "Their friend. Who the fuck are YOU?"
+    t: "Su amigo. ¿Y TÚ quién carajos eres?"
+  - o: "It's okay, {{A}}! I'm fine!"
+    t: "¡Está bien, {{A}}! ¡Estoy bien!"
+
+    #C1
+  - o: "Take it easy, {{A}}."
+    t: "Tómalo con calma, {{A}}."
+
+    #C2
+  - o: "Don't hit him, {{A}}."
+    t: "No le pegues, {{A}}."
+
+    #C3
+  - o: "My turn!"
+    t: "¡Mi turno!"
+
+
+  - o: "What is going on over here!?"
+    t: "¡¿Qué está pasando por aquí?!"
+  - o: "Wha—!? Katayama-san!"
+    t: "¡¿Qu-Qué?! ¡Katayama-san!"
+  - o: "Shit, it's a teacher..."
+    t: "Mierda, es un profesor..."
+  - o: "Hey, get back here!"
+    t: "¡Oye, regresa aquí!"
+  - o: "I'm the guest here! Tell your punk-ass\nstudents to mind their place!"
+    t: "¡Yo soy el invitado aquí! ¡Diles a tus estudiantes delincuentes que sepan cuál es su lugar!"
+  - o: "So that man was harassing you, and then\nKano-kun intervened, correct?"
+    t: "Entonces ese hombre te estaba acosando y luego Kano-kun intervino, ¿es correcto?"
+  - o: "Yes. He saw me get shoved and came to help\nus."
+    t: "Sí. Me vio cuando me empujaron y vino a ayudarnos."
+  - o: "Um... Ms. Katayama, please don't blame {{A}}\nfor this."
+    t: "Este... Katayama-san, por favor no le eches la culpa a {{A}} por esto."
+  - o: "I should have done a better job of getting\nrid of him."
+    t: "Debí haberme encargado mejor de deshacerme de él."
+  - o: "I apologize for causing trouble."
+    t: "Perdón por causar problemas."
+  - o: "Senpai, no! You got absolutely nothin' to\napologize for!"
+    t: "¡Senpai, no! ¡No tienes absolutamente nada de qué disculparte!"
+  - o: "I'm sorry I lost my temper. Really sorry,\nSensei..."
+    t: "Perdón por perder los estribos. De verdad, lo siento mucho, Sensei..."
+  - o: "I understand why you did it, and I can't say\nwhat you did was wrong..."
+    t: "Entiendo por qué lo hiciste, y no puedo decir que lo que hiciste estuvo mal..."
+  - o: "It's just that if it had turned into a\nfull-blown fight, more people could've been\ncaught in the crossfire."
+    t: "Es solo que, si se hubiera convertido en una pelea de verdad, más gente podría haberse visto envuelta en el conflicto."
+  - o: "Then if someone had gotten injured and the\npolice were called, the festival might have\nbeen cancelled."
+    t: "Entonces, si alguien hubiera salido lastimado y hubieran llamado a la policía, el festival podría haberse cancelado."
+  - o: "Next time, instead of acting on your\nemotions, try to take a second to think\nfirst."
+    t: "La próxima vez, en lugar de dejarte llevar por tus emociones, intenta tomarte un segundo para pensar primero."
+  - o: "I know that must sound hypocritical coming\nfrom me though..."
+    t: "Sé que debe sonar hipócrita viniendo de mí..."
+  - o: "You don't have to apologize so much. You were\nright to stand up for your friends."
+    t: "No tienes que disculparte tanto. Hiciste bien en defender a tus amigos."
+  - o: "But next time there's trouble, find a teacher first."
+    t: "Pero la próxima vez que haya problemas, busca primero a un profesor."
+  - o: "Don't forget, it's our job to keep you safe."
+    t: "No lo olvides, nuestro trabajo es mantenerte a salvo."
+
+    #C2
+  - o: "Thank you, Sensei."
+    t: "Gracias, Sensei."
+
+    #C3
+  - o: "We'll remember next time."
+    t: "<size=28>Nos acordaremos para la próxima.</size>"
+
+  - o: "Good! Now, your show starts in a little,\ndoesn't it? I'll be there in the audience\ncheering you on, so break a leg!"
+    t: "¡Qué bien! Ahora, su función empieza en un rato, ¿verdad? Estaré ahí entre el público animándolos, ¡así que mucho éxito!"
+  - o: "*sigh* I'm hopeless... I haven't changed one\nbit since the Miyazawa thing."
+    t: "*suspiro* No tengo remedio... No he cambiado ni un poquito desde lo de Miyazawa."
+  - o: "The Miyazawa thing? You mean Hiromu Miyazawa?\nThe guy whose heart you changed?"
+    t: "¿Lo de Miyazawa? ¿Te refieres a Hiromu Miyazawa? ¿El tipo al que le cambiaste el corazón?"
+  - o: "Yeah... I had a few bad run-ins with him back\nthen."
+    t: "Sí... Tuve algunos problemas con él en ese entonces."
+  - o: "One time I just lost my head and splashed a\ncup of water on him. That led to a whole mess\nof problems."
+    t: "Una vez perdí los estribos y le salpiqué un vaso de agua. Eso me trajo un buen lío de problemas."
+  - o: "We explained the incident\nbetween {{A}} and Miyazawa to\nShoki..."
+    t: "Le explicamos a Shoki lo\nque pasó entre {{A}} y\nMiyazawa..."
+  - o: "But I understand the impulse. When someone\nimportant to you gets hurt, you feel\ncompelled to avenge them."
+    t: "Pero entiendo el impulso. Cuando alguien importante para ti sale lastimado, sientes que tienes que vengarlo."
+  - o: "When I was little, I would get into fights\nwith anyone who badmouthed my parents."
+    t: "Cuando era chico, me peleaba con cualquiera que hablara mal de mis papás."
+  - o: "But that just seemed to hurt my mom more, so\nI ended up pushing my emotions down to avoid\nit."
+    t: "Pero eso solo parecía lastimar más a mi mamá, así que terminé reprimiendo mis emociones para evitarlo."
+  - o: "See, I can't do that. Even when I know my\ntemper's causin' problems for the people\naround me."
+    t: "Mira, no puedo hacer eso. Ni siquiera cuando sé que mi temperamento le está causando problemas a la gente que me rodea."
+  - o: "All the blood rushes to my head and I act\nwithout thinkin'."
+    t: "Siento que se me sube la sangre a la cabeza y actúo sin pensar."
+  - o: "I gotta learn to control my emotions like\nyou, Shoki."
+    t: "Tengo que aprender a controlar mis emociones como tú, Shoki."
+  - o: "No... I'm not so sure that's the answer."
+    t: "No... No estoy tan seguro de que esa sea la respuesta."
+  - o: "Before I met you guys, I was constantly\nhiding my feelings... but I'm not like that\nanymore."
+    t: "Antes de conocerlos, siempre estaba ocultando mis sentimientos... pero ya no soy así."
+  - o: "I mean, I roped all of you into the\nDaichi-san situation because I couldn't bear\nto think of him suffering."
+    t: "Digo, los arrastré a todos a lo de Daichi-san porque no podía soportar la idea de verlo sufrir."
+  - o: "And if you hadn't jumped in to help Riko and\n{{A}} back there, I probably would have done\nit."
+    t: "Y si no hubieras intervenido para ayudar a Riko y {{A}} hace un momento, probablemente lo habría hecho yo."
+  - o: "I really think you and I are a lot alike,\n{{A}}."
+    t: "Realmente siento que tú y yo somos muy parecidos,\n{{A}}."
+  - o: "So I was listening close to what your teacher\nsaid, because I have to be more careful too."
+    t: "Así que estuve escuchando con atención lo que dijo tu profesora, porque yo también tengo que ser más cuidadoso."
+
+    #C1
+  - o: "But it's also a good way to be."
+    t: "Pero también es una buena forma de ser."
+
+    #C2
+  - o: "It's not just a negative though."
+    t: "Pero tampoco es algo malo."
+
+  - o: "I agree. Feeling strongly about wanting to\nhelp someone else isn't a bad thing."
+    t: "Estoy de acuerdo. Sentir tantas ganas de ayudar a alguien más no es algo malo."
+  - o: "Right. Of course violence should be\navoided..."
+    t: "Exacto. Claro que la violencia debe evitarse..."
+  - o: "But the way I see it, having compassion for\nothers and the follow-through to help them is\na strength."
+    t: "Pero, como yo lo veo, tener compasión por los demás y la determinación para ayudarlos es una fortaleza."
+  - o: "You guys don't need to change."
+    t: "No necesitan cambiar."
+  - o: "You're both good the way you are."
+    t: "Ustedes dos están bien tal como son."
+  - o: "You guys...!"
+    t: "¡Ustedes...!"
+  - o: "You're right. If I tried to change the way I\nfeel, I would just be lying again, like I was\nbefore."
+    t: "Tienes razón. Si intentara cambiar lo que siento, solo estaría mintiendo de nuevo, como antes."
+  - o: "Grazie! Thanks, you guys!"
+    t: "Grazie! ¡Gracias, amigos!"
+  - o: "That said, I don't wanna be causin' problems\nfor Katayama-san, so I should work on fixin'\nmy temper."
+    t: "Dicho esto, no quiero causarle problemas a Katayama-san, así que debería trabajar en controlar mi temperamento."
+  - o: "If it looks like I'm gonna get violent, you\nguys set me straight, all right?"
+    t: "Si parece que me voy a poner violento, ustedes me frenan, ¿de acuerdo?"
+  - o: "Now that that's settled, let's get something\nto eat and start preparing for the show."
+    t: "Ahora que eso quedó claro, vamos por algo de comer y empecemos a prepararnos para la función."
+
+
+
+  # ==========================================
+  # UI
+  # ==========================================
+
+
+  # ==========================================
+  # En Palacio
+  # ==========================================
+
+
+  # ==========================================
+  # Evento
+  # ==========================================
+  - o: "The final phase of Chapter 4: The Masks We Wear is out! Continue through the main story and earn rewards!"
+    t: "¡Ya salió la fase final del Capítulo 4: Las máscaras que usamos! ¡Sigue con la historia principal y gana recompensas!"
+  - o: "Complete missions to earn rewards!"
+    t: "¡Completa misiones para ganar recompensas!"
+
+  - o: "You have not completed the prerequisite main story content. The mission details may include spoilers. Do you want to continue?"
+    t: |-
+      No has completado el contenido necesario de la historia principal. Los detalles de la misión podrían contener spoilers.
+      ¿Quieres continuar?
+
+  - r: "^Reinfiltrate the fourth Palace \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Vuelve a infiltrarte en el cuarto Palacio ($1/$2)"
+  - r: "^Reach the VIP area of the fourth Palace \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Llega al área VIP del cuarto Palacio ($1/$2)"
+  - r: "^Watch Daichi's press conference \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Mira la conferencia de prensa de Daichi ($1/$2)"
+  - r: "^Defeat the ruler of the fourth Palace \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Derrota al gobernante del cuarto Palacio ($1/$2)"
+  - r: "^Reach the child's bedroom in the fourth Palace \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Llega al cuarto dormitorio del cuarto Palacio ($1/$2)"
+  - r: "^Participate in the school festival \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Participa en el festival escolar ($1/$2)"
+  - r: "^Watch the conclusion \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Mira el desenlace ($1/$2)"
+  - r: "^Reach the upper office area of the Publishing House \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Llega al área de la oficina superior de la Editorial ($1/$2)"
+  - r: "^Reach the concert area of the fourth Palace \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Llega al área del concierto del cuarto Palacio ($1/$2)"
+  - r: "^Go to Path of Kaitul \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Ve al Camino de Kaitul ($1/$2)"
+  - r: "^Witness the fourth Phantom Thief's awakening \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Presencia el despertar del cuarto Ladrón Fantasma ($1/$2)"
+  - r: "^Rescue Mr\\. Yamanashi \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Rescata al Sr. Yamanashi ($1/$2)"
+
+  - o: "<color=#FFFC40>Most Wanted Phantom Idol Contracts Event Reward Details</color>\nBy obtaining 5★ Tenebre Shoki and Gunslinger Shun from contracts and meeting the requisite conditions (obtaining a combined total of 1-5 of either character), you can earn 5★ Shun/Shoki Select Tickets as an event reward.\nThe event rewards can be claimed from the event page.\n\n*Please check the event page for more details.\n*The number of obtained characters is shared between chance and target contracts.\n*Unclaimed rewards will be sent to your Inbox after the event ends.\n\n<color=#FFFC40>Most Wanted Phantom Idol Contracts Event Reward Contents:</color>\n5★ Shun/Shoki Select Ticket\nCan be used to select and obtain either 5★ Tenebre Shoki or 5★ Gunslinger Shun.\n\n<color=#FFFC40>Silent Pistol Arms Deals Event Reward Details</color>\nBy obtaining Spada della Vita and Frontier Justice from Arms Deals and meeting the requisite conditions (obtaining a combined total of 1-2 of either weapon), you can earn a Shun/Shoki Weapon Case as an event reward.\nThe event reward can be claimed from the event page.\n\n*Please check the event page for more details.\nUnclaimed rewards will be sent to your Inbox after the event ends.\n\n<color=#FFFC40>Silent Pistol Arms Deals Event Reward Contents:</color>\nShun/Shoki Weapon Case\nCan be used to select and obtain either 5★ Spada della Vita or 5★ Frontier Justice.\n"
+    t: |-
+      <color=#FFFC40>Detalles de Recompensa del Evento Contratos de Ídolos Fantasma Más Buscados</color>
+      Al obtener a Shoki de las Tinieblas de 5★ y Shun Pistolero de 5★ en los contratos y cumplir con las condiciones requeridas (obtener un total combinado de 1 a 5 de cualquiera de los dos personajes), puedes ganar Tickets de Selección de Shun/Shoki de 5★ como recompensa del evento.
+      Las recompensas del evento se pueden reclamar desde la página del evento.
+      
+      *Consulta la página del evento para obtener más detalles.
+      *La cantidad de personajes obtenidos se comparte entre los contratos de azar y los de destino.
+      *Las recompensas no reclamadas se enviarán a tu Bandeja de Entrada una vez finalizado el evento.
+      
+      <color=#FFFC40>Contenido de Recompensa del Evento Contratos de Ídolos Fantasma Más Buscados:</color>
+      Ticket de Selección de Shun/Shoki de 5★
+      Se puede usar para seleccionar y obtener a Shoki de las Tinieblas de 5★ o a Shun Pistolero de 5★.
+      
+      <color=#FFFC40>Detalles de Recompensa del Evento Tratos de Armas de Pistola Silenciosa</color>
+      Al obtener Spada della Vita y Justicia Fronteriza en Tratos de Armas y cumplir con las condiciones requeridas (obtener un total combinado de 1 a 2 de cualquiera de las dos armas), puedes ganar un Estuche de Armas de Shun/Shoki como recompensa del evento.
+      La recompensa del evento se puede reclamar desde la página del evento.
+      
+      *Consulta la página del evento para obtener más detalles.
+      Las recompensas no reclamadas se enviarán a tu Bandeja de Entrada una vez finalizado el evento.
+      
+      <color=#FFFC40>Contenido de Recompensa del Evento Tratos de Armas de Pistola Silenciosa:</color>
+      Estuche de Armas de Shun/Shoki
+      Se puede usar para seleccionar y obtener Spada della Vita de 5★ o Justicia Fronteriza de 5★.
+      
+
+
+  # ==========================================
+  # Escuela NPC
+  # ==========================================
+  - o: "So many things have\nbeen crazy hard\nlately..."
+    t: "Hay tantas cosas que han sido muy difíciles últimamente..."
+  - o: "I should do a club.\nI'm always free\nafter school..."
+    t: |-
+      Debería hacer un club.
+      Siempre estoy libre después de la escuela...
+  - o: "I saw the theater\nrehearsal and it\nlooked pretty good!"
+    t: "¡Vi el ensayo del teatro y tenía muy buena pinta!"
+  - o: "It's almost time\nfor the culture\nfestival..."
+    t: "Ya casi es hora del festival cultural..."
+  - o: "This suuucks... I\nwish school would\nbe over already..."
+    t: "Esto apesta... Desearía que la escuela ya hubiera terminado..."

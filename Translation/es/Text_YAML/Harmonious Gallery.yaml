@@ -1,0 +1,199 @@
+
+  - o: "Harmonious Gallery"
+    t: "Galería Armoniosa"
+
+  - o: "Wave:"
+    t: "Oleada:"
+  - o: "Next Attribute"
+    t: "Siguiente Atributo"
+  - r: "^Attempts Left: ([0-9]+)\\s*$"
+    t: "Intentos Restantes: $1"
+
+  - r: "^Final Damage:\\n<size=40><sprite=([0-9]+)></size>\\+([0-9]+)%, <size=40><sprite=([0-9]+)></size>\\+([0-9]+)%\\s*$"
+    t: |-
+      Daño Final:
+      <size=40><sprite=$1></size>+$2%, <size=40><sprite=$3></size>+$4%
+  - r: "^Group<sprite=([0-9]+) tint=1> <sprite=([0-9]+) tint=1><sprite=([0-9]+) tint=1>\\s*$"
+    t: "Grupo<sprite=$1 tint=1> <sprite=$2 tint=1><sprite=$3 tint=1>"
+  - r: "^Waves Cleared<sprite=([0-9]+) tint=1> <sprite=([0-9]+) tint=1>\\nCan save after clearing\\nwaves <sprite=([0-9]+) tint=1> & <sprite=([0-9]+) tint=1>\\s*$"
+    t: |-
+      Oleadas Completadas<sprite=$1 tint=1> <sprite=$2 tint=1>
+      Puedes guardar después de
+      completar las oleadas. <sprite=$3 tint=1> y <sprite=$4 tint=1>
+  - r: "^Wave ([0-9]+) Cleared/Rank ([0-9]+)\\s*$"
+    t: "Oleada $1 Superada/Rango $2"
+  - o: "Do you want to reset your party?"
+    t: "¿Quieres reiniciar tu equipo?"
+  - o: "No stages currently in progress."
+    t: "Actualmente no hay niveles en progreso."
+  - r: "^Wave <sprite=([0-9]+) tint=1>\\s*$"
+    t: "Oleada <sprite=$1 tint=1>"
+
+  - o: "Ranking rewards will be distributed after the challenge ends."
+    t: "Las recompensas de clasificación se distribuirán una vez finalizado el desafío."
+  - o: "Score Ranking is not displayed in practice mode."
+    t: "La clasificación de puntos no se muestra en el modo de práctica."
+
+  - o: "Harmonious Gallery is a battle mode in which stages are updated each season.\nEach stage is based around several attributes.\nDeploying Phantom Thieves of these attributes will enhance your final damage.\nThe specific effects vary based on the featured attributes and the stage."
+    t: |-
+      Harmonious Gallery es un modo de batalla en el que las etapas se actualizan cada temporada.
+      Cada etapa se basa en varios atributos.
+      El despliegue de Phantom Thieves con estos atributos mejorará el daño final.
+      Los efectos específicos varían según los atributos destacados y el escenario.
+  - o: "Each stage has a limited number of attempts, and once all attempts have been used, the stage can no longer be challenged.\nAttempts are spent under the following conditions:\nAll waves in a stage are cleared, all allies are defeated, or you retreat from battle.\nRewards are determined based on the number of waves cleared when you clear a stage.\n\nIn Practice Mode, you can challenge the stage without spending attempts.\nWaves cleared in Practice Mode are not factored into reward calculations."
+    t: |-
+      Cada etapa tiene un número limitado de intentos y, una vez que se han utilizado todos los intentos, la etapa ya no se puede desafiar.
+      Los intentos se gastan bajo las siguientes condiciones: todas las oleadas de una etapa se eliminan, todos los aliados son derrotados o te retiras de la batalla.
+      Las recompensas se determinan en función de la cantidad de oleadas eliminadas al superar una etapa.
+      
+      
+      En el modo de práctica, puedes desafiar el escenario sin gastar intentos.
+      Las oleadas eliminadas en el modo de práctica no se tienen en cuenta en los cálculos de recompensa.
+  - o: "Harmonious Gallery: Challenges"
+    t: "Galería armoniosa: desafíos"
+  - o: "Battles are divided into multiple waves, and all foes in a wave must be defeated in order to advance to the next wave.\nAs you progress through the waves, foes will become more powerful."
+    t: |-
+      Las batallas se dividen en múltiples oleadas y todos los enemigos de una oleada deben ser derrotados para poder avanzar a la siguiente oleada.
+      A medida que avances a través de las olas, los enemigos se volverán más poderosos.
+  - o: "Harmonious Gallery: Waves"
+    t: "Galería Armoniosa: Olas"
+  - o: "During battle, when you clear certain waves, you can save your party lineup, status, and condition.\nAfter you retreat from battle, you can restart the battle from the wave where you saved your progress."
+    t: |-
+      Durante la batalla, cuando eliminas ciertas oleadas, puedes guardar la alineación, el estado y la condición de tu grupo.
+      Después de retirarte de la batalla, puedes reiniciar la batalla desde la ola donde guardaste tu progreso.
+  - o: "Harmonious Gallery: Saves"
+    t: "Galería armoniosa: Guarda"
+
+  - o: "Snow Angels"
+    t: "Angel de Nieve"
+  - r: "^Snow Angels \\(<color=(.*?)>([0-9]+)</color>/([0-9]+)\\) waves defeated\\s*$"
+    t: "Oleadas derrotadas en Angeles de Nieve (<color=$1>$2</color>/$3)"
+  - r: "^Snow ([^\\n]+?)s \\(<color=(.*?)>([0-9]+)</color>/([0-9]+)\\) waves defeated\\s*$"
+    t: "Oleadas derrotadas en Angeles de Nieve (<color=$2>$3</color>/$4)"
+  - o: "At the start of battle, Ice and Bless allies and Wonder are granted Final Damage Up. For every Ice ally present, increase final damage by 80%, and for every Bless ally present, increase final damage by 40%."
+    t: |-
+      Al comienzo de la batalla, los aliados de Fuego y Viento, y Wonder reciben un aumento de Daño Final.
+      Por cada aliado de Fuego presente, aumenta el Daño Final en un 80% y por cada aliado de Viento presente, aumenta el Daño Final en un 40%.
+
+  - o: "Fire Whirl"
+    t: "Remolino de Fuego"
+  - r: "^Fire Whirl \\(<color=(.*?)>([0-9]+)</color>/([0-9]+)\\) waves defeated\\s*$"
+    t: "Oleadas derrotadas en Remolino de Fuego (<color=$1>$2</color>/$3)"
+  - o: "At the start of battle, Fire and Wind allies and Wonder are granted Final Damage Up. For every Fire ally present, increase final damage by 80%, and for every Wind ally present, increase final damage by 40%."
+    t: |-
+      Al comienzo de la batalla, los aliados de Fuego y Viento, y Wonder reciben un aumento de Daño Final.
+      Por cada aliado de Fuego presente, aumenta el Daño Final en un 80% y por cada aliado de Viento presente, aumenta el Daño Final en un 40%.
+
+  - o: "Thermonuclear Rapture"
+    t: "Ruptura Termonuclear"
+  - r: "^Thermonuclear Rapture \\(<color=(.*?)>([0-9]+)</color>/([0-9]+)\\) waves defeated\\s*$"
+    t: "Oleadas derrotadas en Ruptura Termonuclear (<color=$1>$2</color>/$3)"
+
+  - o: "Cataclysmic Cyclone"
+    t: "Ciclón Cataclísmico"
+  - r: "^Cataclysmic Cyclone \\(<color=(.*?)>([0-9]+)</color>/([0-9]+)\\) waves defeated\\s*$"
+    t: "Oleadas derrotadas en Ciclón Cataclísmico (<color=$1>$2</color>/$3)"
+
+  - r: "^Exchange Harmony Prisms ([0-9]+) times\\s*$"
+    t: "Intercambia Prisma Armonía $1 veces"
+
+  - o: "Harmony Prism Exchange"
+    t: "Intercambio de Prisma de Armonía"
+  - o: "<color=#FFD145>Basic Rules</color>\nYou can exchange Harmony Prisms to randomly obtain Mindscape Core materials.\nThese items can be earned as ranking rewards in Harmonious Gallery, and can be exchanged any time with no expiration date."
+    t: |-
+      <color=#FFD145>Reglas Básicas</color>
+      Puedes intercambiar Prismas Armonía para obtener aleatoriamente materiales de Mindscape Núcleo.
+      Estos objetos se pueden obtener como recompensas de clasificación en la Galería Armoniosa y se pueden intercambiar en cualquier momento sin fecha de expiración.
+
+  - o: "<color=#FFD145>Harmonious Gallery</color>\nHarmonious Gallery is a battle mode with stages updated each season.\n\n<color=#FFD145>Attribute Bonus</color>\nEach stage has several specified attributes.\nDeploy Phantom Thieves with these attributes to get a buff to their final damage dealt.\nThe effects of specified attributes change depending on the stage.\n\n<color=#FFD145>Stages</color>\nEach stage has a limited number of challenge attempts, and when all challenge attempts have been used, you can no longer attempt the stage.\nChallenge attempts will be spent under the following conditions:\nAll waves in the stage are cleared, all party members are defeated, or you retreat from battle.\nWhen a stage is cleared, your rewards are determined based on the number of waves.\n\nYou can challenge stages in Practice Mode without spending any challenge attempts.\nIn Practice Mode, your number of waves cleared will not count towards your rewards.\n\n<color=#FFD145>Battle System</color>\nA battle is divided into multiple waves. By defeating all foes within a wave, you can proceed to the next wave.\nEnemies grow stronger as you progress through each wave.\nDuring battle, when you clear certain waves, you will be able to save your party composition, status, and condition at that point.\nAfter retreating from battle, you will be able to restart the battle from where you saved.\n\n<color=#FFD145>Trial Phantom Thieves</color>\nTrial Phantom Thieves are available to support you in the stage.\nThe available Trial Phantom Thieves change with each season."
+    t: |-
+      <color=#FFD145>Galería Armoniosa</color>
+      Galería Armoniosa es un modo de batalla con niveles que se actualizan cada temporada.
+      
+      <color=#FFD145>Bonificación de Atributos</color>
+      Cada nivel tiene varios atributos específicos.
+      Despliega Ladrones Fantasma con estos atributos para mejorar el daño final infligido.
+      Los efectos de los atributos específicos cambian según el nivel.
+      
+      <color=#FFD145>Niveles</color>
+      Cada nivel tiene un número limitado de intentos para desafiarlo, y cuando se hayan utilizado todos los intentos de desafío, ya no podrás intentar el nivel.
+      Los intentos de desafío se gastarán bajo las siguientes condiciones:
+      Todas las oleadas del escenario se eliminan, todos los miembros del grupo son derrotados o te retiras de la batalla.
+      Cuando se completa un nivel, las recompensas se determinan en función del número de oleadas completadas.
+      
+      Puedes desafiar niveles en el modo de práctica sin gastar ningún intento de desafío.
+      En el modo de práctica, la cantidad de oleadas eliminadas no contará para tus recompensas.
+      
+      <color=#FFD145>Sistema de Batalla</color>
+      Una batalla se divide en múltiples oleadas. Al derrotar a todos los enemigos dentro de una oleada, podrás pasar a la siguiente oleada.
+      Los enemigos se vuelven más fuertes a medida que avanzas en cada ola.
+      Durante la batalla, cuando superes ciertas oleadas, podrás guardar la composición, el estado y la condición de tu equipo en ese momento.
+      Después de retirarte de la batalla, podrás reiniciar la batalla desde donde guardaste.
+      
+      <color=#FFD145>Ladrones Fantasma de Prueba</color>
+      Los Ladrones Fantasma de prueba están disponibles para apoyarte en el nivel.
+      Los Ladrones Fantasma de prueba disponibles cambian con cada temporada.
+
+  - o: "Harmonious Gallery: Ranking"
+    t: "Galería Armoniosa: Clasificación"
+  - o: "<color=#FFD145>Group</color>\n・At the start of a new season, players who meet participation requirements are divided into groups.\n・Groups are assigned based on each player's progress on training their Phantom Thieves.\n・At the start of a new season, previous group assignments are reset.\n・Ranking rewards are distributed based on your ranking within your group.\n\n<color=#FFD145>Ranking Rules</color>\n・You can only view the rankings for your own assigned group.\n・Rankings are based on the number of waves cleared in the corresponding stage. As you clear more waves, your ranking will increase.\n・If the same number of waves have been cleared, player rankings are determined by the total remaining HP of enemies in the wave. Lower HP remaining will grant a higher rank.\n・If both conditions above are identical, players with fewer attempts will be ranked higher.\n・If all conditions above are identical, players who achieved results at an earlier time will be ranked higher."
+    t: |-
+      <color=#FFD145>Grupo</color>
+      • Al comienzo de una nueva temporada, los jugadores que cumplan con los requisitos de participación se dividirán en grupos.
+      • Los grupos se asignan según el progreso de cada jugador en el entrenamiento de sus Ladrones Fantasma.
+      • Al comienzo de una nueva temporada, las asignaciones de grupo anteriores se restablecen.
+      • Las recompensas de clasificación se distribuyen según tu clasificación dentro de tu grupo.
+      
+      <color=#FFD145>Reglas de Clasificación</color>
+      • Solo puedes ver las clasificaciones de tu propio grupo asignado.
+      • Las clasificaciones se basan en la cantidad de oleadas superadas en el nivel correspondiente. A medida que elimines más oleadas, tu clasificación aumentará.
+      • Si se ha superado la misma cantidad de oleadas, la clasificación de los jugadores se determina según los PS restantes totales de los enemigos en la oleada. Los PS restantes más bajos otorgarán un rango más alto.
+      • Si las dos condiciones anteriores son idénticas, los jugadores con menos intentos usados obtendrán una clasificación más alta.
+      • Si todas las condiciones anteriores son idénticas, los jugadores que lograron resultados antes tendrán una clasificación más alta.
+
+  - o: "Nightmarish Painting"
+    t: "Pintura de Pesadilla"
+  - o: "<color=#FF423F>Nightmarish Painting</color>"
+    t: "<color=#FF423F>Pintura de Pesadilla</color>"
+  - o: "When allies use skills, Highlights, or Theurgies, to deal weakness damage, gain 17 Energy.\nWhen Energy reaches 100, forcibly knock down all foes, and greatly increase All-Out Attack damage at this time."
+    t: |-
+      Cuando los aliados usan habilidades, Highlights o Teúrgias para infligir daño de debilidad, obtienen 17 de energía.
+      Cuando la energía llega a 100, derriba por la fuerza a todos los enemigos y aumenta considerablemente el daño del Ataque Combinado en ese momento.
+  - o: "Not enough energy to activate."
+    t: "No hay suficiente energía para activarlo."
+
+  - o: "Damage significantly increased!"
+    t: "¡El daño aumentó significativamente!"
+  - o: "Greatly increase Shadows' Attack."
+    t: "Aumenta considerablemente el Ataque de las Sombras."
+
+  - o: "1. In Harmonious Gallery, Shadows will attack in <color=#FF423F>9</color> waves. After defeating each wave, new Shadows will appear.\n2. At the start of each Shadow's first turn, <color=#FF423F>Elemental Pulse</color> will activate 1 time, dealing damage equal to 20% of max HP to all allies. After wave 6, damage increases to 40% of max HP.\n3. Shadows gain 1 <color=#FF423F>Fauve</color> stack at the end of their turn. Based on the number of <color=#FF423F>Fauve</color> stacks, Shadows' damage greatly increases, and damage from Elemental Pulse also increases.\nWave 1-5: At 2 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 6-8: At 3 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 9: At 4 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\n4. Harmonious Gallery Shadows are in the Soul Link state. At the start of wave 7 and 9, all allies recover 100 SP."
+    t: |-
+      1. En Galería Armoniosa, las Sombras atacarán en <color=#FF423F>9</color> oleadas. Al derrotar cada oleada, nuevas Sombras aparecerán.
+      2. Al comienzo del turno de las Sombras, <color=#FF423F>Pulso Elemental</color> se activará 1 vez, inflingiendo daño igual al 20% de los PS máximos a todos los aliados. Después de la oleada 6, el daño incrementa al 40% de los PS máximos.
+      3. Las Sombras ganarán 1 acumulación de <color=#FF423F>Fiera</color> al final de su turno. En base al número de acumulaciones de <color=#FF423F>Fiera</color>, el daño de las Sombras y el daño de <color=#FF423F>Pulso Elemental</color> aumentará.
+      Oleada 1-5: Con 2 acumulaciones de <color=#FF423F>Fiera</color>, incrementa considerablemente el daño.
+      Oleada 6-8: Con 3 acumulaciones de <color=#FF423F>Fiera</color>, incrementa considerablemente el daño.
+      Oleada 9: Con 4 acumulaciones de <color=#FF423F>Fiera</color>, incrementa considerablemente el daño.
+      4. Las Sombras de la Galería Armoniosa están en el estado de Alma Enlazada. Al comienzo de la oleada 7 y 9, los aliados recuperan 100 PE.
+  - o: "Fauve"
+    t: "Fiera"
+  - o: "F<color=#000000>a</color>uve"
+    t: "F<color=#000000>i</color>era"
+  - r: "^At ([0-9]+) stacks, greatly increase dmg\\.\\s*$"
+    t: "Con $1 acumulaciones, aumenta considerablemente el daño."
+
+  - o: "Final Damage Up"
+    t: "Aumento de Daño Final"
+  - o: "F<color=#000000>i</color>nal Damage Up"
+    t: "A<color=#000000>u</color>mento de Daño Final"
+  - o: "Increase final dmg by 100% and increase dmg of Elemental Pulse."
+    t: "Aumenta el Daño Final en un 100% y aumenta el daño de Pulso Elemental."
+
+  - o: "Elemental Pulse"
+    t: "Pulso Elemental"
+
+  - o: "Null Fear/Despair"
+    t: "Anular Miedo/Desesperación"
+  - o: "Nullify Fear and Despair."
+    t: "Anula Miedo y Desesperación."

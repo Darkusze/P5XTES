@@ -1,0 +1,70 @@
+textos:
+  "Special Exchange Ticket 2": "Ticket de canje especial 2"
+  "Special Invitation Ticket 2": "Ticket de invitación especial 2"
+  "Rank-Up Status: ": "Rango actual:"
+  "Total Player Points: ": "Puntos totales del jugador:"
+  "Player High Score: ": "Puntuación máxima del jugador:"
+  "Companio Rank: ": "Rango de Confidente:"
+  "Current Companio Participation": "Participación actual de Confidente"
+  "Repression Skip Ticket": "Ticket de Salto de Represión"
+  "Item required to quick clear Realm of Repression.": "Objeto necesario para el salto rápido en el Reino de la Represión."
+  "Recollections Skip Ticket": "Ticket de Salto de Recuerdos"
+  "Item required to quick clear Recollections.": "Objeto necesario para el salto rápido en Recuerdos."
+  "One <size=34><sprite=2 tint=1></size> Thief": "Un <size=34><sprite=2 tint=1></size> Ladrón Fantasma"
+  "Realm of Repression: Garden of Fragrance": "Reino de la Represión: Jardín de Fragancias"
+  "Garden of Fragrance I": "Jardín de Fragancias I"
+  "Garden of Fragrance II": "Jardín de Fragancias II"
+  "Garden of Fragrance III": "Jardín de Fragancias III"
+
+  "哈": "Je"
+
+  "Sentencer": "Sentenciador"
+  "Executor": "Ejecutor"
+  "One <size=34><sprite=1 tint=1></size> or <size=34><sprite=5 tint=1></size> Thief": "Un <size=34><sprite=1 tint=1></size> o un <size=34><sprite=5 tint=1></size> Ladrón Fantasma"
+
+  "Lv<sprite=15 tint=1>": "Nv<sprite=15 tint=1>"
+  "Engraving Material": "Material de Grabado"
+  "One <size=34><sprite=3 tint=1></size> or <size=34><sprite=7 tint=1></size> Thief": "Un <size=34><sprite=3 tint=1></size> o un <size=34><sprite=7 tint=1></size> Ladrón Fantasma"
+  "One <size=34><sprite=0 tint=1></size> Thief": "Un <size=34><sprite=0 tint=1></size> Ladrón Fantasma"
+  "One <size=34><sprite=6 tint=1></size> Thief": "Un <size=34><sprite=6 tint=1></size> Ladrón Fantasma"
+  "Three <size=34><sprite=6 tint=1></size> Thieves": "Tres <size=34><sprite=6 tint=1></size> Ladrones Fantasma"
+  "Receive <size=44><sprite=27 tint=1> </size>x%s upon purchase.": "Recibe <size=44><sprite=27 tint=1> </size>x%s al comprar."
+  "Utility": "Utilidad"
+
+  "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=4><color=#ffb400>Proficiency</color> from City Life.": "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=4><color=#ffb400>Destreza</color> extra en la Vida Urbana."
+  "School Gate": "Puerta de la Escuela"
+  "Hey, {{A}}. Let's go hard today!": "¡Oye, {{A}}! ¡Démosle con todo hoy!"
+  "Huh? Oh, don't worry about me.\nI'm in tip-top shape.": "¿Eh? Ah, no te preocupes por mí.\nEstoy en mi mejor momento."
+  "Okay, let's get started!": "¡Bien, empecemos!"
+  "Make 5 goals.": "Haz 5 anotaciones."
+  "Good job, {{A}}. How are you holding up?": "Buen trabajo, {{A}}. ¿Cómo vas con todo?"
+  "The practice match is coming up,\nso make sure you don't overdo it.": "El partido de práctica ya casi llega,\nasí que asegúrate de no esforzarte de más."
+  "What? I should take my own advice?\nHaha! Can't argue there!": "¿Qué? ¿Debería seguir mi propio consejo?\n¡Jaja! ¡En eso no te puedo llevar la contraria!"
+  "I should get going.\nDon't forget to do the cool down.": "Me tengo que ir.\nNo olvides hacer los estiramientos."
+
+  "Be<color=#ffff00ff>gin</color>ner": "Prin<color=#ffff00ff>ci</color>piante"  
+
+
+
+
+
+  "是否预下载更新版本，当前版本{0}，目标版本{1}，文件大小{2}": "¿Descargar la actualización por adelantado? Versión actual {0}, versión de destino {1}, tamaño del archivo {2}"
+  "Gift 5★ Cognitite Case": "Regalo: Estuche de Cognición de 5★"
+  
+#Historia Palacio 4
+
+  "Part-Timer Boy": "Chico de Trabajo de Medio Tiempo"
+
+  "消耗": "Consumo"
+  "Dramatic Improvement": "Mejora Dramática"
+  "Shoki's Concerns": "Preocupaciones de Shoki"
+  "Articles on Articles": "Artículos sobre artículos"
+
+
+
+  
+  
+
+  
+  "A long story sequence will continue beyond this point. Would you like to start it now?\nSelecting \"No\" will pause the mission and return you to Shibuya.\nYou can resume the mission at any time from the Mission menu.": "Una larga secuencia de la historia continuará a partir de este punto. ¿Quieres empezarla ahora? Si seleccionas \"No\", la misión se pausará y volverás a Shibuya. Puedes reanudar la misión en cualquier momento desde el menú de Misiones."
+  "老板，你想买点啥？老板，你想买点啥？": "Jefe, ¿qué va a llevar? Jefe, ¿qué va a llevar?"

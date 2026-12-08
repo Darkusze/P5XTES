@@ -1,0 +1,195 @@
+# Archivo migrado desde: Persona.txt
+entradas:
+
+  # ==========================================
+  # Nombre
+  # ==========================================
+  - o: "Macabre"
+    t: "Macabro"
+  - o: "Warrior's Unity"
+    t: "Unidad del Guerrero"
+  - o: "Unlocked after obtaining Warrior's Unity"
+    t: "Se desbloquea al obtener Unidad del Guerrero"
+
+
+  # ==========================================
+  # Nombre Pasiva y Habilidades
+  # ==========================================
+  - o: "Angel's Command II"
+    t: "Orden del Ángel II"
+  - o: "Angel's Command I"
+    t: "Orden del Ángel I"
+  - o: "Angel's Command"
+    t: "Orden del Ángel"
+
+  - o: "Titan's Protection"
+    t: "Protección del Titán"
+  - o: "Titan's Protection I"
+    t: "Protección del Titán I"
+  - o: "Titan's Protection II"
+    t: "Protección del Titán II"
+  - o: "Titan's Protection III"
+    t: "Protección del Titán III"
+
+  - o: "Heavenly King's Eyes"
+    t: "Ojos del Rey Celestial"
+  - o: "Heavenly King's Eyes I"
+    t: "Ojos del Rey Celestial I"
+  - o: "Heavenly King's Eyes II"
+    t: "Ojos del Rey Celestial II"
+
+  - o: "Battle Acumen V"
+    t: "Perspicacia en Batalla V"
+  - o: "Attack Boost V"
+    t: "Aumento de Ataque V"
+  - o: "Phys Boost V"
+    t: "Aumento de Físico V"
+  - o: "Accuracy Boost V"
+    t: "Aumento de Precisión V"
+
+  - o: "Serpent's Turmoil"
+    t: "Agitación de la Serpiente"
+  - o: "Serpent's Turmoil I"
+    t: "Agitación de la Serpiente I"
+  - o: "Serpent's Turmoil III"
+    t: "Agitación de la Serpiente II"
+  - o: "Serpent's Turmoil III"
+    t: "Agitación de la Serpiente III"
+  - o: "Serpent's Turmoil IV"
+    t: "Agitación de la Serpiente IV"
+
+  - o: "Trigger Happy I"
+    t: "Disparador I"
+  - o: "Trigger Happy II"
+    t: "Disparador II"
+  - o: "Trigger Happy III"
+    t: "Disparador III"
+  - o: "Trigger Happy IV"
+    t: "Disparador IV"
+  - o: "Trigger Happy IV"
+    t: "Disparador V"
+
+  - o: "Triple Down"
+    t: "Triple Caída"
+
+  - o: "Raindrop Barrier IV"
+    t: "Barrera de Gota IV"
+  - o: "A skill card that can teach the skill Rakunda to a Persona.\nMaximum Level Effect: Decrease 1 foe's Defense by 38.8% for 3 turns."
+    t: "Una carta de habilidad que puede enseñarle la habilidad Rakunda a una Persona. Efecto de nivel máximo: Reduce la defensa de un enemigo en un 38.8% durante 3 turnos."
+
+  - o: "Windsweep Boost IV"
+    t: "Aumento de Azotado por el Viento IV"
+
+  - o: "Sepulchral Scythe"
+    t: "Guadaña Sepulcral"
+  - o: "Danse Macabre"
+    t: "Danza Macabra"
+  - o: "Myriad Slashes"
+    t: "Lluvia de Cuchilladas"
+  - o: "S<color=#000000>e</color>pulchral Scythe"
+    t: "G<color=#000000>u</color>adaña Sepulcral"
+  - o: "S<color=#000000>e</color>pulchral Scythe"
+    t: "S<color=#000000>e</color>Guadaña pulcra"
+  - o: "D<color=#000000>a</color>nse Macabre"
+    t: "D<color=#000000>a</color>nza Macabra"
+
+
+  # ==========================================
+  # Pasivas
+  # ==========================================
+  - r: "^Increase Defense by ([\\d.]+)%\\. When Sandalphon is present, increase shielded allies' Defense by ([\\d.]+)%, and when not present, increase shielded allies' Defense by ([\\d.]+)%\\. When using a unique skill, decrease HP cost by ([\\d.]+)%\\.\\s*$"
+    t: "Aumenta la Defensa un $1%. Cuando Sandalphon está presente, aumenta la Defensa de los aliados con escudo un $2% y, cuando no está presente, aumenta la Defensa de los aliados con escudo un $3%. Al usar una habilidad única, reduce el coste de PS un $4%."
+
+  - r: "^Increase ailment accuracy by ([\\d.]+)%\\. At the start of battle, increase the Attack of the ally with the highest Attack by ([\\d.]+)% and their critical rate by ([\\d.]+)% for (\\d+) turns \\(prioritize Assassins and Sweepers\\)\\.\\s*$"
+    t: "Aumenta la precisión de dolencias en un $1%. Al comienzo de la batalla, aumenta el Ataque del aliado con el Ataque más alto un $2% y su probabilidad de crítico un $3% durante $4 turnos (prioriza Asesinos y Barrenderos)."
+
+  - r: "^Increase ailment accuracy ([\\d.]+)%\\. At the start of battle, increase Atk of ally with highest Atk ([\\d.]+)% and crit rate ([\\d.]+)% \\((\\d+) turns\\)\\.\\s*$"
+    t: "Aumenta la precisión de dolencias en un $1%. Al comienzo de la batalla, aumenta el Ataque del aliado con el Ataque más alto un $2% y su probabilidad de crítico un $3% ($4 turnos)."
+
+  - r: "^<nobr>Increase crit dmg ([\\d\\.]+)%\\. When allies use Elec skills, Resonance, Highlights, or Theurgy, gain (\\d+) Thunder Lord's Majesty \\(max (\\d+) stacks, (\\d+) turns\\)\\. After dealing Elec dmg and Thunder Lord's Majesty is at (\\d+) stacks, increase all foes' Elec dmg taken (\\d+)% and Elec crit dmg taken (\\d+)% \\((\\d+) turns\\)\\.\\s*$"
+    t: "<nobr>Aumenta el daño crítico un $1%. Cuando los aliados usan habilidades Eléctricas, Resonancia, Highlights o Teúrgia, obtiene $2 acumulación de Majestad del Señor del Trueno (máx. $3 acumulaciones, $4 turnos). Tras infligir daño Eléctrico y tener $5 acumulaciones de Majestad del Señor del Trueno, aumenta el daño Eléctrico recibido por todos los enemigos un $6% y el daño crítico Eléctrico recibido un $7% ($8 turnos)."
+
+
+  # ==========================================
+  # Habilidades Nivel
+  # ==========================================
+  - r: "^Rebellion Lv\\.(\\d+)\\s*$"
+    t: "Rebelión Nv. $1"
+  - r: "^Psycho Force Lv\\.(\\d+)\\s*$"
+    t: "Fuerza Psico Nv. $1"
+
+  - o: "Matarukaja Lv.1"
+    t: "Matarukaja Nv. 1"
+  - o: "Matarukaja Lv.2"
+    t: "Matarukaja Nv. 2"
+  - o: "Matarukaja Lv.3"
+    t: "Matarukaja Nv. 3"
+  - o: "Matarukaja Lv.4"
+    t: "Matarukaja Nv. 4"
+  - o: "Matarukaja Lv.5"
+    t: "Matarukaja Nv. 5"
+  - o: "Matarukaja Lv.6"
+    t: "Matarukaja Nv. 6"
+  - o: "Matarukaja Lv.7"
+    t: "Matarukaja Nv. 7"
+
+  - r: "^Divine Judgment Lv\\.(\\d+)\\s*$"
+    t: "Justicia Divina Nv. $1"
+  - r: "^Concentrate Lv\\.(\\d+)\\s*$"
+    t: "Concentración Nv. $1"
+  - r: "^Demonic Decree Lv\\.(\\d+)\\s*$"
+    t: "Decreto Demoníaco Nv. $1"
+  - r: "^Maeigaon Lv\\.(\\d+)\\s*$"
+    t: "Maeigaon Nv. $1"
+
+  - o: "Makajamaon Lv.7"
+    t: "Makajamaon Nv.7"
+  - o: "Tarukaja Lv.7"
+    t: "Tarukaja Nv. 7"
+  - o: "Sword Dance Lv.7"
+    t: "Sword Dance Lv.7"
+  - o: "Rakukaja Lv.7"
+    t: "Rakukaja Nv. 7"
+  - o: "Rakunda Lv.7"
+    t: "Rakunda Nv. 7"
+
+  - o: "Nocturnal Flash {{A}}.3"
+    t: "Destello nocturno {{A}}.3"
+
+  - o: "Baisudi {{A}}.3"
+    t: "Baisudi {{A}}.3"
+
+  - o: "Deadly Fury {{A}}.4"
+    t: "Furia mortal {{A}}.4"
+
+  - o: "Makajama {{A}}.6"
+    t: "Makajama {{A}}.6"
+
+  - o: "Agidyne {{A}}.6"
+    t: "Agidyne {{A}}.6"
+
+  - o: "Psycho Blast {{A}}.7"
+    t: "Explosión Psíquica {{A}}.7"
+
+  - o: "Psiodyne {{A}}.7"
+    t: "Psiodyne {{A}}.7"
+
+  - o: "Brave Blade {{A}}.7"
+    t: "Hoja Valiente {{A}}.7"
+
+  - o: "Memory Blow {{A}}.7"
+    t: "Golpe de Memoria {{A}}.7"
+
+  - r: "^Mahamaon Lv\\.(\\d+)\\s*$"
+    t: "Mahamaon Nv.$1"
+
+  - r: "^Triple Down Lv\\.(\\d+)\\s*$"
+    t: "Triple Caída Nv.$1"
+
+
+  # ==========================================
+  # Historia
+  # ==========================================
+
+  - o: "A deity that appears in the Kojiki and Nihon Shoki. It is said that he was chosen by the sea god Watatsumi and ferried Hoori-no-Mikoto from Watatsumi's palace to the earthly realm in a single day. Hoori presented him with a small knife on a cord around his neck, which is why his name means \"sword-bearer\"."
+    t: "Una deidad que aparece en el Kojiki y el Nihon Shoki. Se dice que el dios del mar, Watatsumi, lo eligió para llevar a Hoori-no-Mikoto desde su palacio hasta el mundo terrenal en un solo día. Hoori le regaló un pequeño cuchillo con un cordón al cuello, y por eso su nombre significa \"portador de la espada\"."

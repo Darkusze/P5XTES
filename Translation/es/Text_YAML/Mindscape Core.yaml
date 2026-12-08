@@ -1,0 +1,188 @@
+  - o: "Fire Harmony Medal 5★"
+    t: "Medalla Armonía de Fuego 5★"
+  - o: "Fire Harmony Emblem 5★"
+    t: "Emblema Armonía de Fuego 5★"
+
+  - o: "Ice Harmony Medal 5★"
+    t: "Medalla Armonía de Hielo 5★"
+  - o: "Ice Harmony Emblem 5★"
+    t: "Emblema Armonía de Hielo 5★"
+
+  - o: "Wind Harmony Medal 5★"
+    t: "Medalla Armonía de Viento 5★"
+  - o: "Wind Harmony Emblem 5★"
+    t: "Emblema Armonía de Viento 5★"
+
+  - o: "Electric Harmony Medal 5★"
+    t: "Medalla Armonía de Eléctrico 5★"
+  - o: "Electric Harmony Emblem 5★"
+    t: "Emblema Armonía de Eléctrico 5★"
+
+  - o: "Nuclear Harmony Medal 5★"
+    t: "Medalla Armonía de Nuclear 5★"
+  - o: "Nuclear Harmony Emblem 5★"
+    t: "Emblema Armonía de Nuclear 5★"
+
+  - o: "Psy Harmony Medal 5★"
+    t: "Medalla Armonía de Psicoquinesis 5★"
+  - o: "Psy Harmony Emblem 5★"
+    t: "Emblema Armonía de Psicoquinesis 5★"
+
+  - o: "Bless Harmony Medal 5★"
+    t: "Medalla Armonía de Bendición 5★"
+  - o: "Bless Harmony Emblem 5★"
+    t: "Emblema Armonía de Bendición 5★"
+
+  - o: "Curse Harmony Medal 5★"
+    t: "Medalla Armonía de Maldición 5★"
+  - o: "Curse Harmony Emblem 5★"
+    t: "Emblema Armonía de Maldición 5★"
+
+  - o: "Physical Harmony Medal 5★"
+    t: "Medalla Armonía de Físico 5★"
+  - o: "Physical Harmony Emblem 5★"
+    t: "Emblema Armonía de Físico 5★"
+
+  - o: "Gun Harmony Medal 5★"
+    t: "Medalla Armonía de Arma a Distancia 5★"
+  - o: "Gun Harmony Emblem 5★"
+    t: "Emblema Armonía de Arma a Distancia 5★"
+
+  - o: "Almighty Harmony Medal 5★"
+    t: "Medalla Armonía de Todopoderoso 5★"
+  - o: "Almighty Harmony Emblem 5★"
+    t: "Emblema Armonía de Todopoderoso 5★"
+
+  - o: "Utility Harmony Medal 5★"
+    t: "Medalla Armonía de Utilidad 5★"
+  - o: "Utility Harmony Emblem 5★"
+    t: "Emblema Armonía de Utilidad 5★"
+
+  - o: "Heartfelt Medal 5★"
+    t: "Medalla Sincera 5★"
+  - o: "Heartfelt Alloy 5★"
+    t: "Aleación Sincera 5★"
+
+  - o: "Harmony Emblem"
+    t: "Emblema Armonía"
+  - o: "Can be spent to buff 5★ character Mindscape attributes."
+    t: "Se puede usar para mejorar los atributos de Mindscape a personajes 5★."
+
+  - o: "Harmony Medal"
+    t: "Medalla Armonía"
+  - o: "Can be spent to add 5★ character Mindscape skills."
+    t: "Se puede usar para añadir habilidades de Mindscape a personajes 5★."
+
+  - o: "Twins Harmony Fractal"
+    t: "Fractal Armonía Gemelo"
+  - o: "Rehabilitation Enforcers Event"
+    t: "Evento de Agentes de Rehabilitación"
+
+  - o: "Harmony Fractal"
+    t: "Fractal Armonía"
+  - o: "Seaside Harmony Fractal"
+    t: "Fractal Armonía Veraniego"
+  - o: "Frostgale Harmony Fractal"
+    t: "Fractal Armonía Vientogélido"
+  - o: "{{A}} Harmony Fractal"
+    t: "Fractal Armonía de {{A}}"
+
+  - o: "Thief Harmony Fractal 5★"
+    t: "Fractal Armonía de Ladrón 5★"
+  - o: "Can be used to strengthen all 5★ Phantom Thief Mindscape Cores."
+    t: "Se puede utilizar para fortalecer los Mindscape Núcleo de Ladrones Fantasma 5★."
+
+  - o: "Used to strengthen Frostgale Kotone's Mindscape Core."
+    t: "Se utiliza para fortalecer el Mindscape Nucleo de Kotone Vientogélido."
+  - o: "Used to strengthen Seaside Tomoko's Mindscape Core."
+    t: "Se utiliza para fortalecer el Mindscape Nucleo de Tomoko Veraniega."
+  - o: "Used to strengthen Justine and Caroline's Mindscape Core."
+    t: "Se utiliza para fortalecer el Mindscape Nucleo de Justine & Caroline."
+  - r: "^Used to strengthen (.*?)'s Mindscape Core\\.\\s*$"
+    t: "Se utiliza para fortalecer el Mindscape Nucleo de $1."
+
+  - o: "Harmony Prism"
+    t: "Prisma Armonía"
+  - o: "Can be used at the Harmony Prism Exchange in Harmonious Gallery."
+    t: "Puede usarse en el Intercambio de Prisma Armonía en la Galería Armoniosa."
+  - o: "Harmony Prism\nCan be used at the Harmony Prism Exchange in Harmonious Gallery."
+    t: |-
+      Prisma Armonía
+      Puede usarse en el Intercambio de Prisma Armonía en la Galería Armoniosa.
+
+  - o: "Can be spent to unlock/enhance Mindscapes."
+    t: "Se puede usar para desbloquear/mejorar Mindscapes."
+
+  - o: "Rehabilitation Enforcers"
+    t: "Agentes de Rehabilitación"
+  - o: "<color=#FFD145>Event Rules</color>\nDuring the event, if you obtain Justine & Caroline from contracts, you can receive materials to use on their Mindscape Core.\nYou can also receive rewards if you already own Justine & Caroline."
+    t: |-
+      <color=#FFD145>Reglas del Evento</color>
+      Durante el evento, si obtienes a Justine & Caroline a través de contratos, puedes recibir materiales para usar en su Mindscape Nucleo.
+      También puedes recibir recompensas si ya posees Justine & Caroline.
+
+  - o: "Mindscape Cores"
+    t: "Mindscape Núcleo"
+  - o: "Mindscape Cores can be unlocked when all abilities on the outer ring of a Mindscape have been unlocked. Mindscape Cores for each Phantom Thief will be added in future updates. After the Mindscape Core is unlocked, 2 new Talent skills will be unlocked. Also, other Mindscape Cores will become unlockable."
+    t: |-
+      Los Mindscape Núcleo se pueden desbloquear cuando se han desbloqueado todas las habilidades en el anillo exterior de un Mindscape.
+      Se agregarán Mindscape Núcleo para cada Ladrón Fantasma en futuras actualizaciones.
+      Después de desbloquear el Mindscape Núcleo, se desbloquearán 2 nuevas habilidades de talento. Además, otros Mindscape Núcleo serán desbloqueables.
+  - o: "Phantom Thief Talents 8 and 9 will be unlocked. After increasing the maximum level cap, you will be able to enhance them up to level 100 and upgrade their Talent up to Level 3."
+    t: |-
+      Se desbloquearán los Talentos 8 y 9 del Ladrón Fantasma.
+      Después de aumentar el límite de nivel máximo, podrás mejorarlos hasta el nivel 100 y mejorar su Talento hasta el nivel 3.
+  - o: "With attribute enhancement, you can raise the stats of all Phantom Thieves who share the same attribute.\nMore skills are planned to be released in future updates."
+    t: |-
+      Con la mejora de Atributos, puedes aumentar las estadísticas de todos los Ladrones Fantasma que comparten el mismo atributo.
+      Más habilidades están planeadas en futuras actualizaciones.
+
+  - o: "Add Skill"
+    t: "Agregar Habilidad"
+  - r: "^After unlocking, select and equip 1 skill from the <size=55><sprite=([0-9]+) tint=0></size> skill list\\.\\s*$"
+    t: "Después de desbloquear, selecciona y equipa 1 habilidad <size=55><sprite=$1 tint=0></size> de la lista de habilidades."
+  - o: "Add Skill is coming soon."
+    t: "Agregar Habilidad estará disponible pronto."
+  - o: "Add Skill will be added in a future update."
+    t: "Agregar Habilidad se agregará en una actualización futura."
+
+  - o: "Enhance Attribute"
+    t: "Mejorar Atributo"
+  - o: "<size=55><sprite=14 tint=0></size>Fire Characters"
+    t: "<size=65><sprite=14 tint=0></size>Personajes de Fuego"
+  - o: "<size=55><sprite=8 tint=0></size>Ice Characters"
+    t: "<size=55><sprite=8 tint=0></size>Personajes de Hielo"
+  - o: "<size=55><sprite=10 tint=0></size>Wind Characters"
+    t: "<size=55><sprite=10 tint=0></size>Personajes de Viento"
+  - o: "<size=55><sprite=9 tint=0></size>Electric Characters"
+    t: "<size=55><sprite=9 tint=0></size>Personajes de Eléctrico"
+  - o: "<size=55><sprite=12 tint=0></size>Nuclear Characters"
+    t: "<size=55><sprite=12 tint=0></size>Personajes de Nuclear"
+  - o: "<size=55><sprite=20 tint=0></size>Bless Characters"
+    t: "<size=55><sprite=20 tint=0></size>Personajes de Bendición"
+  - o: "<size=55><sprite=15 tint=0></size>Psychokinesis Characters"
+    t: "<size=55><sprite=15 tint=0></size>Personajes de Psicoquinesis"
+  - o: "<size=55><sprite=21 tint=0></size>Curse Characters"
+    t: "<size=55><sprite=21 tint=0></size>Personajes de Maldición"
+  - o: "<size=55><sprite=18 tint=0></size>Physical Characters"
+    t: "<size=55><sprite=18 tint=0></size>Personajes de Físico"
+  - o: "<size=55><sprite=16 tint=0></size>Gun Characters"
+    t: "<size=55><sprite=16 tint=0></size>Personajes de Arma a Distancia"
+  - o: "<size=55><sprite=17 tint=0></size>Almighty Characters"
+    t: "<size=55><sprite=17 tint=0></size>Personajes de Todopoderoso"
+  - o: "<size=55><sprite=11 tint=0></size>Utility Characters"
+    t: "<size=55><sprite=11 tint=0></size>Personajes de Utilidad"
+
+  - o: "Level Cap: Talent 8"
+    t: "Nivel máx: Talento 8"
+  - o: "Level Cap: Talent 9"
+    t: "Nivel máx: Talento 9"
+  - r: "^Increase Phantom Thief level cap to Lv\\. ([0-9]+)\\.\\s*$"
+    t: "Aumentar el Nivel máx. de Ladrón Fantasma a Nv$1."
+
+  - o: "Strengthen Mindscape"
+    t: "Fortalecer Mindscape"
+  - r: "^Notify when unlockable with <link=(.*?)><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>([0-9]+)</color>\\s*$"
+    t: |-
+      Notificarme cuando se pueda desbloquear con
+      <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>
