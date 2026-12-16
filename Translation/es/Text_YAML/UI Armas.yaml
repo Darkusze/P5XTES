@@ -58,8 +58,12 @@ entradas:
   - r: "Increase Attack by <color=#2899FF>([\\d.]+)%</color>\\. After inflicting a status ailment on a foe, decrease the foe's ailment resistance by <color=#2899FF>([\\d.]+)%</color>, Defense by <color=#2899FF>([\\d.]+)%</color>, and increase the user's Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\. This effect can stack up to (\\d+) times, and stacks are spent separately\\. With (\\d+) stack, increase target's Physical damage taken by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\."
     t: "Aumenta el Ataque en <color=#2899FF>$1%</color>. Después de infligir un dolencia de estado a un enemigo, su resistencia a dolencia disminuye en <color=#2899FF>$2%</color>, su Defensa en <color=#2899FF>$3%</color> y aumenta el Ataque del usuario en <color=#2899FF>$4%</color> durante $5 turnos. Este efecto puede acumularse hasta $6 veces, y las acumulaciones se gastan por separado. Con $7 acumulación, aumenta el daño físico recibido por el objetivo en <color=#2899FF>$8%</color> durante $9 turnos."
 
+  - o: "Only the Glimmer Shard can be used as material."
+    t: "Solo el Fragmento de Luz Tenue puede usarse como material."
   - r: "Increase Attack by <color=#2899FF>([\\d.]+)%</color>\\. Increase Bless damage and healing by <color=#2899FF>([\\d.]+)%</color>\\. At the start of the turn, grant <link=(.+?)><u>Blessing</u></link> to (\\d+) ally and increase their damage by <color=#2899FF>([\\d.]+)%</color>\\. If the target's attribute is Bless, increase Bless damage by <color=#2899FF>([\\d.]+)%</color> more\\. Effect reactivates every (\\d+) turns\\."
     t: "Aumenta el Ataque en <color=#2899FF>$1%</color>. Aumenta el daño y la curación de Bendición en <color=#2899FF>$2%</color>. Al comienzo del turno, concede <link=$3><u>Bendición</u></link> a $4 aliado y aumenta su daño en <color=#2899FF>$5%</color>. Si el atributo del objetivo es Bendición, aumenta el daño de Bendición en <color=#2899FF>$6%</color> más. El efecto se reactiva cada $7 turnos."
+  - r: "^Increase Attack by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. Increase Bless damage and healing by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. At the start of the turn, grant <link=(.+?)><u>Blessing</u></link> to (\\d+) ally and increase their damage by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. If the target's attribute is Bless, increase Bless damage by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color> more\\. Effect reactivates every (\\d+) turns\\.$"
+    t: "Aumenta el Ataque en <color=#2899FF>$1</color>. Aumenta el daño y la curación de Bendición en <color=#2899FF>$2</color>. Al comienzo del turno, concede <link=$3><u>Bendición</u></link> a $4 aliado y aumenta su daño en <color=#2899FF>$5</color>. Si el atributo del objetivo es Bendición, aumenta el daño de Bendición en <color=#2899FF>$6</color> más. El efecto se reactiva cada $7 turnos."
 
   - r: "Increase Attack by <color=#2899FF>([\\d.]+)%</color>\\. After inflicting an elemental ailment, increase Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\. Increase elemental ailment accuracy by <color=#2899FF>([\\d.]+)%</color>\\. When attacking a foe, decrease the target's Defense by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\. Increase this effect for each of target's elemental ailments, up to (\\d+)\\."
     t: "Aumenta el Ataque en <color=#2899FF>$1%</color>. Después de infligir una dolencia elemental, aumenta el Ataque en <color=#2899FF>$2%</color> durante $3 turnos. Aumenta la precisión de las dolencias elementales en <color=#2899FF>$4%</color>. Al atacar a un enemigo, disminuye la Defensa del objetivo en <color=#2899FF>$5%</color> durante $6 turnos. Este efecto aumenta por cada estado alterado elemental del objetivo, hasta $7."
@@ -1391,4 +1395,79 @@ entradas:
     t: |-
       $1Aumenta los PS máximos en un <color=#2899FF>$2%<color=#FFD145>→$3%</color></color>.
       Después de usar ¡Miradme a mí!, aumenta la reducción de daño de Junpei en un <color=#2899FF>$4%</color> durante $5 turnos.
-      Después de usar ¡A Batear!, aumenta el daño crítico del grupo en un <color=#2899FF>$6%</color> durante $7 turnos.$8      
+      Después de usar ¡A Batear!, aumenta el daño crítico del grupo en un <color=#2899FF>$6%</color> durante $7 turnos.$8
+
+  # ==========================================
+  # Motoha Valquiria (Shieldmaiden Motoha)
+  # ==========================================   
+  #Creditos Hachimistsu
+
+  - o: "Sol's Radiance"
+    t: Lanza de Thrúd
+  - o: "Superflare"
+    t: "Superllamarada"
+  - o: "[Superflare]"
+    t: "[Superllamarada]"
+  - r: "^Increase critical rate by <color=#2899FF>(\\d{2}\\.\\d)%</color>\\.\\nWhen activating a Highlight, increase critical damage by <color=#2899FF>(\\d{2}\\.\\d)%</color>\\.\\nFor each <link=\"s\\|289\"><u>Light or Shadow</u></link> stack gained in total, increase <link=\"s\\|292\"><u>Highlight Damage Amplification</u></link> by <color=#2899FF>(\\d\\.\\d)%</color>\\. Stacks up to 6 times\\. Permanent\\.$"
+    t: |-
+      Aumenta la Probabilidad de Crítico en un <color=#2899FF>$1%</color>. Al activar un Highlight, aumenta su Daño Crítico en un <color=#2899FF>$2%</color>.
+      Por cada acumulación de <link="s|289"><u>Luz o Sombra</u></link> obtenida en total, la <link="s|292"><u>Amplificación de daño de Highlight</u></link> aumenta en un <color=#2899FF>$3%</color>, hasta un máximo de 6 acumulaciones. Este efecto es permanente.
+  - r: "^Increase critical rate by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nWhen activating a Highlight, increase critical damage by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nFor each <link=\"s\\|289\"><u>Light or Shadow</u></link> stack gained in total, increase <link=\"s\\|292\"><u>Highlight Damage Amplification</u></link> by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. Stacks up to 6 times\\. Permanent\\.$"
+    t: "Aumenta la Probabilidad de Crítico en un <color=#2899FF>$1</color>.\nAl activar un Highlight, aumenta su Daño Crítico en un <color=#2899FF>$2</color>.\nPor cada acumulación de <link=\"s|289\"><u>Luz o Sombra</u></link> obtenida en total, la <link=\"s|292\"><u>Amplificación de daño de Highlight</u></link> aumenta en un <color=#2899FF>$3</color>, hasta un máximo de 6 acumulaciones. Este efecto es permanente."
+
+  #Link
+  - o: "<color=#72C5FF>Highlight Damage Amplification</color>"
+    t: <size=29><color=#72C5FF>Amplif. de daño de Highlight</color></size>
+  - o: "Final damage amplification effect when activating a Highlight."
+    t: Amplificación de daño final al activar un Highlight.
+  #[Estados]
+  - r: "^Increase Highlight final dmg amp by (\\d{1,2}(\\.\\d)?)%\\.$"
+    t: Aumenta la Amplificación de daño final de Highlight en $1%.
+  - r: "^When activating a Highlight, increase crit dmg by (\\d{2}\\.\\d)%.$"
+    t: Al activar un Highlight, aumenta su Daño Crítico en $1%.
+
+  #4*
+  - o: "Dusken Storm"
+    t: Tormenta del ocaso
+  - o: "Ultraviolet Noon"
+    t: "Mediodía ultravioleta"
+  - o: "[Ultraviolet Noon]"
+    t: "[Mediodía ultravioleta]"
+  - r: "^Increase Attack by <color=#2899FF>(\\d{2}\\.\\d)%</color>\\. When spending <link=\"s\\|289\"><u>Light</u></link> stacks, increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s Attack by <color=#2899FF>(\\d{1,2}\\.\\d)%</color>, and when spending Shadow stacks, increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s Defense by <color=#2899FF>(\\d{1,2}\\.\\d)%</color>\\. Each effect stacks up to 3 times\\. Permanent\\.$" 
+    t: |-
+      Aumenta el Ataque en un <color=#2899FF>$1%</color>. Al consumir <link="s|289"><u>Luz</u></link>, aumenta el Ataque en <color=#2899FF>$2%</color>; al consumir Sombra, aumenta la Defensa en <color=#2899FF>$3%</color>. Ambos efectos pueden acumularse hasta 3 veces y son permanentes.
+  - r: "^Increase Attack by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. When spending <link=\"s\\|289\"><u>Light</u></link> stacks, increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s Attack by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>, and when spending Shadow stacks, increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s Defense by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\. Each effect stacks up to 3 times\\. Permanent\\.$"
+    t: "Aumenta el Ataque en un <color=#2899FF>$1</color>. Al consumir <link=\"s|289\"><u>Luz</u></link>, aumenta el Ataque en <color=#2899FF>$2</color>; al consumir Sombra, aumenta la Defensa en <color=#2899FF>$3</color>. Ambos efectos pueden acumularse hasta 3 veces y son permanentes."
+
+  
+  #3*
+  - o: "Azure Lance"
+    t: "Lanza azur"
+  - o: "Rising Sun"
+    t: Sol naciente
+  - o: "[Rising Sun]"
+    t: "[Sol naciente]"
+  - r: "^When <link=\"s\\|290\"><u>Go-Getter</u></link> is active, increase damage by <color=#2899FF>(\\d{2}\\.\\d)%</color>\\.$"
+    t: |-
+     Mientras <link="s|290"><u>«Valquiria resuelta»</u></link> esté activo, aumenta el daño infligido en $1%.
+  - r: "^When <link=\"s\\|290\"><u>Go-Getter</u></link> is active, increase damage by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.$"
+    t: "Mientras <link=\"s|290\"><u>«Valquiria resuelta»</u></link> esté activo, aumenta el daño infligido en <color=#2899FF>$1</color>."
+#2*
+  - o: "[Break of Dawn]"
+    t: "[Alba Radiante]"
+  - o: "Break of Dawn"
+    t: "Alba Radiante"
+
+
+  # ==========================================
+  # ANRI (Aran Hirano)
+  # ==========================================
+    #3*
+  - r: "^Increase damage dealt to foes in the Judgment state by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.$"
+    t: "Aumenta el daño infligido a los enemigos en estado de Juicio en un <color=#2899FF>$1</color>."
+    #4*
+  - r: "^Increase Attack by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nWhen Aran inflicts Mortal Sin on foes during her action, increase her Curse damage by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color> for 2 turns\\.$"
+    t: "Aumenta el Ataque en un <color=#2899FF>$1</color>.\nCuando Aran inflija Pecado Mortal a los enemigos durante su acción, aumenta su daño de Maldición en un <color=#2899FF>$2</color> durante 2 turnos."
+    #5*
+  - r: "^Increase ailment accuracy by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nIncrease Judgment's damage replication effect by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nIncrease the party's critical damage to foes in the Judgment state by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.$"
+    t: "Aumenta la precisión de dolencias en un <color=#2899FF>$1</color>.\nAumenta el efecto de replicación de daño de Juicio en un <color=#2899FF>$2</color>.\nAumenta el daño crítico del grupo contra enemigos en estado de Juicio en un <color=#2899FF>$3</color>."

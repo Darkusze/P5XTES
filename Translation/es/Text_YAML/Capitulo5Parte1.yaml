@@ -1,0 +1,105 @@
+entradas:
+
+
+
+  # ==========================================
+  # Eventos
+  # ==========================================
+
+    # Inicio de Sesión
+  - o: "Log in for 7 days to receive <size=66><sprite=19></size> x7"
+    t: "Inicia sesión durante 7 días para recibir <size=66><sprite=19></size> x7"
+  - r: "^Log in for (\\d+) days to receive (<size=\\d+><sprite=\\d+></size>) x(\\d+)$"
+    t: "Inicia sesión durante $1 días para recibir $2 x$3"
+
+  - r: "^Show if unlockable with <link=\"itemTips\\|341000\"><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>(\\d+)</color>$"
+    t: "Mostrar si se puede desbloquear con <link=\"itemTips|341000\"><u><color=#29b6ff>Fractal de Armonía de Ladrón 5★</color></u></link> Tienes: <color=#eade10>$1</color>"
+
+  - o: "Defeat powerful enemies and complete goals to earn a variety of rewards!"
+    t: "¡Derrota enemigos poderosos y completa objetivos para ganar una variedad de recompensas!"   
+
+  - o: "Defeat powerful foes in the Path Of Akzeriyyuth or the fifth Palace to earn first-time elimination rewards!"
+    t: "¡Derrota a enemigos poderosos en la Senda de Akzeriyyuth o en el quinto Palacio para ganar recompensas por primera eliminación!"
+
+
+    # Evento Revela la Luz
+  - o: "Chapter 5: Bring to Light is out! Continue through the main story and earn rewards!"
+    t: "¡El Capítulo 5: Revela la Luz ya está disponible! ¡Continúa con la historia principal y gana recompensas!"
+
+  - r: "^Collect Crayons of Light in Bring to Light \\((\\d+/\\d+)\\)$"
+    t: "Recolecta Crayones de Luz en Revela la Luz ($1)"
+
+  - r: "^Crayon of Light: (\\d+)$"
+    t: "Crayón de Luz: $1"
+
+  - r: "^Complete (\\d+) Main Story missions \\((\\d+/\\d+)\\)$"
+    t: "Completa $1 misiones de la historia principal ($2)"
+
+  - r: "^Find (\\d+) safe rooms in Path of Akzeriyyuth \\((\\d+/\\d+)\\)$"
+    t: "Encuentra $1 salas seguras en la Senda de Akzeriyyuth ($2)"
+
+  - r: "^Open (\\d+) treasure chests in Path of Akzeriyyuth \\((\\d+/\\d+)\\)$"
+    t: "Abre $1 cofres del tesoro en la Senda de Akzeriyyuth ($2)"
+
+  - r: "^Get (\\d+)% progress in the fifth Palace \\((\\d+/\\d+)\\)$"
+    t: "Alcanza un $1% de progreso en el quinto Palacio ($2)"
+
+  - r: "^Open (\\d+) treasure chests in the fifth Palace \\((\\d+/\\d+)\\)$"
+    t: "Abre $1 cofres del tesoro en el quinto Palacio ($2)"
+
+  - r: "^Defeat 1 Savage Shadow in the fifth Palace \\((\\d+/\\d+)\\)$"
+    t: "Derrota a 1 Sombra Salvaje en el quinto Palacio ($1)"
+
+  - r: "^Defeat (\\d+) Savage Shadows in the fifth Palace \\((\\d+/\\d+)\\)$"
+    t: "Derrota a $1 Sombras Salvajes en el quinto Palacio ($2)"
+
+  - r: "^Defeat 1 ([^\\n]+?)tated Shadow in Path of Akzeriyyuth \\((\\d+/\\d+)\\)$"
+    t: "Derrota a 1 Sombra $1tada en la Senda de Akzeriyyuth ($2)"
+
+  - r: "^Defeat (\\d+) ([^\\n]+?)tated Shadows? in Path of Akzeriyyuth \\((\\d+/\\d+)\\)$"
+    t: "Derrota a $1 Sombras $2tadas en la Senda de Akzeriyyuth ($3)"
+
+  - r: "^Play Tycoon (\\d+) times \\((\\d+/\\d+)\\)$"
+    t: "Juega a Tycoon $1 veces ($2)"
+
+  - r: "^Go to the victory feast \\((\\d+/\\d+)\\)$"
+    t: "Ve al banquete de la victoria ($1)"
+
+  - r: "^Be questioned \\((\\d+/\\d+)\\)$"
+    t: "Sé interrogado ($1)"
+
+  - r: "^Cheer up Aran \\((\\d+/\\d+)\\)$"
+    t: "Anima a Aran ($1)"
+
+  - r: "^Check the condemnation on Divine Justice \\((\\d+/\\d+)\\)$"
+    t: "Revisa la condena en Justicia Divina ($1)"
+
+  - r: "^Witness Aran's resolve \\((\\d+/\\d+)\\)$"
+    t: "Presencia la determinación de Aran ($1)"
+
+  - r: "^Stop the mastermind's plot \\((\\d+/\\d+)\\)$"
+    t: "Detén el plan de la mente maestra ($1)"
+
+    ## Reglas
+  - o: "About Bring to Light"
+    t: "Acerca de Revela la Luz"
+  - o: "<color=#FFD145>Event Rules</color>\nThis event's goals are separated into 4 parts: Main Story, Metaverse Exploration, Visions of Ruin, and City Adventure. As you complete each goal, you can obtain rewards like Meta Jewels and more great rewards, as well as the event item Crayons of Light.\nYou can check the amount of rewards you've obtained from the event screen.\nAfter the event ends, each Crayon of Light will be converted to 100 Konpaku Gems.\n\n<color=#FFD145>Accumulated Rewards</color>\nWhen you collect Crayons of Light, you can obtain Emperor's Amulet, Repression Medal IV, and other rewards."
+    t: "<color=#FFD145>Reglas del Evento</color>\nLos objetivos de este evento se dividen en 4 partes: Historia Principal, Exploración del Metaverso, Visiones de Ruina y Aventura en la Ciudad. A medida que completes cada objetivo, podrás obtener recompensas como Metagemas y otros grandes premios, además del objeto de evento Crayones de Luz.\nPuedes consultar la cantidad de recompensas obtenidas desde la pantalla del evento.\nCuando finalice el evento, cada Crayón de Luz se convertirá en 100 Gemas Konpaku.\n\n<color=#FFD145>Recompensas Acumuladas</color>\nAl recolectar Crayones de Luz, podrás obtener Amuleto del Emperador, Medalla de Represión IV y otras recompensas."
+
+  # ¡Descubre lo Desconocido! ¡Equipo de Exploración de la Zona del Abismo!"
+
+  - o: "Uncover the Unknown! Abyss Zone Exploration Team!"
+    t: "¡Descubre lo Desconocido! ¡Equipo de Exploración de la Zona del Abismo!"
+
+  ## Reglas
+  - o: "<color=#FFD145>Event Rules</color>\nEnter Abyss Zones, steal Remnants, and earn rewards!\n\n<color=#FFD145>Abyss Zones</color>\nUse intel gained from photos to pinpoint the location of Abyss Zones and begin exploration.\nAbyss Zones consist of 1-5 floors, with multiple treasure chests appearing randomly on each level.\nIf a Shadow is guarding a treasure chest, you must defeat it before you can open the chest. There are three outcomes that can occur when opening a chest.\n・Advance to the next floor\n・Fight and defeat a Shadow to advance to the next floor\n・Steal the Remnant and finish exploration\nYou must steal the Remnant in order to finish the exploration.\n\n<color=#FFD145>Remnants</color>\nThe deeper the floor you find the Remnant on, the better rewards you can obtain."
+    t: "<color=#FFD145>Reglas del Evento</color>\n¡Entra en las Zonas del Abismo, roba los Remanentes y obtén recompensas!\n\n<color=#FFD145>Zonas del Abismo</color>\nUsa la información obtenida de las fotos para localizar las Zonas del Abismo y comenzar la exploración.\nLas Zonas del Abismo constan de 1 a 5 pisos, con múltiples cofres del tesoro que aparecen aleatoriamente en cada nivel.\nSi una Sombra está custodiando un cofre del tesoro, debes derrotarla antes de poder abrir el cofre. Hay tres resultados que pueden ocurrir al abrir un cofre:\n・Avanzar al siguiente piso\n・Luchar y derrotar a una Sombra para avanzar al siguiente piso\n・Robar el Remanente y terminar la exploración\nDebes robar el Remanente para poder terminar la exploración.\n\n<color=#FFD145>Remanentes</color>\nCuanto más profundo sea el piso en el que encuentres el Remanente, mejores recompensas podrás obtener."
+
+  # Galería Armoniosa
+
+  ## Reglas
+  - o: "<color=#FFD145>Harmonious Gallery</color>\nHarmonious Gallery is a battle mode with stages updated each season.\n\n<color=#FFD145>Attribute Bonus</color>\nEach stage has several specified attributes.\nDeploy Phantom Thieves with these attributes to get a buff to their final damage dealt.\nThe effects of specified attributes change depending on the stage.\n\n<color=#FFD145>Stages</color>\nEach stage has a limited number of challenge attempts, and when all challenge attempts have been used, you can no longer attempt the stage.\nChallenge attempts will be spent under the following conditions:\nAll waves in the stage are cleared, all party members are defeated, or you retreat from battle.\nWhen a stage is cleared, your rewards are determined based on the number of waves.\n\nYou can challenge stages in Practice Mode without spending any challenge attempts.\nIn Practice Mode, your number of waves cleared will not count towards your rewards.\n\n<color=#FFD145>Battle System</color>\nA battle is divided into multiple waves. By defeating all foes within a wave, you can proceed to the next wave.\nEnemies grow stronger as you progress through each wave.\nDuring battle, when you clear certain waves, you will be able to save your party composition, status, and condition at that point.\nAfter retreating from battle, you will be able to restart the battle from where you saved.\n\n<color=#FFD145>Nightmare Painting</color>\nWhen allies deal damage with a skill, Highlight, or Theurgy, Nightmare Painting gains 17 energy (max 200).\nAt 100 energy, all foes will be knocked down, and the current All-Out Attack's damage will be greatly increased.\nIncreased damage from Nightmare Painting only applies to the current All-Out Attack.\nNightmare Painting can be activated multiple times during battle.\n\n<color=#FFD145>Trial Phantom Thieves</color>\nTrial Phantom Thieves are available to support you in the stage.\nThe available Trial Phantom Thieves change with each season."
+    t: "<color=#FFD145>Galería Armoniosa</color>\nGalería Armoniosa es un modo de batalla con etapas que se actualizan cada temporada.\n\n<color=#FFD145>Bonificación de Atributo</color>\nCada etapa cuenta con varios atributos específicos.\nDespliega a Ladrones Fantasma con estos atributos para obtener una mejora en su daño final infligido.\nLos efectos de los atributos específicos cambian según la etapa.\n\n<color=#FFD145>Etapas</color>\nCada etapa tiene un número limitado de intentos de desafío; cuando se agoten todos los intentos, ya no podrás volver a intentarla.\nLos intentos de desafío se consumirán bajo las siguientes condiciones:\nSe completan todas las oleadas de la etapa, todos los miembros del grupo son derrotados o te retiras de la batalla.\nAl completar una etapa, tus recompensas se determinan según la cantidad de oleadas.\n\nPuedes desafiar las etapas en el Modo Práctica sin gastar intentos de desafío.\nEn el Modo Práctica, las oleadas completadas no contarán para tus recompensas.\n\n<color=#FFD145>Sistema de Batalla</color>\nUna batalla se divide en varias oleadas. Al derrotar a todos los enemigos de una oleada, avanzarás a la siguiente.\nLos enemigos se vuelven más fuertes a medida que avanzas por cada oleada.\nDurante la batalla, al completar ciertas oleadas, podrás guardar la composición de tu grupo, su estado y sus condiciones en ese punto.\nTras retirarte de una batalla, podrás reiniciarla desde el punto donde guardaste.\n\n<color=#FFD145>Pintura de Pesadilla</color>\nCuando los aliados infligen daño con una habilidad, Highlight o Teurgia, Pintura de Pesadilla obtiene 17 de energía (máx. 200).\nAl alcanzar 100 de energía, todos los enemigos serán derribados y el daño del Ataque Combinado actual aumentará enormemente.\nEl aumento de daño de Pintura de Pesadilla solo se aplica al Ataque Combinado actual.\nPintura de Pesadilla puede activarse varias veces durante la batalla.\n\n<color=#FFD145>Ladrones Fantasma de Prueba</color>\nHay Ladrones Fantasma de Prueba disponibles para apoyarte en la etapa.\nLos Ladrones Fantasma de Prueba disponibles cambian con cada temporada."
+
+
+  

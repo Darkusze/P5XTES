@@ -608,10 +608,6 @@ entradas:
     t: "<color=#FFFF00>Aumenta la tasa de obtención de materiales de mejora avanzada de habilidades en un $1% cuando juegas en Reino de la Represión: Recuerdos.</color>"
   - r: "^Tiles Collected: (\\d+)\\/(\\d+)\\s*$"
     t: "Azulejos recolectados: $1/$2"
-  - r: "^([^\\s]+) Transformation Tile\\s*$"
-    t: "Mosaico de transformación de $1"
-  - r: "^([^\\s]+) Transformation Tile(<alpha=#00>____<alpha=#FF>)([^\\s]+) Transformation Tile(<alpha=#00>____<alpha=#FF>)\\s*$"
-    t: "Mosaico de transformación de $1$2Mosaico de transformación de $3$4"
   - r: "^You can go to the second floor and change your appearance to ([^\\s]+)\\.\\s*$"
     t: "Puedes ir al segundo piso y cambiar tu apariencia a $1."
   - r: "^• Available upon obtaining ([^\\s]+)\\.\\s*$"
@@ -728,6 +724,13 @@ entradas:
     t: |-
       Imagen de inserción de Tomoko que se muestra en batalla.
       <color=#FFD145>Aumenta los PS de Tomoko Veraniega en 40 (En combate).</color>
+
+  - o: "Tropical {{A}} cut-in that displays during an All-Out Attack.\n<color=#FFD145>Increase Tropical {{B}}'s HP by 40 (takes effect in battle).</color>"
+    t: "Ilustración de {{A}} Tropical que se muestra durante un Ataque Combinado.\n<color=#FFD145>Aumenta los PS de {{B}} Tropical en 40 (surte efecto en batalla).</color>"
+
+  - o: "Image of Tropical {{A}} that displays after an All-Out Attack finisher.\n<color=#FFD145>Increase Tropical {{B}}'s Attack by 10 (takes effect in battle).</color>"
+    t: "Imagen de {{A}} Tropical que se muestra tras el remate de un Ataque Combinado.\n<color=#FFD145>Aumenta el Ataque de {{B}} Tropical en 10 (surte efecto en batalla).</color>"
+
   - o: "Kotone cut-in that displays during battle.\n<color=#FFD145>Increases Frostgale Kotone's HP by 40 (takes effect in battle).</color>"
     t: |-
       Imagen de inserción de Kotone que se muestra en batalla.
@@ -818,9 +821,6 @@ entradas:
   - r: "^<color=#FFFF00>Increases ally Attack by (\\d+) \\(takes effect in battle, effect doubles in Tartarus\\)\\.</color>\\s*$"
     t: "<color=#FFFF00>Aumenta el Ataque de los aliados en $1 (surte efecto en batalla, el efecto se duplica en Tártaro).</color>"
 
-  - o: "Kotone Shiomi Transformation Tile"
-    t: "Baldosa de Transformación de Kotone Shiomi"
-
   - o: "2 items including Muttering Tiara can now be unlocked.\n3 music tracks including After the Battle (P3R Version) can now be unlocked.\n"
     t: "Ya puedes desbloquear 2 objetos, incluyendo la Tiara de Murmullos. Ya puedes desbloquear 3 pistas de música, incluyendo After the Battle (Versión P3R)."
 
@@ -841,8 +841,7 @@ entradas:
   - o: "Strike a Pose!"
     t: "¡Una pose espectacular!"
 
-  - o: "It seems that Ashiya, Frostgale Kotone has something they want to talk about."
-    t: "Parece que Ashiya y Kotone Ventisca tienen algo de lo que quieren hablar."
+
   - o: "K<color=#ff0000ff>o</color>tone Shiomi"
     t: "K<color=#ff0000ff>o</color>tone Shiomi"
   - o: "Watch Movie"
@@ -851,6 +850,334 @@ entradas:
     t: "Creador de Palacios"
   - o: "U<color=#ff0000ff>s</color>e Palace Maker"
     t: "U<color=#ff0000ff>s</color>ar Creador de Palacios"
+
+
+  - o: "All-Out Attack (Tenebre Shoki)<alpha=#00>____<alpha=#FF>"
+    t: "Ataque Combinado (Shoki de las Tinieblas)<alpha=#00>____<alpha=#FF>"
+  - o: "All-Out Attack (Gunslinger {{A}})<alpha=#00>____<alpha=#FF>"
+    t: "Ataque Combinado ({{A}} Pistolero)<alpha=#00>____<alpha=#FF>"
+  - o: "All-Out Attack Finisher (Yumi)<alpha=#00>____<alpha=#FF>"
+    t: "Remate de Ataque Combinado (Yumi)<alpha=#00>____<alpha=#FF>"
+  - o: "All-Out Attack Finisher (Tenebre Shoki)<alpha=#00>____<alpha=#FF>"
+    t: "Remate de Ataque Combinado (Shoki de las Tinieblas)<alpha=#00>____<alpha=#FF>"
+
+
+
+
+
+
+  # ==========================================
+  # COLECCIONABLES, ILUSTRACIONES Y AVISOS
+  # ==========================================
+
+  - o: "Barbaric Beast Wheel<alpha=#00>____<alpha=#FF>"
+    t: "Rueda de la Bestia Bárbara<alpha=#00>____<alpha=#FF>"
+  - o: "Merciless and Cowardly Maya<alpha=#00>____<alpha=#FF>"
+    t: "Maya Despiadada y Cobarde<alpha=#00>____<alpha=#FF>"
+  - o: "Muttering Tiara<alpha=#00>____<alpha=#FF>"
+    t: "Tiara Murmurante<alpha=#00>____<alpha=#FF>"
+  - o: "Priestess of Desire<alpha=#00>____<alpha=#FF>"
+    t: "Sacerdotisa del Deseo<alpha=#00>____<alpha=#FF>"
+  - o: "Heritage Kitchen<alpha=#00>____<alpha=#FF>"
+    t: "Cocina de la Herencia<alpha=#00>____<alpha=#FF>"
+  - o: "Takemi Medical Clinic<alpha=#00>____<alpha=#FF>"
+    t: "Clínica Médica Takemi<alpha=#00>____<alpha=#FF>"
+  - o: "Takemi Medical Clinic<alpha=#00>____<alpha=#FF>Takemi Medical Clinic<alpha=#00>____<alpha=#FF>"
+    t: "Clínica Médica Takemi<alpha=#00>____<alpha=#FF>Clínica Médica Takemi<alpha=#00>____<alpha=#FF>"
+  - o: "Fishing Pond<alpha=#00>____<alpha=#FF>"
+    t: "Estanque de Pesca<alpha=#00>____<alpha=#FF>"
+  - o: "Change Relic<alpha=#00>____<alpha=#FF>"
+    t: "Cambiar Reliquia<alpha=#00>____<alpha=#FF>"
+  - o: "A statue of a Shadow that appeared in Tartarus."
+    t: "Una estatua de una Sombra que apareció en Tártaro."
+  - o: "Mayoido Antiques<alpha=#00>____<alpha=#FF>"
+    t: "Antigüedades Mayoido<alpha=#00>____<alpha=#FF>"
+  - o: "Grand Magus<alpha=#00>____<alpha=#FF>"
+    t: "Gran Mago<alpha=#00>____<alpha=#FF>"
+  - o: "A statue of a powerful Shadow that appeared in Tartarus."
+    t: "Una estatua de una poderosa Sombra que apareció en Tártaro."
+  - o: "Haunted Castle<alpha=#00>____<alpha=#FF>"
+    t: "Castillo Encantado<alpha=#00>____<alpha=#FF>"
+  - o: "1st Anniversary<alpha=#00>____<alpha=#FF>"
+    t: "1er Aniversario<alpha=#00>____<alpha=#FF>"
+  - o: "Luminous Island<alpha=#00>____<alpha=#FF>"
+    t: "Isla Luminosa<alpha=#00>____<alpha=#FF>"
+  - o: "Pierce the Night Sky<alpha=#00>____<alpha=#FF>"
+    t: "Perfora el Cielo Nocturno<alpha=#00>____<alpha=#FF>"
+  - o: "Strike like Lightning<alpha=#00>____<alpha=#FF>"
+    t: "Golpea como un Rayo<alpha=#00>____<alpha=#FF>"
+  - o: "The Masks We Wear<alpha=#00>____<alpha=#FF>"
+    t: "Las Máscaras que Vestimos<alpha=#00>____<alpha=#FF>"
+  - o: "Haunted Beach Shack 1<alpha=#00>____<alpha=#FF>"
+    t: "La Cabaña Playera Embrujada 1<alpha=#00>____<alpha=#FF>"
+  - o: "Haunted Beach Shack 2<alpha=#00>____<alpha=#FF>"
+    t: "La Cabaña Playera Embrujada 2<alpha=#00>____<alpha=#FF>"
+  - o: "Strike a Pose!<alpha=#00>____<alpha=#FF>"
+    t: "¡Haz una Pose!<alpha=#00>____<alpha=#FF>"
+  - o: "Looking Back on the Past<alpha=#00>____<alpha=#FF>"
+    t: "Recordando el Pasado<alpha=#00>____<alpha=#FF>"
+  - o: "Beyond the Binding Curse<alpha=#00>____<alpha=#FF>"
+    t: "Más Allá de la Maldición Vinculante<alpha=#00>____<alpha=#FF>"
+  - o: "Ice-Cold Empress<alpha=#00>____<alpha=#FF>"
+    t: "Emperatriz Gélida<alpha=#00>____<alpha=#FF>"
+  - o: "Guiding Light<alpha=#00>____<alpha=#FF>"
+    t: "Luz Guía<alpha=#00>____<alpha=#FF>"
+  - o: "Frostbloom Vow<alpha=#00>____<alpha=#FF>"
+    t: "Voto de Flor de Escarcha<alpha=#00>____<alpha=#FF>"
+  - o: "The Day We Reel In<alpha=#00>____<alpha=#FF>"
+    t: "El Día de la Gran Pesca<alpha=#00>____<alpha=#FF>"
+  - o: "Tidal Treasures"
+    t: "Tesoros de la Marea"
+  - o: "Tidal Treasures<alpha=#00>____<alpha=#FF>"
+    t: "Tesoros de la Marea<alpha=#00>____<alpha=#FF>"
+  - o: "Precious Hand<alpha=#00>____<alpha=#FF>"
+    t: "Mano Preciosa<alpha=#00>____<alpha=#FF>"
+  - o: "Police Station<alpha=#00>____<alpha=#FF>"
+    t: "Estación de Policía<alpha=#00>____<alpha=#FF>"
+  - o: "Police Station Interior"
+    t: "Interior de la Estación de Policía"
+  - o: "Police Station Interior<alpha=#00>____<alpha=#FF>"
+    t: "Interior de la Estación de Policía<alpha=#00>____<alpha=#FF>"
+  - o: "An antique shop in Paulownia Mall."
+    t: "Una tienda de antigüedades en el Centro Comercial Paulownia."  
+
+  - o: "2 items including Soul Dancer can now be unlocked.\n3 music tracks including tartarus_0d05 (P3R Version) can now be unlocked.\n"
+    t: "Ya se pueden desbloquear 2 objetos, incluida Bailarina de Almas.\nYa se pueden desbloquear 3 pistas musicales, incluida tartarus_0d05 (P3R Version).\n"
+  - r: "^(<color=#FFFF00>)?Increases ally HP by (\\d+) \\(takes effect in battle, effect doubles in Tartarus\\)\\.(</color>)?$"
+    t: "$1Aumenta los PS de los aliados en $2 (surte efecto en batalla; el efecto se duplica en Tártaro).$3"
+  - o: "The method to obtain the tool Lascivious Lady has been unlocked.\n3 music tracks including Mind Control can now be unlocked.\n"
+    t: "Se ha desbloqueado el método para obtener la figura Dama Lasciva.\nYa puedes desbloquear 3 pistas musicales, incluida Mind Control.\n"
+  - o: "The method to obtain the tool Mayoido Antiques has been unlocked.\n3 music tracks including Phantom Dash can now be unlocked.\n"
+    t: "Se ha desbloqueado el método para obtener la figura Antigüedades Mayoido.\nYa puedes desbloquear 3 pistas musicales, incluida Phantom Dash.\n"
+  - o: "The method to obtain the tool Hakurou Musha has been unlocked.\n3 music tracks including tartarus_0d06 (P3R Version) can now be unlocked.\n"
+    t: "Se ha desbloqueado el método para obtener la figura Hakurou Musha.\nYa puedes desbloquear 3 pistas musicales, incluida tartarus_0d06 (P3R Version).\n"
+
+  # ==========================================
+  # BONIFICADORES DE ESTATUAS Y RELIQUIAS
+  # ==========================================
+  - r: "^(<color=#FFFF00>)?Increases ally Defense by (\\d+) \\(takes effect in battle, effect doubles in Tartarus\\)\\.(</color>)?$"
+    t: "$1Aumenta la Defensa de los aliados en $2 (surte efecto en batalla; el efecto se duplica en Tártaro).$3"
+  - r: "^(<color=#FFFF00>)?Grants (\\d+) extra Konpaku Gems when you play Realm of Repression: Pursuit of Treasure\\.(</color>)?$"
+    t: "$1Otorga $2 Gemas Konpaku adicionales al jugar Reino de la Represión: Búsqueda del Tesoro.$3"
+
+
+  # ==========================================
+  # BALDOSAS DE TRANSFORMACIÓN
+  # ==========================================
+  - r: "^\\s*(.+?) Transformation Tile<alpha=#00>____<alpha=#FF>\\s*$"
+    t: "Baldosa de Transformación de $1<alpha=#00>____<alpha=#FF>"
+
+  # ==========================================
+  # DESCRIPCIONES DE PISTAS MUSICALES
+  # ==========================================
+  - o: "Persona5: The Phantom X\nA song inspired by {{A}}'s synergy stories."
+    t: "Persona5: The Phantom X\nUna canción inspirada en las historias de sinergia de {{A}}."
+  - o: "Persona 3 Portable\nRemixed version of A Way of Life."
+    t: "Persona 3 Portable\nVersión remezclada de A Way of Life."
+  - o: "Persona5: The Phantom X\nPlays during the event The Curse of Shirosato Beach."
+    t: "Persona5: The Phantom X\nSe reproduce durante el evento La Maldición de la Playa de Shirosato."
+  - o: "Persona5: The Phantom X\nPlays during the event Haunted Beach Shack: Menacing Maw from the Murky Marine."
+    t: "Persona5: The Phantom X\nSe reproduce durante el evento La Cabaña Playera Embrujada: Fauces Amenazantes del Mar Turbio."
+  - o: "Persona5: The Phantom X\nPlays during the event Sea Fishing Cruise."
+    t: "Persona5: The Phantom X\nSe reproduce durante el evento Crucero de Pesca en el Mar."
+  - o: "Persona5: The Phantom X\nPlays during the event Tour de Force Sports Fest."
+    t: "Persona5: The Phantom X\nSe reproduce durante el evento Festival Deportivo Tour de Force."
+  - o: "Persona5: The Phantom X\nPlays during the event Hurdling Full Speed Ahead."
+    t: "Persona5: The Phantom X\nSe reproduce durante el evento Carrera de Vallas a Toda Velocidad."
+  - o: "Persona5: The Phantom X Plays during the event Crossroads of Fate: Twins Arc."
+    t: "Persona5: The Phantom X Se reproduce durante el evento Encrucijada del Destino: Arco de las Gemelas."
+  - o: "Persona5: The Phantom X\nPlays during the first half of the boss battle in chapter 3 part 2."
+    t: "Persona5: The Phantom X\nSe reproduce durante la primera mitad de la batalla contra el jefe en el capítulo 3, parte 2."
+  - o: "Persona5: The Phantom X\nPlays during the second half of the boss battle in chapter 3 part 2."
+    t: "Persona5: The Phantom X\nSe reproduce durante la segunda mitad de la batalla contra el jefe en el capítulo 3, parte 2."
+  - o: "Persona 3 Reload\nPlays during a normal battle."
+    t: "Persona 3 Reload\nSe reproduce durante una batalla normal."
+  - o: "Persona 3 Reload\nPlays in an ambush battle."
+    t: "Persona 3 Reload\nSe reproduce durante una batalla de emboscada."
+  - o: "Persona 3 Reload\nPlays on the Battle Results screen."
+    t: "Persona 3 Reload\nSe reproduce en la pantalla de Resultados de Batalla."
+  - o: "Persona 3 Reload\nArranged version of It's Going Down Now."
+    t: "Persona 3 Reload\nVersión arreglada de It's Going Down Now."
+
+  # ==========================================
+  # PISTAS MUSICALES (SIN ETIQUETA)
+  # ==========================================
+  - o: "Harmonious pulse"
+    t: "Harmonious pulse"
+  - o: "Hymn of the Soul (Persona 5 Special Big Band Remix)"
+    t: "Hymn of the Soul (Persona 5 Special Big Band Remix)"
+  - o: "Aria of the Soul"
+    t: "Aria of the Soul"
+  - o: "Endless explore"
+    t: "Endless explore"
+  - o: "Written in the sea"
+    t: "Written in the sea"
+  - o: "Fight! Oh! -Practice-"
+    t: "Fight! Oh! -Practice-"
+  - o: "Pastoral Poems"
+    t: "Pastoral Poems"
+  - o: "Sanity Krush"
+    t: "Sanity Krush"
+  - o: "Phantom Dash"
+    t: "Phantom Dash"
+  - o: "Gone with the Storm"
+    t: "Gone with the Storm"
+  - o: "Galactic Showdown"
+    t: "Galactic Showdown"
+  - o: "Pheromone Cocoons -intro-"
+    t: "Pheromone Cocoons -intro-"
+  - o: "tartarus_0d06 (P3R Version)"
+    t: "tartarus_0d06 (P3R Version)"
+  - o: "Overtaking!!!"
+    t: "Overtaking!!!"
+  - o: "Shadow Loop -instrumental version-"
+    t: "Shadow Loop -instrumental version-"
+  - o: "Wake Up Your Hero -instrumental version-"
+    t: "Wake Up Your Hero -instrumental version-"
+  - o: "Last Strike -instrumental version-"
+    t: "Last Strike -instrumental version-"
+  - o: "The Concrete Hive"
+    t: "The Concrete Hive"
+  - o: "Salt water Youth"
+    t: "Salt water Youth"
+  - o: "Distorsione"
+    t: "Distorsione"
+  - o: "Crimson Spotlight"
+    t: "Crimson Spotlight"
+  - o: "Pheromone Cocoons"
+    t: "Pheromone Cocoons"
+  - o: "Memories of You -Reload-  "
+    t: "Memories of You -Reload-  "
+
+  # ==========================================
+  # PISTAS MUSICALES (CON ETIQUETA <alpha>)
+  # ==========================================
+  - o: "A Way of Life<alpha=#00>____<alpha=#FF>"
+    t: "A Way of Life<alpha=#00>____<alpha=#FF>"
+  - o: "Wiping All Out<alpha=#00>____<alpha=#FF>"
+    t: "Wiping All Out<alpha=#00>____<alpha=#FF>"
+  - o: "Wiping All Out -P5X arrange-<alpha=#00>____<alpha=#FF>"
+    t: "Wiping All Out -P5X arrange-<alpha=#00>____<alpha=#FF>"
+  - o: "Harmonious pulse<alpha=#00>____<alpha=#FF>"
+    t: "Harmonious pulse<alpha=#00>____<alpha=#FF>"
+  - o: "Hymn of the Soul (Persona 5 Special Big Band Remix)<alpha=#00>____<alpha=#FF>"
+    t: "Hymn of the Soul (Persona 5 Special Big Band Remix)<alpha=#00>____<alpha=#FF>"
+  - o: "It's Going Down Now<alpha=#00>____<alpha=#FF>"
+    t: "It's Going Down Now<alpha=#00>____<alpha=#FF>"
+  - o: "After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>"
+    t: "After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>"
+  - o: "Beneath the Mask -instrumental version-<alpha=#00>____<alpha=#FF>"
+    t: "Beneath the Mask -instrumental version-<alpha=#00>____<alpha=#FF>"
+  - o: "Beneath the Mask<alpha=#00>____<alpha=#FF>"
+    t: "Beneath the Mask<alpha=#00>____<alpha=#FF>"
+  - o: "Tokyo Emergency<alpha=#00>____<alpha=#FF>"
+    t: "Tokyo Emergency<alpha=#00>____<alpha=#FF>"
+  - o: "Ambitions and Visions<alpha=#00>____<alpha=#FF>"
+    t: "Ambitions and Visions<alpha=#00>____<alpha=#FF>"
+  - o: "When The Moon's Reaching Out Stars -Reload-<alpha=#00>____<alpha=#FF>"
+    t: "When The Moon's Reaching Out Stars -Reload-<alpha=#00>____<alpha=#FF>"
+  - o: "Iwatodai Dorm -Reload-<alpha=#00>____<alpha=#FF>"
+    t: "Iwatodai Dorm -Reload-<alpha=#00>____<alpha=#FF>"
+  - o: "Full Moon Full Life<alpha=#00>____<alpha=#FF>"
+    t: "Full Moon Full Life<alpha=#00>____<alpha=#FF>"
+  - o: "Welcome Home, Master!<alpha=#00>____<alpha=#FF>"
+    t: "Welcome Home, Master!<alpha=#00>____<alpha=#FF>"
+  - o: "New Beginning<alpha=#00>____<alpha=#FF>"
+    t: "New Beginning<alpha=#00>____<alpha=#FF>"
+  - o: "Have a Short Rest<alpha=#00>____<alpha=#FF>"
+    t: "Have a Short Rest<alpha=#00>____<alpha=#FF>"
+  - o: "Tipsy Night<alpha=#00>____<alpha=#FF>"
+    t: "Tipsy Night<alpha=#00>____<alpha=#FF>"
+  - o: "Self Disguise<alpha=#00>____<alpha=#FF>"
+    t: "Self Disguise<alpha=#00>____<alpha=#FF>"
+  - o: "My Homie<alpha=#00>____<alpha=#FF>"
+    t: "My Homie<alpha=#00>____<alpha=#FF>"
+  - o: "Awakening<alpha=#00>____<alpha=#FF>"
+    t: "Awakening<alpha=#00>____<alpha=#FF>"
+  - o: "Into the Metaverse<alpha=#00>____<alpha=#FF>"
+    t: "Into the Metaverse<alpha=#00>____<alpha=#FF>"
+  - o: "Endless explore<alpha=#00>____<alpha=#FF>"
+    t: "Endless explore<alpha=#00>____<alpha=#FF>"
+  - o: "Written in the sea<alpha=#00>____<alpha=#FF>"
+    t: "Written in the sea<alpha=#00>____<alpha=#FF>"
+  - o: "Fake Idol<alpha=#00>____<alpha=#FF>"
+    t: "Fake Idol<alpha=#00>____<alpha=#FF>"
+  - o: "Fight! Oh!<alpha=#00>____<alpha=#FF>"
+    t: "Fight! Oh!<alpha=#00>____<alpha=#FF>"
+  - o: "Fight! Oh! -Practice-<alpha=#00>____<alpha=#FF>"
+    t: "Fight! Oh! -Practice-<alpha=#00>____<alpha=#FF>"
+  - o: "Pastoral Poems<alpha=#00>____<alpha=#FF>"
+    t: "Pastoral Poems<alpha=#00>____<alpha=#FF>"
+  - o: "{{A}} Light<alpha=#00>____<alpha=#FF>"
+    t: "{{A}} Light<alpha=#00>____<alpha=#FF>"
+  - o: "{{A}} Light -instrumental version-<alpha=#00>____<alpha=#FF>"
+    t: "{{A}} Light -instrumental version-<alpha=#00>____<alpha=#FF>"
+  - o: "Seize the Light<alpha=#00>____<alpha=#FF>"
+    t: "Seize the Light<alpha=#00>____<alpha=#FF>"
+  - o: "Seize the Light -acoustic version-<alpha=#00>____<alpha=#FF>"
+    t: "Seize the Light -acoustic version-<alpha=#00>____<alpha=#FF>"
+  - o: "Spring Storm<alpha=#00>____<alpha=#FF>"
+    t: "Spring Storm<alpha=#00>____<alpha=#FF>"
+  - o: "Play-With-Fire<alpha=#00>____<alpha=#FF>"
+    t: "Play-With-Fire<alpha=#00>____<alpha=#FF>"
+  - o: "Mind Control<alpha=#00>____<alpha=#FF>"
+    t: "Mind Control<alpha=#00>____<alpha=#FF>"
+  - o: "The Voice Someone Calls (P3R Version)<alpha=#00>____<alpha=#FF>"
+    t: "The Voice Someone Calls (P3R Version)<alpha=#00>____<alpha=#FF>"
+  - o: "tartarus_0d02 (P3R Version)<alpha=#00>____<alpha=#FF>"
+    t: "tartarus_0d02 (P3R Version)<alpha=#00>____<alpha=#FF>"
+  - o: "Gone with the Storm<alpha=#00>____<alpha=#FF>"
+    t: "Gone with the Storm<alpha=#00>____<alpha=#FF>"
+  - o: "Galactic Showdown<alpha=#00>____<alpha=#FF>"
+    t: "Galactic Showdown<alpha=#00>____<alpha=#FF>"
+  - o: "Pheromone Cocoons -intro-<alpha=#00>____<alpha=#FF>"
+    t: "Pheromone Cocoons -intro-<alpha=#00>____<alpha=#FF>"
+  - o: "Overtaking!!!<alpha=#00>____<alpha=#FF>"
+    t: "Overtaking!!!<alpha=#00>____<alpha=#FF>"
+  - o: "Desire Surrender<alpha=#00>____<alpha=#FF>"
+    t: "Desire Surrender<alpha=#00>____<alpha=#FF>"
+  - o: "Shadow Loop -instrumental version-<alpha=#00>____<alpha=#FF>"
+    t: "Shadow Loop -instrumental version-<alpha=#00>____<alpha=#FF>"
+  - o: "Shadow Loop<alpha=#00>____<alpha=#FF>"
+    t: "Shadow Loop<alpha=#00>____<alpha=#FF>"
+  - o: "Wake Up Your Hero -instrumental version-<alpha=#00>____<alpha=#FF>"
+    t: "Wake Up Your Hero -instrumental version-<alpha=#00>____<alpha=#FF>"
+  - o: "Wake Up Your Hero<alpha=#00>____<alpha=#FF>"
+    t: "Wake Up Your Hero<alpha=#00>____<alpha=#FF>"
+  - o: "Fatal Desire<alpha=#00>____<alpha=#FF>"
+    t: "Fatal Desire<alpha=#00>____<alpha=#FF>"
+  - o: "Last Strike -instrumental version-<alpha=#00>____<alpha=#FF>"
+    t: "Last Strike -instrumental version-<alpha=#00>____<alpha=#FF>"
+  - o: "Will {{A}}<alpha=#00>____<alpha=#FF>"
+    t: "Will {{A}}<alpha=#00>____<alpha=#FF>"
+  - o: "Keeper of Lust<alpha=#00>____<alpha=#FF>"
+    t: "Keeper of Lust<alpha=#00>____<alpha=#FF>"
+  - o: "Last Surprise<alpha=#00>____<alpha=#FF>"
+    t: "Last Surprise<alpha=#00>____<alpha=#FF>"
+  - o: "After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>"
+    t: "After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>After the Battle (P3R Version)<alpha=#00>____<alpha=#FF>"
+  - o: "The Concrete Hive<alpha=#00>____<alpha=#FF>"
+    t: "The Concrete Hive<alpha=#00>____<alpha=#FF>"
+  - o: "I Fight what I Fear<alpha=#00>____<alpha=#FF>"
+    t: "I Fight what I Fear<alpha=#00>____<alpha=#FF>"
+  - o: "Salt water Youth<alpha=#00>____<alpha=#FF>"
+    t: "Salt water Youth<alpha=#00>____<alpha=#FF>"
+  - o: "Distorsione<alpha=#00>____<alpha=#FF>"
+    t: "Distorsione<alpha=#00>____<alpha=#FF>"
+  - o: "Master of Shadow -Reload-<alpha=#00>____<alpha=#FF>"
+    t: "Master of Shadow -Reload-<alpha=#00>____<alpha=#FF>"
+  - o: "Crimson Spotlight<alpha=#00>____<alpha=#FF>"
+    t: "Crimson Spotlight<alpha=#00>____<alpha=#FF>"
+  - o: "Pheromone Cocoons<alpha=#00>____<alpha=#FF>"
+    t: "Pheromone Cocoons<alpha=#00>____<alpha=#FF>"
+  - o: "Last surprise -Spring Festival-<alpha=#00>____<alpha=#FF>"
+    t: "Last surprise -Spring Festival-<alpha=#00>____<alpha=#FF>"
+  - o: "Memories of You -Reload-  <alpha=#00>____<alpha=#FF>"
+    t: "Memories of You -Reload-  <alpha=#00>____<alpha=#FF>"
+  - o: "The Spirit<alpha=#00>____<alpha=#FF>"
+    t: "The Spirit<alpha=#00>____<alpha=#FF>"
+  - o: "So Boring<alpha=#00>____<alpha=#FF>"
+    t: "So Boring<alpha=#00>____<alpha=#FF>"
 
 
   # ==========================================
@@ -956,6 +1283,47 @@ entradas:
     t: "Si te transfieres, te convertirás en un miembro regular de este Companio. ¿Estás seguro de que quieres renunciar?"
   - o: "Permission changes have been completed."
     t: "Los cambios de permiso se han completado."
+
+  # ==========================================
+  # Ranking
+  # ==========================================
+
+  #Ranking de Pjs
+  - o: "Thief Rating Ranking: J&C"
+    t: "Ranking de Valoración de Ladrón: J&C"
+  - o: "Thief Rating Ranking: Violet"
+    t: "Rango de Valoración de Ladrón: Violet"
+
+    #Progresión
+  - r: "^Raise total Thief Rating to ([\\d,]+)$"
+    t: "Sube la Valoración de Ladrón total a $1"
+  - r: "^Raise Thief Rating to ([\\d,]+)$"
+    t: "Sube la Valoración de Ladrón a $1"
+  - r: "^Raise ([^\\n]+?) to level (\\d+)$"
+    t: "Sube a $1 al nivel $2"
+  - r: "^Raise ([^\\n]+?) to super level (\\d+)$"
+    t: "Sube a $1 al Supernivel $2"
+
+    #Interfaz
+  - o: "Goal Rewards"
+    t: "Recompensas de Meta"
+  - o: "The top %s players are displayed."
+    t: "Se muestran los mejores %s jugadores."
+  - o: "Protagonist's EXP"
+    t: "EXP del Protagonista"
+  - o: "{{A}}'s Level"
+    t: "Nivel de {{A}}"
+  - o: "Phantom Thief Score"
+    t: "Puntuación de Ladrón Fantasma"
+  - o: "Score Rewards"
+    t: "Recompensas de Puntuación"
+  - o: "Total Money Earned"
+    t: "Dinero Total Ganado"
+  - o: "Not Owned"
+    t: "No obtenido"
+  - r: "^The top (\\d+) players are displayed\\.$"
+    t: "Se muestran los mejores $1 jugadores."
+
 
   # ==========================================
   # Misiones
@@ -1146,8 +1514,6 @@ entradas:
     t: " Nv.$1"
   - o: "Select content to input."
     t: "Elige qué introducir."
-  - r: "^ID:(\\d+)\\s*$"
-    t: ""
   - r: "^Out\\s+of\\s+Stock\\s+(\\d+)\\s*$"
     t: "Sin stock: $1"
   - r: "^Info\\s+(\\d+)\\s*\\s*$"
@@ -1164,13 +1530,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 2.9.2
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.0
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 2.9.2
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.0
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -1336,6 +1702,8 @@ entradas:
     t: "Almacenamiento de datos: $1MB"
   - r: "^(\\d+\\.?\\d*)MB/(\\d+\\.?\\d*)MB\\((\\d+\\.?\\d*)MB/S\\)\\s*$"
     t: "$1MB/$2MB($3MB/S)"
+  - r: "^\\s*([\\d\\.]+)\\s*(B|KB|MB|GB|TB)/S\\s*$"
+    t: "$1 $2/S"
   - r: "^Downloading\\.+(\\d+\\.?\\d*)MB\\s*$"
     t: "Descargando........$1MB"
   - r: "(?s)^Do\\s+you\\s+want\\s+to\\s+download\\s+all\\s+the\\s+content\\s+now\\?\\s+The\\s+data\\s+size\\s+is\\s+(\\d+\\.?\\d*)MB\\.\\s+This\\s+will\\s+take\\s+some\\s+time\\s+to\\s+complete\\.\\s+\\(You\\s+can\\s+also\\s+download\\s+the\\s+remaining\\s+data\\s+after\\s+you\\s+begin\\s+playing\\)\\s*$"
@@ -1914,13 +2282,13 @@ entradas:
   - o: "You have been logged out because your account was logged in from another device."
     t: "Se ha cerrado sesión porque se inició sesión en su cuenta desde otro dispositivo."
   - o: "Will be used in order of Platinum Milicoin、Meta Jewels、Cognition Crystals"
-    t: "Se consumirán en el siguiente orden de Monedas Platino Milicoin, Metales gemas y Cristales de Cognición."
+    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta gemas y Cristales de Cognición."
   - o: "Will be used in order of Platinum Milicoin、Meta Jewels"
-    t: "Se consumirán en el siguiente orden de Monedas Platino Milicoin, Metales gemas"
+    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta gemas"
   - r: "^New messages: (\\d+)\\s*$"
     t: "Nuevos mensajes: $1"
   - r: "^The necessary resources have not been downloaded\\. Do you want to download them now\\? \\(Resources: Chapter (\\d+)\\. This will take a few minutes to complete\\.\\)\\s*$"
-    t: "No se han descargado los recursos necesarios. ¿Quieres descargarlos ahora? (Recursos: Chapter $1. Esto tardará unos minutos en completarse)."
+    t: "No se han descargado los recursos necesarios. ¿Quieres descargarlos ahora? (Recursos: Capítulo $1. Esto tardará unos minutos en completarse)."
   - o: "Tapping is too fast."
     t: "Estás pulsando demasiado rápido."
   - o: "Clear rewards already acquired"
@@ -2024,10 +2392,6 @@ entradas:
 
   - o: "Clear Recollections 1 time "
     t: "Completa Recolección 1 vez"
-  - o: "It seems that Ichigo, Frostgale Kotone has something they want to talk about."
-    t: "Parece que Ichigo, Kotone Vientogélido, tiene algo de lo que quiere hablar."
-  - o: "It seems that Beachflower Minami, Ashiya has something they want to talk about."
-    t: "Parece que Minami Flor Costera, Ashiya tiene algo de lo que quiere hablar."
 
   - o: "Hachiman"
     t: "Hachiman"
@@ -2175,6 +2539,112 @@ entradas:
   - r: "^(\\s*)Selections\\s*[:：]\\s*<color=#D70100>(\\d+)</color>/(\\d+)(\\s*)$"
     t: "$1Selecciones: <color=#D70100>$2</color>/$3$4"
 
+  - r: "^<color=#FFFFFF>Total Score: </color><color=#FFD145>(\\d+)</color>$"
+    t: "<color=#FFFFFF>Puntuación total: </color><color=#FFD145>$1</color>"
+  - r: "^<color=#FFFFFF>Boss Attacks Left: </color><color=#FFD145>(\\d+)</color>$"
+    t: "<color=#FFFFFF>Ataques restantes del jefe: </color><color=#FFD145>$1</color>"
+  - r: "^(\\d+[KMB])$"
+    t: "$1"
+
+  - o: "Jackpot! You snagged up the grand prize! What's next, sugar? You can keep drawing if you like, or I can prep a new lineup for you. Wanna reset?"
+    t: "¡Jackpot! ¡Te llevaste el premio mayor! ¿Qué sigue, cielo? Puedes seguir intentándolo si quieres, o puedo prepararte una nueva selección. ¿Quieres reiniciar?"
+ 
+  - o: "Earn rewards when more Companio members participate! Current total: <color=#eade10>17</color>"
+    t: "¡Gana recompensas cuando participen más miembros de Companio! Total actual: <color=#eade10>17</color>"
+
+  - r: "^(\\s*)LV\\.(\\d+)<color=#C3C3C3>/(\\d+)</color>(\\s*)$"
+    t: "$1NV.$2<color=#C3C3C3>/$3</color>$4"
+    
+  - r: "^(\\s*)<color=#FFDE00>Prophetic Ink x (\\d+)</color>(\\s*)$"
+    t: "$1<color=#FFDE00>Tinta Profética x $2</color>$3"
+  - r: "^(\\s*)<color=#FFDE00>Vicissitude Ink x (\\d+)</color>(\\s*)$"
+    t: "$1<color=#FFDE00>Tinta de Vicisitud x $2</color>$3"
+  - r: "^(\\s*)<color=#FFDE00>Elysian Ink x (\\d+)</color>(\\s*)$"
+    t: "$1<color=#FFDE00>Tinta Elísea x $2</color>$3"
+
+  - o: "You won't be able to change your Characters and Personas once you begin this challenge. Are you sure you want to lock them in?"
+    t: "No podrás cambiar a tus Personajes ni tus Personas una vez que empieces este desafío. ¿Estás seguro de que quieres confirmarlos?"
+
+  - o: "Unblock"
+    t: "Desbloquear"
+
+  - o: "Player Boss Points"
+    t: "Puntos de Jefe de Jugador"
+
+  - r: "^\\s*<size=36>/<size=24>Lv\\.<size=32>(\\d+)\\s*$"
+    t: "<size=36>/<size=24>Nv.<size=32>$1"
+
+  - o: "<color=#FF423F>Online</color>"
+    t: "<color=#FF423F>En línea</color>"
+
+  - o: "{{A}} Illustration Set"
+    t: "Conjunto de Ilustraciones de {{A}}"
+  - o: "Aran Illustration Set"
+    t: "Conjunto de Ilustraciones de Aran"
+
+  - o: "Get <color=#FF423F>Log in Tomorrow</color> Supply Sets when you complete this week's Daily goals!"
+    t: "¡Obtén Conjuntos de Suministros de <color=#FF423F>Inicia Sesión Mañana</color> al completar los Objetivos Diarios de esta semana!"
+
+
+  - o: "The fat from the roast pork is\nmelting in my mouth...!"
+    t: "¡La grasa del cerdo asado se me está derritiendo en la boca...!"
+
+  - r: "^<size=28>Collect</size> <size=72><sprite=37 tint=1></size> <size=28>to exchange for (<color=#FFFFFF>)?5★ weapons(</color>)?!\\n(<color=#FFE500>)?\\(Have: ([^)]+)\\)(</color>)?</size>$"
+    t: "<size=28>¡Reúne</size> <size=72><sprite=37 tint=1></size> <size=28>para canjear por $1armas de 5★$2!\n$3(Tienes: $4)$5</size>"
+
+    #Banner Motoha
+  - o: "<color=#0F69CA><size=36>Most Wanted Phantom Idol Contract: Galvanizing Light</size></color>\n\nThis is your chance to get the exclusive 5★ Shieldmaiden {{A}}!\nYou can also get her exclusive 5★ weapon Sol's Radiance in Silent Pistol Arms Deals!\n\nShieldmaiden {{B}} is a 5★ Electric Assassin.\n\nShe has a unique Highlight that can be activated under certain conditions and does not spend the Highlight gauge. It can target enemies twice, as well as activate critical hits. Depending on the situation on the battlefield, she can choose to target two foes or focus her strikes on a single foe. In addition to taunting enemies, she can also grant shields and Down Points to her allies.\n\nHer 5★ weapon Sol's Radiance increases her critical rate and grants her Highlight additional buffs.\n\nUnlike other Assassins, Shieldmaiden {{C}} is capable of adapting to the number of enemies on the field, and when paired with allies that can enhance Highlights, watch in awe as she changes the current of battle."
+    t: "<color=#0F69CA><size=36>Contrato de Ídolo Fantasma Más Buscado: Luz Galvanizante</size></color>\n\n¡Esta es tu oportunidad de obtener a la exclusiva {{A}} Valquiria de 5★!\n¡También puedes conseguir su arma exclusiva de 5★, Resplandor del Sol, en Trato de Armas de Pistola Silenciosa!\n\n{{B}} Valquiria es una Asesina Eléctrica de 5★.\n\nPosee un Highlight único que puede activarse bajo ciertas condiciones y no consume el medidor de Highlight. Puede fijar objetivos dos veces, además de realizar golpes críticos. Según la situación en el campo de batalla, puede elegir atacar a dos enemigos o concentrar sus golpes en un solo objetivo. Además de provocar a los enemigos, también puede otorgar escudos y Puntos de Derribo a sus aliados.\n\nSu arma de 5★, Resplandor del Sol, aumenta su probabilidad de crítico y otorga mejoras adicionales a su Highlight.\n\nA diferencia de otras Asesinas, {{C}} Valquiria es capaz de adaptarse a la cantidad de enemigos en el campo y, al combinarla con aliados que potencien los Highlights, observa con asombro cómo cambia el rumbo de la batalla."
+  - o: "5★ Phantom Thief Shieldmaiden {{A}} is in the Most Wanted lineup! Press [Info] for more details."
+    t: "¡La Ladrona Fantasma {{A}} Valquiria de 5★ está en la selección de Más Buscados! Pulsa [Info] para más detalles."
+  - r: "^\\s*Do you want to use the following to perform Galvanizing Light (\\d+) times?\\?\\s*$"
+    t: "¿Quieres usar lo siguiente para realizar Luz Galvanizante $1 veces?"
+  - o: "<color=#f7d305>Guaranteed Shieldmaiden {{A}}</color> within 110 contracts!"
+    t: "¡<color=#f7d305>{{A}} Valquiria garantizada</color> en un máximo de 110 contratos!"
+  - o: "Sign the contract to randomly get one of these 5★ Phantom Thieves:"
+    t: "Firma el contrato para obtener al azar a uno de estos Ladrones Fantasma de 5★:"
+  - o: "In <color=#FFFC40>Galvanizing Light</color> contracts, you use Platinum Tickets to draw from a lineup of exclusive Most Wanted 5★ Phantom Thieves and three Most Wanted 4★ Phantom Thieves.\nAfter drawing Targeted Most Wanted Idol Contracts 165 times, you can obtain 5★ Phantom Thief Chance 06 as a bonus reward.\n5★ Phantom Thief Chance 06 is an item you can use to randomly obtain one of the 5★ Phantom Thieves that appear in Phantom Idol Draft X. The number of draws to obtain bonus rewards is shared between Targeted Most Wanted Idol Contracts, regardless of the event period.\nUnclaimed rewards will be sent to your in-game mailbox after the event ends.\n\n*Other opportunities to get exclusive 5★ Phantom Thieves may be available in the future."
+    t: "En los contratos de <color=#FFFC40>Luz Galvanizante</color>, usas Boletos de Platino para realizar tiradas de una selección de Ladrones Fantasma Más Buscados de 5★ exclusivos y tres Ladrones Fantasma Más Buscados de 4★.\nTras realizar 165 tiradas en Contratos de Ídolo Más Buscado Dirigidos, puedes obtener Probabilidad de Ladrón Fantasma de 5★ 06 como recompensa adicional.\nProbabilidad de Ladrón Fantasma de 5★ 06 es un objeto que puedes usar para obtener al azar a uno de los Ladrones Fantasma de 5★ que aparecen en Selección de Ídolo Fantasma X. La cantidad de tiradas para obtener recompensas adicionales se comparte entre los Contratos de Ídolo Más Buscado Dirigidos, sin importar el periodo del evento.\nLas recompensas sin reclamar se enviarán a tu buzón del juego cuando finalice el evento.\n\n*Es posible que en el futuro haya otras oportunidades para obtener Ladrones Fantasma de 5★ exclusivos."
+  - o: "The 5★ (<color=#FFFC40>Shieldmaiden {{A}}</color>) and the 4★ Phantom Thieves (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color>, and <color=#FFFC40>{{D}}</color>) are the Most Wanted for these contracts.\n\nPlatinum Tickets are used to draw these contracts.\nIf you do not have enough Platinum Tickets, you can use Meta Jewels and/or Cognition Crystals to draw these contracts.\n*Platinum Tickets will be used first, followed by Meta Jewels, then Cognition Crystals."
+    t: "La de 5★ (<color=#FFFC40>{{A}} Valquiria</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color> y <color=#FFFC40>{{D}}</color>) son los Más Buscados de estos contratos.\n\nSe usan Boletos de Platino para realizar tiradas en estos contratos.\nSi no tienes suficientes Boletos de Platino, puedes usar Metagemas o Cristales de Cognición para realizar estas tiradas.\n*Se usarán primero los Boletos de Platino, seguidos de las Metagemas y luego los Cristales de Cognición."
+  - o: "<color=#f7d305>Guaranteed 5★</color> within 80 draws!"
+    t: "¡<color=#f7d305>5★ garantizado</color> en un máximo de 80 tiradas!"
+  - o: "Draw 50 Contracts or Arms Deals (50/50)"
+    t: "Realiza 50 contratos o Tratos de Armas (50/50)"
+  - o: "An exclusive 5★ weapon for <color=#FF423F>Shieldmaiden {{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
+    t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>{{A}} Valquiria</color>! Selecciona qué armas formarán parte de tu selección de armas de 5★. Pulsa [Info] para más detalles."
+  - o: "An exclusive 5★ weapon for <color=#FF423F>{{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
+    t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>{{A}}</color>! Selecciona qué armas formarán parte de tu selección de armas de 5★. Pulsa [Info] para más detalles."
+  - o: "<color=#f7d305>Guaranteed Sol's Radiance</color> within 95 contracts!"
+    t: "¡<color=#f7d305>Lanza de Thrúd garantizada</color> en un máximo de 95 contratos!"
+  - o: "Select 1 Most Wanted weapon, and it will be guaranteed to appear when a 5★ weapon is obtained."
+    t: "Selecciona 1 arma Más Buscada y tendrá aparición garantizada cuando obtengas un arma de 5★."   
+
+    #Pase UI
+  - o: "Obtain <size=50><sprite=37 tint=1></size><size=30>x10</size> from the season total when you purchase a Premium+ Phantom Pass!"
+    t: "¡Obtén <size=50><sprite=37 tint=1></size><size=30>x10</size> del total de la temporada al comprar un Pase Fantasma Premium+!"
+  - o: "Obtain <size=50><sprite=37 tint=1></size><size=30><color=#FFE500>x10</color></size> from the season total when you purchase a Premium+ Phantom Pass!"
+    t: "¡Obtén <size=50><sprite=37 tint=1></size><size=30><color=#FFE500>x10</color></size> del total de la temporada al comprar un Pase Fantasma Premium+!"
+  - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get <color=#FFE500>650</color> Meta Jewels!"
+    t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante <color=#FFE500>650</color> Meta gemas!"
+  - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get the <color=#FFE500>extra rewards</color> below!"
+    t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante las <color=#FFE500>recompensas adicionales</color> de abajo!"
+
+    #No le se 
+  - o: "Abyss Zone Exploration Team"
+    t: "Equipo de Exploración de la Zona del Abismo"    
+  - o: "Remembering the Truth"
+    t: "Recordando la Verdad"
+  - o: "Ribbon of Arrogance"
+    t: "Cinta de la Arrogancia"
+  - o: "The fat from the roast pork is\nmelting in my mouth...!"
+    t: "¡La grasa del cerdo asado se me está derritiendo en la boca...!"
+
+    #Efecto Manaka Vida Urbana
+  - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=5><color=#ffb400>Charm</color> from City Life."
+    t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=5><color=#ffb400>Encanto</color> adicional en Vida Urbana."
+  - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=4><color=#ffb400>Proficiency</color> from City Life."
+    t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=4><color=#ffb400>Destreza</color> extra en la Vida Urbana."
   # ==========================================
   # Categoría
   # ==========================================
@@ -2204,7 +2674,6 @@ entradas:
     t: "P5X"
   - o: "SEES"
     t: "SEES"
-
 
   # ==========================================
   # Ranking
@@ -2261,7 +2730,180 @@ entradas:
   - r: "Enemy Attack \\+(\\d+)%"
     t: "Ataque del enemigo +$1%"
 
+  # ==========================================
+  # Stats Recomendados UI 
+  # ==========================================
 
+  - o: "Utility Effect"
+    t: "Efecto de Utilidad"
+  - o: "Recommended Main Attribute: "
+    t: "Atributo principal recomendado: "
+  - o: "<color=#FFD145>4-card set</color> effect active"
+    t: "<color=#FFD145>Efecto de conjunto de 4 cartas</color> activo"
+  - o: "<color=#FFD145>Set</color> effect active"
+    t: "<color=#FFD145>Efecto de Conjunto</color> activado"
+  - o: "Total Effective Sub-Attributes"
+    t: "Subatributos Efectivos Totales"
+  - o: "Recommended Sub-Attributes"
+    t: "Subatributos Recomendados"
+  - o: "Recommended Cards"
+    t: "Cartas Recomendadas"
+  - o: "The Main Attribute is not recommended."
+    t: "No se recomienda el Atributo Principal."
+  - o: "The Revelation Card has been set as Unwanted."
+    t: "La Carta de Revelación se ha marcado como No deseada."
+    
+
+  # ==========================================
+  # Stats Recomendados PJ
+  # ==========================================
+
+    #Shoki de las Tinieblas (Shoki Tenebre) 
+  - o: "<color=#FFD145>Tenebre Shoki</color> Mark: Sun\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: "<color=#FFD145>Shoki de las Tinieblas</color> Marca: Sol\nSubatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>"
+  - o: "<color=#FFD145>Tenebre Shoki</color> Mark: Moon\nRecommended Main Attribute: <color=#FFD145>Damage Mult. +</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: "<color=#FFD145>Shoki de las Tinieblas</color> Marca: Luna\nAtributo principal recomendado: <color=#FFD145>Mult. de daño +</color>\nSubatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>"
+
+    #Shun Pistolero (Gunslinger Shun)
+  - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>HP Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
+    t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Cielo\nAtributo principal recomendado: <color=#FFD145>Porcentaje de PS</color>\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
+  - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Star\nRecommended Main Attribute: <color=#FFD145>HP Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
+    t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Estrella\nAtributo principal recomendado: <color=#FFD145>Porcentaje de PS</color>\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
+  - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Moon\nRecommended Main Attribute: <color=#FFD145>HP Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
+    t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Luna\nAtributo principal recomendado: <color=#FFD145>Porcentaje de PS</color>\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
+  - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Sun\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
+    t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Sol\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
+
+  # ==========================================
+  # UI Cartas de Revelacion (Revelation Cards) 
+  # ==========================================
+  - o: "Number Inscribed"
+    t: "Número Inscrito"
+  - o: "Materials after recycling:"
+    t: "Materiales tras reciclar:"
+  - o: "No Materials Obtained"
+    t: "No se obtuvieron materiales"
+  - o: "Recycling Preview"
+    t: "Vista Previa de Reciclaje"
+  - o: "Materials Obtained"
+    t: "Materiales Obtenidos"
+  - o: "Disassemble"
+    t: "Desmontar"
+  - r: "^(\\s*)Enhance (\\d+) random effects(\\s*)$"
+    t: "$1Mejorar $2 efectos aleatorios$3"
+  - o: "Selected Materials<color=#FFC000>Rarity is too high.</color>\nDo you want to use the selected materials to level up?"
+    t: "Los materiales seleccionados <color=#FFC000>tienen una rareza demasiado alta.</color>\n¿Quieres usar los materiales seleccionados para subir de nivel?"
+  - o: "Create sub-attributes?"
+    t: "¿Crear subatributos?"
+  - o: "Sub-Attribute Consumable Item"
+    t: "Objeto consumible de Subatributo"
+  - o: "Selection cannot be changed after creation."
+    t: "No podrás cambiar la selección una vez creada."
+  - o: "Selected sub-attributes must have values set to customize."
+    t: "Debes asignar valores a los subatributos seleccionados para personalizarlos."
+  - o: "Customize Revelation Card?"
+    t: "¿Personalizar la Carta de Revelación?"
+  - o: "Customization Consumable Item"
+    t: "Objeto consumible de personalización"
+  - o: "Selected sub-attributes have not reached max values."
+    t: "Los subatributos seleccionados no han alcanzado sus valores máximos."
+  - o: "Unwanted Revelation Cards can be <color=#FF423F>recycled</color> into enhancement and inscription materials."
+    t: "Las Cartas de Revelación no deseadas pueden <color=#FF423F>reciclarse</color> en materiales de mejora e inscripción."
+
+  - o: "Sun card main attributes are fixed. You must select sub-attributes to customize."
+    t: "Los atributos principales de la carta de Sol son fijos. Debes seleccionar subatributos para personalizarla."
+  - o: "Cannot create with no sub-attributes selected."
+    t: "No se puede crear sin seleccionar subatributos."
+  - o: "Orange Fortune Scrap"
+    t: "Fragmento de la Fortuna Naranja"
+  - o: "Obtained by recycling Space Revelation Cards. Spend 3 to obtain 1 Space Revelation Card."
+    t: "Se obtiene al reciclar Cartas de Revelación de Espacio. Gasta 3 para obtener 1 Carta de Revelación de Espacio."
+  - o: "Recycled Revelation Cards cannot be restored."
+    t: "Las Cartas de Revelación recicladas no pueden restaurarse."
+  - o: "The following %s Revelation Cards will be converted."
+    t: "Las siguientes %s Cartas de Revelación se convertirán."
+  - o: "The following 7 Revelation Cards will be converted."
+    t: "Las siguientes 7 Cartas de Revelación se convertirán."
+  - o: "Fortune Scrap"
+    t: "Fragmento de la Fortuna"
+  - o: "No sub-attributes selected."
+    t: "No se seleccionaron subatributos."
+
+  - o: "Vicissitude Ink\nAffixes a main attribute to a Moon, Star, or Sky Revelation Card."
+    t: "Tinta de Vicisitud\nFija un atributo principal a una Carta de Revelación de Luna, Estrella o Cielo."
+
+
+    
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Satiety x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Saciedad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Gain x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Ganancia x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Sorrow x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Aflicción x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Change x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Cambio x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Prudence x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Prudencia x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Ruin x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Ruina x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Futility x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Futilidad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Disappointment x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Decepción x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Triumph x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Triunfo x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Defeat x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Derrota x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Worry x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Preocupación x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Reconciliation x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Reconciliación x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Virtue x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Virtud x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Oppression x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Opresión x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Pleasure x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Placer x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Labor x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Trabajo x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Peace x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Paz x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Hindrance x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Obstáculo x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Control x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Control x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Renewal x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Renovación x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Courage x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Coraje x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Strife x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Conflicto x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Love x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Amor x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Opulence x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Opulencia x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Power x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Poder x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Victory x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Victoria x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Truth x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Verdad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Prosperity x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Prosperidad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Failure x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Fracaso x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Happiness x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Felicidad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Wealth x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Riqueza x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Cruelty x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Crueldad x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Debauch x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Desenfreno x$1</color>?"
+  - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Strength x(\\d+)</color>\\?$"
+    t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Fuerza x$1</color>?"
+
+   
   # ==========================================
   # Correos de recompensas o fechas en general
   # ==========================================
@@ -2835,6 +3477,90 @@ entradas:
   - o: "Met by Moonlight: Guiding Light Ending Soon"
     t: "Encontrado por la Luz de la Luna: Luz Guía terminara pronto"
 
+  - o: "This season's Harmonious Gallery has ended.\nYou ranked {1} in {0}, and the rank rewards have been delivered to you via this message."
+    t: "La temporada de la Galería Armoniosa ha terminado.\nQuedaste en el puesto {1} en {0}, y las recompensas de ranking te han sido entregadas mediante este mensaje."
+
+  - o: "The Masks We Wear: Final Phase Coin Delivery"
+    t: "Las Máscaras que Vestimos: Entrega de Monedas de la Fase Final"
+  - o: "The event The Masks We Wear: Final Phase has ended.\nYour unused coins have been delivered to you, and can be found in your bag."
+    t: "El evento Las Máscaras que Vestimos: Fase Final ha terminado.\nTus monedas sin usar te han sido entregadas y puedes encontrarlas en tu inventario."
+
+  - o: "Rehabilitation Enforcers Ending Soon"
+    t: "Ejecutores de Rehabilitación termina pronto"
+
+  - o: "Met by Moonlight: Crushing Blade Ending Soon"
+    t: "Encuentro Bajo la Luna: Hoja Trituradora termina pronto"
+
+  - o: "The Masks We Wear: Final Phase Ending Soon"
+    t: "Las Máscaras que Vestiminos: Fase Final termina pronto"
+
+  - o: "Unbridled Radiance Ending Soon"
+    t: "Resplandor Desenfrenado termina pronto"
+
+  - r: "^Lucky letter for Marthym's Lucky (\\d+)$"
+    t: "Letra de la suerte para Lucky $1 de Marthym"
+
+
+
+  # ==========================================
+  # Quiere Hablar contigo Guarida de Ladrones
+  # ==========================================
+  - o: "It seems that Beachflower Minami has something they want to talk about."
+    t: "Parece que Minami Flor Costera tiene algo de lo que quiere hablar."
+
+  - o: "It seems that {{A}}, Tomiyama has something they want to talk about."
+    t: "Parece que {{A}}, Tomiyama tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Ichigo, Frostgale Kotone has something they want to talk about."
+    t: "Parece que Ichigo, Kotone Vientogélido, tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Beachflower Minami, Ashiya has something they want to talk about."
+    t: "Parece que Minami Flor Costera, Ashiya tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Ashiya, Frostgale Kotone has something they want to talk about."
+    t: "Parece que Ashiya y Kotone Ventisca tienen algo de lo que quieren hablar."
+
+  - o: "It seems that Frostgale Kotone has something they want to talk about."
+    t: "Parece que Kotone Vientogélido tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Mayumi, Manaka has something they want to talk about."
+    t: "Parece que Mayuri y Mánaca tienen algo de lo quieren hablar"
+
+  - o: "It seems that Sumi, Shiratori has something they want to talk about."
+    t: "Parece que Sumi, Shiratori tiene algo de lo que quiere hablar."
+  
+  - o: "It seems that Firecracker Yaoling, Shiratori has something they want to talk about."
+    t: "Parece que Firecracker Yaoling, Shiratori tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Haruna, Sumi has something they want to talk about."
+    t: "Parece que Haruna y Sumi tienen algo de lo que quieren hablar."
+
+  - o: "It seems that Haruna, Shiratori has something they want to talk about."
+    t: "Parece que Haruna, Shiratori tiene algo de lo que quiere hablar."
+  
+  - o: "It seems that Firecracker Yaoling has something they want to talk about."
+    t: "Parece que Firecracker Yaoling tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Kurotani, Yukimi has something they want to talk about."
+    t: "Parece que Kurotani, Yukimi tiene algo de lo que quiere hablar."
+
+  - o: "It seems that Yukimi, Kotone has something they want to talk about."
+    t: "Parece que Yukimi y Kotone tienen algo de lo que quieren hablar."
+  
+  - o: "It seems that Minami, Kamiyama has something they want to talk about."
+    t: "Parece que Minami, Kamiyama tiene algo que quiere hablar."  
+
+  - o: "It seems that Justine & Caroline has something they want to talk about."
+    t: "Parece que Justine y Caroline tienen algo de lo que quieren hablar."
+
+  - o: "It seems that Seaside Tomoko has something they want to talk about."
+    t: "Parece que Tomoko Costera tiene algo de lo que quiere hablar."
+  
+  - o: "It seems that Seaside Tomoko, Chizuko has something they want to talk about."
+    t: "Parece que Tomoko Costera, Chizuko tiene algo de lo que quieren hablar."
+
+  - o: "It seems that Ayaka, Miyu has something they want to talk about."
+    t: "Parece que Ayaka, Miyu tienen algo de lo que quieren hablar."
 
   # ==========================================
   # días despejados
@@ -2952,6 +3678,10 @@ entradas:
     t: "Solo Para Shun Pistolero"
   - o: "Junpei Only"
     t: "Solo para Junpei"
+  - o: "Shieldmaiden Motoha Only"
+    t: "Solo para Motoha Valquiria"
+  - o: "Aran Only"
+    t: "Solo para Aran"
 
 
   # ==========================================
@@ -3184,6 +3914,18 @@ entradas:
     t: "Hora del picnic $1"
   - r: "^Strong\\s+and\\s+Steady\\s+(\\d+)\\s*\\s*$"
     t: "Fuerte y constante $1"
+
+  - o: "Requires <size=46><color=#ffffff><sprite=30 tint=1></size>1 </color>."
+    t: "Requiere <size=46><color=#ffffff><sprite=30 tint=1></size>1 </color>."
+    
+  - r: "^One (<size=34><sprite=\\d+ tint=1></size>) Thief$"
+    t: "Un $1 Ladrón Fantasma"
+  - r: "^Three (<size=34><sprite=\\d+ tint=1></size>) Thieves$"
+    t: "Tres $1 Ladrones Fantasma"
+  - r: "^One (<size=34><sprite=\\d+ tint=1></size>) or (<size=34><sprite=\\d+ tint=1></size>) Thief$"
+    t: "Un $1 o $2 Ladrón Fantasma"
+  - r: "^Three (<size=34><sprite=\\d+ tint=1></size>) or (<size=34><sprite=\\d+ tint=1></size>) Thieves$"
+    t: "Tres $1 o $2 Ladrones Fantasma"
 
 
   # ==========================================
@@ -3658,6 +4400,289 @@ entradas:
     t: "Como sí mismo"
   - o: "Bullet of Pride"
     t: "Bala de Orgullo"
+
+
+
+  # REGLAS REGEX DE PROGRESO DE LOGROS
+
+  - r: "^Have Chihaya Mifune read your fortune (\\d+) times\\. <size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Haz que Chihaya Mifune te lea la fortuna $1 veces. <size=30>($2)</size>"
+  - r: "^Complete (\\d+) City Life activities at Iwatodai Strip Mall\\. <size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Completa $1 actividades de Vida en la Ciudad en el Centro Comercial Iwatodai. <size=30>($2)</size>"
+  - r: "^Destroy (\\d+) search objects in the fourth Palace\\.<size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Destruye $1 objetos de búsqueda en el cuarto Palacio.<size=30>($2)</size>"
+  - r: "^Destroy (\\d+) search objects in the first half of the third Palace\\. <size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Destruye $1 objetos de búsqueda en la primera mitad del tercer Palacio. <size=30>($2)</size>"
+  - r: "^Destroy (\\d+) search objects in the second Palace\\. <size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Destruye $1 objetos de búsqueda en el segundo Palacio. <size=30>($2)</size>"
+  - r: "^Submit ([\\d,]+) tickets in the Path of Kaitul\\. <size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Entrega $1 boletos en la Senda de Kaitul. <size=30>($2)</size>"
+  - r: "^Own a Forge Lv\\. (\\d+) weapon\\. $"
+    t: "Ten un arma de Forja Niv. $1."
+  - r: "^Come up with (\\d+) cooking recipes\\.<size=30>\\((\\d+/\\d+)\\)</size>$"
+    t: "Crea $1 recetas de cocina.<size=30>($2)</size>"
+  - r: "^\\s*Put on a performance at the school festival, and receive a round of applause\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Realiza una actuación en el festival escolar y recibe una ronda de aplausos.$1"
+  - r: "^\\s*Witness the second and fourth Phantom Thieves' reawakening\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Presencia el segundo y cuarto redespertar de los Ladrones Fantasma.$1"
+  - r: "^\\s*Witness a strange sight in the Velvet Room\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Presencia una escena extraña en la Habitación Terciopelo.$1"
+  - r: "^\\s*See Takami Shimotsuna's press conference\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Mira la conferencia de prensa de Takami Shimotsuna.$1"
+  - r: "^\\s*Visit the international restaurant, eel shop, and western-style restaurant\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Visita el restaurante internacional, la tienda de anguilas y el restaurante de estilo occidental.$1"
+  - r: "^\\s*Obtain \\{\\{A\\}\\}(\\.?)(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén a {{A}}$1$2"
+  - r: "^\\s*Obtain the Phantom Idol Wavecatcher Miyu\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén a la Ídolo Fantasma Miyu Cazadora de Olas.$1"
+  - r: "^\\s*Obtain the Phantom Idol Kumi Katayama\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén a la Ídolo Fantasma Kumi Katayama.$1"
+  - r: "^\\s*Obtain the Phantom Idol Cosmic Yui\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén a la Ídolo Fantasma Yui Cósmica.$1"
+  - r: "^\\s*Obtain the Phantom Thief \\{\\{A\\}\\}(\\.?)(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén al Ladrón Fantasma {{A}}$1$2"
+  - r: "^\\s*Obtain the Phantom Idol \\{\\{A\\}\\}(\\.?)(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén al Ídolo Fantasma {{A}}$1$2"
+  - r: "^\\s*Obtain the Phantom Idol Yui\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Obtén a la Ídolo Fantasma Yui.$1"
+  - r: "^\\s*Give \\{\\{A\\}\\} a gift he likes\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Dale a {{A}} un regalo que le guste.$1"
+  - r: "^\\s*Come up with (\\d+) cooking recipes?\\.(\\s*<size=30>\\(\\d+/\\d+\\)</size>)\\s*$"
+    t: "Crea $1 receta de cocina.$2"
+
+  # TÍTULOS Y DESCRIPCIONES DE LOGROS
+  - o: "Ace Detective"
+    t: "Detective As"
+  - o: "Begin the event Met by Moonlight: Crushing Blade. "
+    t: "Comienza el evento Encuentro Bajo la Luna: Hoja Trituradora."
+  - o: "Clear the event Met by Moonlight: Crushing Blade. "
+    t: "Completa el evento Encuentro Bajo la Luna: Hoja Trituradora."
+  - o: "Round of Applause"
+    t: "Ronda de Aplausos"
+  - o: "Dazzling Pride"
+    t: "Orgullo Deslumbrante"
+  - o: "Tell Me That Again"
+    t: "Dime Eso Otra Vez"
+  - o: "Pretty Princess"
+    t: "Linda Princesa"
+  - o: "Attempt to infiltrate the first half of the third Palace. "
+    t: "Intenta infiltrarte en la primera mitad del tercer Palacio."
+  - o: "Defeat the boss in the first half of the third Palace. "
+    t: "Derrota al jefe en la primera mitad del tercer Palacio."
+  - o: "Go with the Phantom Thieves to Victory Kitchen. "
+    t: "Ve con los Ladrones Fantasma a Victory Kitchen."
+  - o: "Discover the identity of the new power source. "
+    t: "Descubre la identidad de la nueva fuente de energía."
+  - o: "Infiltrate the second half of the third Palace. "
+    t: "Infíltrate en la segunda mitad del tercer Palacio."
+  - o: "Get recognized by the Kiga Drama Club. "
+    t: "Logra que el Club de Teatro Kiga te reconozca."
+  - o: "Investigate {{A}}. "
+    t: "Investiga a {{A}}."
+  - o: "Uncover the reasons behind Daichi Osaka's loyalty to Shimotsuna. "
+    t: "Descubre las razones detrás de la lealtad de Daichi Osaka hacia Shimotsuna."
+  - o: "Defeat the midboss in the fourth Palace. "
+    t: "Derrota al subjefe del cuarto Palacio."
+  - o: "Clear the subquest Steel Your Heart"
+    t: "Completa la submisión Templa tu Corazón"
+  - o: "Clear the subquest Puzzle-Solving Expedition!"
+    t: "Completa la submisión ¡Expedición de Resolución de Acertijos!"
+  - o: "Clear the event Crossroads of Fate: Castle Arc. "
+    t: "Completa el evento Encrucijada del Destino: Arco del Castillo."
+  - o: "Clear the event Crossroads of Fate: Museum and Bank Arcs. "
+    t: "Completa el evento Encrucijada del Destino: Arcos del Museo y el Banco."
+  - o: "Clear the event Crossroads of Fate: Pyramid Arc. "
+    t: "Completa el evento Encrucijada del Destino: Arco de la Pirámide."
+  - o: "Clear the event Crossroads of Fate: Spaceport Arc. "
+    t: "Completa el evento Encrucijada del Destino: Arco del Puerto Espacial."
+  - o: "Clear the event Crossroads of Fate: Twins Arc. "
+    t: "Completa el evento Encrucijada del Destino: Arco de las Gemelas."
+  - o: "It's Summer, Big Bro!"
+    t: "¡Es Verano, Hermano Mayor!"
+  - o: "Catch a Falling Star"
+    t: "Atrapa una Estrella Fugaz"
+  - o: "C'est magnifique!"
+    t: "C'est magnifique!"
+  - o: "I'll Support You!"
+    t: "¡Te Apoyaré!"
+  - o: "Ta-dah Da-daah!"
+    t: "¡Ta-dá, da-dá!"
+  - o: "Are You Stupid or Something?"
+    t: "¿Eres Tonto o Qué?"
+  - o: "Put Your Stomach to the Test"
+    t: "Pon a Prueba tu Estómago"
+  - o: "Scouring the Anthill"
+    t: "Explorando el Hormiguero"
+  - o: "Transcending Virtue"
+    t: "Virtud Trascendente"
+  - o: "School of Hard Knocks"
+    t: "La Escuela de la Vida"
+  - o: "Freshly-Churned Berry Butter"
+    t: "Mantequilla de Bayas Recién Batida"
+  - o: "Definitely Destiny"
+    t: "Definitivamente el Destino"
+  - o: "A Small Step Forward"
+    t: "Un Pequeño Paso Adelante"
+  - o: "Grown-Up Doubts"
+    t: "Dudas de Adulto"
+  - o: "Great Vegetables!"
+    t: "¡Vegetales Gigantes!"
+  - o: "Answers on the Silver Screen"
+    t: "Respuestas en la Gran Pantalla"
+  - o: "Path to the Stars"
+    t: "Camino a las Estrellas"
+  - o: "My Prince and I"
+    t: "Mi Príncipe y Yo"
+  - o: "Endless Affection"
+    t: "Afecto Infinito"
+  - o: "Always On Your Side"
+    t: "Siempre a tu Lado"
+  - o: "The Future We Choose"
+    t: "El Futuro que Elegimos"
+  - o: "Grazie!"
+    t: "Grazie!"
+  - o: "See You in the Square!"
+    t: "¡Nos Vemos en la Plaza!"
+  - o: "Reaching for Plum Blossoms"
+    t: "Alcanzando las Flores de Ciruelo"
+  - o: "Hire me for voice work too!"
+    t: "¡Contrátame también para doblaje!"
+  - o: "Thanks for Listening"
+    t: "Gracias por Escuchar"
+  - o: "Strawberry Dreams"
+    t: "Sueños de Fresa"
+  - o: "Capable of Anything"
+    t: "Capaz de Todo"
+  - o: "Instructor's Tone"
+    t: "Tono del Instructor"
+  - o: "Smooth Talker"
+    t: "Labia Fina"
+  - o: "To the Back Row"
+    t: "A la Fila de Atrás"
+  - o: "Gifts for Chiyome"
+    t: "Regalos para Chiyome"
+  - o: "A Gift to Ease a Heavy Heart"
+    t: "Un Regalo para Aliviar un Corazón Afligido"
+  - o: "It means a lot"
+    t: "Significa mucho"
+  - o: "Thanks, I'll take it!"
+    t: "¡Gracias, lo acepto!"
+  - o: "Are you sure I can have it!?"
+    t: "¡¿De verdad me lo puedo quedar?!"
+  - o: "Happy to Be Alive"
+    t: "Feliz de Estar Vivo"
+  - o: "Kyun for You"
+    t: "Un Latido por Ti"
+  - o: "Happy Happy Kyun Kyun"
+    t: ¡Alegría y Latidos al Máximo!
+  - o: "So Delighted"
+    t: "Tan Encantado"
+  - o: "You Spoil Me!"
+    t: "¡Me Consientes!"
+  - o: "Teacher's Pet"
+    t: "El Consentido del Profesor"
+  - o: "What's All This For!?"
+    t: "¡¿Y Todo Esto por Qué?!"
+  - o: "Grateful"
+    t: "Agradecido"
+  - o: "Terribly Grateful"
+    t: "Terriblemente Agradecido"
+  - o: "Send it to the Dressing Room"
+    t: "Envíalo al Camerino"
+  - o: "Sold-Out Show"
+    t: "Función Agotada"
+  - o: "Persistent"
+    t: "Persistente"
+  - o: "Can't say no to you"
+    t: "No puedo decirte que no"
+  - o: "Keep on rollin'!"
+    t: "¡Sigue Rodando!"
+  - o: "Whenever and Wherever"
+    t: "Cuando Sea y Donde Sea"
+  - o: "Take My Prince's Hand"
+    t: "Toma la Mano de mi Príncipe"
+  - o: "Ichigo Always"
+    t: "Ichigo Siempre"
+  - o: "Nice to Take a Break"
+    t: "Qué Bueno Tomar un Descanso"
+  - o: "I'm Working Hard, You Know?"
+    t: "Me Estoy Esforzando Mucho, ¿Sabes?"
+  - o: "Extracurricular Conference"
+    t: "Conferencia Extracurricular"
+  - o: "Critical Study Meeting"
+    t: "Reunión de Estudio Crítica"
+  - o: "Long Lunch Break"
+    t: "Descanso Largo para Almorzar"
+  - o: "Open World"
+    t: "Mundo Abierto"
+  - o: "Time for a Movie?"
+    t: "¿Hora de una Película?"
+  - o: "Give Manaka {{A}}o a gift she likes. "
+    t: "Dale a Manaka {{A}}o un regalo que le guste."
+  - o: "Standard Recipe"
+    t: "Receta Estándar"
+  - o: "Acclaimed Recipe"
+    t: "Receta Aclamada"
+  - o: "Treasured Recipe"
+    t: "Receta Atesorada"
+  - o: "Obtain a set of new clothes. "
+    t: "Obtén un conjunto de ropa nueva."
+  - o: "Craft an infiltration tool at the workbench. "
+    t: "Fabrica una herramienta de infiltración en el banco de trabajo."
+  - o: "Craft 50 infiltration tools at the workbench. "
+    t: "Fabrica 50 herramientas de infiltración en el banco de trabajo."
+  - o: "You Cooked a Thing!"
+    t: "¡Cocinaste Algo!"
+  - o: "Cook a dish. "
+    t: "Cocina un platillo."
+  - o: "Gardener in Training"
+    t: "Jardinero en Entrenamiento"
+  - o: "Plant flower seeds. "
+    t: "Planta semillas de flores."
+  - o: "Plant flower seeds 10 times. "
+    t: "Planta semillas de flores 10 veces."
+  - o: "Plant vegetable seeds 10 times. "
+    t: "Planta semillas de vegetales 10 veces."
+  - o: "Grow Big and Tall"
+    t: "Crece Grande y Alto"
+  - o: "Fertilize plants. "
+    t: "Fertiliza las plantas."
+  - o: "A Green Thumb"
+    t: "Buena Mano para las Plantas"
+  - o: "Harvest a plant. "
+    t: "Cosecha una planta."
+  - o: "Harvest a plant 20 times. "
+    t: "Cosecha una planta 20 veces."
+  - o: "Harvest a high-quality flower. "
+    t: "Cosecha una flor de alta calidad."
+  - o: "Sound the Gong"
+    t: "Haz Sonar el Gong"
+  - o: "Obtain the Phantom Thief Tempest Riko. "
+    t: "Obtén a la Ladrona Fantasma Tempest Riko."
+  - o: "Obtain the Phantom Idol Firecracker {{A}}."
+    t: "Obtén a la Ídolo Fantasma {{A}} Firecracker."
+  - o: "Obtain {{A}}. "
+    t: "Obtén a {{A}}."
+  - o: "Obtain the Phantom Idol Ichigo Shikano. "
+    t: "Obtén a la Ídolo Fantasma Ichigo Shikano."
+  - o: "Blossoming Beachflower"
+    t: "Flor de Playa Floreciente"
+  - o: "Obtain the Phantom Idol Beachflower Minami. "
+    t: "Obtén a la Ídolo Fantasma Minami Flor de Playa."
+  - o: "Obtain the Phantom Thief Tenebre Shoki. "
+    t: "Obtén al Ladrón Fantasma Shoki de las Tinieblas."
+  - o: "Obtain the Phantom Thief Gunslinger {{A}}. "
+    t: "Obtén al Ladrón Fantasma {{A}} Pistolero."
+  - o: "Tear the Moon in Two"
+    t: "Parte la Luna en Dos"
+  - o: "Obtain Kotone Shiomi."
+    t: "Obtén a Kotone Shiomi."
+  - o: "Obtain an S-rank Utility Persona. "
+    t: "Obtén una Persona de Utilidad de rango S."
+  - o: "Perform Persona skill training 500 times. "
+    t: "Realiza entrenamiento de habilidades de Persona 500 veces."
+  - o: "Purchase a round food at Iwatodai Strip Mall. "
+    t: "Compra comida redonda en el Centro Comercial Iwatodai."
 
 
   # ==========================================
@@ -4395,7 +5420,7 @@ entradas:
 
 
   # ==========================================
-  # Marcos
+  # Marcos y Avatar
   # ==========================================
   - r: "^Phantom Pass season (\\d+) Premium\\+ reward\\.\\s*$"
     t: "Recompensa de Pase Fantasma Premium+ de la temporada $1."
@@ -4411,7 +5436,8 @@ entradas:
     t: "Velocidad Máxima"
   - o: "Tempest Avatar 2"
     t: "Avatar de Tempest 2"
-
+  - o: "Tenebre Shoki Avatar"
+    t: "Avatar de Shoki de las Tinieblas"
 
   # ==========================================
   # Máqinas de Capsulas
@@ -4950,8 +5976,8 @@ entradas:
       Los niveles de forja 1, 3 y 5 requieren armas del mismo nombre, mientras que los niveles 2, 4 y 6 requieren armas con el mismo rango de estrellas.
       
       <color=#FFD145>Desguace de armas</color>
-      Las armas de 4★ se pueden desguazar para obtener 2 monedas Gecko si no están forjadas.
-      Las armas de 4★ forjadas otorgarán monedas Gecko adicionales según su nivel de forja.
+      Las armas de 4★ se pueden desguazar para obtener 2 Monedas de Gecko si no están forjadas.
+      Las armas de 4★ forjadas otorgarán Monedas de Gecko adicionales según su nivel de forja.
       Nota: Las armas de 5★ que se forjan con fragmentos, como Infierno de Siete Noches, no se pueden desguazar.
 
   - o: "Party: Action Order"
@@ -4994,6 +6020,15 @@ entradas:
       Durante la batalla, al completar ciertas oleadas, puedes guardar la formación de tu grupo, su estado y condición.
       Después de retirarte de la batalla, puedes reiniciarla desde la oleada donde guardaste tu progreso.
 
+  - o: "Revelation Card Recycling"
+    t: "Reciclaje de Cartas de Revelación"
+  - o: "There are 2 types of recycling.\nInscription Materials\n<color=#FFD145>Orange</color> Revelation Cards can be recycled into inscription materials.\nSpace cards will become Orange Fortune Scraps, while Sun, Moon, Star, and Sky cards will become Fortune Scraps.\nRevelation Cards of other colors will automatically become EXP materials.\n<color=#FF423F>Enhancement Materials</color>All Revelation Cards will be disassembled into EXP materials.\nAlso, fully enhanced Revelation Cards will refund some of the EXP materials spent."
+    t: "Hay 2 tipos de reciclaje.\nMateriales de inscripción\nLas Cartas de Revelación <color=#FFD145>Naranjas</color> pueden reciclarse en materiales de inscripción.\nLas cartas de Espacio se convertirán en Fragmentos de la Fortuna Naranja, mientras que las cartas de Sol, Luna, Estrella y Cielo se convertirán en Fragmentos de la Fortuna.\nLas Cartas de Revelación de otros colores se convertirán automáticamente en materiales de EXP.\n<color=#FF423F>Materiales de mejora</color>Todas las Cartas de Revelación se desensamblarán en materiales de EXP.\nAdemás, las Cartas de Revelación totalmente mejoradas devolverán parte de los materiales de EXP gastados."
+
+  - o: "Inscription"
+    t: "Inscripción"
+  - o: "<color=#FF423F>Inscription Materials</color>:\n Orange Revelation Cards can be recycled into inscription materials.\n<color=#FF423F>Enhancement Materials</color>: All Revelation Cards will be disassembled into EXP materials.\nAlso, fully enhanced Revelation Cards will refund some of the EXP materials spent."
+    t: "<color=#FF423F>Materiales de Inscripción</color>:\nLas Cartas de Revelación naranjas pueden reciclarse en materiales de inscripción.\n<color=#FF423F>Materiales de Mejora</color>: Todas las Cartas de Revelación se desensamblarán en materiales de EXP.\nAdemás, las Cartas de Revelación totalmente mejoradas devolverán parte de los materiales de EXP gastados."
 
   # ==========================================
   # Pruebas Pjs
@@ -5445,6 +6480,45 @@ entradas:
   - o: "<color=#FF423F>Scorching Strike</color>: If foes are in the <color=#FF423F>Clean Hit</color> state,\ndeal Fire damage to all foes. Also, decrease all foes'\n<color=#FF423F>Defense</color>, and <color=#FF423F>increase the party's Fire damage</color>."
     t: "<color=#FF423F>Golpe Abrasador</color>: Si los enemigos están en el estado <color=#FF423F>Golpe Limpio</color>,\ninflige daño de Fuego a todos los enemigos. Además, disminuye la\n<color=#FF423F>Defensa</color> de todos los enemigos y <color=#FF423F>aumenta el daño de Fuego del grupo</color>."
 
+  - o: "Shieldmaiden {{A}}'s Skills"
+    t: "Habilidades de Motoha Valquiria"
+  - o: "1. Shieldmaiden {{A}} has excellent offensive potential, and during battle she can gain Light and Shadow stacks. She can spend Light and Shadow to activate her special Highlight, Pierce the Dark, <color=#FF423F>which can be activated multiple times and can inflict critical hits.</color>\n 2. She can activate Spear of Light to deal strong Electric damage to foes, or Spear of Shadow, which can <color=#FF423F>replicate that damage</color>."
+    t: |-
+      1. Motoha Valquiria tiene un excelente potencial ofensivo, y durante el combate ella puede obtener acumulaciones de Luz y Sombra. Ella puede consumir las acumulaciones de Luz y Sombra para activar su Highlight especial, Perforatinieblas, <color=#FF423F>que puede ser activado varias veces y asestar golpes críticos.</color>
+      2. Ella puede activar Lanza de luz para infligir un fuerte daño eléctrico a los enemigos, o Lanza de sombra, el cual <color=#FF423F>replica ese daño.</color>
+  - o: "<color=#FF423F>Thunderstruck</color>\nDeal Electric damage to all foes, and inflict <color=#FF423F>Shock</color> and <color=#FF423F>Flashbind</color>.\nAlso, gain <color=#FF423F>Light</color> stacks needed to activate <color=#FF423F>Pierce the Dark</color>."
+    t: |-
+     <color=#FF423F>Rayo fulminante</color>
+     <size=28>Inflige daño eléctrico a todos los enemigos e inflige <color=#FF423F>Electrocución</color> y <color=#FF423F>Descarga envolvente</color>.</size>
+     <size=28>Además, obtiene acumulaciones de <color=#FF423F>Luz</color> requeridas para activar <color=#FF423F>Perforatinieblas</color>.</size>
+  - o: "<color=#FF423F>Pierce the Dark</color>\nSelect 2 foes (same target can be selected), and can deal\ncritical damage."
+    t: |-
+     <color=#FF423F>Perforatinieblas</color>
+     Elige 2 objetivos (puedes seleccionar al mismo enemigo) 
+     y puede asestar daño crítico.
+  - o: "<color=#FF423F>Electrified Skies</color>\nDeal Electric damage to 2 foes (same target can be selected).\nWith Flashbind, increase skill damage.\nWhen in the Go-Getter state, enhance Pierce the Dark."
+    t: |-
+     <color=#FF423F>Firmamento eléctrico</color>
+     Inflige daño eléctrico a 2 objetivos (se puede seleccionar el mismo enemigo).
+     Con Descarga envolvente, aumenta el daño de esta habilidad.
+     Mientras Motoha tenga el estado Valquiria resuelta, mejora Perforatinieblas.
+
+    #Habilidades de ANRI 4*
+  - o: "<color=#FF423F>Eye of Judgment</color>\nInflict <color=#FF423F>Judgment</color> on foes, replicating some of their damage taken.\nAfter activating, you can <color=#FF423F>use other skills</color>."
+    t: "<color=#FF423F>Ojo del Juicio</color>\nInflige <color=#FF423F>Juicio</color> a los enemigos, replicando parte del daño recibido.\nTras activarlo, puedes <color=#FF423F>usar otras habilidades</color>."
+
+  - o: "Select the <color=#FF423F>first foe</color>."
+    t: "Selecciona al <color=#FF423F>primer enemigo</color>."
+  - o: "Select the <color=#FF423F>second foe</color>."
+    t: "Selecciona al <color=#FF423F>segundo enemigo</color>."
+
+  - o: "<color=#FF423F>Dark Mirror</color>\nChange all allies' affinities to Repel, and increase ratio of Repel damage.\nAlso, when damage is repelled, if the target is in the Judgment state, decrease Defense."
+    t: "<color=#FF423F>Espejo Oscuro</color>\nCambia las afinidades de todos los aliados a Repeler y aumenta la\nproporción de daño repelido. Además, cuando se repela daño,\nsi el objetivo está en estado de Juicio, reduce su Defensa."
+
+  - o: "<color=#FF423F>Cursed Grimoire</color>\nDeal Curse damage to 1 foe, and <color=#FF423F>decrease Defense</color> of foes with Judgment."
+    t: "<color=#FF423F>Grimorio Maldito</color>\nInflige daño de Maldición a 1 enemigo y\n<color=#FF423F>reduce la Defensa</color> de los enemigos con Juicio."
+
+
   # ==========================================
   # Tutoriales Eventos
   # ==========================================
@@ -5663,6 +6737,12 @@ entradas:
       
       <color=#FFD145>Recompensas acumuladas</color>
       Al juntar Collares de Perro Guardián, podrás canjearlos por el Persona de rango VII Trompetista, sus Sellos y Gemas de Polvo de Estrellas.
+
+  - o: "Revelation Card Inscription"
+    t: "Inscripción de Carta de Revelación"
+  - o: "In <color=#FF423F>Inscription</color>, you can spend materials to create new Revelation Cards.\nSpend 3 <color=#FF423F>Orange Fortune Scraps</color> to create a Space Revelation Card.\nSpend 5 <color=#FF423F>Fortune Scraps</color> to create a Sun, Moon, Star, or Sky Revelation Card.\n*The Mark of the created card is random."
+    t: "En <color=#FF423F>Inscripción</color>, puedes gastar materiales para crear nuevas Cartas de Revelación.\nGasta 3 <color=#FF423F>Fragmentos de la Fortuna Naranja</color> para crear una Carta de Revelación de Espacio.\nGasta 5 <color=#FF423F>Fragmentos de la Fortuna</color> para crear una Carta de Revelación de Sol, Luna, Estrella o Cielo.\n*La marca de la carta creada es aleatoria."
+  - o: "Some Revelation Cards can only be exchanged using <color=#FF423F>Orange Fortune Revelations</color> or <color=#FF423F>Fortune Revelations</color>.\nCrafting them with Orange Fortune Scrap and Fortune Scrap will gradually become available in the future."
 
 
   # ==========================================
@@ -5918,6 +6998,9 @@ entradas:
       4. Colmillo de Byakko inflige daño a todos los Ladrones Fantasma y aplica Marcas de mordedura.
       Marcas de mordedura: Aumenta el daño recibido. Se puede eliminar al recibir mejoras de habilidades o con habilidades de curación.
       5. Al inicio del turno de Byakko, si hay Ladrones Fantasma con Heridas profundas o Marcas de mordedura, Byakko inflige un gran daño al objetivo con Presa y aplica Lavado de cerebro.
+
+  - o: "Shadows have different weaknesses and resistances than normal.\nWhen Nidhoggr and other Shadows use skills, all skill targets are inflicted with 1 <color=#FF423F>Poison</color> stack.\nPoison: At the end of a turn, Phantom Thieves lose a certain amount of HP for each stack, but also increase their Attack by 10%.\nPoison cannot be dispelled, and stacks up to 3 times."
+    t: "Las Sombras tienen debilidades y resistencias diferentes de lo normal.\nCuando Nidhoggr y otras Sombras usan habilidades, todos los objetivos de la habilidad reciben 1 acumulación de <color=#FF423F>Veneno</color>.\nVeneno: Al final de un turno, los Ladrones Fantasma pierden una cierta cantidad de PS por cada acumulación, pero también aumentan su Ataque en un 10%.\nVeneno no se puede disipar y se acumula hasta 3 veces."
 
 
   # ==========================================
@@ -6191,10 +7274,10 @@ entradas:
     t: "Completa Recuerdos una vez ($1/$2)"
 
   - o: "Sigma Stella"
-    t: "Estrella Sigma"
+    t: "Estrellas de Sigma"
 
   - r: "^Pass (\\d+) or more Lord Stellae \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Derrota a $1 o más Lord de Estrella ($2/$3)"
+    t: "Derrota a $1 o más Estrellas de Señor ($2/$3)"
 
   - o: "Increase all allies' final damage <color=#FFFC40>based on how low current HP is</color>. The effect is maximized at 40% HP, increasing final damage by 80%."
     t: "Aumenta el daño final de todos los aliados <color=#FFFC40>según qué tan bajos estén sus PS actuales</color>. El efecto se maximiza al tener 40% de PS, aumentando el daño final en un 80%."
@@ -7250,11 +8333,25 @@ entradas:
     t: "Tras usar una habilidad, gasta $1 acumulaciones para activar efectos adicionales."
 
   - r: "^After taking attack from Sweeper ally, increase final dmg taken amplification by (\\d+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Sweeper, aumenta la amplificación de daño final recibido en un $1%."
+    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la amplificación de daño final recibido en un $1%."
 
   - r: "^After taking attack from Sweeper ally, increase crit taken rate by (\\d+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Sweeper, aumenta la probabilidad de crítico recibido en un $1%."
+    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la probabilidad de crítico recibido en un $1%."
 
+  - r: "^\\s*After taking attack from Sweeper ally, increase final dmg taken amp by ([\\d\\.]+)%\\.\\s*$"
+    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la amplificación de daño final recibido en un $1%."
+
+  - r: "^\\s*After taking attack from Sweeper ally, increase crit taken rate by ([\\d\\.]+)%\\.\\s*$"
+    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la probabilidad de crítico recibido en un $1%."
+
+  - r: "^\\s*At (\\d+) stacks?, greatly increase dmg\\.\\s*$"
+    t: "Con $1 acumulaciones, aumenta mucho el daño."
+
+  - r: "^Increase Highlight dmg taken by ([\\d.]+)%\\.$"
+    t: "Aumenta el daño de Highlight recibido en un $1%."
+
+  - o: "Multi-Attack"
+    t: "Multiataque"
 
   # ==========================================
   # Stats
@@ -7309,6 +8406,24 @@ entradas:
     t: "Ningún conjunto seleccionado"
   - o: "Select up to 4."
     t: "Selecciona hasta 4."
+
+  - o: "Stellato Dmg Increase"
+    t: "Aumento de Daño de Stellato"
+  - o: "Bonus Skill Multiplier"
+    t: "Multiplicador de Habilidad Adicional"
+
+  - o: "Bonus Dmg Increase Cap"
+    t: "Límite de Aumento de Daño Adicional"
+  - o: "Bonus Shield Multiplier"
+    t: "Multiplicador de Escudo Adicional"
+  - o: "Bonus Base Shield"
+    t: "Escudo Base Adicional"
+  - o: "Highlight Applied Max HP Increase"
+    t: "Aumento de PS Máx. Aplicado de Highlight"
+  - o: "Highlight Dmg Increase Cap"
+    t: "Límite de Aumento de Daño de Highlight"
+
+
 
 
   # ==========================================
@@ -7385,6 +8500,38 @@ entradas:
 
   - o: "At the start of battle, allies gain 1 Desperation stack. Gain 1 Desperation stack when attacking a foe with a Resonance.\nDesperation: Increase final damage by 40% for 1 turn."
     t: "Al inicio de la batalla, los aliados ganan 1 carga de Desesperación. Gana 1 carga de Desesperación al atacar a un enemigo con Resonancia. Desesperación: Aumenta el daño final un 40% durante 1 turno."
+
+  - o: "When a shield is gained, gain Sixth Sense.\nSixth Sense: Increase final damage dealt by 40% for 2 turns."
+    t: "Al obtener un escudo, obtiene Sexto Sentido.\nSexto Sentido: Aumenta el daño final infligido en un 40% durante 2 turnos."
+  - o: "S<color=#000000>i</color>xth Sense"
+    t: "S<color=#000000>e</color>xto Sentido"
+
+  - o: "Infinite Darkness"
+    t: "Oscuridad Infinita"
+
+
+  - o: "When an ally's <color=#FFFC40>current HP percentage is low</color>, increase damage. When HP is at 40%, increase damage up to a maximum of 50%."
+    t: "Cuando el <color=#FFFC40>porcentaje de PS actuales</color> de un aliado es bajo, aumenta el daño. Cuando los PS están al 40%, aumenta el daño hasta un máximo del 50%."
+
+  - o: "Dancing Flames"
+    t: "Llamas Danzantes"
+
+  - o: "Gain a set amount of increased dmg."
+    t: "Aumenta el daño una cantidad fija."
+
+  - o: "Final damage taken decreased..."
+    t: "El daño final recibido disminuyó..."
+  - o: "D<color=#000000>a</color>rk God's Veil"
+    t: "M<color=#000000>a</color>nto del Dios Oscuro"
+  - o: "Destroyed 1 Dark God's Veil!"
+    t: "¡Destruiste 1 Manto del Dios Oscuro!"
+
+  - r: "^Rank in the top <color=#FF423F>(\\d+)</color>$"
+    t: "Clasifica entre los mejores <color=#FF423F>$1</color>"
+
+  - o: "At the start of battle, allies gain Berserk Wave.\nBerserk Wave: When dealing skill, Highlight, Theurgy, or Resonance damage, for each selected target, increase final damage dealt by 20%."
+    t: "Al inicio de la batalla, los aliados obtienen Onda Berserk.\nOnda Berserk: Al infligir daño de habilidad, Highlight, Teurgia o Resonancia, aumenta el daño final infligido en un 20% por cada objetivo seleccionado."
+
 
 
   # ==========================================
@@ -7484,6 +8631,17 @@ entradas:
 
   - o: "Clear <color=#ff0000>6 Stellae</color> to unlock"
     t: "Completa <color=#ff0000>6 Estrellas</color> para desbloquear."
+
+
+  - r: "^Clear Step <size=10></size><size=42>(\\d+)</size><size=10></size> to obtain$"
+    t: "Completa el Paso <size=10></size><size=42>$1</size><size=10></size> para obtener"
+  - o: "Pass a Fate Stella in Trial of the Astrolabe"
+    t: "Supera una Estrella del Destino en la Prueba del Astrolabio"
+  - r: "^Pass (\\d+) Fate Stellae in Trial of the Astrolabe$"
+    t: "Supera $1 Estrellas del Destino en la Prueba del Astrolabio"
+  - r: "^Pass (\\d+) Lord Stellae in Trial of the Astrolabe$"
+    t: "Supera $1 Estrellas de Señor en la Prueba del Astrolabio"
+
 
 
   # ==========================================
@@ -7624,7 +8782,7 @@ entradas:
   - o: "Tycoon Season 6"
     t: "Temporada 6 de Tycoon"
   - o: "Will be used in order of Platinum Ticket、Meta Jewels"
-    t: "Se usarán en orden de Boleto Platino, Joyas Meta."
+    t: "Se usarán en orden de Boleto Platino, Meta Gemas."
   - o: "Do you want to use the following to perform Fists of Thunder 10 times?"
     t: "¿Quieres usar esto para realizar Puños de Trueno 10 veces?"
   - o: "Do you want to use the following to perform Fists of Thunder 1 times?"

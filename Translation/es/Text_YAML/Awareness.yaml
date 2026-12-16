@@ -1904,3 +1904,60 @@ entradas:
     t: "Por cada 15 acumulaciones de Vigor obtenidas, los ataques cuerpo a cuerpo evolucionan a ¡A Batear! y se pueden usar sin perder un turno. Este ¡A Batear! puede infligir Golpe Limpio a todos los enemigos y, si el objetivo ya tiene Golpe Limpio, evoluciona a Golpe Perfecto durante 2 turnos. Al atacar a enemigos con Golpe Perfecto usando Golpe Abrasador o Corte de Ala Afilada, gasta todas las acumulaciones de Golpe Perfecto y Golpe Limpio en el campo y aumenta el daño recibido por los enemigos mientras están derribados en un 20% y el daño de Fuego recibido en un 80% durante 1 turno. Además, aumenta el daño que los aliados Barrenderos o Asesinos de Fuego infligen a los enemigos derribados en un 20% durante 1 turno.\nAdemás, incluso si no hay aliados Barrenderos o Asesinos de Fuego en el equipo al comienzo de la batalla, la tasa de aumento del indicador de Teurgia de Junpei se duplica."
   
   
+  # ==========================================
+  # Motoha Valquiria (Shieldmaiden Motoha)
+  # ==========================================
+  #Creditos a Hachimitsu
+
+  #A1
+  - o: "<link=\"s|289\"><u>Light and Shadow</u></link> stacks gained by Shieldmaiden {{A}} become Penumbra.\nWhen spending Penumbra to activate <link=\"s|288\"><u>Pierce the Dark</u></link>, simultaneously activate the effects of both Light and Shadow.\nWhen entering the <link=\"s|290\"><u>Go-Getter</u></link> state, immediately gain 1 Penumbra stack.\nWhile in the Go-Getter state, increase critical rate by 15%."
+    t: |-
+     Las acumulaciones de <link="s|289"><u>Luz y Sombra</u></link> que obtiene Motoha Valquiria se convierten a «Penumbra».
+     Al consumir «Penumbra» para activar <link="s|288"><u>«Perforatinieblas»</u></link>, activa simultáneamente los efectos de Luz y Sombra.
+     Al entrar al estado <link="s|290"><u>«Valquiria resuelta»</u></link>, inmediatamente obtiene 1 acumulación de «Penumbra».
+     Mientras Motoha tenga el estado «Valquiria resuelta», su Probabilidad de Crítico aumenta en un 15%.
+  #A2
+  - o: "All of Shieldmaiden {{A}}'s skill damage dealt is counted as Highlight damage, and the Highlight multiplier increase effect from <link=\"s|290\"><u>Go-Getter</u></link> is applied."
+    t: Todo el daño que inflija la habilidades Motoha Valquiria se considerará daño de Hightlight y se beneficia del aumento del multiplicador de Highlight del estado <link="s|290"><u>«Valquiria resuelta»</u></link>.
+  #A3
+  - o: "Increase the skill levels of Unsetting Sun and Thief Tactics by 3."
+    t: "Sube en 3 niveles las habilidades «Sol radiante» y «Tácticas del Ladrón»."
+  #A4 
+  - o: "Pierce the Dark Highlight Enhanced: For each <link=\"s|291\"><u>Penumbra</u></link> stack spent, increase that Pierce the Dark's critical damage by 10%."
+    t: |-
+      Highlight «Perforatinieblas» mejorado:
+      Por cada acumulación de <link="s|291"><u>«Penumbra»</u></link> consumida, el Daño Crítico de esta habilidad aumenta en un 10%.
+    #A5
+  - o: "Increase the skill levels of Thunderstruck and Electrified Skies by 3."
+    t: "Sube en 3 niveles las habilidades «Rayo fulminante» y «Firmamento eléctrico»."
+    #A6
+  - o: "The maximum number of <link=\"s|291\"><u>Penumbra</u></link> stacks is increased by 9.\nAt the start of battle, gain 9 Penumbra stacks.\nEach time Shieldmaiden {{A}} activates Pierce the Dark, gain 1 Overhaul stack.\nOverhaul: Increase the damage of Pierce the Dark by 5%. Stacks up to 5 times (this effect is counted independently)."
+    t: |-
+      Aumenta el límite de acumulaciones de <link="s|291"><u>«Penumbra»</u></link> en 9.
+      Al inicio del combate, Motoha obtiene 9 acumulaciones de «Penumbra»; y cada vez que active «Perforatinieblas», obtiene 1 acumulación de «Renacimiento».
+      «Renacimiento»: aumenta el daño de «Perforatinieblas» en un 5%, hasta un máximo de 5 acumulaciones (este efecto es un multiplicador independiente).
+
+  # ==========================================
+  # ANRI (Aran 4*)
+  # ==========================================
+
+  - o: "Aran can inflict Judgment on foes (up to 2 on the field).\nJudgment: Replicate 10% of the damage taken by a foe in the Judgment state and deal to another foe in the Judgment state. Judgment can be inflicted on the same target multiple times, in which case 5% of the damage taken is replicated and dealt to that target. When a foe in the Judgment state is defeated, its Judgment state is transferred to another foe. Judgment's damage replication ratio is affected by Damage Replication Effect Increase."
+    t: "Aran puede infligir Juicio a los enemigos (hasta 2 en el campo).\nJuicio: Replica el 10% del daño recibido por un enemigo en estado de Juicio y se lo inflige a otro enemigo en estado de Juicio. Se puede infligir Juicio varias veces al mismo objetivo; en ese caso, se replica el 5% del daño recibido y se le inflige a ese mismo objetivo. Cuando un enemigo en estado de Juicio es derrotado, su estado de Juicio se transfiere a otro enemigo. La proporción de replicación de daño de Juicio se ve afectada por Aumento del Efecto de Replicación de Daño."
+
+  - o: "For each Mortal Sin stack, inflict another 5% damage taken increase effect.\nDark Mirror increases the base repel damage ratio up to 400%."
+    t: "Por cada acumulación de Pecado Mortal, inflige un 5% adicional de aumento de daño recibido.\nEspejo Oscuro aumenta la proporción base de daño repelido hasta un 400%."
+
+  - o: "Increase Mortal Sin stacks inflicted by Cursed Grimoire and Dark Mirror by 1. Increase maximum number of Mortal Sin stacks by 2."
+    t: "Aumenta en 1 las acumulaciones de Pecado Mortal infligidas por Grimorio Maldito y Espejo Oscuro. Aumenta en 2 el número máximo de acumulaciones de Pecado Mortal."
+
+  - o: "Increase the skill levels of Cursed Grimoire and Thief Tactics by 2."
+    t: "Aumenta en 2 los niveles de habilidad de Grimorio Maldito y Tácticas de Ladrón."
+
+  - o: "Highlight Enhanced: When foes in the Judgment state take Highlight damage, increase that damage's Attack by 25%. Lasts for 3 turns. This effect is replicated on other foes in the Judgment state.\nRefill 15% of the Highlight gauge."
+    t: "Highlight Mejorado: Cuando los enemigos en estado de Juicio reciben daño de Highlight, aumenta el Ataque de ese daño en un 25%. Dura 3 turnos. Este efecto se replica en otros enemigos en estado de Juicio.\nRecarga un 15% del medidor de Highlight."
+
+  - o: "Increase the skill levels of Eye of Judgment and Dark Mirror by 2."
+    t: "Aumenta en 2 los niveles de habilidad de Ojo del Juicio y Espejo Oscuro."
+
+  - o: "When different foes in the Judgment state are simultaneously selected as damage targets, increase the damage replication effect by 150% more. Also, when a foe in the Judgment state takes Down Point damage, spiritual ailments, or elemental ailments, those states can be replicated on other foes in the Judgment state."
+    t: "Cuando se seleccione simultáneamente a distintos enemigos en estado de Juicio como objetivos de daño, aumenta el efecto de replicación de daño en un 150% adicional. Además, cuando un enemigo en estado de Juicio reciba daño de Puntos de Derribo o estados alterados espirituales o elementales, esos estados pueden replicarse en otros enemigos en estado de Juicio."

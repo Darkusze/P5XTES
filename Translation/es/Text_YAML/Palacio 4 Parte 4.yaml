@@ -649,7 +649,8 @@ entradas:
       Estuche de Armas de Shun/Shoki
       Se puede usar para seleccionar y obtener Spada della Vita de 5★ o Justicia Fronteriza de 5★.
       
-
+  - o: "Collect intel on Abyss Zones, investigate the Metaverse, and return areas to normal."
+    t: "Reúne información sobre las Zonas del Abismo, investiga el Metaverso y devuelve las áreas a la normalidad."
 
   # ==========================================
   # Escuela NPC
@@ -666,3 +667,46 @@ entradas:
     t: "Ya casi es hora del festival cultural..."
   - o: "This suuucks... I\nwish school would\nbe over already..."
     t: "Esto apesta... Desearía que la escuela ya hubiera terminado..."
+
+
+  # ==========================================
+  # Boss Shimotsuna
+  # ==========================================
+  - o: "Be careful of the declared rule"
+    t: "Ten cuidado con la regla declarada"
+  - o: "Fight Takami \"Myrmecoleon\" Shimotsuna"
+    t: "Pelea contra Takami \"Myrmecoleon\" Shimotsuna"
+  - o: "My Word Is Law!"
+    t: "¡Mi Palabra es Ley!"
+  - o: "Attack skills are forbidden..."
+    t: "Las habilidades de ataque están prohibidas..."
+  - o: "M<color=#000000>y</color> Word Is Law!"
+    t: "¡M<color=#000000>i</color> Palabra es Ley!"
+  - o: "Mow Down"
+    t: "Masacrar"
+  - o: "Severe Sentence"
+    t: "Sentencia Severa"
+  - o: "Utility skills are forbidden..."
+    t: "Las habilidades de Utilidad están prohibidas..."
+  - o: "Death to the Disobedient!"
+    t: "¡Muerte a los Desobedientes!"
+  - o: "Your Life Is Mine!"
+    t: "¡Tu Vida es Mía!"
+  - o: "Healing skills are forbidden..."
+    t: "Las habilidades de curación están prohibidas..."
+  - o: "Unremitting Pursuit"
+    t: "Persecución Incesante"
+  - o: "Quickly defeat the summoned Shadow"
+    t: "Derrota rápido a la Sombra invocada"
+  - o: "Voice of Arrogance"
+    t: "Voz de la Arrogancia"
+  - o: "Nest of Poison"
+    t: "Nido de Veneno"
+  - o: "Quickly defeat Takami \"Myrmecoleon\" Shimotsuna"
+    t: "Derrota rápido a Takami \"Myrmecoleon\" Shimotsuna"
+  - o: "Treacherous Incense"
+    t: "Incienso Traicionero"
+  - o: "Straight Up"
+    t: "Directo y Claro"
+  - o: "Bespoke"
+    t: "A Medida"

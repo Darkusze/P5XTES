@@ -1,3 +1,5 @@
+entradas: 
+  
   - o: "Fire Harmony Medal 5★"
     t: "Medalla Armonía de Fuego 5★"
   - o: "Fire Harmony Emblem 5★"
@@ -173,12 +175,17 @@
   - o: "<size=55><sprite=11 tint=0></size>Utility Characters"
     t: "<size=55><sprite=11 tint=0></size>Personajes de Utilidad"
 
+
+  - o: "Phantom Thief: Mindscape Core"
+    t: "Ladrón Fantasma: Mindscape Núcleo "
   - o: "Level Cap: Talent 8"
     t: "Nivel máx: Talento 8"
   - o: "Level Cap: Talent 9"
     t: "Nivel máx: Talento 9"
   - r: "^Increase Phantom Thief level cap to Lv\\. ([0-9]+)\\.\\s*$"
     t: "Aumentar el Nivel máx. de Ladrón Fantasma a Nv$1."
+  - r: "^Unlock after unlocking Level Cap: Talent (\\d+)$"
+    t: "Se desbloquea tras aumentar el límite de nivel: Talento $1"
 
   - o: "Strengthen Mindscape"
     t: "Fortalecer Mindscape"
@@ -186,3 +193,55 @@
     t: |-
       Notificarme cuando se pueda desbloquear con
       <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>
+
+
+
+  # ==========================================
+  # Justine & Caroline (J&C)
+  # ==========================================
+
+  - o: "Sentencer"
+    t: "Sentenciador"
+  - o: "Executor"
+    t: "Ejecutor"
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1461|146171><u>Sentencer</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1461|146171><u>Sentenciador</u></link>"
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1461|146172><u>Executor</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1461|146172><u>Ejecutor</u></link>"
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1461\\|146171><u>Sentencer</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1461|146171><u>Sentenciador</u></link> al Nv. $1"
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1461\\|146172><u>Executor</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1461|146172><u>Ejecutor</u></link> al Nv. $1"
+
+  - r: "^Increase Justine & Caroline's Desire Level by <color=#FFFC40>(\\d+)</color>\\.$"
+    t: "Aumenta el Nivel de Deseo de Justine y Caroline en <color=#FFFC40>$1</color>."
+
+  - r: "^Desire Level Increase (\\d+)→<color=#FEDA00>(\\d+)</color>$"
+    t: "Aumento del Nivel de Deseo $1→<color=#FEDA00>$2</color>"
+
+
+  - r: "^\\s*When Justine & Caroline are present, increase party's damage dealt by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\nGain additional effects based on current role\\.\\nMedic: Increase party's pierce rate by <color=#FFFC40>([\\d\\.]+)%</color>, and restore HP by <color=#FFFC40>(\\d+)</color> at the end of the turn\\.\\nStrategist: Increase party's damage dealt by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\nSweeper: Increase Justine & Caroline's skill damage by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\nGuardian: Increase party's pierce rate by <color=#FFFC40>([\\d\\.]+)%</color>\\. At the start of Justine & Caroline's turn, grant a shield to all allies equal to <color=#FFFC40>(\\d+)</color>\\. This shield lasts (\\d+) turns\\.\\nSaboteur: Increase all foes' damage taken by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\nAssassin: Increase Justine & Caroline's skill damage by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\s*$"
+    t: |-
+      Cuando Justine y Caroline estén presentes, aumenta el daño infligido por el grupo en un <color=#FFFC40>$1%</color>.
+      Obtiene efectos adicionales según el rol actual.
+      Médico: Aumenta la probabilidad de perforación del grupo en un <color=#FFFC40>$2%</color> y restaura <color=#FFFC40>$3</color> PS al final del turno.
+      Estratega: Aumenta el daño infligido por el grupo en un <color=#FFFC40>$4%</color>.
+      Barrendero: Aumenta el daño de habilidad de Justine y Caroline en un <color=#FFFC40>$5%</color>.
+      Guardián: Aumenta la probabilidad de perforación del grupo en un <color=#FFFC40>$6%</color>. Al inicio del turno de Justine y Caroline, otorga un escudo a todos los aliados igual a <color=#FFFC40>$7</color>. Este escudo dura $8 turnos.
+      Saboteador: Aumenta el daño recibido por todos los enemigos en un <color=#FFFC40>$9%</color>.
+      Asesino: Aumenta el daño de habilidad de Justine y Caroline en un <color=#FFFC40>$10%</color>.
+  - r: "^\\s*Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBase Healing (\\d+)→<color=#FEDA00>(\\d+)</color>\\nDmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nSkill Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBase Shield (\\d+)→<color=#FEDA00>(\\d+)</color>\\nDmg Taken Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nSkill Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de Daño $1%→<color=#FEDA00>$2%</color>
+      Aumento de Prob. de Perforación $3%→<color=#FEDA00>$4%</color>
+      Curación Base $5→<color=#FEDA00>$6</color>
+      Aumento de Daño $7%→<color=#FEDA00>$8%</color>
+      Aumento de Daño de Habilidad $9%→<color=#FEDA00>$10%</color>
+      Aumento de Prob. de Perforación $11%→<color=#FEDA00>$12%</color>
+      Escudo Base $13→<color=#FEDA00>$14</color>
+      Aumento de Daño Recibido $15%→<color=#FEDA00>$16%</color>
+      Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>

@@ -68,10 +68,10 @@ entradas:
       Restaura los PS de $1 aliado ($2% del ATQ de $3 + $4).
       Si los PS del objetivo están por debajo del $5%, aumenta el efecto de curación un $6%.
 
-  - r: "^Restore party's HP \\((\\d+\\.\\d+)% of ([^\\n]+?)'s Atk \\+ (\\d+)\\)\\.\\\\nIncrease healing effect on main target\\.\\s*$"
+  - r: "^\\s*Restore party's HP \\(([\\d\\.]+)% of \\{\\{A\\}\\}'s Atk \\+ (\\d+)\\)\\.\\nIncrease healing effect on main target\\.\\s*$"
     t: |-
-      Restaura los PS del grupo ($1% del ATQ de $2 + $3).
-      Aumenta el efecto curativo en el objetivo principal.
+      Restaura los PS del grupo ($1% del ATQ de {{A}} + $2).
+      Aumenta el efecto de curación en el objetivo principal.
 
   - r: "^Restore party's HP \\((\\d+\\.\\d+)% of ([^\\n]+?)'s Atk \\+ (\\d+)\\) and increase party's Atk (\\d+\\.\\d+)% \\((\\d+) turn\\)\\.\\s*$"
     t: "Restaura los PS del grupo ($1% del ATQ de $2 + $3) y aumenta el ATQ del grupo $4% ($5 turno)."
@@ -310,25 +310,27 @@ entradas:
   # Ann Takamaki
   # ==========================================
 
-  - r: "^Fire dmg to all foes \\((\\d+\\.\\d+)% Atk\\), increase Ann's Atk (\\d+)% \\((\\d+) turns\\)\\.\\\\nWhen Ann has La Vie en Rose, decrease foes' Atk by (\\d+)% of Ann's Atk and increase Ann's Atk by same amount \\((\\d+) turns\\)\\.\\s*$"
+  - r: "^\\s*Fire dmg to all foes \\(([\\d\\.]+)% Atk\\), increase Ann's Atk ([\\d\\.]+)% \\((\\d+) turns?\\)\\.\\nWhen Ann has La Vie en Rose, decrease foes' Atk by ([\\d\\.]+)% of Ann's Atk and increase Ann's Atk by same amount \\((\\d+) turns?\\)\\.\\s*$"
     t: |-
-      Daño de Fuego a todos los enemigos ($1% ATQ), aumenta el ATQ de Ann un $2% ($3 turnos).
-      Si Ann tiene La Vie en Rose, reduce el ATQ de los enemigos en $4% de su ATQ y aumenta su propio ATQ en igual medida ($5 turnos).
+      Daño de Fuego a todos los enemigos ($1% de ATQ), aumenta el ATQ de Ann en un $2% ($3 turnos).
+      Cuando Ann tenga La Vie en Rose, reduce el ATQ de los enemigos en un $4% del ATQ de Ann y aumenta el ATQ de Ann en la misma cantidad ($5 turnos).
 
-  - r: "Fire dmg to 1 foe \\((.+?)% Atk\\)\\. (\\d+)% chance to inflict Burn\\.\\\\nWhen Ann has La Vie en Rose, and foe's HP is below (\\d+)%, deal bonus dmg \\((\\d+)% of dmg from this skill\\)\\."
+  - r: "^\\s*Fire dmg to (\\d+) foe \\(([\\d\\.]+)% Atk\\)\\. ([\\d\\.]+)% chance to inflict Burn\\.\\nWhen Ann has La Vie en Rose, and foe's HP is below ([\\d\\.]+)%, deal bonus dmg \\(([\\d\\.]+)% of dmg from this skill\\)\\.\\s*$"
     t: |-
-      Daño de Fuego a 1 enemigo ($1% ATQ). $2% de probabilidad de infligir Quemadura.
-      Cuando Ann tiene La Vie en Rose y los PS del enemigo son inferiores al $3%, inflige daño adicional ($4% del daño de esta habilidad).
+      Daño de Fuego a $1 enemigo ($2% de ATQ). $3% de probabilidad de infligir Quemadura.
+      Cuando Ann tiene La Vie en Rose y los PS del enemigo están por debajo del $4%, inflige daño adicional ($5% del daño de esta habilidad).
 
-  - r: "Fire dmg to all foes \\((.+?)% Atk\\), (\\d+)% chance to inflict Burn\\.\\\\nWhen Ann has La Vie en Rose, increase skill dmg (\\d+)%\\."
+  - r: "^\\s*Fire dmg to all foes \\(([\\d\\.]+)% Atk\\), ([\\d\\.]+)% chance to inflict Burn\\.\\nWhen Ann has La Vie en Rose, increase skill dmg ([\\d\\.]+)%\\.\\s*$"
     t: |-
-      Daño de Fuego a todos los enemigos ($1% ATQ), $2% de probabilidad de infligir Quemadura.
-      Cuando Ann tiene La Vie en Rose, aumenta el daño de la habilidad un $3%.
+      Daño de Fuego a todos los enemigos ($1% de ATQ), $2% de probabilidad de infligir Quemadura.
+      Cuando Ann tenga La Vie en Rose, aumenta el daño de habilidad en un $3%.
 
   - r: "^Fire dmg to all foes \\((\\d+\\.\\d+)% Atk\\)\\.\\\\nIncrease Fire dmg (\\d+\\.\\d+)% \\((\\d+) turn\\)\\.\\s*$"
     t: |-
       Daño de Fuego a todos los enemigos ($1% ATQ).
       Aumenta el daño de Fuego en $2% ($3 turno).
+
+
 
 
   # ==========================================
@@ -1676,8 +1678,13 @@ entradas:
     t: "$1Aumenta el daño a distancia recibido en un $2%.$3"
   - r: "^(\\s*)HP reduced or spent amount remaining\\s*[:：]\\s*(\\d+)(\\s*)$"
     t: "$1Cantidad restante de PS reducidos o gastados: $2$3"
-  - r: "^(\\s*)([^\\n]+?) shield\\s*[:：]\\s*(\\d+)(\\s*)$"
-    t: "$1Escudo del $2: $3$4"
+  - r: "^Bonus shield\\s*[:：]\\s*(\\d+)$"
+    t: "Escudo adicional: $1"
+  - r: "^Remaining shield\\s*[:：]\\s*(\\d+)$"
+    t: "Escudo restante: $1"
+  - r: "^Party shield\\s*[:：]\\s*(\\d+)$"
+    t: "Escudo del grupo: $1"
+
 
   # ==========================================
   # Junpei Iori
@@ -1727,6 +1734,109 @@ entradas:
 
   - r: "^(\\s*)Increase dmg reduction by ([\\d\\.]+)%\\.(\\s*)$"
     t: "$1Aumenta la reducción de daño en un $2%.$3"
+
+  # ==========================================
+  # Motoha Valquiria (Shieldmaiden Motoha)
+  # ==========================================
+  #Creditos a Hachimitsu
+  #S1
+  - r: "^Deal Electric damage to all foes equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack \\(this damage is distributed equally among all foes\\), and inflict <link=\"s\\|104\"><u>Shock</u></link> and Flashbind on targets for 2 turns\\.\\nGain <link=\"s\\|289\"><u>Light</u></link>\\.\\nFlashbind: Increase damage taken by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.$"
+    t: |- 
+     Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a todos los enemigos (distribuido equitativamente entre todos ellos), y les aplica <link="s|104"><u>Electrocución</u></link> y «Descarga envolvente» durante 2 turnos. Además, Motoha obtiene <link="s|289"><u>Luz</u></link>.
+     «Descarga envolvente»: aumenta el daño recibido en un <color=#FFFC40>$2%</color>.
+  - r: "^Elec dmg to all foes \\((\\d{3}\\.\\d)% Atk, distributed equally among all foes\\), and inflict Shock and Flashbind on targets \\(2 turns\\)\\.\\nGain Light\\.\\nFlashbind: Increase dmg taken (\\d{2}\\.\\d)%\\.$"
+    t: |- 
+     Daño eléctrico a todos los enemigos ($1%×ATQ, distribuido equitativamente entre todos ellos) y les aplica Electrocución y Descarga envolvente (2 turnos). Motoha obtiene Luz.
+     Descarga envolvente: aumenta el daño recibido en un $2%.
+  #S2
+  - r: "^Grant 1 Down Point to all allies\\.\\nUntil the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, grant a shield to all allies equal to <color=#FFFC40>(\\d{4})</color>, inflict <link=\"s\\|143\"><u>Taunt</u></link> on all foes, and increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s damage reduction by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.\\nAt the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, automatically activate the damage effect of Thunderstruck on all foes, and for each skill damage taken from foes \\(between inflicting Taunt and until this skill is activated\\), increase the skill damage of Thunderstruck by 5%\\.\\nGain <link=\"s\\|289\"><u>Shadow</u></link>\\.$"
+    t: |-
+      Otorga un escudo de <color=#FFFC40>$1</color> y 1 Punto de Derribo a todos los aliados, <link="s|143"><u>Provoca</u></link> a todos los enemigos y reduce el daño recibido de Motoha Valquiria en un <color=#FFFC40>$2%</color>, hasta el inicio de su siguiente turno.
+      Al inicio de su siguiente turno, activa automáticamente el daño de «Rayo fulminante» contra todos los enemigos; y por cada daño de habilidad de un enemigo que reciba Motoha (desde la Provocación hasta que se activa este efecto), el daño de habilidad de este Rayo fulminante aumenta en un 5%. Además, Motoha obtiene <link="s|289"><u>Sombra</u></link>.
+  - r: "^Grant 1 Down Point to all allies\\.\\nUntil start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, grant shield to all allies \\((\\d{4})\\), inflict Taunt on all foes, and increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s dmg reduction (\\d{2}\\.\\d)%\\.\\nAt start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, automatically activate Thunderstruck dmg effect on all foes\\. For each skill dmg taken from foes \\(between inflicting Taunt and until this skill is activated\\), increase Thunderstruck skill dmg 5%\\.\\nGain Shadow\\.$"
+    t: |-
+     Otorga un escudo ($1) y 1 Punto de Derribo a todos los aliados, Provoca a todos los enemigos y reduce el daño recibido de Motoha Valquiria en un $2% hasta el inicio de su siguiente turno.
+     Al inicio de su siguiente turno, activa automáticamente el daño de Rayo fulminante contra todos los enemigos; y por cada daño de habilidad recibido de enemigos (desde la Provocación hasta que se activa esta habilidad), el daño de este Rayo fulminante aumenta en 5%.
+     Motoha obtiene Sombra.
+  #S3
+  - r: "^Immediately enter the Go-Getter state for 2 turns\\.\\nDeal Electric damage to 2 foes \\(the same foe can be selected twice\\) equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack\\. If the target is in the <link=\"s\\|293\"><u>Flashbind</u></link> state, this skill deals 120% of its original damage\\.\\nGo-Getter: When activating a Highlight, increase skill multiplier by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.$"
+    t: |-
+      Entra inmediatamente al estado «Valquiria resuelta» durante 2 turnos. 
+      Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a 2 objetivos (puede seleccionarse al mismo enemigo 2 veces). Si el objetivo tiene el estado <link="s|293"><u>«Descarga envolvente»</u></link>, el daño de esta habilidad aumenta al 120% del daño original.
+      «Valquiria resuelta»: al activar un Highlight, aumenta su multiplicador de daño en un <color=#FFFC40>$2%</color>.
+  - r: "^Immediately enter Go-Getter state \\(2 turns\\)\\.\\nElec dmg to 2 foes \\((\\d{3}\\.\\d)% Atk, same foe can be selected twice\\)\\. If target is in Flashbind state, this skill deals 120% of original dmg\\.\\nGo-Getter: When activating Highlight, increase skill mult (\\d{2}\\.\\d)%\\.$"
+    t: |-
+      Entra inmediatamente al estado Valquiria resuelta durante 2 turnos. 
+      Inflige daño eléctrico a 2 objetivos ($1%×ATQ, puede seleccionarse al mismo enemigo 2 veces). Si el objetivo tiene el estado Descarga envolvente, el daño de esta habilidad aumenta al 120% del daño original.
+      Valquiria resuelta: al activar un Highlight, aumenta su multiplicador de daño en un $2%.
+  #HL
+  - r: "^(\\s*)Pierce the Dark can be used when Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\}) has gained 3\\+ Light or Shadow, targets 2 foes \\(same foe can be selected twice\\), and activates Spear of Light on 1st target and Spear of Shadow on 2nd target\\.\\nSpear of Light: Elec dmg \\((\\d{3}\\.\\d)% Atk\\)\\.\\nSpear of Shadow: Fixed damage \\(100% of dmg dealt by Spear of Light\\), and reduce target's Down Points by 1, ignoring affinities\\.\\nWhen Spear of Light and Spear of Shadow hit different foes, deal 115% of original dmg\\. When they hit same foe, increase crit dmg 30%\\.\\nWhen activating Pierce the Dark, spend 3 Light or Shadow \\(prioritizing Light\\), and increase Atk (\\d{2}\\.\\d)% per Light when Spear of Light is activated\\. Grant all allies a shield \\((\\d{3}) per Shadow, 2 turns\\)\\.(\\s*)$"
+    t: |-
+      $1Elige 2 objetivos (puede seleccionarse al mismo enemigo 2 veces) y activa Lanza de luz en el primer objetivo, y Lanza de sombra en el segundo.
+      Lanza de luz: Daño eléctrico ($2%×ATQ).
+      Lanza de sombra: Daño fijo (100% del daño hecho por Lanza de luz), y reduce 1 Punto de Derribo del objetivo, ignorando afinidades.
+      Si Lanza de luz y Lanza de sombra impactan a 2 objetivos distintos, hace 115% del daño original; si impactan al mismo objetivo, aumenta el daño crítico en un 30%. Al activar Perforatinieblas, consume 3 acumulaciones de Luz o Sombra (priorizando Luz), y aumenta el ATQ ($3%) por cada Luz al activar Lanza de luz. Otorga un escudo a todos los aliados ($4 por Sombra, 2 turnos)$5.
+
+  #[Estados]
+  - o: "Go-Getter"
+    t: "Valquiria resuelta"
+  - o: "When activating a Highlight, increase skill multiplier."
+    t: "Al activar un Highlight, aumenta su multiplicador de daño."
+
+  - o: "Light"
+    t: "Luz"
+  - o: "Shadow"
+    t: "Sombra"
+  - o: "Spend 3 Light or Shadow stacks to activate the Highlight Pierce the Dark."
+    t: "Consume 3 acumulaciones de Luz o Sombra para activar el Highlight Perforatinieblas"
+
+  #P1
+  - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
+    t: Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%.
+  #S2
+  - o: "Gain 1 stack each time skill dmg is taken from foes. For each stack, increase Thunderstruck dmg on next turn by 5%."
+    t: Obtiene 1 acumulación cada que reciba daño de habilidad de enemigos. Cada acumulación aumenta en 5% el daño del Rayo fulminante del siguiente turno.
+  #S3
+  - o: "Flashbind"
+    t: Descarga envolvente
+  #Electrocución, no lo habían traducido manualmente
+  - o: "Increase rate of taking crit hits by 10%."
+    t: Aumenta la probabilidad de recibir golpes críticos en un 10%.
+  #A1 (Falta descripción, no encuentro borrow)
+  - o: "Penumbra"
+    t: Penumbra
+  #A6 (Falta descripción)
+  - o: "Overhaul"
+    t: Renacimiento
+
+  # ==========================================
+  # ANRI (Aran Hirano)
+  # ==========================================
+  - r: "^Curse dmg to (\\d+) foe \\(([\\d.]+)%\\)\\.\\nIf target is in Judgment state, inflict (\\d+) Mortal Sin, and also replicate all Mortal Sin and inflict them on other foes in Judgment state\\.\\nWhen target is in Mortal Sin state, increase this attack's skill dmg (\\d+)%\\.\\nMortal Sin: Decrease Def ([\\d.]+)%\\. Decrease Def more based on Aran's ailment acc \\(up to ([\\d.]+)% of ailment acc, up to a maximum of ([\\d.]+)%, (\\d+) turns?, max (\\d+) stacks?\\)\\.$"
+    t: "Daño de Maldición a $1 enemigo ($2%).\nSi el objetivo está en estado de Juicio, inflige $3 acumulaciones de Pecado Mortal y además replica todas las acumulaciones de Pecado Mortal y las inflige a otros enemigos en estado de Juicio.\nCuando el objetivo esté en estado de Pecado Mortal, aumenta el daño de habilidad de este ataque en un $4%.\nPecado Mortal: Reduce la DEF en un $5%. Reduce aún más la DEF según la precisión de dolencias de Aran (hasta un $6% de su precisión de dolencias, hasta un máximo del $7%, $8 turnos, máx. $9 acumulaciones)."
+
+  - r: "^Change all allies' affinities to Repel, and increase ratio of Repel dmg from (\\d+)% to (\\d+)%\\. Also, increase Repel dmg ratio more based on Aran's ailment acc \\(up to ([\\d.]+)% of ailment acc, max ([\\d.]+)%, (\\d+) turns?\\)\\.\\nThis effect is lost on Aran's next action, or after skill dmg is repelled once\\.\\nWhen dmg is repelled, if target is in Judgment state, inflict (\\d+) Mortal Sin\\.\\nThis repel effect can't repel certain special dmg\\. Also, it can't negate some debuffs inflicted by dmg taken\\.$"
+    t: "Cambia las afinidades de todos los aliados a Repeler y aumenta la proporción de daño repelido del $1% al $2%. Además, aumenta aún más la proporción de daño repelido según la precisión de dolencias de Aran (hasta un $3% de su precisión de dolencias, máx. $4%, $5 turnos).\nEste efecto se pierde en la siguiente acción de Aran, o después de que se repela daño de habilidad una vez.\nCuando se repela daño, si el objetivo está en estado de Juicio, inflige $6 acumulaciones de Pecado Mortal.\nEste efecto de repeler no puede repeler cierto daño especial. Tampoco puede anular algunas debilitaciones infligidas por el daño recibido."
+
+  - r: "^Select (\\d+) foes? \\(can be same foe\\), and inflict Judgment on both\\.\\nWhen reactivated: Can reselect Judgment target\\.\\nThis skill does not cost an action, but can only be used once per turn \\(this skill is not treated as a normal skill\\)\\.\\nIncrease Judgment's dmg replication effect ([\\d.]+)%\\. Increase dmg replication effect more based on Aran's ailment accuracy \\(up to ([\\d.]+)% of ailment accuracy, up to ([\\d.]+)%\\)\\.$"
+    t: "Selecciona $1 enemigos (pueden ser el mismo) e inflige Juicio en ambos.\nAl reactivarse: Puedes volver a seleccionar el objetivo de Juicio.\nEsta habilidad no consume una acción, pero solo puede usarse una vez por turno (no cuenta como una habilidad normal).\nAumenta el efecto de replicación de daño de Juicio en un $2%. Aumenta aún más el efecto de replicación de daño según la precisión de dolencias de Aran (hasta un $3% de la precisión de dolencias, hasta un $4%)."
+
+  - r: "^([\\d.]+)% Curse dmg to (\\d+) foe\\. When foe is in Judgment state, increase Highlight dmg taken ([\\d.]+)%, and replicate effect on other foes in Judgment state \\((\\d+) turns?\\)\\.$"
+    t: "$1% de daño de Maldición a $2 enemigo. Cuando el enemigo esté en estado de Juicio, aumenta el daño de Highlight recibido en un $3% y replica este efecto en otros enemigos en estado de Juicio ($4 turnos)."
+
+  #Efecto en combate
+  - o: "Replicate a certain percentage of dmg taken to other foes in Judgment state."
+    t: "Replica un porcentaje del daño recibido hacia otros enemigos en estado de Juicio."
+  - o: "Acuity & Hindrance"
+    t: "Agudeza y Obstáculo"
+  - r: "^Increase damage to foes in the Judgment state by ([\\d.]+)%\\.$"
+    t: "Aumenta el daño infligido a los enemigos en estado de Juicio en un $1%."
+  - r: "^Increase crit dmg dealt to foes in Judgment state by ([\\d.]+)%\\.$"
+    t: "Aumenta el daño crítico infligido a los enemigos en estado de Juicio en un $1%."
+  - r: "^Increase Judgment's dmg replication effect by ([\\d.]+)%\\.$"
+    t: "Aumenta el efecto de replicación de daño de Juicio en un $1%."
+
+
 
   # ==========================================
   # Persona for Protagonist
@@ -2108,10 +2218,10 @@ entradas:
   - r: "^Fire dmg to 1 foe \\(([\\d\\.]+)%% Atk\\)\\.\\s*$"
     t: "Daño de Fuego a 1 enemigo ($1% ATQ)."
 
-  - r: "^Fire dmg to 1 foe \\(([\\d\\.]+)% Atk, (\\d+) hits\\), and inflict Ascetic Ordeals \\((\\d+) turns\\)\\.\\\\nAscetic Ordeals: Increase critl dmg taken (\\d+)% per 1 hit of Fire dmg taken \\((\\d+) turns, max (\\d+) stacks\\)\\.\\s*$"
+  - r: "^\\s*Fire dmg to (\\d+) foe \\(([\\d\\.]+)% Atk, (\\d+) hits?\\), and inflict Ascetic Ordeals \\((\\d+) turns?\\)\\.\\nAscetic Ordeals: Increase critl dmg taken ([\\d\\.]+)% per (\\d+) hit of Fire dmg taken \\((\\d+) turns?, max (\\d+) stacks?\\)\\.\\s*$"
     t: |-
-      Daño de Fuego a 1 enemigo ($1% ATQ, $2 golpes) e inflige Tribulaciones Ascéticas ($3 turnos).
-      Tribulaciones Ascéticas: aumenta el daño crítico recibido un $4% por cada golpe de daño de Fuego recibido ($5 turnos, máx. $6 acumulaciones).
+      Daño de Fuego a $1 enemigo ($2% de ATQ, $3 golpes) e inflige Tribulaciones Ascéticas ($4 turnos).
+      Tribulaciones Ascéticas: Aumenta el daño crítico recibido en un $5% por cada $6 golpe de daño de Fuego recibido ($7 turnos, máx. $8 acumulaciones).    
 
   - r: "^Elec dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. At (\\d+) Thunder Lord's Majesty, (\\d+)% chance to inflict Shock on all foes \\((\\d+) turns\\)\\.\\s*$"
     t: "Daño Eléctrico a todos los enemigos ($1% del Ataque). Con $2 de Majestad del Señor del Trueno, tiene un $3% de probabilidad de infligir Electrocución a todos los enemigos ($4 turnos)."
@@ -2144,3 +2254,6 @@ entradas:
 
   - r: "^Bless dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. Grant all allies (\\d+) Blessing\\. Increase this skill's dmg ([\\d\\.]+)% per Blessing on self \\(max ([\\d\\.]+)%\\)\\.\\s*$"
     t: "Inflige daño de Bendición a todos los enemigos ($1% ATQ). Otorga $2 acumulaciones de Bendición a todos los aliados. Aumenta el daño de esta habilidad en un $3% por cada acumulación de Bendición propia (máx. $4%)."
+
+  - r: "^(\\s*)Elec dmg to all foes \\(([\\d\\.]+)%% Atk\\) and increase dmg taken ([\\d\\.]+)% \\((\\d+) turns?\\)\\.(\\s*)$"
+    t: "$1Daño Eléctrico a todos los enemigos ($2%% de ATQ) y aumenta el daño recibido en un $3% ($4 turnos).$5"

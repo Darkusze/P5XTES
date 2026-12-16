@@ -200,6 +200,17 @@ entradas:
     t: "Me pregunto si habrá flores floreciendo. Probablemente no..."
   - o: "There's a safe room. Should\nwe take a rest?"
     t: "Hay una habitación segura. ¿Deberíamos descansar?"
+  - o: "Woohoo! You're super strong!"
+    t: "¡Guau! ¡Eres súper fuerte!"
+  - o: "Whoa! Took them all down\nin one...!"
+    t: "¡El diablo! ¡Los derrotaste a todos de un...!"
+  - o: "I'm sorry...\nIt's all my fault..."
+    t: "Lo siento... Es todo mi culpa..."  
+  - o: "Hehe! ♪\nAre you ready for this?"
+    t: "¡Jeje! ♪\n¿Estás listo para esto?"
+  - o: "{{A}}! Hey, don't leave me\nbehind...!"
+    t: "¡{{A}}! ¡Oye, no me dejes atrás...!"
+
   - o: "A<color=#000000>t</color>tack Down"
     t: "A<color=#000000>t</color>aque Bajo"
   - o: "M<color=#ff0000ff>a</color>koto Yuki & Shun"
@@ -234,8 +245,6 @@ entradas:
     t: "V<color=#000000>e</color>neno de Serpiente"
   - o: "C<color=#000000>o</color>ntinuous Damage Up"
     t: "A<color=#000000>u</color>mento de Daño Continuo"
-  - o: "It seems that Frostgale Kotone has something they want to talk about."
-    t: "Parece que Kotone Vientogélido tiene algo de lo que quiere hablar."
   - o: "Zaou-Gongen's Seal"
     t: "Sello de Zaou-Gongen"
   - o: "Order of Balance"
@@ -390,6 +399,8 @@ entradas:
     t: "¡Hasta la próxima, entonces! ¡Guau! ¡Guau! ¡Hurra!"
   - o: "Yeah! This is our chance!"
     t: "¡Sí! ¡Esta es nuestra oportunidad!"
+  - o: "Time to do this! Let's go, everyone!"
+    t: "¡Es hora de hacerlo! ¡Vamos, todos!"    
   - o: "2303420(textId) error"
     t: "2303420(textId) error"
   - o: "2303067(textId) error"
@@ -4909,3 +4920,192 @@ entradas:
     t: "G<color=#000000>o</color>lpe Limpio"
   - o: "V<color=#000000>o</color>ltage Up"
     t: "S<color=#000000>u</color>bida de Voltaje"
+
+
+  # ==========================================
+  # Motoha Valquiria (Shieldmaiden Motoha)
+  # ==========================================
+  #Creditos a Hachimitsu
+
+  - o: "Shieldmaiden {{A}}"
+    t: "Motoha Valquiria"
+    
+  - o: "Pierce the Dark"
+    t: "Perforatinieblas"
+  - o: "Thunderstruck"
+    t: "Rayo fulminante"
+  - o: "Unsetting Sun"
+    t: "Sol radiante"
+  - o: "Electrified Skies"
+    t: "Firmamento eléctrico"
+  - o: "Glitter of Gold"
+    t: "Centelleo dorado"
+  - o: "Unyielding"
+    t: "Inquebrantable"
+
+  - o: "Thunderbolt Valkyrie"
+    t: "Valquiria del rayo"
+  - o: "High-Lightning"
+    t: "«High-Lightning»"
+  - o: "Stairway to Heaven"
+    t: "«Stairway to Heaven»"
+  - o: "Dökkálfar's Shadow"
+    t: "Sombra de los Dökkálfar"
+  - o: "Ljósálfar's Light"
+    t: "Luz de los Ljósálfar"
+  - o: "World of Dreams"
+    t: "Un mundo tras el sueño"
+
+    #Links
+  - o:  "<color=#72C5FF>Light and Shadow</color>"
+    t: "<color=#72C5FF>Luz y Sombra</color>"
+  - o: "[Count] At the start of her action, gain 1 Light stack. When using certain skills, gain Light or Shadow, which stack up to a combined total of 6 times.\nWhen using Pierce the Dark, spend a total of 3 Light or Shadow stacks, and based on the Light or Shadow stacks spent, activate additional effects.\nFor each Light stack spent, increase Attack when activating Spear of Light. For each Shadow stack spent, grant a shield to all allies."
+    t: |-
+      Al inicio del turno de Motoha Valquiria, obtiene 1 acumulación de Luz. Al usar ciertas habilidades, obtiene acumulaciones de Luz o Sombra, hasta un total combinado de 6 acumulaciones.
+      Al activar «Perforatinieblas», se consume 3 acumulaciones de Luz o Sombra, y activa efectos adicionales según las acumulaciones consumidas:
+      Por cada acumulación de Luz consumida, aumenta el Ataque al activar «Lanza de luz»; por cada acumulación de Sombra consumida, otorga un escudo a todos los aliados.
+  - o: "<color=#72C5FF>Flashbind</color>"
+    t: "<color=#72C5FF>Descarga envolvente</color>"
+  - o: "When activating Thunderstruck, debuff inflicted on foes. Increase target's damage taken."
+    t: Al activar directamente «Rayo fulminante», aplica un estado negativo a los enemigos. Aumenta el daño recibido.
+  - o: "<color=#72C5FF>Taunt</color>"
+    t: "<color=#72C5FF>Provocación</color>"
+  - o: "[Status] Enemies will prioritize targeting the user."
+    t: "[Estado] Los enemigos priorizarán atacar al usuario."
+  - o: "<color=#72C5FF>Fixed Damage</color>"
+    t: <color=#72C5FF>Daño fijo</color>
+  - o: "Deal fixed damage. Damage buffs (such as increase damage, increase Attack, and critical rate) have no effect on the damage."
+    t: Inflige daño de valor fijo. No se ve afectado por ningún efecto que modifique el daño (como Bonificación de Daño, aumento de Ataque o Probabilidad de Crítico)
+  - o: "<color=#72C5FF>Go-Getter</color>"
+    t: "<color=#72C5FF>Valquiria resuelta</color>"
+  - o: "[Status] When activating a Highlight, increase skill multiplier."
+    t: "[Estado] Al activar un Highlight, aumenta su multiplicador de daño."
+  - o: "<color=#72C5FF>Penumbra</color>"
+    t: "<color=#72C5FF>Penumbra</color>"
+  - o: "[Count] Spend when activating Pierce the Dark, and activate the effects of spending Light and Shadow simultaneously."
+    t: "Se consume al activar «Perforatinieblas», y activa los efectos de consumir Luz y Sombra simultáneamente."
+  - o: "<color=#72C5FF>Pierce the Dark</color>"
+    t: "<color=#72C5FF>Perforatinieblas</color>"
+  - o: "Shieldmaiden {{A}}'s special Highlight can be activated at 3 or more Light or Shadow stacks. It does not spend the Highlight gauge and does not have a cooldown time. Also, it can be activated multiple times and can inflict critical hits."
+    t: "Highlight especial de Motoha Valquiria. Se puede activar al tener al menos 3 acumulaciones de Luz o Sombra. No consume del medidor de Highlight, no tiene tiempo de recarga, puede ser activado varias veces y puede asestar golpes críticos."
+
+  #[Pop-ups]
+  - o: "U<color=#000000>n</color>setting Sun"
+    t: "S<color=#000000>o</color>l radiante"
+  - o: "F<color=#000000>l</color>ashbind"
+    t: "D<color=#000000>e</color>scarga envolvente"
+  - o: "P<color=#000000>i</color>erce the Dark"
+    t: "P<color=#000000>e</color>rforatinieblas"
+
+  # ==========================================
+  # ANRI (Aran Hirano)
+  # ==========================================
+  - o: "Avenger of Tragedy"
+    t: "Vengadora de la Tragedia"
+  - o: "Cursed Grimoire"
+    t: "Grimorio Maldito"
+  - o: "Dark Mirror"
+    t: "Espejo Oscuro"
+  - o: "Eye of Judgment"
+    t: "Ojo del Juicio"
+  - o: "Spiral of Retribution"
+    t: "Espiral de Retribución"
+  - o: "Mortal Sin"
+    t: "Pecado Mortal"
+  - o: "Judgment"
+    t: "Juicio"
+
+  - o: "Repayment of Sins"
+    t: "Expiación de Pecados"
+  - o: "Judith's Dagger"
+    t: "Daga de Judith"
+  - o: "Jael's Hammer"
+    t: "Martillo de Jael"
+  - o: "Esther's Plea"
+    t: "Ruego de Esther"
+  - o: "St. Catherine's Wheel"
+    t: "La Rueda de Santa Catalina"
+  - o: "Magdalene's Penance"
+    t: "La Penitencia de Magdalena"
+  - o: "Artemisia's Composition"
+    t: "Composición de Artemisia"
+    
+    #wp 2*
+  - o: "Flamberge"
+    t: "Flamberge"
+  - o: "[Tooth for a Tooth]"
+    t: "[Diente por Diente]"
+  - o: "Tooth for a Tooth"
+    t: "Diente por Diente"
+    #wp 3*
+  - o: "Cold-Forged Carmine"
+    t: "Carmín Forjado en Frío"
+  - o: "[Eye for an Eye]"
+    t: "[Ojo por Ojo]"
+  - o: "Eye for an Eye"
+    t: "Ojo por Ojo"    
+    #wp 4*
+  - o: "Faida di Sangue"
+    t: "Faida di Sangue"
+  - o: "[Blood for Blood]"
+    t: "[Sangre por Sangre]"
+  - o: "Blood for Blood"
+    t: "Sangre por Sangre"
+    #wp 5*
+  - o: "Piercing Truth"
+    t: "Verdad Perforadora"
+  - o: "[Life for a Life]"
+    t: "[Vida por Vida]"
+  - o: "Life for a Life"
+    t: "Vida por Vida"
+
+  #Ventana de habilidad
+  - o: "A<color=#000000>v</color>enger of Tragedy"
+    t: "V<color=#000000>e</color>ngadora de la Tragedia"
+  - o: "C<color=#000000>u</color>rsed Grimoire"
+    t: "G<color=#000000>r</color>imorio Maldito"
+  - o: "D<color=#000000>a</color>rk Mirror"
+    t: "E<color=#000000>s</color>pejo Oscuro"
+  - o: "E<color=#000000>y</color>e of Judgment"
+    t: "O<color=#000000>j</color>o del Juicio"
+  - o: "S<color=#000000>p</color>iral of Retribution"
+    t: "E<color=#000000>s</color>piral de Retribución"
+  - o: "R<color=#000000>e</color>payment of Sins"
+    t: "E<color=#000000>x</color>piación de Pecados"
+  - o: "J<color=#000000>u</color>dith's Dagger"
+    t: "D<color=#000000>a</color>ga de Judith"
+  - o: "J<color=#000000>a</color>el's Hammer"
+    t: "M<color=#000000>a</color>rtillo de Jael"
+  - o: "E<color=#000000>s</color>ther's Plea"
+    t: "R<color=#000000>u</color>ego de Esther"
+  - o: "S<color=#000000>t</color>. Catherine's Wheel"
+    t: "L<color=#000000>a</color> Rueda de Santa Catalina"
+  - o: "M<color=#000000>a</color>gdalene's Penance"
+    t: "L<color=#000000>a</color> Penitencia de Magdalena"
+  - o: "A<color=#000000>r</color>temisia's Composition"
+    t: "C<color=#000000>o</color>mposición de Artemisia"
+  - o: "T<color=#000000>o</color>oth for a Tooth"
+    t: "D<color=#000000>i</color>ente por Diente"
+  - o: "E<color=#000000>y</color>e for an Eye"
+    t: "O<color=#000000>j</color>o por Ojo"
+  - o: "B<color=#000000>l</color>ood for Blood"
+    t: "S<color=#000000>a</color>ngre por Sangre"
+  - o: "L<color=#000000>i</color>fe for a Life"
+    t: "V<color=#000000>i</color>da por Vida"
+  - o: "J<color=#000000>u</color>dgment"
+    t: "J<color=#000000>u</color>icio"
+  - o: "M<color=#000000>o</color>rtal Sin"
+    t: "P<color=#000000>e</color>cado Mortal"
+
+
+
+
+
+
+
+
+
+
+
+
+

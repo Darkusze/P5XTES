@@ -14840,6 +14840,11 @@ entradas:
     t: "Dific<sprite=18 tint=1>: <sprite=0 tint=1>"
   - o: "Floor: <sprite=3 tint=1>F"
     t: "Piso: <sprite=3 tint=1>F"
+    #Nuevo Por traductor
+  - o: "Floor: <sprite=1 tint=1><sprite=3 tint=1>F"
+    t: "Piso: <sprite=1 tint=1><sprite=3 tint=1>F"
+  - o: "Diff<sprite=18 tint=1>: <sprite=9 tint=1>"
+    t: "Dific<sprite=18 tint=1>: <sprite=9 tint=1>"
   - o: "Infiltrate Tartarus"
     t: "Infiltrarse al Tártaro"
 

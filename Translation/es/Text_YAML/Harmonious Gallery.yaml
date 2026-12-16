@@ -1,3 +1,4 @@
+entradas:
 
   - o: "Harmonious Gallery"
     t: "Galería Armoniosa"
@@ -8,6 +9,8 @@
     t: "Siguiente Atributo"
   - r: "^Attempts Left: ([0-9]+)\\s*$"
     t: "Intentos Restantes: $1"
+  - o: "You have run out of attempts."
+    t: "Se te acabaron los intentos."
 
   - r: "^Final Damage:\\n<size=40><sprite=([0-9]+)></size>\\+([0-9]+)%, <size=40><sprite=([0-9]+)></size>\\+([0-9]+)%\\s*$"
     t: |-
@@ -166,6 +169,9 @@
     t: "¡El daño aumentó significativamente!"
   - o: "Greatly increase Shadows' Attack."
     t: "Aumenta considerablemente el Ataque de las Sombras."
+  - o: "{{A}}'s Attack increased!"
+    t: "¡El Ataque de {{A}} aumentó!"
+
 
   - o: "1. In Harmonious Gallery, Shadows will attack in <color=#FF423F>9</color> waves. After defeating each wave, new Shadows will appear.\n2. At the start of each Shadow's first turn, <color=#FF423F>Elemental Pulse</color> will activate 1 time, dealing damage equal to 20% of max HP to all allies. After wave 6, damage increases to 40% of max HP.\n3. Shadows gain 1 <color=#FF423F>Fauve</color> stack at the end of their turn. Based on the number of <color=#FF423F>Fauve</color> stacks, Shadows' damage greatly increases, and damage from Elemental Pulse also increases.\nWave 1-5: At 2 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 6-8: At 3 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 9: At 4 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\n4. Harmonious Gallery Shadows are in the Soul Link state. At the start of wave 7 and 9, all allies recover 100 SP."
     t: |-
@@ -197,3 +203,19 @@
     t: "Anular Miedo/Desesperación"
   - o: "Nullify Fear and Despair."
     t: "Anula Miedo y Desesperación."
+
+  - o: "This season's challenge has ended."
+    t: "El desafío de esta temporada ha terminado."
+  - o: "Challenge Ended"
+    t: "Desafío Terminado"
+  - o: "Stage has not been unlocked."
+    t: "El escenario no ha sido desbloqueado."
+
+  - o: "Harmonious Gallery: Ranking Rewards"
+    t: "Galería Armoniosa: Recompensas de Ranking"
+
+  - r: "^(\\s*)Increase all allies' damage to downed foes by <color=#2899ff>([\\d\\.]+)%</color>\\. This effect does not stack\\.(\\s*)$"
+    t: "$1Aumenta el daño de todos los aliados contra enemigos derribados en un <color=#2899ff>$2%</color>. Este efecto no se acumula.$3"
+
+  - r: "^(\\s*)Each time damage is dealt with a skill, increase the user's Fire damage by <color=#2899ff>([\\d\\.]+)%</color>\\. This effect lasts (\\d+) turns? and stacks up to (\\d+) times?\\. When at (\\d+) stacks?, increase user's critical rate by <color=#2899ff>([\\d\\.]+)%</color>\\.(\\s*)$"
+    t: "$1Cada vez que se inflija daño con una habilidad, aumenta el daño de Fuego del usuario en un <color=#2899ff>$2%</color>. Este efecto dura $3 turnos y se acumula hasta $4 veces. Al alcanzar $5 acumulaciones, aumenta la probabilidad de crítico del usuario en un <color=#2899ff>$6%</color>.$7"

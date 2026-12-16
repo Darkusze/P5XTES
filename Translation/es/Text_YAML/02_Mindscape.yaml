@@ -2465,7 +2465,7 @@ entradas:
     t: |-
       Inflige daño de Bendición a todos los enemigos igual al <color=#FFFC40>$1%</color> del Ataque y aumenta el daño crítico de Shoki de las Tinieblas en un <color=#FFFC40>$2%</color> durante $3 turnos.
       Obtiene $4 acumulaciones de <link="s|281"><u>Bendición Nocturna</u></link>. Si los PS de Shoki de las Tinieblas están por debajo del $5%, obtiene $6 acumulaciones más de Bendición Nocturna.
-      <b><size=28><color=#024068>Barre con todo usando una pesada gran espada, infligiendo daño de Bendición a todos los enemigos\.</color></size></b>
+      <b><size=28><color=#024068>Barre con todo usando una pesada gran espada, infligiendo daño de Bendición a todos los enemigos.</color></size></b>
   - r: "^Deal Bless damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack, and increase Tenebre Shoki's critical damage by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turns\\.\\nGain (\\d+) <link=\"s\\|281\"><u>Nocturnal Blessing</u></link> stacks\\. If Tenebre Shoki's HP is below (\\d+)%, gain (\\d+) more Nocturnal Blessing stacks\\.\\s*$"
     t: |-
       Inflige daño de Bendición a todos los enemigos igual al <color=#FFFC40>$1%</color> del Ataque y aumenta el daño crítico de Shoki de las Tinieblas en un <color=#FFFC40>$2%</color> durante $3 turnos.
@@ -2477,7 +2477,7 @@ entradas:
       Después de usar esta habilidad, Shoki de las Tinieblas puede usar otra habilidad en el mismo turno.
       Esta habilidad no cuenta como una habilidad normal y gasta PS en lugar de PE al usarse.
       Stellato: Aumenta el daño infligido en un <color=#FFFC40>$6%</color>. Al usar Scolpire, gasta todas las acumulaciones de Stellato para aumentar el daño de la habilidad. Se acumula hasta $7 veces.
-      <b><size=28><color=#024068>Blande un escudo resplandeciente para protegerte\.</color></size></b>
+      <b><size=28><color=#024068>Blande un escudo resplandeciente para protegerte.</color></size></b>
   - r: "^Gain a shield equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\+ <color=#FFFC40>(\\d+)</color> for (\\d+) turns \\(up to a maximum of (\\d+)% of max HP per skill use\\)\\. Gain (\\d+) Stellato stack\\.\\nAfter using this skill, Tenebre Shoki can use another skill in the same turn\\.\\nThis skill does not count as a normal skill, and spends HP instead of SP when used\\.\\nStellato: Increase damage dealt by <color=#FFFC40>([\\d\\.]+)%</color>\\. When using Scolpire, spend all Stellato stacks to increase the skill damage\\. Stacks up to (\\d+) times\\.\\s*$"
     t: |-
       Obtiene un escudo igual al <color=#FFFC40>$1%</color> del Ataque + <color=#FFFC40>$2</color> durante $3 turnos (hasta un máximo del $4% de los PS máximos por uso de habilidad). Obtiene $5 acumulación de Stellato.
@@ -2485,18 +2485,43 @@ entradas:
       Esta habilidad no cuenta como una habilidad normal y gasta PS en lugar de PE al usarse.
       Stellato: Aumenta el daño infligido en un <color=#FFFC40>$6%</color>. Al usar Scolpire, gasta todas las acumulaciones de Stellato para aumentar el daño de la habilidad. Se acumula hasta $7 veces.
 
-  - r: "^Deal Bless damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. With (\\d+) or more Nocturnal Blessing stacks, deal (\\d+) more hit of Bless damage equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. For each <link=\"s\\|282\"><u>Stellato</u></link> stack, increase this skill's damage by (\\d+)%\\.\\nAfter activating this skill, spend all Stellato stacks, and restore HP equal to (\\d+)% of Tenebre Shoki's max HP times the total number of Nocturnal Blessing stacks\\.\\n<b><size=28><color=#024068>A bright light leaves its mark upon all it touches, dealing Bless damage to all enemies\\.</color></size></b>\\s*$"
+  - r: "^Deal Bless damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. With (\\d+) or more Nocturnal Blessing stacks, deal (\\d+) more hit of Bless damage equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. For each (?:<[^>]+>)+Stellato(?:</[^>]+>)+ stack, increase this skill's damage by (?:<[^>]+>)*(\\d+)%(?:</[^>]+>)*\\.\\s*After activating this skill, spend all Stellato stacks, and restore HP equal to (?:<[^>]+>)*(\\d+)%(?:</[^>]+>)* of Tenebre Shoki's max HP times the total number of Nocturnal Blessing stacks\\.\\s*(?:<[^>]+>)*A bright light leaves its mark upon all it touches, dealing Bless damage to all enemies\\.(?:</[^>]+>)*\\s*$"
     t: |-
       Inflige daño de Bendición a todos los enemigos igual al <color=#FFFC40>$1%</color> del Ataque. Con $2 o más acumulaciones de Bendición Nocturna, inflige $3 golpe adicional de daño de Bendición igual al <color=#FFFC40>$4%</color> del Ataque. Por cada acumulación de <link="s|282"><u>Stellato</u></link>, aumenta el daño de esta habilidad en un $5%.
       Después de activar esta habilidad, gasta todas las acumulaciones de Stellato y restaura PS equivalentes al $6% de los PS máximos de Shoki de las Tinieblas multiplicado por el número total de acumulaciones de Bendición Nocturna.
-      <b><size=28><color=#024068>Una luz brillante deja su marca en todo lo que toca, infligiendo daño de Bendición a todos los enemigos\.</color></size></b>
-  - r: "^Deal Bless damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. With (\\d+) or more Nocturnal Blessing stacks, deal (\\d+) more hit of Bless damage equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. For each <link=\"s\\|282\"><u>Stellato</u></link> stack, increase this skill's damage by (\\d+)%\\.\\nAfter activating this skill, spend all Stellato stacks, and restore HP equal to (\\d+)% of Tenebre Shoki's max HP times the total number of Nocturnal Blessing stacks\\.\\s*$"
-    t: |-
-      Inflige daño de Bendición a todos los enemigos igual al <color=#FFFC40>$1%</color> del Ataque. Con $2 o más acumulaciones de Bendición Nocturna, inflige $3 golpe adicional de daño de Bendición igual al <color=#FFFC40>$4%</color> del Ataque. Por cada acumulación de <link="s|282"><u>Stellato</u></link>, aumenta el daño de esta habilidad en un $5%.
-      Después de activar esta habilidad, gasta todas las acumulaciones de Stellato y restaura PS equivalentes al $6% de los PS máximos de Shoki de las Tinieblas multiplicado por el número total de acumulaciones de Bendición Nocturna.
+      <b><size=28><color=#024068>Una luz brillante deja su marca en todo lo que toca, infligiendo daño de Bendición a todos los enemigos.</color></size></b>
+
+
 
   - r: "^Deal Bless damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. Based on lost HP, increase Highlight damage\\. Increase by a maximum of (\\d+)% when HP is at (\\d+)% or lower\\.\\s*$"
     t: "Inflige daño de Bendición a todos los enemigos igual al <color=#FFFC40>$1%</color> del Ataque. Aumenta el daño de Highlight según los PS perdidos, hasta un máximo del $2% cuando los PS están al $3% o menos."
+
+  - r: "^(\\s*)<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>「Steadfast Vow」</u></link>\\nShield Multiplier ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBase Shield (\\d+)→<color=#FEDA00>(\\d+)</color>\\nStellato Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\n\\n<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>「Scolpire」</u></link>\\nSkill Multiplier ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBonus Skill Multiplier ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\n\\n(\\s*)$"
+    t: |-
+      $1<link=thiefInnateSkill|$2|$3><u>「Juramento Inquebrantable」</u></link>
+      Multiplicador de Escudo $4%→<color=#FEDA00>$5%</color>
+      Escudo Base $6→<color=#FEDA00>$7</color>
+      Aumento de Daño de Stellato $8%→<color=#FEDA00>$9%</color>
+
+      <link=thiefInnateSkill|$10|$11><u>「Scolpire」</u></link>
+      Multiplicador de Habilidad $12%→<color=#FEDA00>$13%</color>
+      Multiplicador de Habilidad Adicional $14%→<color=#FEDA00>$15%</color>
+
+      $16
+  - r: "^(\\s*)<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>「Blade of Dawn」</u></link>\\nSkill Multiplier ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nCrit Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\n\\n<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>「Highlight」</u></link>\\nHighlight Skill Multiplier ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\n\\n(\\s*)$"
+    t: |-
+      $1<link=thiefInnateSkill|$2|$3><u>「Hoja del Alba」</u></link>
+      Multiplicador de Habilidad $4%→<color=#FEDA00>$5%</color>
+      Aumento de Daño Crítico $6%→<color=#FEDA00>$7%</color>
+
+      <link=thiefInnateSkill|$8|$9><u>「Highlight」</u></link>
+      Multiplicador de Habilidad Highlight $10%→<color=#FEDA00>$11%</color>
+
+      $12
+
+  # ==========================================
+  # Shun Pistolero (Gunslinger Shun)
+  # ==========================================
 
 
   # ==========================================
