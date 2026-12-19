@@ -1,7 +1,7 @@
 # P5XTES — Translation & Modding Ecosystem for P5X
 
 <p align="center">
-  <img src="https://github.com" width="50%" alt="P5XTES Logo" />
+  <img src="https://github.com/user-attachments/assets/d090757b-0b69-40bf-b925-3330996b17b0" width="50%" />
 </p>
 
 <p align="center">
