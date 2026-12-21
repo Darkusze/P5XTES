@@ -1779,7 +1779,13 @@ entradas:
 
   #[Estados]
   - o: "Go-Getter"
+<<<<<<< Updated upstream
     t: "Valquiria resuelta"
+=======
+    t: "Valquiria Resuelta"
+  - o: "G<color=#000000>o</color>-Getter"
+    t: "V<color=#000000>a</color>lquiria Resuelta"
+>>>>>>> Stashed changes
   - o: "When activating a Highlight, increase skill multiplier."
     t: "Al activar un Highlight, aumenta su multiplicador de daño."
 
@@ -1790,6 +1796,7 @@ entradas:
   - o: "Spend 3 Light or Shadow stacks to activate the Highlight Pierce the Dark."
     t: "Consume 3 acumulaciones de Luz o Sombra para activar el Highlight Perforatinieblas"
 
+<<<<<<< Updated upstream
   #P1
   - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
     t: Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%.
@@ -1805,6 +1812,29 @@ entradas:
   #A1 (Falta descripción, no encuentro borrow)
   - o: "Penumbra"
     t: Penumbra
+=======
+  #Valquiria del rayo
+  - o: "When in Go-Getter state, increase crit rate by 15%."
+    t: "Cuando está en estado de Valquiria Resuelta, aumente la Probabilidad Cítica un 15%."
+
+  #P1
+  - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
+    t: "Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%."
+  #S2
+  - o: "Gain 1 stack each time skill dmg is taken from foes. For each stack, increase Thunderstruck dmg on next turn by 5%."
+    t: "Obtiene 1 acumulación cada que reciba daño de habilidad de enemigos. Cada acumulación aumenta en 5% el daño del Rayo fulminante del siguiente turno."
+  #S3
+  - o: "Flashbind"
+    t: "Descarga envolvente"
+  #Electrocución, no lo habían traducido manualmente
+  - o: "Increase rate of taking crit hits by 10%."
+    t: "Aumenta la probabilidad de recibir golpes críticos en un 10%."
+  #A1 (Falta descripción, no encuentro borrow)
+  - o: "Penumbra"
+    t: "Penumbra"
+  - o: "When spending Penumbra, gain effects of spending Light and Shadow simultaneously."
+    t: "Al gastar Penumbra, obtienes los efectos de gastar Luz y Sombra simultáneamente."
+>>>>>>> Stashed changes
   #A6 (Falta descripción)
   - o: "Overhaul"
     t: Renacimiento
@@ -1812,6 +1842,12 @@ entradas:
   # ==========================================
   # ANRI (Aran Hirano)
   # ==========================================
+<<<<<<< Updated upstream
+=======
+  - o: "Gentileschi"
+    t: "Gentileschi"
+
+>>>>>>> Stashed changes
   - r: "^Curse dmg to (\\d+) foe \\(([\\d.]+)%\\)\\.\\nIf target is in Judgment state, inflict (\\d+) Mortal Sin, and also replicate all Mortal Sin and inflict them on other foes in Judgment state\\.\\nWhen target is in Mortal Sin state, increase this attack's skill dmg (\\d+)%\\.\\nMortal Sin: Decrease Def ([\\d.]+)%\\. Decrease Def more based on Aran's ailment acc \\(up to ([\\d.]+)% of ailment acc, up to a maximum of ([\\d.]+)%, (\\d+) turns?, max (\\d+) stacks?\\)\\.$"
     t: "Daño de Maldición a $1 enemigo ($2%).\nSi el objetivo está en estado de Juicio, inflige $3 acumulaciones de Pecado Mortal y además replica todas las acumulaciones de Pecado Mortal y las inflige a otros enemigos en estado de Juicio.\nCuando el objetivo esté en estado de Pecado Mortal, aumenta el daño de habilidad de este ataque en un $4%.\nPecado Mortal: Reduce la DEF en un $5%. Reduce aún más la DEF según la precisión de dolencias de Aran (hasta un $6% de su precisión de dolencias, hasta un máximo del $7%, $8 turnos, máx. $9 acumulaciones)."
 
