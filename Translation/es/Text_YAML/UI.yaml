@@ -2211,7 +2211,7 @@ entradas:
   - o: "Obtain a Thief you already have"
     t: "Consigue un Ladrón que ya tengas"
   - r: "^(.+?) has joined the Phantom Thieves\\s*$"
-    t: "$1 se ha unido a los Ladrones de Fantasma."
+    t: "$1 se ha unido a los Ladrones Fantasma."
   - o: "Do you want to reset?\nAll Stellae will be reset, and your <color=#ffc000>Willpower</color> and <color=#ffc000>challenge attempts</color> spent to battle will be restored. The Stellae will be reverted to an uncleared status, so you will need to clear them again in order to take on new Stellae."
     t: "¿Quieres reiniciar? Todas las Estrellas se reiniciarán, y tu <color=#ffc000>Fuerza de Voluntad</color> y <color=#ffc000>intentos de desafío</color> Lo gastado en batalla será restaurado. Las Estrellas volverán a un estado sin completar, por lo que tendrás que completarlas de nuevo para poder enfrentar nuevas Estrellas."
   - o: "Weapons of the same name can be used as material."
@@ -2444,8 +2444,6 @@ entradas:
     t: "Grabado"
   - o: "Melee Weapon"
     t: "Arma Cuerpo a Cuerpo"
-  - o: "Abyss Zone Intel"
-    t: "Información de la Zona Abismo"
   - o: "Engraving Details"
     t: "Detalles del Grabado"
 
@@ -2609,8 +2607,11 @@ entradas:
     t: "La de 5★ (<color=#FFFC40>{{A}} Valquiria</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color> y <color=#FFFC40>{{D}}</color>) son los Más Buscados de estos contratos.\n\nSe usan Boletos de Platino para realizar tiradas en estos contratos.\nSi no tienes suficientes Boletos de Platino, puedes usar Metagemas o Cristales de Cognición para realizar estas tiradas.\n*Se usarán primero los Boletos de Platino, seguidos de las Metagemas y luego los Cristales de Cognición."
   - o: "<color=#f7d305>Guaranteed 5★</color> within 80 draws!"
     t: "¡<color=#f7d305>5★ garantizado</color> en un máximo de 80 tiradas!"
+<<<<<<< Updated upstream
   - o: "Draw 50 Contracts or Arms Deals (50/50)"
     t: "Realiza 50 contratos o Tratos de Armas (50/50)"
+=======
+>>>>>>> Stashed changes
   - o: "An exclusive 5★ weapon for <color=#FF423F>Shieldmaiden {{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
     t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>{{A}} Valquiria</color>! Selecciona qué armas formarán parte de tu selección de armas de 5★. Pulsa [Info] para más detalles."
   - o: "An exclusive 5★ weapon for <color=#FF423F>{{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
@@ -2630,6 +2631,7 @@ entradas:
   - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get the <color=#FFE500>extra rewards</color> below!"
     t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante las <color=#FFE500>recompensas adicionales</color> de abajo!"
 
+<<<<<<< Updated upstream
     #No le se 
   - o: "Abyss Zone Exploration Team"
     t: "Equipo de Exploración de la Zona del Abismo"    
@@ -2645,6 +2647,8 @@ entradas:
     t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=5><color=#ffb400>Encanto</color> adicional en Vida Urbana."
   - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=4><color=#ffb400>Proficiency</color> from City Life."
     t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=4><color=#ffb400>Destreza</color> extra en la Vida Urbana."
+=======
+>>>>>>> Stashed changes
   # ==========================================
   # Categoría
   # ==========================================
@@ -10061,3 +10065,6 @@ entradas:
     t: |-
       Durante $1 combates, llena el indicador de Highlight en un $2% al comienzo de cada combate.
       *La cantidad aumentada puede variar según cuántos combates hayan transcurrido. (Al usar.)
+
+  - r: "^Lv<sprite=([0-9]+) tint=1>$"
+    t: "Nv<sprite=$1 tint=1>"

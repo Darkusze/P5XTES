@@ -1,5 +1,9 @@
+<<<<<<< Updated upstream
 entradas: 
   
+=======
+entradas:
+>>>>>>> Stashed changes
   - o: "Fire Harmony Medal 5★"
     t: "Medalla Armonía de Fuego 5★"
   - o: "Fire Harmony Emblem 5★"
@@ -60,6 +64,11 @@ entradas:
   - o: "Utility Harmony Emblem 5★"
     t: "Emblema Armonía de Utilidad 5★"
 
+  - o: "Elucidator Harmony Medal 5★"
+    t: "Medalla Armonía de Elucidador 5★"
+  - o: "Elucidator Harmony Emblem 5★"
+    t: "Emblema Armonía de Elucidador 5★"
+
   - o: "Heartfelt Medal 5★"
     t: "Medalla Sincera 5★"
   - o: "Heartfelt Alloy 5★"
@@ -86,8 +95,8 @@ entradas:
     t: "Fractal Armonía Veraniego"
   - o: "Frostgale Harmony Fractal"
     t: "Fractal Armonía Vientogélido"
-  - o: "{{A}} Harmony Fractal"
-    t: "Fractal Armonía de {{A}}"
+  - r: "^([A-Za-z]+) Harmony Fractal$"
+    t: "Fractal Armonía de $1"
 
   - o: "Thief Harmony Fractal 5★"
     t: "Fractal Armonía de Ladrón 5★"
@@ -107,10 +116,9 @@ entradas:
     t: "Prisma Armonía"
   - o: "Can be used at the Harmony Prism Exchange in Harmonious Gallery."
     t: "Puede usarse en el Intercambio de Prisma Armonía en la Galería Armoniosa."
+
   - o: "Harmony Prism\nCan be used at the Harmony Prism Exchange in Harmonious Gallery."
-    t: |-
-      Prisma Armonía
-      Puede usarse en el Intercambio de Prisma Armonía en la Galería Armoniosa.
+    t: "Prisma Armonía\nPuede usarse en el Intercambio de Prisma Armonía en la Galería Armoniosa."
 
   - o: "Can be spent to unlock/enhance Mindscapes."
     t: "Se puede usar para desbloquear/mejorar Mindscapes."
@@ -193,6 +201,7 @@ entradas:
     t: |-
       Notificarme cuando se pueda desbloquear con
       <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>
+<<<<<<< Updated upstream
 
 
 
@@ -245,3 +254,5 @@ entradas:
       Escudo Base $13→<color=#FEDA00>$14</color>
       Aumento de Daño Recibido $15%→<color=#FEDA00>$16%</color>
       Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>
+=======
+>>>>>>> Stashed changes

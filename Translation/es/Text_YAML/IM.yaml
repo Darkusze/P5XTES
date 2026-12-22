@@ -1,0 +1,3096 @@
+entradas:
+#Invitaciones------------------------------------------------
+  - o: "Wanna play together?"
+    t: "¿Quieres jugar juntos?"
+
+  - o: "Hey, I'm in Akihabara now."
+    t: "Oye, ahora estoy en Akihabara."
+
+  - o: "If you're free, wanna meet\nup here?"
+    t: "Si estás libre, ¿quieres que nos juntemos?"
+
+  - o: "Cool, I'm at the usual arcade,\nso you know where to find me."
+    t: "Genial, estoy en el arcade de siempre, así que ya sabes dónde encontrarme."
+
+  - o: "Sounds like Mayumi wants\nto meet up. I should head\nover now..."
+    t: "Parece que Mayumi quiere reunirse.\nDebería irme ahora..."
+
+  - o: "Mayumi wants to hang out.\nI should head over..."
+    t: "Mayumi quiere pasar el rato.\nDebería ir yendo..."
+
+
+
+  - o: "Hey, are you free?"
+    t: "Oye, ¿estás libre?"
+
+  - o: "Woof! Woof! Hooray!\nHey, are you free right now?"
+    t: "¡Guau! ¡Guau! ¡Hurra! Oye, ¿estás libre ahora?"
+
+  - o: "I was hoping we could hang out\nif you're available."
+    t: "Esperaba que pudiéramos pasar el rato si estás disponible."
+
+  - o: "Yay! I'll be waiting at our\nusual spot!"
+    t: "¡Yay! ¡Estaré esperando en nuestro sitio de siempre!"
+
+  - o: "Sounds like Runa wants to\nmeet up. I should head\nover now..."
+    t: "Parece que Runa quiere reunirse.\nDebería irme ahora..."
+
+
+
+  - o: "Are you free atm?"
+    t: "¿Estás libre ahora?"
+
+  - o: "Hello there!\nAre you free at the moment?\nCause I sure am!"
+    t: "¡Hola! ¿Estás libre en este momento? Porque yo sí."
+
+  - o: "Allow me to show you\naround this world!"
+    t: "Permíteme mostrarle este mundo."
+
+  - o: "That'd be great!"
+    t: "Sería estupendo."
+
+  - o: "Can't today, sorry..."
+    t: "Hoy no puedo, lo siento..."
+
+  - o: "Then I'll see you online!"
+    t: "¡Entonces nos vemos en línea!"
+
+
+
+  - o: "A bit short notice, but\nyou free right now?"
+    t: "Un poco repentino, pero ¿estás libre ahora mismo?"
+
+  - o: "Sorry for the short notice,\nbut you got some time?"
+    t: "Perdón por ser tan repentino, pero ¿tienes algo de tiempo?"
+
+  - o: "I need a breather.\nWant to go to the arcade?"
+    t: "Necesito un respiro.\n¿Quieres ir al arcade?"
+
+  - o: "I'm game."
+    t: "Me apunto."
+
+  - o: "Sorry, I have plans."
+    t: "Lo siento, tengo planes."
+
+  - o: "Great, looking forward to it."
+    t: "Genial, lo espero con ganas."
+
+  - o: "Kira wants to hang out.\nI should head over..."
+    t: "Kira quiere pasar el rato.\nDebería ir yendo..."
+
+
+
+  - o: "Free right now?"
+    t: "¿Estas libre ahora mismo?"
+
+  - o: "You doing anything? If not,\nhang with me."
+    t: "¿Estás haciendo algo? Si no, ven conmigo."
+
+  - o: "My research hit a wall, and I\nneed a change of pace."
+    t: "Mi investigación se ha topado con un muro y necesito un cambio de ritmo."
+
+  - o: "Cool, I'll be waiting."
+    t: "Genial, estaré esperando."
+
+  - o: "I decided to hang with Kira."
+    t: "Decidí quedar con Kira."
+
+
+
+  - o: "Sorry for springing this on you, but are you free today?"
+    t: "Disculpa que te pregunte así de repente, pero ¿estás libre hoy?"
+
+  - o: "There's a place I'd love to go with you."
+    t: "Hay un lugar al que me encantaría ir contigo."
+
+  - o: "All right, then."
+    t: "Bien, de acuerdo."
+
+  - o: "Oh, really? That's great! I'll be ready in a jiffy."
+    t: "Oh, ¿de verdad? ¡Eso es genial! Estaré preparada en un instante."
+
+  - o: "I should go meet with\nManaka..."
+    t: "Debería reunirme con\nManaka..."
+
+
+
+  - o: "Hey. I was wondering if you\nhappened to be free today."
+    t: "Hey. Me preguntaba si estarías libre hoy."
+
+  - o: "If so, do you think we could\ncatch up?"
+    t: "Si es así, ¿crees que podríamos ponernos al día?"
+
+  - o: "Sure, I'm free."
+    t: "Claro, estoy libre."
+
+  - o: "I'll see if I can later."
+    t: "Veré si puedo más tarde."
+
+  - o: "Thanks. Let's meet up at\nthe bookstore like usual."
+    t: "Gracias. Nos vemos en la librería como siempre."
+
+
+
+  - o: "You free today?"
+    t: "¿Estás libre hoy?"
+
+  - o: "{{A}}-kun, are you free\ntoday?"
+    t: "{{A}}-kun, ¿estás libre hoy?"
+
+  - o: "I have a little time today, so\nI was hoping we could go out\nsomewhere."
+    t: "Tengo un poco de tiempo hoy, así que esperaba que pudiéramos salir a algún lado."
+
+  - o: "Thanks! I'm looking forward to\nit."
+    t: "¡Gracias!\nEstoy deseando que llegue."
+
+  - o: "I should go meet with\nMinami..."
+    t: "Debería ir a reunirme con\nMinami..."
+
+
+
+  - o: "Songs I recommend"
+    t: "Canciones que recomiendo"
+
+  - o: "Recently, I've been listening\nto genres of music I'd never\nheard before"
+    t: "Últimamente he estado escuchando géneros musicales que nunca antes había escuchado."
+
+  - o: "So now I've got loads of songs\nto recommend to you,\n{{A}}-san!"
+    t: "¡Ahora tengo un montón de canciones para recomendarte, {{A}}-san!"
+
+  - o: "Show me next time?"
+    t: "¿Me lo enseñas la próxima vez?"
+
+  - o: "In that case, you should tell\nme what you usually listen to"
+    t: "En ese caso deberías decirme qué escuchas habitualmente."
+
+  - o: "Oh, I know! If you want,\nmaybe..."
+    t: "¡Ah, ya sé!\nSi quieres, tal vez..."
+
+  - o: "We could listen to music\ntogether? Like now?"
+    t: "¿Podríamos escuchar música juntos?\n¿Puedes ahora?"
+
+  - o: "Manaka wants to hang out.\nI should head over..."
+    t: "Manaka quiere pasar el rato.\nDebería ir yendo..."
+
+
+
+  - o: "{{A}}-sama? Do you have time to meet up today?"
+    t: "¿{{A}}-sama?\n¿Tienes tiempo para reunirnos hoy?"
+
+  - o: "Ichigo wants to go out. Just the two of us."
+    t: "Ichigo quiere salir.\nSólo nosotros dos."
+
+  - o: "As you wish."
+    t: "Como desées."
+
+  - o: "I've got plans."
+    t: "Tengo planes."
+
+  - o: "Yay! Perfect kyun! My prince is the sweetest!"
+    t: "¡Hurra!\n¡Perfecto kyun!\n¡Mi príncipe es el más dulce!"
+
+  - o: "I should go meet up with\nIchigo..."
+    t: "Debería ir a reunirme con\nIchigo..."
+
+
+
+  - o: "Do you have time?"
+    t: "¿Tienes tiempo?"
+
+  - o: "Hey, Sensei, umm...\nDo you have time today?"
+    t: "Oye, Sensei, umm... ¿Tienes tiempo hoy?"
+
+  - o: "There's something\nI would really appreciate\nyour help with."
+    t: "Hay algo con lo que realmente agradecería tu ayuda."
+
+  - o: "I'm all ears."
+    t: "Soy todo oídos."
+
+  - o: "I'll have to get back to you."
+    t: "Te aviso luego."
+
+  - o: "Thank you! Sorry this\nis so short notice..."
+    t: "¡Gracias!\nLo siento por avisar con tan poca antelación..."
+
+  - o: "I'll meet you at the usual\nplace in Yongen-Jaya!"
+    t: "¡Te veré en el lugar habitual en Yongen-Jaya!"
+
+  - o: "Looks like Yaoling wants\nto talk about something...\nI should head to her place."
+    t: "Parece que Yaoling\nquiere hablar de algo...\nDebería ir a su casa."
+
+
+
+  - o: "Hey, are you free today?"
+    t: "Oye, ¿estás libre hoy?"
+
+  - o: "Hi! I know this is a bit\nout of the blue, but\nare you free today?"
+    t: "¡Hola! Sé que esto sale de la nada, pero ¿estás libre hoy?"
+
+  - o: "Fine by me."
+    t: "Me parece bien."
+
+  - o: "Today's kinda busy, actually."
+    t: "Hoy estoy bastante ocupado, la verdad."
+
+  - o: "Great, thanks so much!\nSo, where's a good spot\nfor us to meet?"
+    t: "Genial, ¡muchas gracias! Entonces, ¿dónde es un buen lugar para reunirnos?"
+
+  - o: "Tomoko needs my help. I should\ngo find her."
+    t: "Tomoko necesita mi ayuda.\nDebería ir a buscarla."
+
+
+
+  - o: "Are you available?"
+    t: "¿Estás disponible?"
+
+  - o: "Do you have a moment?\nI am in need of your power."
+    t: "¿Tienes un momento? Necesito tu poder."
+
+  - o: "Fellow chosen ones must\npool our strength, of course!"
+    t: "Los compañeros elegidos debemos unir nuestras fuerzas, ¡por supuesto!"
+
+  - o: "Haha, I thought you'd say\nthat. Let's meet at the\nusual spot."
+    t: "Jaja, imaginé que dirías eso. Reunámonos en el lugar de siempre."
+
+  - o: "Looks like Kurotani wants\nto talk about something...\nI should go and see him."
+    t: "Parece que Kurotani\nquiere hablar de algo...\nDebería ir a verle."
+
+
+  - o: "Do you have a moment?"
+    t: "¿Tienes un momento?"
+
+  - o: "{{A}}-kun, do you have a moment?"
+    t: "{{A}}-kun, ¿tienes un momento?"
+
+  - o: "I was hoping you might be able to help me out with something."
+    t: "Esperaba que pudieras ayudarme con algo."
+
+  - o: "Now's not a great time."
+    t: "Ahora no es un buen momento."
+
+  - o: "Thanks. I'll be waiting at the usual place."
+    t: "Gracias.\nEstaré esperando en el lugar habitual."
+
+  - o: "I should go see Ms.\nKatayama..."
+    t: "Debería ir a ver a\nla Sra. Katayama..."
+
+
+
+  - o: "Home visit"
+    t: "Visita a domicilio"
+
+  - o: "The teachers have been asked to conduct home visits for students living alone."
+    t: "Se ha pedido a los profesores que realicen visitas domiciliarias a los estudiantes que viven solos."
+
+  - o: "I'm sorry to bother you, but could you stop by? I'd like to ask about your schedule."
+    t: "Lamento molestarte, pero ¿podrías pasar por aquí? Me gustaría preguntarte sobre tu horario."
+
+  - o: "Can do."
+    t: "Puedo hacerlo."
+
+  - o: "Thanks. I'll be waiting."
+    t: "Gracias. Estaré esperando."
+
+  - o: "I have to meet Ms. Katayama. I\nshould head over..."
+    t: "Tengo que encontrarme\ncon la Sra. Katayama.\nDebería ir yendo..."
+
+
+
+  - o: "Hey　　　　"
+    t: "Hey　　　　"
+
+  - o: "Would you like to study together today?"
+    t: "¿Te gustaría estudiar juntos hoy?"
+
+  - o: "I finished my chores early, so I managed to get a bit of study time."
+    t: "Terminé mis tareas temprano, así que logré tener un poco de tiempo para estudiar."
+
+  - o: "Great! How about you come over to the shop?"
+    t: "¡Genial! ¿Qué tal si vienes a la tienda?"
+
+  - o: "There aren't any customers yet, so it's nice and quiet."
+    t: "Aún no hay clientes, por lo que es agradable y tranquilo."
+
+  - o: "Minami wants to hang out.\nI should head over..."
+    t: "Minami quiere pasar el rato.\nDebería ir yendo..."
+
+
+
+  - o: "Hey. I know this is out of\nnowhere, but are you free for\na bit?"
+    t: "Hey. Sé que esto salió de la nada, pero ¿estás libre un rato?"
+
+  - o: "I'm in the usual spot, but I\nwasn't sure if you wanted to\nmeet up."
+    t: "Estoy en el lugar de siempre, pero no estaba segura si querías quedar."
+
+  - o: "Sure, I can swing by."
+    t: "Claro, puedo pasarme."
+
+  - o: "Now's not good..."
+    t: "No es buen momento..."
+
+  - o: "Oh, really? Then I'll be\nwaiting."
+    t: "¿Ah, de verdad?\nEntonces estaré esperando."
+
+
+
+  - o: "There's something that's\nbeen on my mind..."
+    t: "Hay algo que ha estado en mi mente..."
+
+  - o: "Hey, {{A}}-chan,\nthere's something that's\nbeen on my mind lately..."
+    t: "Oye, {{A}}-chan, hay algo que ha estado en mi mente últimamente..."
+
+  - o: "I was wondering if we could\nmeet up and I could talk\nto you about it."
+    t: "Me preguntaba si podríamos reunirnos y hablar al respecto."
+
+  - o: "Great! I know this is sudden,\nbut are you able to come over\nnow?"
+    t: "¡Estupendo! Sé que es repentino, pero ¿puedes venir ahora?"
+
+  - o: "Looks like Tomiyama wants\nto talk about something...\nI should go and see her."
+    t: "Parece que Tomiyama quiere\nhablar de algo... Debería ir a verla."
+
+
+
+  - o: "Got a favor, Russet!"
+    t: "¡Necesito un favor, Russet!"
+
+  - o: "Hey, I've got a favor to ask,\nRusset!"
+    t: "¡Hey, tengo que pedirte un favor, Russet!"
+
+  - o: "I'd like to visit your room!"
+    t: "¡Me gustaría visitar tu habitación!"
+
+  - o: "...By which I mean your\nvirtual room, of course!"
+    t: "...¡Con la que me refiero a tu habitación virtual, por supuesto!"
+
+  - o: "Sure, no problem."
+    t: "Claro, no hay problema."
+
+  - o: "Great! Let me know when you're\nall set up!"
+    t: "¡Excelente! ¡Avísame cuando estés listo!"
+
+  - o: "I invited Yui to my\nvirtual room... Better sign in\nand get things ready."
+    t: "Invité a Yui a mi\nhabitación virtual... Mejor\ninicio sesión y preparo todo."
+
+
+
+  - o: "Any plans today?"
+    t: "¿Algún plan hoy?"
+
+  - o: "I know this is sudden, but did\nyou have any plans today?"
+    t: "Sé que esto es repentino, pero ¿tenías algún plan hoy?"
+
+  - o: "There's something I've been\ncurious about, so I'd like to\nmeet up if you're able."
+    t: "Hay algo sobre lo que he sentido curiosidad, así que me gustaría reunirnos si puedes."
+
+  - o: "Sure, I'll head over."
+    t: "Claro, allá voy."
+
+  - o: "I'm a little busy today..."
+    t: "Estoy un poco ocupado hoy..."
+
+  - o: "Natsukawa wants to hang out.\nI should head over..."
+    t: "Natsukawa quiere pasar el rato.\nDebería ir yendo..."
+
+
+
+
+
+#Mensajes--------------------------------------------------
+  #-------------------------------------------------------------------------------------
+  - o: "Thanks for helping\nLeo-chan"
+    t: "Gracias por ayudar a Leo-chan."
+
+  - o: "I know it's a little late,\nbut thank you for helping\nout Leo-chan."
+    t: "Sé que es un poco tarde, pero gracias por ayudar a Leo-chan."
+  - o: "I know a lot happened with\nhim, but things seem to have\nworked out."
+    t: "Sé que pasaron muchas cosas con él, pero las cosas parecen haber funcionado."
+  - o: "It might have grown into\na whole other issue\nif you weren't around."
+    t: "Podría haberse convertido en un problema completamente diferente si no hubieras estado presente."
+  - o: "It was nothing, really."
+    t: "En realidad no fue nada."
+  - o: "You're sooo mature! Are you\nsure you're still just in high\nschool, {{A}}-chan?"
+    t: |-
+      ¡Eres muuuuuy maduro!
+      ¿Estás seguro de que todavía estás en secundaria, {{A}}-chan?
+  - o: "It feels like you're clearly\nolder than me in spirit."
+    t: "Se siente como si claramente fueras mayor que yo en espíritu."
+  - o: "I'd always thought you\nwere just a regular kid\nin the neighborhood..."
+    t: "Siempre pensé que eras un chico normal del barrio..."
+  - o: "What kind of experiences\ndo you need to go through to\nend up as mature as you?"
+    t: "¿Qué tipo de experiencias necesitas pasar para madurar tanto como tú?"
+  - o: "Night shifts, you know?"
+    t: "Turnos de noche, ¿sabes?"
+  - o: "Oh, you! Always telling jokes,\n{{A}}-chan!"
+    t: |-
+      ¡Ay tú!
+      ¡Siempre contando chistes, {{A}}-chan!
+  - o: "Well, I can say for sure that\nyou'd never do anything bad."
+    t: "Bueno, puedo decir con seguridad que nunca harías nada malo."
+  - o: "I understand wanting to\nact like a bad boy, though.\nIn fact, it's a relief!"
+    t: |-
+      Aunque entiendo que quieras actuar como un chico malo.
+      De hecho, ¡es un alivio!
+  - o: "I'm just glad to see\nyou do act your age\nevery now and then."
+    t: |-
+      Me alegra saber que actuas
+      según tu edad de vez en cuando.
+  - o: "You're like the opposite of\nme, in that maybe you could\nbe a little more childish."
+    t: "Eres todo lo contrario a mí, en el sentido de que tal vez podrías ser un poco más infantil."
+
+  #--------------------------------------------------------------------------------------
+  - o: "I assume you heard from\nLeo-chan already"
+    t: "Supongo que ya lo has escuchado de Leo-chan."
+
+  - o: "I assume you heard from\nLeo-chan already, but he's\ngoing to be leaving."
+    t: "Supongo que ya lo has escuchado de Leo-chan, pero él se irá."
+  - o: "I've been helping him\npack his things."
+    t: "Le he estado ayudando a empacar sus cosas."
+  - o: "Having to see a kid off is\nso sad! It was the same\nwith my own son."
+    t: |-
+      ¡Tener que despedir a un niño es tan triste!
+      Lo mismo ocurrió con mi propio hijo.
+  - o: "It reminds me of when I\nwas younger and finally\nleaving home."
+    t: "Me recuerda cuando era más joven y finalmente me fui de casa."
+  - o: "I wonder if my parents felt\nthe same way I do now."
+    t: "Me pregunto si mis padres sintieron lo mismo que yo ahora."
+  - o: "History repeats itself."
+    t: "La historia se repite."
+  - o: "Things have come full circle."
+    t: "La historia ha dado un círculo completo."
+  - o: "That's exactly it! Children\nnever really get how much their\nparents love them."
+    t: |-
+      ¡Exactamente, eso es!
+      Los niños nunca comprenden realmente cuánto los aman sus padres.
+  - o: "Of course, parents are never\nable to fully understand how\ntheir children feel either..."
+    t: "Por supuesto, los padres tampoco son capaces de entender completamente cómo se sienten sus hijos..."
+  - o: "Maybe it's the same endless\ncycle regardless of age."
+    t: "Quizás sea el mismo ciclo interminable, sin importar la edad."
+  - o: "If that's the case, I should\njust suck it up and accept it."
+    t: "Si ese es el caso, debería aguantar y aceptarlo."
+  - o: "That's what it means to\nbe the one having to watch\na young one leave the nest."
+    t: "Eso es lo que significa ser el que tiene que ver al polluelo salir del nido."
+  - o: "Oh, I'm being a bit of a\nwet blanket now, aren't I?\nSorry, forget I said anything!"
+    t: |-
+      Oh, ahora me estoy comportando un poco como una aguafiestas, ¿no?
+      ¡Lo siento, olvídate de lo que dije!
+  - o: "Going back over and reading\nthat is making me feel\nkind of embarrassed..."
+    t: "Volver atrás y leer esto me hace sentir un poco avergonzada..."
+  - o: "Is there any way to delete it?\nOh, I hate how all this stuff\nstays on your phone!"
+    t: |-
+      ¿Hay alguna forma de eliminarlo?
+      ¡Oh, odio cómo todas estas cosas permanecen en tu teléfono!
+
+  #--------------------------------------------------------------------------------------
+  - o: "still getting views"
+    t: "Todavía sigue obteniendo vistas"
+
+  - o: "The previous race video I\nuploaded is still getting\nloads of views"
+    t: "El vídeo que subí de la carrera anterior todavía sigue recibiendo muchas visitas."
+  - o: "Still have no idea why tho"
+    t: "Aunque sigo sin saber el por qué."
+  - o: "No clue at all?"
+    t: "¿No tienes ninguna idea?"
+  - o: "Isn't that a good thing?"
+    t: "¿No es eso algo bueno?"
+  - o: "I mean, not knowing makes me kinda uneasy"
+    t: "Quiero decir, no saberlo me hace sentir inquieta."
+  - o: "It was an amazing race, and I\neven got to talk to a famous\nrace queen"
+    t: "Fue una carrera increíble e incluso pude hablar con una famosa reina de las carreras."
+  - o: "There are definitely factors\nthat contribute to its\npopularity, but..."
+    t: "Definitivamente hay factores que contribuyen a su popularidad, pero..."
+  - o: "Why are the numbers still\ngrowing now?"
+    t: "¿Por qué las cifras siguen creciendo ahora?"
+  - o: "People are hooked on you"
+    t: "La gente está enganchada a ti"
+  - o: "Gotta be your smile"
+    t: "Tiene que ser tu sonrisa"
+  - o: "Noooo stooop I can't handle\nyour praise aaahhhh"
+    t: "Noooo, deteeenteee, no puedo soportar tus elogios aaahhhh"
+  - o: "Anywayyyy if I had to put my\nfinger on it, I'd say..."
+    t: "De toooodos modos, si tuviera que señalarlo, diría..."
+  - o: "Craaappp! I'm literally\nsmiling at my phone right now!"
+    t: |-
+      ¡Aaaaagh!
+      ¡Estoy literalmente sonriéndole a mi teléfono ahora mismo!
+
+  #--------------------------------------------------------------------------------------
+  - o: "Today's fact"
+    t: "El dato del día"
+
+  - o: "It's time for Mayumi's\nRacing Rundown!"
+    t: "¡Es hora del resumen de carreras de Mayumi!"
+  - o: "Today, I'll be talking about\nthe basics of rallies."
+    t: "Hoy hablaré sobre los conceptos básicos de los rally."
+  - o: "Unlike formula racing, where\nthe wheels and driver\nare exposed..."
+    t: "A diferencia de las carreras de fórmula, donde las ruedas y el conductor están expuestos..."
+  - o: "Picture an everyday car with\nreinforcements and upgrades—\nthat's a rally car."
+    t: "Imagínate un coche de uso diario con refuerzos y mejoras: es un coche de rally."
+  - o: "They usually race on normal\nroads, rather than circuits."
+    t: "Suelen correr por carreteras normales, en lugar de circuitos."
+  - o: "What's more it's not just the driver in the car..."
+    t: "Además, no es solo el conductor en el coche..."
+  - o: "There's also a co-driver, who\nnavigates and gives precise\ninstructions to the driver."
+    t: "También hay un copiloto, que dirige y da instrucciones precisas al conductor."
+  - o: "It's like, totally different\nto formula racing, right?"
+    t: "Es totalmente diferente a las carreras de fórmula, ¿verdad?"
+  - o: "That's pretty cool."
+    t: "Eso es genial."
+  - o: "Yup, completely different."
+    t: "Sí, completamente diferente."
+  - o: "Not entirely. Just a different\nchallenge for drivers\nand vehicles."
+    t: |-
+      No del todo.
+      Simplemente es un desafío diferente para conductores y vehículos.
+  - o: "A big portion of my viewership\nonly knows about\nformula racing"
+    t: "Una gran parte de mi audiencia solo sabe sobre carreras de fórmula."
+  - o: "So I thought it would be good\nto slip this topic in"
+    t: "Así que pensé que sería bueno incluir este tema."
+  - o: "My subscriber count is\nincreasing at a good pace, too"
+    t: "Mi número de suscriptores también está aumentando a buen ritmo."
+  - o: "Gotta get those car racing fan\nnumbers up!"
+    t: "¡Tengo que aumentar el número de fanáticos de las carreras de autos!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Do you have any hobbies?"
+    t: "¿Tienes algún pasatiempo?"
+
+  - o: "Do you have any hobbies,\n{{A}}-chan?"
+    t: "¿Tienes algún pasatiempo, {{A}}-chan?"
+  - o: "I like arts and crafts."
+    t: "Me gustan las artes y las manualidades."
+  - o: "I make a pretty mean omelette."
+    t: "Hago un omelette bastante bueno."
+  - o: "That's right, you bought\na desk, didn't you? You must\nlike handiwork? Cool!"
+    t: |-
+      Es verdad, compraste un escritorio, ¿no?
+      ¿Te debe gustar el trabajo manual?
+      ¡Genial!
+  - o: "I have a lot of free time\nthese days when my hubby\nis off at work."
+    t: "Tengo mucho tiempo libre estos días cuando mi esposo está en el trabajo."
+  - o: "And Leo-chan's going to be\noff doing his own thing\nsoon too..."
+    t: "Y Leo-chan pronto también estará haciendo lo suyo..."
+  - o: "So I was thinking about taking\nup some kind of hobby myself."
+    t: "Entonces estaba pensando en buscar algún tipo de pasatiempo."
+  - o: "But I just can't find one\nthat feels right for me."
+    t: "Pero simplemente no puedo encontrar uno que me parezca adecuado."
+  - o: "Have any high school hobbies?"
+    t: "¿Tenías algún pasatiempo en secundaria?"
+  - o: "You should try something new."
+    t: "Deberías probar algo nuevo."
+  - o: "Well... Yeah, there's some\nstuff that I don't do anymore."
+    t: "Bueno... Sí, hay algunas cosas que ya no hago."
+  - o: "I don't know if I'd call them\nhobbies, though. More like\ndreams or ambitions."
+    t: |-
+      Aunque no sé si los llamaría pasatiempos.
+      Más bien sueños o ambiciones.
+  - o: "You know, I think I'm\nstarting to get some idea\nof what I could try!"
+    t: "Sabes, ¡creo que estoy empezando a tener una idea de lo que podría probar!"
+  - o: "Thanks, {{A}}-chan!\nI'll message you again later."
+    t: |-
+      ¡Gracias, {{A}}-chan!
+      Te enviaré un mensaje nuevamente más tarde.
+
+  #--------------------------------------------------------------------------------------
+  - o: "Have you been wearing the\nclothes I gave you?"
+    t: "¿Has estado usando la ropa que te di?"
+  - o: "Hey, so have you been wearing\nthe clothes I gave you?"
+    t: "Oye, ¿has estado usando la ropa que te di?"
+  - o: "All the time."
+    t: "Todo el tiempo."
+  - o: "I treasure them."
+    t: "Las atesoro."
+  - o: "That's greeeat! I'm so happy.\nThose are actually pretty\nnice pieces, you know."
+    t: |-
+      ¡Eso es geniaaaal!
+      Estoy tan feliz.
+      En realidad es ropa bastante buena, ¿sabes?
+  - o: "Believe it or not, I used to\nwork in fashion."
+    t: "Lo creas o no, solía trabajar como modista."
+  - o: "I've been a housewife for\na while now after meeting\nmy hubby, of course."
+    t: "Soy ama de casa desde hace un tiempo ya, después de conocer a mi marido, por supuesto."
+  - o: "But maybe this means that\nI still have a sharp eye\nwhen it comes to looks?"
+    t: "Pero, ¿tal vez esto significa que todavía tengo buen ojo cuando se trata de apariencia?"
+  - o: "Ooh, maybe I should become\nyour full-time stylist next!"
+    t: "¡Oh, a lo mejor debería convertirme en tu estilista personal!"
+  - o: "I dunno about that..."
+    t: "No sé sobre eso..."
+  - o: "You'd be doing me a favor!"
+    t: "¡Me estarías haciendo un favor!"
+  - o: "Really? I was expecting you\nto say no! Aww, I'm so happy!\nJust leave it to me!"
+    t: |-
+      ¿De verdad?
+      ¡Esperaba que dijeras que no!
+      ¡Aww, estoy tan feliz!
+      ¡Déjamelo a mí!
+  - o: "I'll find some new clothes\nfor you, then. Something to\nlook forward to!"
+    t: |-
+      Entonces, te buscaré ropa nueva.
+      ¡Espéralo con ganas!
+
+  #--------------------------------------------------------------------------------------
+  - o: "I've been thinking..."
+    t: "He estado pensando..."
+
+  - o: "Once we recreate my hometown\nin the virtual world..."
+    t: "Una vez que recreemos mi ciudad natal en el mundo virtual..."
+  - o: "Why don't we do your\nneighborhood next?"
+    t: "¿Por qué no hacemos lo siguiente con tu vecindario?"
+  - o: "We still have a ways to go\nbefore that, though!"
+    t: "¡Sin embargo, todavía tenemos mucho camino por recorrer antes de eso!"
+  - o: "But when the time comes..."
+    t: "Pero cuando llegue el momento..."
+  - o: "I'll have to go see what\nyour town looks like!"
+    t: "¡Tendré que ir a ver cómo es tu ciudad!"
+  - o: "After all, the best way\nto recreate something is\nto see it with your own eyes!"
+    t: "Después de todo, ¡la mejor manera de recrear algo es verlo con tus propios ojos!"
+  - o: "I'll be counting on you\nto show me around."
+    t: "Cuento contigo para que me muestres los alrededores."
+
+  - o: "Things beyond farming"
+    t: "Cosas más allá de la agricultura"
+
+  - o: "Is there anything you want to\ndo besides farming, Russet?"
+    t: "¿Hay algo que quieras hacer además de cultivar, Russet?"
+  - o: "Within the virtual world,\nI mean!"
+    t: "¡Dentro del mundo virtual, quiero decir!"
+  - o: "Of course, if you want to talk\nabout real life, I'm all ears!"
+    t: "Por supuesto, si quieres hablar de la vida real, ¡soy todo oídos!"
+  - o: "Let's farm together forever."
+    t: "Cultivemos para siempre."
+  - o: "I'd like to meet you IRL."
+    t: "Me gustaría conocerte en la vida real."
+  - o: "When did you come to enjoy\nfarming this much?"
+    t: "¿Cuándo llegaste a disfrutar tanto de la agricultura?"
+  - o: "Well then, let's focus on\nexpanding our fields!"
+    t: "Pues bien, ¡centrémonos en expandir nuestros campos!"
+  - o: "Bring it on!"
+    t: "¡Vamos a darle!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Can't stop scrolling\nthrough online videos"
+    t: "No puedo dejar de ver vídeos en línea"
+
+  - o: "I can't stop scrolling\nthrough online videos\nwhen I'm bored..."
+    t: "No puedo dejar de ver vídeos en línea cuando estoy aburrida..."
+  - o: "It's like time just melts away\nthe minute I'm watching vids\nof other peoples' pets!"
+    t: "¡Es como si el tiempo se desvaneciera en el momento en que veo videos de las mascotas de otras personas!"
+  - o: "Would you consider yourself\na dog person or a cat person,\n{{A}}-chan?"
+    t: "¿Te considerarías un amante de los perros o de los gatos, {{A}}-chan?"
+  # C1
+  - o: "Can't beat a dog's loyalty."
+    t: "No se puede vencer la lealtad de un perro."
+  # C2
+  - o: "I prefer cats."
+    t: "Prefiero los gatos."
+
+  - o: "I know, right? They're so\nfloofy and cute!"
+    t: |-
+      ¿Lo se, verdad?
+      ¡Son tan esponjosos y lindos!
+  - o: "I love petting animals,\nbut caring for one is so\nmuch work, you know?"
+    t: "Me encanta acariciar animales, pero cuidar uno es mucho trabajo, ¿sabes?"
+  - o: "You don't have any pets\nat home, do you?"
+    t: "No tienes mascotas en casa, ¿verdad?"
+
+  # C1
+  - o: "I have an owl, actually."
+    t: "De hecho, tengo un búho."
+  - o: "Ooh, how mysterious!\nI'm actually pretty jealous."
+    t: |-
+      ¡Oh, qué misterioso!
+      En realidad estoy bastante celosa.
+  # C2
+  - o: "Just some plants."
+    t: "Sólo algunas plantas."
+
+  - o: "You're kidding though...\nright? You know you shouldn't\ntease your elders!"
+    t: |-
+      Pero estás bromeando... ¿verdad?
+      ¡Ya sabes que no deberías burlarte de tus mayores!
+  - o: "Aww, I want a pet so badly!"
+    t: "¡Ay, tengo tantas ganas de tener una mascota!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Might grow some plants..."
+    t: "Quizás cultive algunas plantas..."
+
+  - o: "But I'm not sure what I\nshould get. Do you have\nany suggestions?"
+    t: |-
+      Pero no estoy segura de qué debería conseguir.
+      ¿Tienes alguna sugerencia?
+
+  # C1
+  - o: "How about potted flowers?"
+    t: "¿Qué tal flores en macetas?"
+  - o: "That sounds wonderful!\nAll that color, right outside\nmy window!"
+    t: |-
+      ¡Eso suena maravilloso!
+      ¡Todo ese color, justo afuera de mi ventana!
+  # C2
+  - o: "Could grow some veggies?"
+    t: "¿Podrías cultivar algunas verduras?"
+
+  - o: "Raising a child was so much\nwork. I was relieved when\nit was over, but..."
+    t: |-
+      Criar a un niño fue mucho trabajo.
+      Me sentí aliviada cuando terminó, pero...
+  - o: "Well, seems like my desire to\nlook after something hasn't\ncompletely gone away."
+    t: "Bueno, parece que mi deseo de cuidar algo no ha desaparecido por completo."
+  - o: "That's probably why I tend to\nbe a bit too watchful when it\ncomes to you."
+    t: "Probablemente por eso tiendo a ser demasiado vigilante cuando se trata de ti."
+  - o: "Thanks for always putting up\nwith me. I hope I'm not\nannoying you."
+    t: |-
+      Gracias por aguantarme siempre.
+      Espero no molestarte.
+
+  # C1
+  - o: "I'm grateful for it."
+    t: "Estoy agradecido por ello."
+  - o: "I'm so glad to hear you\nsay that! Well, then here's\nto even more meddling!"
+    t: |-
+      ¡Me alegra mucho oírte decir eso!
+      Bueno, ¡entonces voy a entrometerme aún más!
+  # C2
+  - o: "You can be a handful."
+    t: "Puedes ser de ayuda."
+
+  - o: "Well, either way. Thanks for\nall the advice! I'll message\nyou again later, okay?"
+    t: |-
+      Bueno, de cualquier manera.
+      ¡Gracias por todos los consejos!
+      Te enviaré un mensaje de nuevo más tarde, ¿de acuerdo?
+
+  #--------------------------------------------------------------------------------------
+  - o: "Sorry to ask out of\nthe blue..."
+    t: "Perdón por preguntar de la nada..."
+
+  - o: "Sorry for dropping this on you\nso suddenly, but I just need\nsome words of encouragement..."
+    t: "Perdón por pedirte esto tan de repente, pero solo necesito algunas palabras de aliento..."
+  - o: "Could I ask you to do that\nfor me, please?"
+    t: "¿Puedo pedirte que hagas eso por mí, por favor?"
+  - o: "You can do it!!!"
+    t: "¡¡¡Puedes hacerlo!!!"
+  - o: "I've been putting 110% into\npractice these days."
+    t: "Llevo estos días dando el 110% en las prácticas."
+  - o: "I want to push myself more,\nbut my body just can't\nkeep up."
+    t: "Quiero esforzarme más, pero mi cuerpo simplemente no puede seguir el ritmo."
+  - o: "I thought if you were to \ncheer me on, it might help."
+    t: "Pensé que si me animabas, podría ayudar."
+
+  # C1
+  - o: "I'm always rooting for you."
+    t: "Siempre te estoy apoyando."
+  - o: "That's just what I needed to\nhear. You truly are the one in\na million."
+    t: |-
+      Eso es justo lo que necesitaba escuchar.
+      Realmente eres el uno entre un millón.
+
+  # C2
+  - o: "I know you've got what it takes."
+    t: "Sé que tienes lo que se necesita."
+
+  - o: "I'm going back to practice\nnow. Thank you."
+    t: |-
+      Voy a volver a practicar ahora.
+      Gracias.
+
+  #--------------------------------------------------------------------------------------
+  - o: "Was thinking about Coach"
+    t: "Estaba pensando en mi entrenadora."
+
+  - o: "You know my coach?"
+    t: "¿Conoces a mi entrenadora?"
+  - o: "During my recent public\npractice session, she was\nbrimming with energy."
+    t: "Durante mi reciente sesión de práctica pública, ella estaba llena de energía."
+  - o: "She's never watched my\nperformance with such fiery\npassion before."
+    t: "Ella nunca antes había visto mi actuación con tanta pasión."
+  - o: "The way her eyes were fixated\non me... She may have even\nforgot to blink."
+    t: "La forma en que sus ojos estaban fijos en mí... Puede que incluso se haya olvidado de parpadear."
+  - o: "So I brought it up with her\nduring my break."
+    t: "Así que se lo comenté durante mi descanso."
+  - o: "And she just said, she wanted\nme to thank you."
+    t: "Y ella simplemente dijo que quería que te lo agradeciera."
+
+  # C1
+  - o: "You're most welcome."
+    t: "De nada."
+  - o: "I'm glad I told you."
+    t: "Me alegro de haberte dicho."
+  # C2
+
+  - o: "Her boundless energy is also\nhelping me perform better,\ntoo."
+    t: "Su energía ilimitada también me está ayudando a desempeñarme mejor."
+  - o: "So, I want to thank you, too."
+    t: "Entonces, yo también quiero agradecerte."
+  - o: "I'll show you what the\nultimate performance looks\nlike at my next competition."
+    t: "Te mostraré cómo será la actuación definitiva en mi próxima competición."
+
+  #--------------------------------------------------------------------------------------
+  - o: "About Grandma recently..."
+    t: "Acerca de la abuela, recientemente..."
+
+  - o: "My grandma's been talking\nabout you all the time lately."
+    t: "Mi abuela ha estado hablando de ti todo el tiempo últimamente."
+  - o: "She's always asking when we're\nnext gonna see you."
+    t: "Ella siempre pregunta cuándo te veremos la próxima vez."
+
+  # C1
+  - o: "I won't keep you guys waiting"
+    t: "No os haré esperar"
+  - o: "Grandma will be over the moon\nwhen she hears that."
+    t: "La abuela estará encantada cuando escuche eso."
+
+  # C2
+  - o: "Tomorrow soon enough?"
+    t: "¿Mañana es suficientemente pronto?"
+
+  - o: "I'll let her know!"
+    t: "¡Se lo haré saber!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "The next genre I wanna tackle"
+    t: "El próximo género que quiero abordar"
+
+  - o: "I'm stuck thinking about what\nsong to challenge myself to\nnext."
+    t: "Estoy atrapada pensando con qué canción desafiarme a mí misma a continuación."
+  - o: "What genre do you think I\nshould go for?"
+    t: "¿Qué género crees que debería elegir?"
+  - o: "Rock 'n' roll?"
+    t: "¿Rock'n'roll?"
+  - o: "I see... If I do that, I could\nexpress myself in a whole new\nway."
+    t: "Ya veo... Si hago eso, podría expresarme de una manera completamente nueva."
+  - o: "Thanks for the suggestion!"
+    t: "¡Gracias por la sugerencia!"
+
+  - o: "I can't really move..."
+    t: "Realmente no puedo moverme..."
+
+  - o: "I wanna put more effort into\nphysical therapy,"
+    t: "Quiero esforzarme más en la fisioterapia,"
+  - o: "but my body isn't moving like\nI thought it would."
+    t: "pero mi cuerpo no se mueve como pensaba."
+  - o: "I know worrying about won't\nhelp, but..."
+    t: "Sé que preocuparme no ayudará, pero..."
+
+  # C1
+  - o: "You're trying hard enough"
+    t: "Te estás esforzando lo suficiente"
+
+  # C2
+  - o: "You will get better"
+    t: "Ya mejorarás"
+  - o: "Thank you. You're right."
+    t: |-
+      Gracias.
+      Tienes razón.
+
+  #--------------------------------------------------------------------------------------
+  - o: "I feel a bit better now."
+    t: "Me siento un poco mejor ahora."
+  - o: "I'm gonna face tomorrow with a\nnew outlook and try my best!"
+    t: "¡Voy a afrontar el mañana con una nueva perspectiva y haré lo mejor que pueda!"
+
+  - o: "Been having a problem..."
+    t: "He estado teniendo un problema..."
+  - o: "I've been having a bit of a\nproblem recently..."
+    t: "He estado teniendo un pequeño problema recientemente..."
+  - o: "Every time I get on my feet\nand grab onto something to\nwalk,"
+    t: "Cada vez que me pongo de pie y me agarro a algo para caminar,"
+  - o: "my grandma starts full-on\ncheering at me..."
+    t: "mi abuela comienza a animarme a toda velocidad..."
+  - o: "I keep telling her to stop\nbecause it's so embarrassing..."
+    t: "Sigo diciéndole que pare porque es muy vergonzoso..."
+  - o: "She's just so proud of you"
+    t: "Ella está orgullosa de ti"
+  - o: "She means well"
+    t: "Ella tiene buenas intenciones"
+  - o: "I'm happy that she's so happy..."
+    t: "Estoy feliz de que ella sea tan feliz..."
+  - o: "But she's just sooo loud."
+    t: "Pero es muy ruidosa."
+  - o: "What if the neighbors can hear\nher? It's embarrassing..."
+    t: "¿Qué pasa si los vecinos pueden oírla? Es vergonzoso..."
+  - o: "If she's like this now,\nimagine how she'll be when I\nactually walk. Or run!?"
+    t: |-
+      Si ella está así ahora, imagina cómo será cuando pueda caminar.
+      ¿¡O correr!?
+  - o: "She might explode..."
+    t: "Ella podría explotar..."
+  - o: "Like really, who knows what\nshe'll do?"
+    t: "De verdad, ¿quién sabe qué hará?"
+  - o: "Kinda worried about it..."
+    t: "Me preocupa un poco..."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Met a fan!"
+    t: "¡Conocí un fan!"
+
+  - o: "Can you guess what happened\nwhen I was leaving the rink\nafter practice today?"
+    t: "¿Puedes adivinar qué pasó hoy cuando salía de la pista después de la práctica?"
+  - o: "A little girl came up to me\nand told how she was a big fan\nof mine."
+    t: "Una niña se me acercó y me dijo que era una gran admiradora mía."
+  - o: "She even gave me a swan\nplushie!"
+    t: "¡Incluso me regaló un peluche de cisne!"
+  - o: "I was so over the moon, I\njust had to tell someone.\nSorry for the random message."
+    t: |-
+      Estaba tan feliz que tenía que decírselo a alguien.
+      Perdón por el mensaje aleatorio.
+
+  # C1
+  - o: "That's wonderful!"
+    t: "¡Eso es maravilloso!"
+  - o: "I know! This just made my\nday! It fits in my hand and is\nso adorable!"
+    t: |-
+      ¡Lo sé! ¡Esto me alegró el día!
+      ¡Cabe en mi mano y es tan adorable!
+
+  # C2
+  - o: "You like swans?"
+    t: "¿Te gustan los cisnes?"
+
+  - o: "The girl told me she was\ngoing to start figure skating\nthis year."
+    t: "La niña me dijo que iba a empezar a patinar este año."
+  - o: "Truth be told, I was about\nthe same age as her when I\nfirst started."
+    t: "A decir verdad, yo tenía aproximadamente la misma edad que ella cuando comencé."
+  - o: "Perhaps someday, we'll be\nskating together at the same\ncompetition. How exciting!"
+    t: |-
+      Quizás algún día patinemos juntos en la misma competición.
+      ¡Qué emocionante!
+  - o: "It was nice sharing this\nwith you. Thanks for\nlistening!"
+    t: |-
+      Fue agradable compartir esto contigo.
+      ¡Gracias por escuchar!
+
+  #--------------------------------------------------------------------------------------
+  - o: "What to do during lunch?"
+    t: "¿Qué hacer durante el almuerzo?"
+
+  - o: "I was bored out of my mind at\nlunch today."
+    t: "Me aburrí muchísimo durante el almuerzo de hoy."
+  - o: "I usually kill time by\nlistening to music, but I need\nmore ideas."
+    t: "Normalmente paso el tiempo escuchando música, pero necesito más ideas."
+  - o: "What do you like doing during\nlunch?"
+    t: "¿Qué te gusta hacer durante el almuerzo?"
+
+  # C1
+  - o: "Read a book"
+    t: "Leer un libro"
+  - o: "Oh yeah..."
+    t: "Oh sí..."
+  - o: "I don't think I've ever\nstepped foot in my school\nlibrary."
+    t: "Creo que nunca he puesto un pie en la biblioteca de mi escuela."
+
+  # C2
+  - o: "Nap"
+    t: "Siesta"
+
+  - o: "Suppose that's a challenge for\nanother day."
+    t: "Eso será un desafío para otro día."
+  - o: "Thanks for the idea."
+    t: "Gracias por la idea."
+  - o: "It's kinda strange..."
+    t: "Es un poco extraño..."
+  - o: "When I talk to you, my\nloneliness just melts away."
+    t: "Cuando hablo contigo, mi soledad simplemente se desvanece."
+
+  #--------------------------------------------------------------------------------------
+  - o: "I'd like your opinion"
+    t: "Me gustaria tu opinion"
+
+  - o: "I wanted to consult my coach\nabout some moves in one of my\nsequences, but..."
+    t: "Quería consultar a mi entrenadora sobre algunos movimientos en una de mis secuencias, pero..."
+  - o: "Lately, we've been\ndisagreeing a lot."
+    t: "Últimamente hemos estado en muchos desacuerdos."
+  - o: "When you next visit the rink,\nI'd like to get a third\nopinion on this."
+    t: "La próxima vez que visites la pista, me gustaría obtener una tercera opinión al respecto."
+
+  # C1
+  - o: "It's that bad, huh?"
+    t: "Es tan malo, ¿eh?"
+
+  # C2
+  - o: "I'd be up for that."
+    t: "Yo estaría dispuesto a eso."
+  - o: "Thank you. We haven't had a\nfalling out or anything, so\nit's nothing to worry about."
+    t: |-
+      Gracias.
+      No hemos tenido ninguna pelea ni nada por el estilo, así que no hay nada de qué preocuparse.
+
+  #--------------------------------------------------------------------------------------
+  - o: "My coach has been teaching\nme how to create sequences\nthat embody the music."
+    t: "Mi entrenadora me ha estado enseñando cómo crear secuencias que encarnan la música."
+  - o: "I was never interested in\nmaking my own choreography\nbefore."
+    t: "Nunca antes me interesó hacer mi propia coreografía."
+  - o: "But now I've been learning\nabout the symbolism behind\neach move..."
+    t: "Pero ahora he estado aprendiendo sobre el simbolismo detrás de cada movimiento..."
+  - o: "I'm starting to see ways in\nwhich I can fine tune my moves\nto harmonize with the piece."
+    t: "Estoy empezando a ver formas en las que puedo afinar mis movimientos para armonizar con la pieza."
+  - o: "I told my coach about all\nthis, and..."
+    t: "Le conté todo esto a mi entrenadora y..."
+  - o: "She said there's no right or\nwrong when it comes to figure\nskating,"
+    t: "Dijo que no hay nada bueno o malo cuando se trata de patinaje artístico."
+  - o: "so I should ask someone to\nwatch and give me their\nfeedback."
+    t: "Así que debería pedirle a alguien que vea y me dé su opinión."
+
+  # C1
+  - o: "Don't mind if I do."
+    t: "No me importa hacerlo."
+
+  # C2
+  - o: "I'd love to watch."
+    t: "Me encantaría verlo."
+  - o: "Thank you. I'm going to\nreally make this performance\na good one."
+    t: |-
+      Gracias.
+      Realmente voy a hacer que esta actuación sea buena.
+
+  #--------------------------------------------------------------------------------------
+  - o: "About Grandma..."
+    t: "Sobre la abuela..."
+
+  - o: "My grandma's been acting kinda\nweird lately."
+    t: "Mi abuela ha estado actuando un poco rara últimamente."
+  - o: "I'm glad she's not drinking as\nmuch, but..."
+    t: "Me alegro de que no esté bebiendo tanto, pero..."
+  - o: "Now she's focused on core\ntraining, to \"get better at\nthe sax.\""
+    t: "Ahora se centra en el entrenamiento básico para \"mejorar con el saxo\"."
+  - o: "And she's watching exercise\nvideos religiously."
+    t: "Y mira religiosamente vídeos de ejercicios."
+
+  # C1
+  - o: "That's a good thing"
+    t: "Eso es algo bueno"
+
+  # C2
+  - o: "Your gran's hardcore"
+    t: "Tu abuela es dura"
+
+  - o: "I thought so too at first."
+    t: "Yo también lo pensé al principio."
+  - o: "But our house has been slowly\nfilling up with exercise\nequipment."
+    t: "Pero nuestra casa se ha ido llenando poco a poco de equipos de ejercicio."
+  - o: "It's like another kind of\naddiction."
+    t: "Es como otro tipo de adicción."
+  - o: "She always puts 110% into\neverything, so she goes\noverboard easily."
+    t: "Ella siempre pone el 110% en todo, por lo que se excede fácilmente."
+  - o: "I have to keep an eye on her\nto make sure she doesn't get\nhurt."
+    t: "Tengo que vigilarla para asegurarme de que no salga lastimada."
+
+  # C1
+  - o: "You sound like Chizuko-san"
+    t: "Suenas como Chizuko-san."
+
+  # C2
+  - o: "You're just like her"
+    t: "Eres como ella"
+
+  - o: "Nobody's ever said that to me\nbefore."
+    t: "Nadie me había dicho eso antes."
+  - o: "But now that you mention it..."
+    t: "Pero ahora que lo mencionas..."
+  - o: "I guess it must run in the\nfamily."
+    t: "Supongo que debe ser hereditario."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Down in the dumps"
+    t: "Deprimida"
+  - o: "I took a nap today and ended\nup reexperiencing an old\nnightmare."
+    t: "Hoy tomé una siesta y terminé volviendo a experimentar una vieja pesadilla."
+  - o: "Just when I thought things\nwere okay, it really threw off\nmy mood."
+    t: "Justo cuando pensaba que todo estaba bien, realmente me cambió el humor."
+  - o: "Sorry, I know this is a weird\nthing to suddenly message\nabout."
+    t: "Lo siento, sé que es extraño enviar mensajes de repente."
+  - o: "And I'm sorry for dumping my\nproblems on you again"
+    t: "Y lo siento por dejarte mis problemas otra vez."
+  - o: "But I can't tell Grandma.\nShe's worried about me enough\nas it is."
+    t: "Pero no puedo decírselo a la abuela. Ya está bastante preocupada por mí."
+  - o: "So I thought maybe I could\ntalk to you about it,\n{{A}}-san."
+    t: "Entonces pensé que tal vez podría hablar contigo sobre esto, {{A}}-san."
+
+  # C1
+  - o: "Sure, I don't mind"
+    t: "Claro, no me importa"
+
+  # C2
+  - o: "Text me whenever you need"
+    t: "Envíame un mensaje cuando lo necesites"
+  - o: "I knew you were the right\nperson to turn to."
+    t: "Sabía que eras la persona adecuada a quien recurrir."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Deep down..."
+    t: "En el fondo..."
+  - o: "I really hoped you'd say that."
+    t: "Realmente esperaba que dijeras eso."
+  - o: "I know it's not fair of me to\ndump stuff on you like this..."
+    t: "Sé que no es justo de mi parte arrojarte cosas así..."
+  - o: "So I'll only take advantage of\nyour kindness for today."
+    t: "Así que sólo aprovecharé tu amabilidad por hoy."
+  - o: "Thank you, {{A}}-san."
+    t: "Gracias, {{A}}-san."
+
+  - o: "I started thinking about this..."
+    t: "Empecé a pensar en esto..."
+
+  - o: "I started thinking about\nthis again after I started\nstudying..."
+    t: "Empecé a pensar en esto otra vez después de empezar a estudiar..."
+  - o: "But everything really just\nkeeps piling up."
+    t: "Pero todo sigue acumulándose."
+  - o: "Am I really going to be able\nto handle all of this?"
+    t: "¿Realmente voy a poder manejar todo esto?"
+
+  # C1
+  - o: "You'll be fine."
+    t: "Estarás bien."
+
+  # C2
+  - o: "You can do it."
+    t: "Puedes hacerlo."
+  - o: "For some reason, when you\nsay it, I feel like it'll\nreally work out somehow..."
+    t: "Por alguna razón, cuando lo dices, siento que realmente funcionará de alguna manera..."
+
+  - o: "Thanks. I'll do my best!"
+    t: |-
+      Gracias.
+      ¡Haré lo mejor que pueda!
+
+  #--------------------------------------------------------------------------------------
+  - o: "You've been a big help..."
+    t: "Has sido de gran ayuda..."
+  - o: "You've been a big help with\nthe kids."
+    t: "Has sido de gran ayuda con los niños."
+  - o: "You've been a big help with the kids."
+    t: "Has sido de gran ayuda con los niños."
+  - o: "They have more energy than\nyou'd think... It's physically\nand mentally exhausting."
+    t: "Tienen más energía de la que piensas... Es agotador física y mentalmente."
+
+  # C1
+  - o: "But it's fun."
+    t: "Pero es divertido."
+
+  # C2
+  - o: "They're all so cute."
+    t: "Todos son lindos."
+
+  - o: "I know! You're absolutely\nright."
+    t: |-
+      ¡Lo sé!
+      Tienes toda la razón.
+  - o: "It's always refreshing to spend time with kids, too."
+    t: "También es refrescante pasar tiempo con los niños."
+  - o: "Come over and play anytime.\nEveryone's looking forward\nto it."
+    t: |-
+      Ven y juega en cualquier momento.
+      Todos están deseando que llegue.
+
+  - o: "If you want to help out..."
+    t: "Si quieres ayudar..."
+
+  - o: "If you want to help out at\nthe shop, too, I wouldn't\nmind."
+    t: "Si también quieres ayudar en la tienda, no me importaría."
+  - o: "My repertoire of recipes has\nbeen increasing lately."
+    t: "Mi repertorio de recetas ha ido aumentando últimamente."
+  - o: "It's all izakaya food, though."
+    t: "Aunque todo es comida izakaya."
+
+  # C1
+  - o: "I'd like to try it."
+    t: "Me gustaría probarlo."
+  - o: "Really? Then I'll make some\nfor you next time."
+    t: |-
+      ¿De verdad?
+      Entonces te haré algo la próxima vez.
+  - o: "Tell me if it's any good or not, okay?"
+    t: "Dime si está bueno o no, ¿vale?"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Covers I did in the past"
+    t: "Covers que hice en el pasado"
+
+  - o: "Hey, {{A}}-san."
+    t: "Hola, {{A}}-san."
+  - o: "You know how I used to post\nsong covers online?"
+    t: "¿Sabes que solía publicar covers de canciones en línea?"
+  - o: "Have you watched any of them?"
+    t: "¿Escuchaste alguna?"
+
+  # C1
+  - o: "Sure have."
+    t: "Seguro que sí."
+
+  # C2
+  - o: "Only every single one."
+    t: "Sólo cada una."
+
+  - o: "Thanks! Gosh, that makes me\nblush."
+    t: |-
+      ¡Gracias!
+      Dios, eso me hace sonrojar.
+  - o: "Anyway, have you ever heard\nthe originals before?"
+    t: "De todos modos, ¿alguna vez has oído las originales?"
+
+  # C1
+  - o: "I only know their names."
+    t: "Sólo sé sus nombres."
+  - o: "What!? You're really missing\nout!"
+    t: |-
+      ¿¡Qué!?
+      ¡Realmente te las estás perdiendo!
+
+  - o: "The originals are amazing! You\nhave to listen to them!"
+    t: |-
+      ¡Los originales son increíbles!
+      ¡Tienes que escucharlas!
+  - o: "Without them, my covers\nwouldn't even exist, you know!"
+    t: "Sin ellos, mis covers ni siquiera existirían, ¿sabes?"
+
+  # C1
+  - o: "You're really passionate about 'em"
+    t: "De verdad te apasionan mucho."
+
+  # C2
+  - o: "You really love the originals"
+    t: "Realmente amas las originales."
+
+  - o: "I mean, I'm grateful for having the chance to sing them."
+    t: "Quiero decir, estoy agradecida de tener la oportunidad de cantarlas."
+  - o: "Really, I'm a huge fan of all\nthe songs I cover!"
+    t: "De verdad, ¡Soy una gran fan de las canciones a las que les hice cover!"
+  - o: "The studio recordings are great, but the live versions are on a whole 'nother level!"
+    t: "¡Las grabaciones de estudio son geniales, pero las versiones en vivo están en otro nivel!"
+  - o: "I'll lend you my DVDs of their\nconcerts, if you like!"
+    t: "¡Te dejare mis DVDs de los conciertos, si quieres!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "When I make a cover..."
+    t: "Cuando hago un cover..."
+
+  - o: "When it comes to choosing\nwhich songs to cover"
+    t: "Cuando se trata de elegir qué canciones hago cover."
+  - o: "I only do songs I like."
+    t: "Sólo las hago de canciones que me gustan."
+  - o: "Regardless of fan requests or\ntrending songs."
+    t: "Independientemente de las solicitudes de los fans o las canciones de moda."
+  - o: "I can't do a song justice if I\ndon't love it from the bottom\nof my heart."
+    t: "No puedo hacer justicia a una canción si no la amo desde el fondo de mi corazón."
+  - o: "But I worry if that's\ndisrespectful to fans and\ntrending songs' writers."
+    t: "Pero me preocupa si eso es una falta de respeto hacia los fans y los escritores de canciones de moda."
+
+  # C1
+  - o: "I don't think so"
+    t: "No lo creo."
+  - o: "Thanks, {{A}}-san."
+    t: "Gracias, {{A}}-san."
+  - o: "That makes me feel a bit\nbetter about it."
+    t: "Eso me hace sentir un poco mejor al respecto."
+
+  # C2
+  - o: "Why do you feel that way?"
+    t: "¿Por qué te sientes así?"
+
+  - o: "You know what I want my music\nto be about?"
+    t: "¿Sabes de qué quiero que se trate mi música?"
+  - o: "Celebrating amazing songs, and\nhonoring the original\nsongwriters."
+    t: "De celebrar canciones increíbles y honrar a los compositores originales."
+  - o: "I want to share my love for\nthe pieces I perform with my\naudience."
+    t: "Quiero compartir mi amor por las piezas que interpreto con mi público."
+  - o: "If I ever start posting videos\nonline again..."
+    t: "Si alguna vez vuelvo a publicar vídeos en línea..."
+  - o: "I want my channel to honor\nthat sentiment."
+    t: "Quiero que mi canal honre ese sentimiento."
+
+  #--------------------------------------------------------------------------------------
+  - o: "I've had more time to study..."
+    t: "He tenido más tiempo para estudiar..."
+
+  - o: "I've had more time to study\nlately, so that's good."
+    t: "Últimamente he tenido más tiempo para estudiar, así que eso es bueno."
+  - o: "But I've been having a hard\ntime concentrating..."
+    t: "Pero me ha costado mucho concentrarme..."
+  - o: "Whenever I'm studying, I\ntend to space out half\nthe time."
+    t: "Cuando estoy estudiando, tiendo a espaciar la mitad del tiempo."
+  - o: "Do you know any good ways to\nstay focused?"
+    t: "¿Conoce alguna buena manera de mantenerse concentrado?"
+
+  # C1
+  - o: "Give your brain a rest."
+    t: "Dale un descanso a tu cerebro."
+
+  # C2
+  - o: "Get up and move."
+    t: "Levántate y muévete."
+  - o: "Good idea! I need to use more\nthan just my brain sometimes."
+    t: |-
+      ¡Buena idea!
+      A veces necesito usar algo más que mi cerebro.
+
+  - o: "That does make it feel easier\nto focus."
+    t: "Eso hace que sea más fácil concentrarse."
+  - o: "Asking you was probably the\nright call. I'll give it a try\ntoday!"
+    t: |-
+      Probablemente preguntarte fue la decisión correcta.
+      ¡Lo intentaré hoy!
+
+  #--------------------------------------------------------------------------------------
+  - o: "About the hospital..."
+    t: "Sobre el hospital..."
+
+  - o: "I have a bit of an odd\nrelationship with hospitals..."
+    t: "Tengo una relación un poco extraña con los hospitales..."
+  - o: "The hospital was where my\nmom always shined the\nbrightest."
+    t: "En el hospital fue donde mi mamá siempre brilló más."
+  - o: "But it's also where I said\ngoodbye to her."
+    t: "Pero también fue donde me despedí de ella."
+  - o: "So, whenever I go to a\nhospital..."
+    t: "Entonces, cada vez que voy a un hospital..."
+  - o: "I have a lot of complicated\nfeelings."
+    t: "Tengo muchos sentimientos complicados."
+  - o: "In some ways, it's comforting, but I also feel strangely anxious."
+    t: "En algunos momentos, es reconfortante, pero tambien me siento extrañamente ansiosa."
+  - o: "I don't really know how to\nphrase it."
+    t: "Realmente no sé cómo expresarlo."
+
+  # C1
+  - o: "Maybe it's stage fright."
+    t: "Quizás sea miedo escénico."
+  - o: "Hm... Maybe?"
+    t: "Mmm... ¿Quizás?"
+
+  # C2
+  - o: "It's your battleground."
+    t: "Es tu campo de batalla."
+
+  - o: "I do want to work in a\nhospital someday, so that\ncould be it."
+    t: "Quiero trabajar en un hospital algún día, así que podría ser eso."
+  - o: "So maybe I feel that\npressure to do\nmy best even now."
+    t: "Así que tal vez siento esa presión de dar lo mejor de mí incluso ahora."
+  - o: "Yeah, that's it. When I\nlook at it that way, I think\nit makes sense."
+    t: |-
+      Sí, eso es.
+      Cuando lo veo de esa manera, creo que tiene sentido.
+  - o: "Okay! Gotta work on\nstudying today, too!"
+    t: |-
+      ¡Bueno!
+      ¡Tengo que trabajar en estudiar hoy también!
+
+  #--------------------------------------------------------------------------------------
+  - o: "When I was helping out..."
+    t: "Cuando estaba ayudando..."
+
+  - o: "When I was helping out at the hospital..."
+    t: "Cuando estaba ayudando en el hospital..."
+  - o: "I was thinking I'd get a chance to watch the nurses work up close."
+    t: "Estaba pensando en tener la oportunidad de ver trabajar a las enfermeras de cerca."
+  - o: "It doesn't just take stamina, but strength as well."
+    t: "No sólo se necesita resistencia, sino también fuerza."
+  - o: "Taking care of patients is pretty hard."
+    t: "Cuidar de los pacientes es bastante duro."
+  - o: "Do you think I should try working out?"
+    t: "¿Crees que debería intentar hacer ejercicio?"
+
+  # C1
+  - o: "It wouldn't hurt."
+    t: "No haría daño."
+
+  # C2
+  - o: "Could be a break from studying."
+    t: "Podría ser un descanso del estudio."
+  - o: "Definitely. It would be a good change of pace."
+    t: |-
+      Definitivamente.
+      Sería un buen cambio de ritmo.
+
+  - o: "I'll try to look into it."
+    t: "Intentaré investigarlo."
+  - o: "There's a lot that I don't understand, though."
+    t: "Aunque hay muchas cosas que no entiendo."
+  - o: "So I might have to come to you for help again."
+    t: "Así que tal vez tenga que acudir a ti en busca de ayuda nuevamente."
+
+  #--------------------------------------------------------------------------------------
+  - o: "A list of my covers"
+    t: "Una lista de mis covers."
+
+  - o: "I made a list of all the songs\nI covered in the past."
+    t: "Hice una lista de todas las canciones que versioné en el pasado."
+  - o: "I'll send it to you later!"
+    t: "¡Te lo enviaré más tarde!"
+  - o: "They're all top-tier, so you\nshould give them a listen."
+    t: "Todas son de primer nivel, por lo que deberías escucharlas."
+
+  # C1
+  - o: "You got it"
+    t: "Dalo por hecho"
+
+  # C2
+  - o: "Looking forward to it"
+    t: "Lo espero con ansias"
+
+  - o: "I promise you, they're all amazing!"
+    t: "Te lo prometo, ¡son todas increibles!"
+  - o: "And I'm not just talking about\nthe melody."
+    t: "Y no me refiero sólo a la melodía."
+  - o: "The more you read into the\nlyrics,"
+    t: "Cuanto más lees la letra,"
+  - o: "the more you appreciate their\ncomplexity."
+    t: "más aprecias su complejidad."
+  - o: "I had so much fun singing\nthem!"
+    t: "¡Me divertí mucho cantándolas!"
+  - o: "Once you've listened to them\nall, you gotta tell me what\nyou think."
+    t: "Una vez que las hayas escuchado todas, tienes que decirme lo que piensas."
+  - o: "And then we should go to\nkaraoke again!"
+    t: "¡Y luego deberíamos volver al karaoke!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "What did you think of it?"
+    t: "¿Qué te pareció?"
+
+  - o: "So, have you had a chance to\nlisten to those songs yet?"
+    t: "Entonces, ¿ya tuviste la oportunidad de escuchar las canciones?"
+
+  # C1
+  - o: "Yup, heard 'em all"
+    t: "Sí, las escuché todas"
+  - o: "Whoa, I only just sent them."
+    t: "Guau, si apenas te las envie."
+  - o: "And you already listened to\nevery single one?"
+    t: "¿Y ya escuchaste todas?"
+
+  # C2
+  - o: "I listened to a few"
+    t: "Escuché algunas"
+
+  - o: "That's great! I wholeheartedly\nrecommend each and every one\nof them."
+    t: |-
+      ¡Genial!
+      Recomiendo de todo corazón todas y cada una de ellas.
+  - o: "So, were there any in\nparticular you liked?"
+    t: "Entonces, ¿hubo alguna en particular que te haya gustado?"
+
+  # C1
+  - o: "The drama theme song"
+    t: "El tema musical del drama"
+
+  # C2
+  - o: "The commercial song"
+    t: "La canción comercial"
+
+  - o: "I love that one too!"
+    t: "¡A mí también me encanta esa!"
+  - o: "It's super famous and popular,"
+    t: "Es súper famosa y popular,"
+  - o: "so I was really stuck on how\nto sing it in my style."
+    t: "así que estaba realmente estancada en cómo cantarla en mi estilo."
+  - o: "But I ended up being able to\nrecord something I was proud\nof."
+    t: "Pero al final pude grabar algo de lo que estaba orgullosa."
+  - o: "Although, there's a sad side\nto this story too..."
+    t: "Aunque, esta historia también tiene un lado triste..."
+  - o: "I'll tell you about it another\ntime."
+    t: "Te lo contaré en otra ocasión."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Could I get some advice?"
+    t: "¿Podría recibir algún consejo?"
+
+  - o: "Could I ask you for some advice on something?"
+    t: "¿Puedo pedirte algún consejo sobre algo?"
+  - o: "Dad seems pretty bored in his hospital room every day."
+    t: "Papá parece bastante aburrido en su habitación del hospital todos los días."
+  - o: "Is there something he could do to pass the time while he's in the hospital?"
+    t: "¿Hay algo que pueda hacer para pasar el tiempo mientras está en el hospital?"
+
+  # C1
+  - o: "Read books?"
+    t: "¿Leer libros?"
+  - o: "Books, huh? I don't think I've seen Dad reading very often."
+    t: |-
+      Libros, ¿eh?
+      No creo haber visto a papá leer muy a menudo.
+  - o: "Oh, but he does watch a lot of TV shows and movies..."
+    t: "Oh, pero él ve muchos programas de televisión y películas..."
+  - o: "I wonder if any of them are based on novels..."
+    t: "Me pregunto si alguno de ellos esté basado en una novela..."
+  - o: "I'll see if I can find any books Dad might like at the bookstore."
+    t: "Veré si puedo encontrar algún libro que le guste a papá en la librería."
+
+  # C2
+  - o: "Watch movies?"
+    t: "¿Ver películas?"
+
+  - o: "Thanks for your input, {{A}}-kun!"
+    t: "¡Gracias por tu aporte, {{A}}-kun!"
+  - o: "Hope we can talk some more later, okay?"
+    t: "Espero que podamos hablar un poco más más tarde, ¿vale?"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Original vs my cover"
+    t: "Original vs mi cover"
+
+  - o: "Picking up where I left off..."
+    t: "Continuando donde lo dejé..."
+  - o: "When I put that song cover\nout,"
+    t: "Cuando saqué la cover de esa canción,"
+  - o: "there was a war in the\ncomments section."
+    t: "Hubo una guerra en la sección de comentarios."
+  - o: "People were arguing over\nwhether the original or cover\nversion was better."
+    t: "La gente discutía sobre si era mejor la versión original o mi cover."
+  - o: "It made me really sad."
+    t: "Me puso muy triste."
+
+  - o: "When it comes to opinions, I\nknow it's all subjective."
+    t: "Cuando se trata de opiniones, sé que todo es subjetivo."
+  - o: "But watching the original\ngetting attacked on my\nchannel,"
+    t: "Pero al ver cómo atacan al original en mi canal,"
+  - o: "it made me feel responsible\nfor the whole thing."
+    t: "Me hizo sentir responsable de todo el asunto."
+  - o: "That was my first experience\nof the scary side of singing\nonline."
+    t: "Esa fue mi primera experiencia del lado aterrador de cantar en línea."
+  - o: "Because no matter how much\npositive energy I put into my\nsongs,"
+    t: "Porque no importa cuánta energía positiva ponga en mis canciones,"
+  - o: "they can easily be turned into\nammunition to hurt others..."
+    t: "pueden convertirse fácilmente en munición para herir a otros..."
+  - o: "Even now, I still think about\nthat."
+    t: "Incluso ahora sigo pensando en eso."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Voice training foundations"
+    t: "Fundamentos del entrenamiento de la voz"
+
+  - o: "You know, I've been going over\nbasic vocal exercises\nrecently!"
+    t: "Sabes, ¡he estado repasando ejercicios vocales básicos recientemente!"
+  - o: "From now on, I'll be singing\nlive more often."
+    t: "A partir de ahora cantaré en vivo más a menudo."
+  - o: "What's more..."
+    t: "Es más..."
+  - o: "I may even get back into\nposting on my channel again."
+    t: "Incluso puede que vuelva a publicar en mi canal."
+  - o: "But if someone says I sound a\nlittle rusty,"
+    t: "Pero si alguien dice que sueno un poco oxidada,"
+  - o: "I might be too discouraged to\npick myself up again."
+    t: "Puede que esté demasiado desanimada para levantarme de nuevo."
+
+  # C1
+  - o: "No one will say that."
+    t: "Nadie dirá eso."
+  - o: "I knew you'd say something\nlike that, {{A}}-san."
+    t: "Sabía que dirías algo así, {{A}}-san."
+
+  - o: "But you don't have to baby me\nanymore."
+    t: "Pero ya no tienes que cuidarme más."
+  - o: "There was a time when I'd\naccept your kind words without\na second thought,"
+    t: "Hubo un tiempo en el que aceptaba tus amables palabras sin pensarlo dos veces."
+  - o: "and hold onto them like a lifeline..."
+    t: "Y aferrarme a ellas como un salvavidas..."
+  - o: "But now I've got a bit more of\nmy strength back. You can be\nhonest with me."
+    t: |-
+      Pero ahora he recuperado un poco más de mis fuerzas.
+      Puedes ser honesto conmigo.
+  - o: "Anyway, I hope you'll trust in\nmy strength and support my\nefforts to improve."
+    t: "De todos modos, espero que confíes en mi fuerza y ​​apoyes mis esfuerzos por mejorar."
+
+  # C1
+  - o: "Rooting for you."
+    t: "Te estaré apoyando."
+
+  # C2
+  - o: "Go get 'em!"
+    t: "¡Ve por ellos!"
+  - o: "Yessir! I'll give it my all!"
+    t: "¡Sí señor! ¡Lo daré todo!"
+
+  - o: "Then someday, I can sing even\nbetter for my fans!"
+    t: "Entones, algún día, ¡podré cantar incluso mejor para mis fans!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "It's destiny...!"
+    t: "¡Es el destino...!"
+
+  - o: "It's definitely destiny! It's really real!"
+    t: |-
+      ¡Definitivamente es el destino!
+      ¡Es realmente real!
+  - o: "Meeting someone as great as you proves it."
+    t: "Conocer a alguien tan genial como tú lo demuestra."
+  - o: "Good thing I'm a believer kyun! Don't you think so too, {{A}}-sama?"
+    t: |-
+      ¡Qué bueno que soy una creyente kyun!
+      ¿No lo cree usted también, {{A}}-sama?
+
+  # C1
+  - o: "I'm a believer."
+    t: "Soy un creyente."
+
+  # C2
+  - o: "Definitely destiny."
+    t: "Definitivamente el destino."
+  - o: "Right!? Right!? Of course Ichigo's prince understands!"
+    t: |-
+      ¿¡Verdad!? ¿¡Verdad!?
+      ¡Por supuesto que el príncipe de Ichigo lo entiende!
+
+  - o: "Destiny brought us together! We were meant to be!"
+    t: |-
+      ¡El destino nos unió!
+      ¡Estábamos destinados a serlo!
+
+  #--------------------------------------------------------------------------------------
+  - o: "Running the shop..."
+    t: "Dirigiendo la tienda..."
+
+  - o: "Running the shop was harder than I realized..."
+    t: "Dirigir la tienda fue más difícil de lo que pensaba..."
+  - o: "I'm still helping out there."
+    t: "Todavía estoy ayudando allí."
+  - o: "I thought I could handle it by myself while Dad is gone."
+    t: "Pensé que podría hacerlo yo solo mientras papá no estuviera."
+  - o: "But I had no idea what I was getting into."
+    t: "Pero no tenía idea en lo que me estaba metiendo."
+  - o: "Dad is really incredible. I can't believe it took me until today to realize that."
+    t: |-
+      Papá es realmente increíble.
+      No puedo creer que haya tardado hasta hoy en darme cuenta de eso.
+
+  # C1
+  - o: "I can come help."
+    t: "Puedo venir a ayudar."
+
+  - o: "It's so nice of you to offer."
+    t: "Es muy amable de tu parte ofrecerte."
+  - o: "But you don't have to worry."
+    t: "Pero no tienes que preocuparte."
+  - o: "I've been getting used to it, so now things are going pretty smoothly."
+    t: "Me he ido acostumbrando, así que ahora todo va bastante bien."
+  - o: "Do you really mean that? You don't have to worry, though."
+    t: |-
+      ¿Realmente querías decir eso?
+      Pero no tienes de qué preocuparte.
+  - o: "That's not why I was messaging you just now."
+    t: "No es por eso que te estaba enviando mensajes hace un momento."
+  - o: "I just felt like talking to you, is all."
+    t: "Sólo tenía ganas de hablar contigo, eso es todo."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Thanks for today."
+    t: "Gracias por hoy."
+
+  - o: "Thanks so much for today, {{A}}-kun."
+    t: "Muchas gracias por hoy, {{A}}-kun."
+  - o: "I was trying to carry so much all on my own..."
+    t: "Estaba tratando de cargar con tantas cosas por mi cuenta..."
+  - o: "I just ended up causing the people around me to worry."
+    t: "Terminé causando que la gente a mi alrededor se preocupara."
+  - o: "I need to remember to ask for help when I need it."
+    t: "Necesito recordar pedir ayuda cuando la necesite."
+  - o: "But what kind of things could I ask for?"
+    t: "¿Pero qué tipo de cosas podría pedir?"
+
+  # C1
+  - o: "Changing a light bulb?"
+    t: "¿Cambiar una bombilla?"
+
+  # C2
+  - o: "Going grocery shopping?"
+    t: "¿Ir de compras?"
+  - o: "That might be a bit much... I'd feel so bad asking for something like that."
+    t: "Quizás sea demasiado... Me sentiría muy mal pidiendo algo así."
+  - o: "Maybe if it's something small and they don't have to go out of their way for me..."
+    t: "Tal vez si es algo pequeño y no tengan que molestarse por mí..."
+
+  - o: "Yeah, that's exactly the kind of thing I always struggle with."
+    t: "Sí, ese es exactamente el tipo de cosas con las que siempre lucho."
+  - o: "That's why I need to just learn to ask for help."
+    t: "Por eso necesito aprender a pedir ayuda."
+  - o: "Just watch, {{A}}-kun! I'm going to learn to rely on others!"
+    t: |-
+      ¡Solo mira, {{A}}-kun!
+      ¡Voy a aprender a confiar en los demás!
+
+  #--------------------------------------------------------------------------------------
+  - o: "Listen to this!"
+    t: "¡Escucha esto!"
+
+  - o: "Listen to this, {{A}}-kun!"
+    t: "¡Escucha esto, {{A}}-kun!"
+  - o: "I've got big news! You'll never guess!"
+    t: |-
+      ¡Tengo una gran noticia!
+      ¡Nunca lo adivinarás!
+  - o: "Today, I was able to ask someone to do something for me!"
+    t: "¡Hoy pude pedirle a alguien que hiciera algo por mí!"
+  - o: "Wataru-kun was heading out to do some shopping."
+    t: "Wataru-kun se dirigía a hacer algunas compras."
+  - o: "And I just remembered I had used up my three-color ballpoint pen."
+    t: "Y recordé que se había agotado mi bolígrafo de tres colores."
+  - o: "So I summoned up my courage and asked him to pick one up for me while he was out."
+    t: "Así que me armé de valor y le pedí que me comprara uno mientras él estaba fuera."
+  - o: "And he said it was fine and did it for me!"
+    t: "¡Y él dijo que estaba bien y lo hizo por mí!"
+  - o: "Isn't that amazing, {{A}}-kun?"
+    t: "¿No es asombroso, {{A}}-kun?"
+
+  # C1
+  - o: "It's a real revolution."
+    t: "Es una verdadera revolución."
+
+  # C2
+  - o: "We should put up a plaque."
+    t: "Deberíamos enmarcarlo."
+  - o: "That's probably taking it too far... But I'm really proud of myself!"
+    t: "Probablemente sea ir demasiado lejos... ¡Pero estoy muy orgullosa de mí misma!"
+
+  - o: "I just needed to find some confidence and ask someone for help."
+    t: "Sólo necesitaba encontrar algo de confianza y pedir ayuda a alguien."
+  - o: "Okay! I should keep asking him to do more things for me! Wait, maybe that's not right..."
+    t: |-
+      ¡Bueno!
+      ¡Debería seguir pidiéndole que haga más cosas por mí!
+      Espera, tal vez eso no esté bien...
+
+  #--------------------------------------------------------------------------------------
+  - o: "My sweet prince!"
+    t: "¡Mi dulce príncipe!"
+
+  - o: "Time for a berry important quiz! What is Ichigo thinking about right now?"
+    t: |-
+      ¡Es hora de una pregunta baya importante!
+      ¿En qué está pensando ahora Ichigo?
+  - o: "Your time starts now!"
+    t: "¡El tiempo comienza ahora!"
+
+  # C1
+  - o: "Your prince."
+    t: "Tu príncipe."
+
+  # c2
+  - o: "Meat cutlets."
+    t: "Chuletas de carne."
+  - o: "No way! How'd you know? I was just thinking about wanting to eat one with you!"
+    t: |-
+      ¡De ninguna manera!
+      ¿Cómo lo supiste?
+      ¡Estaba pensando en querer comer unas contigo!
+
+  - o: "My perfect prince knows me so well."
+    t: "Mi príncipe perfecto me conoce muy bien."
+  - o: "I hope you'll think of Ichigo always ♪"
+    t: "Espero que siempre pienses en Ichigo ♪"
+
+  #--------------------------------------------------------------------------------------
+  - o: "My stomach hurts..."
+    t: "Me duele el estomago..."
+  - o: "{{A}}-san... My stomach\nhurts and I don't feel well..."
+    t: "{{A}}-san... Me duele el estómago y no me siento bien..."
+
+  # C1
+  - o: "Do you need my help?"
+    t: "¿Necesitas mi ayuda?"
+
+  - o: "Oh, no, it's nothing serious.\nI'm not hurt or anything, I\nwas just working out my abs."
+    t: |-
+      Oh, no, no es nada grave.
+      No estoy herida ni nada, solo estaba ejercitando mis abdominales.
+  - o: "I heard that those muscles are\nimportant for supporting your\nvoice."
+    t: "Escuché que esos músculos son importantes para sostener tu voz."
+  - o: "I used some of my grandma's\nsports equipment, and now\nthey're seriously aching."
+    t: "Utilicé algunos de los equipos deportivos de mi abuela y ahora me duelen mucho."
+  - o: "Getting out of bed hurt so\nmuch, I had to text you to\ndistract myself from the pain."
+    t: "Levantarme de la cama me dolió tanto que tuve que enviarte un mensaje para distraerme del dolor."
+
+  # c1
+  - o: "Pain means it's working."
+    t: "El dolor significa que está funcionando."
+
+  - o: "To think I'd be done in by my\ngrandma's training\nequipment..."
+    t: "Pensar que el equipo de entrenamiento de mi abuela me acabaría..."
+  - o: "I really didn't see this\ncoming."
+    t: "Realmente no lo vi venir."
+  - o: "I don't know what to do. I\nhave PT today..."
+    t: |-
+      No sé qué hacer.
+      Tengo terápia hoy...
+  - o: "And I can't skip it."
+    t: "Y no puedo saltarmela."
+  - o: "But my muscles ache so bad,\nI'm worried I'll struggle\nwalking even more."
+    t: "Pero me duelen tanto los músculos que me preocupa tener aún más dificultades para caminar."
+  - o: "If you know of a good way to\nrelieve pain, please let me\nknow."
+    t: "Si conoces una buena forma de aliviar el dolor, hazmelo saber."
+
+  #--------------------------------------------------------------------------------------
+  - o: "At the doctor today..."
+    t: "Hoy en el médico..."
+
+  - o: "Oh, you know, my doctor\npraised me today!"
+    t: "¡Oh, sabes, mi médico me elogió hoy!"
+  - o: "No only has my condition\nstabilized..."
+    t: "No sólo mi condición se ha estabilizado..."
+  - o: "But apparently I'm looking a\nlot happier too!"
+    t: "¡Pero aparentemente yo también me veo mucho más feliz!"
+  - o: "If that wasn't enough, my\ngrandma just said the exact\nsame thing!"
+    t: "Si eso no fuera suficiente, ¡mi abuela acaba de decir exactamente lo mismo!"
+  - o: "Am I really changing?"
+    t: "¿Estoy realmente cambiando?"
+
+  # C1
+  - o: "Yeah, you are."
+    t: "Sí, lo eres."
+
+  # C2
+  - o: "You're still cute as ever."
+    t: "Sigues siendo linda como siempre."
+  - o: "Um... {{A}}-san?"
+    t: "Um... ¿{{A}}-san?"
+  - o: "You know that's not what I was\ntalking about, right?"
+    t: "Sabes que no estaba hablando de eso, ¿verdad?"
+
+  - o: "Anyway, I'm doing better, and\nit's all because of you."
+    t: "De todos modos, estoy mejor y todo es gracias a ti."
+  - o: "I'll have to thank you\nproperly later!"
+    t: "¡Tendré que agradecerte como es debido más tarde!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "This is Katayama."
+    t: "Soy Katayama."
+
+  - o: "Thank you for your contact information."
+    t: "Gracias por tu información de contacto."
+
+  # C1
+  - o: "Looking forward to your support."
+    t: "Espero contar con su ayuda."
+
+  # C2
+  - o: "I've been a little worried about your health recently."
+    t: "Últimamente he estado un poco preocupada por tu salud."
+
+  - o: "Let me know if there's anything you need."
+    t: "Déjame saber si hay algo que necesites."
+
+  #--------------------------------------------------------------------------------------
+  - o: "My cute voice..."
+    t: "Mi linda voz..."
+
+  - o: "I got into voice acting because I love my cute voice."
+    t: "Me metí en la actuación de voz porque amo mi linda voz."
+  - o: "But because it's my job, I'll have to take roles I don't like at some point, right?"
+    t: "Pero como es mi trabajo, tendré que asumir roles que no me gustan en algún momento, ¿verdad?"
+  - o: "Ichigo's a professional. I can't just turn down roles I don't want, can I?"
+    t: |-
+      Ichigo es una profesional.
+      No puede simplemente rechazar papeles que no quiere, ¿verdad?
+
+  # C1
+  - o: "Cross that bridge later."
+    t: "Cruza ese puente más tarde."
+
+  # C2
+  - o: "Being a V.A. seems tough."
+    t: "Ser un V.A. parece duro."
+  - o: "Right? A lot of it's not like I imagine it'd be."
+    t: |-
+      ¿Verdad?
+      Mucho de esto no es como me imaginé que sería.
+
+  - o: "But still, I love being a voice actor!"
+    t: "Pero aún así, ¡me encanta ser actor de voz!"
+  - o: "Thanks for listening! I hope I can keep coming to you for advice kyun."
+    t: |-
+      ¡Gracias por escucharme!
+      Espero poder seguir acudiendo a ti en busca de consejos, kyun.
+
+  #--------------------------------------------------------------------------------------
+  - o: "How are you doing?"
+    t: "¿Cómo estás?"
+
+  - o: "How have you been? Are you getting proper sleep?"
+    t: |-
+      ¿Cómo has estado?
+      ¿Estás durmiendo lo suficiente?
+
+  # C1
+  - o: "Like a baby."
+    t: "Como un bebe."
+
+  - o: "You seem like you've been more tired recently, so I was concerned."
+    t: "Parece que has estado más cansado últimamente, así que estaba preocupada."
+  - o: "Please be sure to take care of your health."
+    t: "Por favor asegúrate de cuidar tu salud."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Dno't dserve 2 live...  "
+    t: "No mrezk vvir..."
+
+  - o: "im wirthless. ichigors in teh trash. sorry T-T"
+    t: |-
+      no valgo nada.
+      Ichigo a lah basurah.
+      lo siento T-T
+  - o: "this is ehy i fail all my aduitions. bc im garvage"
+    t: |-
+      por ezo fayo todas mis audiones.
+      xq soy bazura
+  - o: "i knew it woukd turn out this way bc my voice is garbage and i look like garbave haha"
+    t: "Savía ke termnaría azí xq mi voz es bazura y me veo komo bazura jaja"
+
+  # C1
+  - o: "You're cute."
+    t: "Eres linda."
+
+  # C2
+  - o: "You're really cute."
+    t: "Eres realmente linda."
+
+  - o: "really!1!!??!? im cute!?!?"
+    t: "De verdad!1!!??!? ¿¡¿¡Soy linda!?!?"
+  - o: "Phew! Sorry about that! I feel better now kyun! Thank you, my prince!"
+    t: "¡Uff! ¡Lo siento por esto! ¡Ya me siento mejor kyun! ¡Gracias, mi príncipe!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "I heard something..."
+    t: "Escuché algo..."
+
+  - o: "So, I heard the neighbors talking just now..."
+    t: "Entonces, acabo de escuchar a los vecinos hablar..."
+  - o: "They mention you a lot, {{A}}-kun."
+    t: "Te mencionaron bastante, {{A}}-kun."
+  - o: "They say you're very observant and have a mature outlook."
+    t: "Dicen que eres muy observador y tienes una actitud madura."
+
+  # C1
+  - o: "It's a bit embarrassing..."
+    t: "Es un poco vergonzoso..."
+  - o: "Ahaha, I thought you'd say something like that!"
+    t: "¡Jajaja, pensé que dirías algo así!"
+
+  # C2
+  - o: "They really said that?"
+    t: "¿De verdad dijeron eso?"
+
+  - o: "But they always end up asking the same thing..."
+    t: "Pero siempre terminan preguntando lo mismo..."
+  - o: "They want to know what our relationship is."
+    t: "Quieren saber cuál es nuestra relación."
+  - o: "I never know how to explain it, so I just dodge the question."
+    t: "Nunca sé cómo explicarlo, así que simplemente evito la pregunta."
+  - o: "It's tough. I wish I knew how to respond."
+    t: |-
+      Es duro.
+      Ojalá supiera cómo responder.
+
+  #--------------------------------------------------------------------------------------
+  - o: "The neighbors have been helping..."
+    t: "Los vecinos han estado ayudando..."
+
+  - o: "Everyone in the neighborhood has been helping out at the shop."
+    t: "Todos en el vecindario han estado ayudando en la tienda."
+  - o: "I'm always impressed, but..."
+    t: "Siempre estoy impresionada, pero..."
+  - o: "They've all learned their way around faster than I expected."
+    t: "Todos han aprendido a manejarse más rápido de lo que esperaba."
+  - o: "Like when to clear the table after the bill has been paid, little things like that."
+    t: "Como cuándo limpiar la mesa después de que pagan la factura, pequeñas cosas así."
+  - o: "I don't have to tell them a thing and they keep everything running smoothly."
+    t: "No tengo que decirles nada y mantienen todo funcionando sin problemas."
+  - o: "Grown-ups really are dependable. They're amazing..."
+    t: |-
+      Los adultos realmente son confiables.
+      Son increíbles...
+
+  # C1
+  - o: "They really care about that place."
+    t: "Realmente se preocupan por ese lugar."
+  - o: "I guess so. Our shop must be really important to them."
+    t: |-
+      Supongo que sí.
+      Nuestra tienda debe ser muy importante para ellos.
+
+  # C2
+  - o: "It's because they appreciate you."
+    t: "Es porque te aprecian."
+
+  - o: "And since the neighbors are working so hard to keep the shop running..."
+    t: "Y como los vecinos están trabajando tan duro para mantener la tienda en funcionamiento..."
+  - o: "I've been able to focus on studying, so that's good news."
+    t: "He podido concentrarme en estudiar, así que son buenas noticias."
+  - o: "Of course, it's thanks to you that all this happened."
+    t: "Por supuesto, es gracias a ti que todo esto sucedió."
+
+  #--------------------------------------------------------------------------------------
+  - o: "You've accompanied me on..."
+    t: "Me has acompañado en..."
+
+  - o: "You've accompanied me on quite a few patrols so far."
+    t: "Me has acompañado en bastantes patrullas hasta ahora."
+  - o: "But has it been a burden on you at all?"
+    t: "¿Pero ha sido una carga para tí?"
+
+  # C2
+  - o: "Actually, it's been fun."
+    t: "De hecho, ha sido divertido."
+  - o: "I see. That's a relief. Thank you."
+    t: "Ya veo. Eso es un alivio. Gracias."
+
+  - o: "I'll be asking for your help again in the future, so until then."
+    t: "Volveré a pedir tu ayuda en el futuro, así que hasta entonces."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Hey there　　　　"
+    t: "Hola"
+
+  - o: "Hey there. This is Matsukata."
+    t: |-
+      Hola.
+      Soy Matsukata.
+  - o: "I thought I'd say hi, since we\nswapped numbers and all."
+    t: "Pensé en saludarte, ya que intercambiamos números y tal."
+  - o: "I feel weirdly nervous about this for some reaseon..."
+    t: "Me siento raramente nerviosa sobre esto por alguna razón..."
+
+  # C2
+  - o: "We haven't said anything yet..."
+    t: "Aún no hemos dicho nada..."
+
+  - o: "I mean, it's just... Should I\nreally be texting a high\nschooler?"
+    t: "Quiero decir, es solo que... ¿realmente debería enviarle mensajes de texto a un estudiante de secundaria?"
+  - o: "Am I overthinking this?\nAnyways, let's talk later."
+    t: "¿Estoy pensando demasiado en esto? De todos modos, hablemos más tarde."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Any difficulties living alone?"
+    t: "¿Alguna dificultad viviendo solo?"
+
+  - o: "Are you facing any difficulties in living on your own?"
+    t: "¿Tienes alguna dificultad viviendo solo?"
+
+  # C2
+  - o: "Every day is fun."
+    t: "Cada día es divertido."
+  - o: "I see. That's good then."
+    t: |-
+      Ya veo.
+      Eso está bien entonces.
+
+  - o: "I try to avoid being too nosy,"
+    t: "Trato de evitar ser demasiado entrometida,"
+  - o: "but as your teacher I worry."
+    t: "pero como tu profesora me preocupo."
+
+  # C2
+  - o: "I appreciate your concern for me."
+    t: "Aprecio tu preocupación por mí."
+  - o: "Thank you. I'm relieved to hear you say that."
+    t: |-
+      Gracias.
+      Me alivia oírte decir eso.
+
+  - o: "Anyway, sorry to trouble you."
+    t: "De todos modos, lamento molestarte."
+  - o: "I'll see you at school."
+    t: "Te veré en la escuela."
+
+  #--------------------------------------------------------------------------------------
+  - o: "My sweet prince..."
+    t: "Mi dulce príncipe..."
+
+  - o: "Um, {{A}}-sama?"
+    t: "Um, ¿{{A}}-sama?"
+  - o: "Do my kyuns make you kyun kyun?"
+    t: "¿Mis kyuns te hacen kyun kyun?"
+  - o: "I want to kyun kyun to your kyun too!"
+    t: "¡Yo también quiero sentir kyun kyun con tu kyun!"
+
+  # C1
+  - o: "No way, kyun."
+    t: "De ninguna manera, kyun."
+
+  # C2
+  - o: "Sure, kyoon."
+    t: "Claro, kyoon."
+  - o: "Silly prince! You spelled it wrong kyun!"
+    t: |-
+      ¡Príncipe tonto!
+      ¡Lo escribiste mal kyun!
+  - o: "Ah, but kyoon is kind of cute too maybe?"
+    t: "Ah, pero kyoon también es como lindo, ¿tal vez?"
+
+  - o: "You really are so silly, my prince!"
+    t: "¡Realmente eres tan tontito, mi príncipe!"
+  - o: "Keep making me kyun kyun lots and lots, okay?"
+    t: "Sigue haciéndome sentir kyun kyun muchísimo, ¿vale?"
+  - o: "I'll hold you to it kyun ♪"
+    t: "Te tomaré la palabra kyun ♪"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Studying with Ozaki-san"
+    t: "Estudiando con Ozaki-san"
+
+  - o: "Ozaki-san has been helping me out with studying."
+    t: "Ozaki-san me ha estado ayudando con mis estudios."
+  - o: "I feel like I'm seeing better results already."
+    t: "Siento que ya estoy viendo mejores resultados."
+  - o: "Her guidance is helping me get even closer to my dream."
+    t: "Su guía me está ayudando a acercarme aún más a mi sueño."
+
+  # C1
+  - o: "Her experience definitely helps."
+    t: "Su experiencia definitivamente ayuda."
+  - o: "She's showing me how it's useful for her work as a nurse..."
+    t: "Ella me está mostrando lo útil que es para su trabajo como enfermera..."
+
+  # C2
+  - o: "My help wasn't enough?"
+    t: "¿Mi ayuda no fue suficiente?"
+
+  - o: "So now I really can't slack off."
+    t: "Así que ahora realmente no puedo aflojar."
+  - o: "Between the two of you, you've made things a lot easier for me to understand."
+    t: "Entre ustedes dos, me han hecho las cosas mucho más fáciles de entender."
+  - o: "I feel lucky to have such great teachers!"
+    t: "¡Me siento muy afortunada por tener tan buenos maestros!"
+  - o: "So let's study together again sometime!"
+    t: "¡Así que algún día volvamos a estudiar juntos!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Studying..."
+    t: "Estudiando..."
+
+  - o: "I used to think studying was something to do alone, not with someone else."
+    t: "Solía ​​pensar que estudiar era algo que se podía hacer solo, no con otra persona."
+  - o: "But lately I've been thinking that's not the case."
+    t: "Pero últimamente he estado pensando que ese no es el caso."
+  - o: "Since studying was something I did for my own benefit..."
+    t: "Ya que estudiar era algo que hacía para mi propio beneficio..."
+  - o: "I felt like I was taking up other people's time by asking for help."
+    t: "Sentí que estaba quitando el tiempo de otras personas al pedirles ayuda."
+  - o: "Maybe I just naturally assumed."
+    t: "Tal vez simplemente lo asumí naturalmente."
+
+  # C1
+  - o: "What do you think now?"
+    t: "¿Qué piensas ahora?"
+  - o: "Of course, I don't feel that way anymore."
+    t: "Por supuesto, ya no me siento así."
+
+  # C2
+  - o: "You don't have to worry about that."
+    t: "No tienes que preocuparte por eso."
+
+  - o: "You and Ozaki-san both..."
+    t: "Ozaki-san y tú, ambos..."
+  - o: "You've been so generous with your time."
+    t: "Habéis sido generosos con vuestro tiempo."
+  - o: "So it encourages me to make sure I get results."
+    t: "Así que eso me motiva a asegurarme de obtener resultados."
+  - o: "I have to achieve my dream of becoming a great nurse, no matter what."
+    t: "Tengo que cumplir mi sueño de convertirme en una gran enfermera, pase lo que pase."
+  - o: "So I can't let myself slack off!"
+    t: "¡Así que no puedo permitirme bajar la guardia!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "After crêpes with you..."
+    t: "Después de las crêpes contigo..."
+
+  - o: "After eating crêpes the other day"
+    t: "Después de comer crepes el otro día"
+  - o: "I've become completely hooked."
+    t: "Me he enganchado por completo."
+  - o: "I sometimes go back to that same shop."
+    t: "A veces vuelvo a esa misma tienda."
+  - o: "There's a new flavor coming out soon that looks really good."
+    t: "Pronto saldrá un nuevo sabor que tiene muy buena pinta."
+  - o: "I'd love to ask you to go again, but"
+    t: "Me encantaría pedirte que fueras otra vez, pero"
+  - o: "If someone at school were to find out, it might cause you even more unnecessary trouble."
+    t: "Si alguien en la escuela se enterara, podría causarte aún más problemas innecesarios."
+  - o: "What to do..."
+    t: "¿Qué hago...?"
+
+  # C1
+  - o: "Let's coordinate our stories."
+    t: "Coordinemos nuestras historias."
+  - o: "Yes, that sounds like a good idea."
+    t: "Sí, parece una buena idea."
+
+  # C2
+  - o: "You can go in disguise."
+    t: "Puedes ir de incognito."
+
+  - o: "If we rush to come up with an excuse, it'll end badly."
+    t: "Si nos apresuramos a encontrar una excusa, terminará mal."
+  - o: "Okay, let's go with that strategy then."
+    t: "Bien, entonces sigamos con esa estrategia."
+
+  #--------------------------------------------------------------------------------------
+  - o: "I thought this for a while..."
+    t: "Pensé esto por un tiempo..."
+
+  - o: "I've thought this for a while, but..."
+    t: "He pensado esto por un tiempo, pero..."
+  - o: "You have such a nice voice kyun!"
+    t: "¡Tienes una voz tan bonita, kyun!"
+  - o: "But what do you think, {{A}}-sama? Do you like your own voice?"
+    t: "¿Pero qué piensa usted, {{A}}-sama? ¿Te gusta tu propia voz?"
+
+  # C1
+  - o: "Dunno."
+    t: "No sé."
+  - o: "I get it. It's hard to tell"
+    t: "Lo entiendo. Es dificil decir"
+  - o: "what your own voice sounds like."
+    t: "cómo suena tu propia voz."
+
+  - o: "But! But... Hmmmm..."
+    t: "¡Pero! Pero... Mmmm..."
+  - o: "Ichigo loves your voice the way it is..."
+    t: "Ichigo ama tu voz tal como es..."
+  - o: "I don't want my prince to change it! But only if it's okay with you!"
+    t: "¡No quiero que mi príncipe la cambie! ¡Pero sólo si te parece bien!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "I'll be over tonight."
+    t: "Estaré ahí esta noche."
+
+  - o: "I'm on a tight budget, so I'll probably only get the cheap stuff."
+    t: "Tengo un presupuesto ajustado, así que probablemente sólo compre cosas baratas."
+
+  # C1
+  - o: "Is this for a home visit...?"
+    t: "¿Esto es para una visita a domicilio...?"
+
+  # C2
+  - o: "Are you confusing me with someone?"
+    t: "¿Me estás confundiendo con alguien?"
+  - o: "Crap, I screwed up!"
+    t: "¡Mierda, la cagué!"
+
+  - o: "I meant to send that to someone else. I'm sorry."
+    t: "Quería enviárselo a otra persona. Lo lamento."
+  - o: "I was trying to message the bar owner..."
+    t: "Estaba intentando enviarle un mensaje a la dueña del bar..."
+  - o: "I messed up at work and I've been down about it all day…"
+    t: "Me equivoqué en el trabajo y estuve deprimida todo el día..."
+
+  # C1
+  - o: "Even teachers can make mistakes?"
+    t: "¿Incluso los profesores cometen fallos?"
+  - o: "I'm only human, so of course it happens sometimes."
+    t: "Soy sólo un ser humano, así que, por supuesto, sucede a veces."
+
+  # C2
+  - o: "Wanna talk about it?"
+    t: "¿Quieres hablar de ello?"
+
+  - o: "Seriously though, I've been making so many mistakes today it's honestly laughable."
+    t: "En serio, he estado cometiendo tantos errores hoy que, sinceramente, es ridículo."
+  - o: "But beating myself up about it is stupid."
+    t: "Pero castigarme por eso es una estupidez."
+  - o: "I think I'm feeling a little better now. Thank you."
+    t: "Creo que me siento un poco mejor ahora. Gracias."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Students like you..."
+    t: "Estudiantes como tú..."
+
+  - o: "So, like... What do students\nlike you get up to these days?"
+    t: "Entonces, como... ¿Qué hacen los estudiantes como tú estos días?"
+  - o: "I mean, what do you do with\nyour classmates, {{A}}?\nLike, with your friends..."
+    t: |-
+      Quiero decir, ¿qué haces con tus compañeros de clase, {{A}}?
+      Como, con tus amigos...
+  - o: "I didn't really mean anything\nby that."
+    t: "Realmente no quise decir nada con eso."
+
+  # C1
+  - o: "I'm in a club..."
+    t: "Estoy en un club..."
+
+  # C2
+  - o: "We play games..."
+    t: "Jugamos juegos..."
+  - o: "Playing games with your\nfriends? Sounds fun. Reminds\nme of my school days..."
+    t: |-
+      ¿Jugando con tus amigos?
+      Suena divertido.
+      Me recuerda a mis días de escuela...
+
+  - o: "I'm happy you still made time\nfor me with all of that going\non."
+    t: "Me alegra que aún hayas hecho tiempo para mí con todo lo que está pasando."
+  - o: "Oh, and say hi to Yui for me\nlater, okay?"
+    t: "Ah, y saluda a Yui de mi parte más tarde, ¿vale?"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Neighborhood kids"
+    t: "Los niños del barrio"
+
+  - o: "Today I was taking care of the neighborhood kids again."
+    t: "Hoy estuve nuevamente cuidando a los niños del barrio."
+  - o: "Even the kids are trying to be considerate of me."
+    t: "Incluso los niños estaban intendo ser considerados conmigo."
+  - o: "Maybe they heard it from their moms and dads..."
+    t: "Quizás lo escucharon de sus padres..."
+  - o: "But either way, they must have heard what's going on."
+    t: "Pero de cualquier manera, deben haber escuchado lo que está pasando."
+  - o: "They said they'd be good and play by themselves..."
+    t: "Dijeron que serían buenos y jugarían solos..."
+  - o: "...and I could just study by myself on the bench if I wanted."
+    t: "...y que podía estudiar en el banco si quisiera."
+
+  # C1
+  - o: "Those are some really nice kids."
+    t: "Son unos niños realmente buenos."
+
+  # C2
+  - o: "They really care about you."
+    t: "Realmente se preocupan por ti."
+  - o: "I was a bit surprised, but I understood. I love all of them, too."
+    t: "Me sorprendió un poco, pero lo entiendo. Yo también los quiero a todos."
+
+  - o: "But I ended up playing together with everyone, anyway."
+    t: "Pero de todos modos terminé jugando junto con todos."
+  - o: "I told them I needed a change of pace anyway, and they all seemed happy about that."
+    t: "Les dije que necesitaba un cambio de ritmo de todos modos y todos parecieron felices por eso."
+  - o: "I want to be able to keep playing with them, so..."
+    t: "Quiero poder seguir jugando con ellos, así que..."
+  - o: "I need to work hard and maintain my grades."
+    t: "Necesito trabajar duro y mantener mis calificaciones."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Something great happened!"
+    t: "¡Algo genial pasó!"
+
+  - o: "Listen to this, {{A}}-kun! Something really good happened today."
+    t: "¡Escucha esto, {{A}}-kun! Algo realmente bueno sucedió hoy."
+  - o: "I had plans to play with the kids, so I went to the park..."
+    t: "Tenía planeado jugar con los niños, asi que fui al parque..."
+  - o: "And they gave me a bouquet of flowers! It was their way of saying thanks."
+    t: |-
+      ¡Y me regalaron un ramo de flores!
+      Era su forma de dar las gracias.
+  - o: "Well, I said \"bouquet\", but it was really just half a dozen flowers from their own yard."
+    t: "Bueno, dije \"ramo\", pero en realidad eran sólo media docena de flores de su propio jardín."
+  - o: "But I think that just made it even more special."
+    t: "Pero creo que eso lo hizo aún más especial."
+  - o: "I was so touched, I just started crying..."
+    t: "Estaba tan conmovida, que solo comencé a llorar..."
+
+  # C1
+  - o: "I feel like I could cry too."
+    t: "Siento que yo también podría llorar."
+
+  # C2
+  - o: "That's adorable."
+    t: "Eso es adorable."
+  - o: "I know, right? They're such great kids!"
+    t: "Lo se, ¿verdad? ¡Son unos niños tan geniales!"
+
+  - o: "I've watched them I don't know how many times before..."
+    t: "Los he visto no sé cuantas veces antes..."
+  - o: "But they've never been any trouble, not even once."
+    t: "Pero nunca han causado ningún problema, ni siquiera una vez."
+  - o: "It made me realize just how lucky I am again."
+    t: "Me hizo darme cuenta nuevamente de lo afortunada que soy."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Club activites..."
+    t: "Actividades del club..."
+
+  - o: "Have you joined any clubs, {{A}}-kun?"
+    t: "¿Te has unido a algún club, {{A}}-kun?"
+
+  # C1
+  - o: "I do sports."
+    t: "Hago deportes."
+
+  # C2
+  - o: "I'm in a culture club."
+    t: "Estoy en un club cultural."
+
+  # C3
+  - o: "Not a single one."
+    t: "Ni uno solo."
+
+  - o: "Oh really?"
+    t: "¿Ah, de verdad?"
+  - o: "Maybe it's because I saw Mr. Taga after such a long time, but"
+    t: "Tal vez sea porque vi al Sr. Taga después de tanto tiempo, pero..."
+  - o: "I started thinking back to when I was a student."
+    t: "Empecé a pensar en cuando era estudiante."
+  - o: "All sorts of regrets came back to me, like not joining a club and things like that."
+    t: "Me vinieron todo tipo de arrepentimientos, como no unirme a un club y cosas así."
+  - o: "I just wouldn't want you to go through that, so try to live with no regrets."
+    t: "Simplemente no quisiera que pasaras por eso, así que trata de vivir sin arrepentimientos."
+  - o: "That's what I preach, at least."
+    t: "Eso es lo que predico, al menos."
+  - o: "It’ll be a while before I can practice it myself... Sorry to be a hypocrite."
+    t: "Pasará un tiempo antes de que pueda practicarlo yo misma... Perdón por ser hipócrita."
+
+  # C1
+  - o: "I'll take it as valuable advice."
+    t: "Lo tomaré como un consejo valioso."
+
+  # C2
+  - o: "You're not a hypocrite."
+    t: "No eres una hipócrita."
+
+  - o: "You really are a considerate one, {{A}}-kun."
+    t: "Realmente eres considerado, {{A}}-kun."
+  - o: "See you at school tomorrow. Please take care of your health."
+    t: |-
+      Nos vemos en la escuela mañana.
+      Por favor cuida tu salud.
+
+  #--------------------------------------------------------------------------------------
+  - o: "Young people..."
+    t: "Jóvenes..."
+
+  - o: "Young people like you have\nsuch a sparkling aura..."
+    t: "Los jóvenes como tú tienen un aura tan brillante..."
+  - o: "Ah, I guess those days are\nlong behind me though..."
+    t: "Ah, aunque supongo que esos días quedaron atrás..."
+
+  # C1
+  - o: "You're not even that old."
+    t: "No eres tan vieja."
+  - o: "Nobody except you ever says\nthings like that."
+    t: "Nadie, excepto tú, dice cosas así."
+
+  # C2
+  - o: "You can shine no matter what."
+    t: "Puedes brillar pase lo que pase."
+  - o: "But maybe I only said that because I wanted you to tell me I'm wrong."
+    t: "Pero tal vez solo dije eso porque quería que me dijeras que me equivoco."
+  - o: "I shouldn't be texting you\nthings like that... I'm gonna\ngo rethink my choices in life."
+    t: "No debería enviarte mensajes de texto con cosas así... Voy a repensar mis elecciones en la vida."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Got some new seeds in"
+    t: "Tengo algunas semillas nuevas"
+
+  - o: "My family sent me some seeds for my garden, but there's way more than I can possibly plant."
+    t: "Mi familia me envió algunas semillas para mi jardín, pero hay muchas más de las que puedo plantar."
+  - o: "I sent some of the extra ones to your house earlier. Feel free to plant them if you want."
+    t: "Envié algunas de las adicionales a tu casa antes. Siéntete libre de plantarlas si quieres."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Heard about the event"
+    t: "Escuché sobre el evento."
+
+  - o: "I heard about that event.\nAiming for the third-place\nrewards sounds pretty tough."
+    t: |-
+      Escuché sobre ese evento.
+      Apuntar a las recompensas del tercer lugar suena bastante difícil.
+  - o: "The player count going up\nmeans your number of rivals\nwill, too."
+    t: "El aumento del número de jugadores significa que el número de rivales también aumentará."
+  - o: "But if there weren't any new\nplayers, this event wouldn't\nhave even happened."
+    t: "Pero si no hubiera jugadores nuevos, este evento ni siquiera habría sucedido."
+  - o: "It'll be a challenge... You\nhave to do pretty well in\norder to get up in the ranks."
+    t: "Será un desafío... Tienes que hacerlo bastante bien para poder subir de rango."
+
+  # C1
+  - o: "That just gets me more pumped."
+    t: "Eso me entusiasma más."
+
+  # C2
+  - o: "Yui and I can do this."
+    t: "Yui y yo podemos hacer esto."
+  - o: "Oh? Hearing that gives me some\nhope."
+    t: "¿Oh? Escuchar eso me da algo de esperanza."
+
+  - o: "I'll be sure to pass it along\nto Yui. I'm sure she'll be\nhappy to hear it too."
+    t: |-
+      Me aseguraré de pasárselo a Yui.
+      Estoy seguro de que ella también estará feliz de escucharlo.
+
+  #--------------------------------------------------------------------------------------
+  - o: "drink that helps withhangovers"
+    t: "bebida que ayuda con la resaca"
+
+  - o: "drink that helps with hangovers convenience store near me"
+    t: "bebida que ayuda con la resaca tienda de conveniencia cerca de mí"
+
+  # C2
+  - o: "Water."
+    t: "Agua."
+
+  - o: "I'm so sorry..."
+    t: "Lo siento mucho..."
+  - o: "I meant to search this on the internet"
+    t: "Quise buscar esto en internet"
+  - o: "but I got my wires crossed."
+    t: "pero se me cruzaron los cables."
+
+  # C1
+  - o: "Need me to bring you anything?"
+    t: "¿Necesitas que te lleve algo?"
+  - o: "I'll be okay. But thank you."
+    t: "Estaré bien. Pero gracias."
+
+  - o: "I drank a little too much at the bar yesterday."
+    t: "Ayer bebí demasiado en el bar."
+  - o: "Sorry to make you see your teacher like that."
+    t: "Perdón por hacerte ver así a tu profesora."
+  - o: "Let's forget this ever happened."
+    t: "Olvidemos que esto alguna vez pasó."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Potatoes are trending"
+    t: "Las patatas son tendencia"
+
+  - o: "Thanks to that event, potatoes\nare getting a lot more\nattention in HWO."
+    t: "Gracias a este evento, las patatas están recibiendo mucha más atención en HWO."
+  - o: "So I was wondering, how do you\nprefer your fries, {{A}}?"
+    t: "Entonces me preguntaba, ¿cómo prefieres tus patatas fritas, {{A}}?"
+  - o: "Do you like the crispy kind?\nOr soft and mushy?"
+    t: |-
+      ¿Te gusta el tipo crujiente?
+      ¿O suave y blanda?
+
+  # C1
+  - o: "Crispy all the way."
+    t: "Crujiente hasta el final."
+  - o: "I thought so. Crunchy fried\nfood just tastes like\nhappiness."
+    t: |-
+      Ya me lo imaginaba.
+      La comida frita crujiente sabe a felicidad.
+  - o: "But sometimes I like eating\nsad, mushy fries too... lol"
+    t: "Pero a veces también me gusta comer unas tristes y blandas patatas fritas... lol"
+
+  # C2
+  - o: "Soft and mushy for me."
+    t: "Suave y blanda para mí."
+
+  - o: "Actually, I choked on a crispy\nfrench fry once..."
+    t: "De hecho, una vez me atraganté con unas patatas fritas crujientes..."
+  - o: "It was my own fault, I kinda spaced out while I was eating them."
+    t: "Fue culpa mía, me quedé un poco distraida mientras me las comía."
+  - o: "I guess my point is that\npotatoes are great, whether\nthey're fried or not."
+    t: "Supongo que lo que quiero decir es que las patatas son estupendas, estén fritas o no."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Thank you for inviting me."
+    t: "Gracias por invitarme."
+
+  - o: "Thank you for inviting me out to go cycling."
+    t: "Gracias por invitarme a salir a andar en bicicleta."
+
+  # C1
+  - o: "I should be the one thanking you."
+    t: "Debería ser yo quien te agradezca."
+
+  - o: "We pedaled pretty far..."
+    t: "Pedaleamos bastante lejos..."
+  - o: "Are your muscles okay?"
+    t: "¿Están bien tus músculos?"
+
+  # C1
+  - o: "A-okay."
+    t: "Está bien."
+
+  # C2
+  - o: "I'm a little sore."
+    t: "Estoy un poco adolorido"
+  - o: "It's only natural. Even I'm a little exhausted."
+    t: "Es natural. Incluso yo estoy un poco agotada."
+
+  - o: "When you said we were going cycling together, my excitement just shot through the roof."
+    t: "Cuando dijiste que íbamos a ir en bicicleta juntos, mi emoción se disparó por las nubes."
+  - o: "In hindsight, I think I might have pushed you too hard."
+    t: "En retrospectiva, creo que quizás te presioné demasiado."
+  - o: "But it was really fun."
+    t: "Pero fue muy divertido."
+  - o: "Thank you again, {{A}}-kun."
+    t: "Gracias de nuevo, {{A}}-kun."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Are you good at drawing?"
+    t: "¿Eres bueno dibujando?"
+
+  # C1
+  - o: "Yeah, I'm pretty good."
+    t: "Sí, soy bastante bueno."
+  - o: "I'm jealous. I've been bad at it ever since I was a child."
+    t: "Estoy celosa. Se me da mal desde que era niña."
+
+  # C2
+  - o: "Not at all..."
+    t: "No del todo..."
+
+  - o: "During a class I was teaching, I tried drawing a picture of a cat."
+    t: "Durante una clase que estaba enseñando, intenté hacer un dibujo de un gato."
+  - o: "The whole room burst into laughter."
+    t: "Toda la sala estalló en carcajadas."
+
+  # C1
+  - o: "Don't let it bother you."
+    t: "No dejes que te moleste."
+
+  # C2
+  - o: "That is true. The same goes for studying and sports, too."
+    t: "Eso es cierto. Lo mismo ocurre con el estudio y el deporte también."
+
+  - o: "Maybe I should ask the art teacher for some tips..."
+    t: "Tal vez deba preguntarle al profesor de arte por algunos consejos..."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Things are happening fast..."
+    t: "Las cosas están pasando rápido..."
+
+  - o: "Things have been happening so fast lately..."
+    t: "Las cosas han estado sucediendo tan rápido últimamente..."
+  - o: "Life is full of things you just never expect."
+    t: "La vida está llena de cosas que nunca esperas."
+  - o: "Maybe I'm still too young to be talking about life like this."
+    t: "Quizás todavía soy demasiado joven para hablar así de la vida."
+
+  # C1
+  - o: "You've been through a lot."
+    t: "Has pasado por mucho."
+
+  # C2
+  - o: "I think you've done well."
+    t: "Creo que lo has hecho bien."
+
+  - o: "I made it through somehow thanks to you, though."
+    t: "Pero lo logré de alguna manera gracias a ti."
+  - o: "No matter how many years go by, I'll never forget it."
+    t: "No importa cuántos años pasen, nunca lo olvidaré."
+  - o: "Of course, I'll remember Ozaki-san and everyone from the neighborhood, too."
+    t: "Por supuesto, recordaré a Ozaki-san y a todos los del vecindario también."
+  - o: "And what you said to me keeps playing over again in my head."
+    t: "Y lo que me dijiste se sigue repitiendo en mi cabeza."
+  - o: "Every time it does, I think..."
+    t: "Cada vez que lo hace, pienso..."
+  - o: "I'm truly glad that I met you."
+    t: "Realmente estoy agradecida de haberte conocido."
+  - o: "Thank you, {{A}}-kun."
+    t: "Gracias, {{A}}-kun."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Dad's coming-home party..."
+    t: "La fiesta de bienvenida de papá..."
+
+  - o: "Dad's coming-home party was fun, huh?"
+    t: "La fiesta de bienvenida de papá fué divertida, ¿eh?"
+  - o: "Dad was in high spirits even after everyone had gone home."
+    t: "Papá estaba muy animado incluso después de que todos se hubieran ido a casa."
+  - o: "I haven't seen him look so at ease in a long time."
+    t: "Hace mucho tiempo que no lo veía tan tranquilo."
+
+  # C2
+  - o: "Yeah. Thank you."
+    t: "Sí. Gracias."
+
+  - o: "I still need to make sure Dad doesn't overdo it, though."
+    t: "Sin embargo, todavía tengo que asegurarme de que papá no se exceda."
+  - o: "But things are pretty much back to normal."
+    t: "Pero las cosas han vuelto prácticamente a la normalidad."
+  - o: "But if anything happens, I'll be sure to call you."
+    t: "Pero si pasa algo, me aseguraré de llamarte."
+  - o: "I'll make sure to do it before you have to worry about me."
+    t: "Me aseguraré de hacerlo antes de que tengas que preocuparte por mí."
+  - o: "I know I can always rely on you, after all."
+    t: "Sé que siempre puedo contar contigo, al fin y al cabo."
+  - o: "So when the time comes, I'll be counting on you!"
+    t: "Así que, cuando llegue el momento, ¡contaré contigo!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Not just herbs..."
+    t: "No sólo hierbas..."
+
+  - o: "Lately I started raising a\nmini cactus, instead of just\nmy usual herbs."
+    t: "Últimamente comencé a cultivar un mini cactus, en lugar de solo mis hierbas habituales."
+  - o: "It's tiny, cute, and really\neasy to take care of."
+    t: "Es pequeño, lindo y muy fácil de cuidar."
+  - o: "Do you have any other kinds of\nplants you'd recommend?"
+    t: "¿Tienes algún otro tipo de plantas que recomiendas?"
+
+  # C1
+  - o: "Aloe."
+    t: "Aloe."
+  - o: "Oh, yeah. I've heard aloe is\neasy to grow, too."
+    t: "Oh sí. He oído que el aloe también es fácil de cultivar."
+  - o: "I also heard you can use aloe\nto make lotion."
+    t: "También escuché que puedes usar aloe para hacer loción."
+  - o: "But don't do that unless you\nknow what you're doing or it\ncan actually spread germs."
+    t: "Pero no hagas eso a menos que sepas lo que estás haciendo o, de lo contrario, puedes propagar gérmenes."
+
+  # C2
+  - o: "Shiitake."
+    t: "Shiitake."
+
+  - o: "Idea: Why don't we go buy the\nsame plant and try growing\nthem together?"
+    t: "Idea: ¿Por qué no vamos a comprar la misma planta e intentamos cultivarlas juntos?"
+  - o: "Ahh! Would that be too weird!?"
+    t: "¡Ah! ¿¡Sería demasiado raro!?"
+  - o: "Sorry. But if you'd like to,\nit would be nice."
+    t: |-
+      Lo siento.
+      Pero si quieres, sería agradable.
+
+  #--------------------------------------------------------------------------------------
+  - o: "Do you like going to arcades?"
+    t: "¿Te gusta ir al arcade?"
+
+  - o: "Do you go to arcades?"
+    t: "¿Vas a los arcade?"
+  - o: "This isn't related to teacher guidance, I was just curious."
+    t: "Esto no está relacionado con la orientación docente, solo tenía curiosidad."
+
+  # C1
+  - o: "I go pretty often."
+    t: "Voy bastante a menudo."
+
+  # C2
+  - o: "Why the sudden question?"
+    t: "¿Por qué la pregunta repentina?"
+
+  - o: "While I was cleaning my room yesterday, I found some cards used for arcade games."
+    t: "Ayer, mientras limpiaba mi habitación, encontré algunas tarjetas utilizadas para juegos de arcade."
+  - o: "I was into collecting them when I was younger."
+    t: "Me gustaba coleccionarlas cuando era más joven."
+  - o: "I was feeling nostalgic and wanted to see if there were any places I could use them,"
+    t: "Me sentía nostálgica y quería ver si había algún lugar donde pudiera usarlas."
+  - o: "but I couldn't find any when I searched on the internet."
+    t: "pero no pude encontrar ninguno cuando busqué en Internet."
+  - o: "I thought that since you seem to go to quite a few different places,"
+    t: "Pensé que como pareces ir a bastantes lugares diferentes,"
+  - o: "you might know of an arcade that still has some old battle card game machines."
+    t: "es posible que conocieras un arcade que todavía tenga algunas máquinas antiguas de juegos de batallas de cartas."
+
+  # C1
+  - o: "I know there's one, somewhere..."
+    t: "Sé que hay uno, en alguna parte..."
+
+  # C2
+  - o: "I'll let you know when I remember."
+    t: "Te lo haré saber cuando lo recuerde."
+
+  - o: "If you come across a place, please let me know."
+    t: "Si encuentras el lugar, por favor házmelo saber."
+  - o: "I'd love to fight alongside my Giraffe Stag-Beetle, for old time's sake."
+    t: "Me encantaría luchar junto a mi Escarabajo Ciervo-Jirafa, por los viejos tiempos."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Trendy sweets..."
+    t: "Dulces de moda..."
+
+  - o: "So I like to follow dessert fads."
+    t: "Me gusta seguir las modas de los postres."
+  - o: "But the stores that sell new stuff close up too quickly."
+    t: "Pero las tiendas que venden cosas nuevas cierran demasiado rápido."
+  - o: "Things like bubble tea or maritozzo."
+    t: "Cosas como té de burbujas o maritozzo."
+  - o: "Even if I want to try them again, the shops are gone before I can even plan it out."
+    t: "Incluso si quiero probarlos de nuevo, las tiendas ya no están disponibles antes de que pueda planearlo."
+  - o: "Are there any stores left that still sell that stuff? Do you know, {{A}}-kun?"
+    t: "¿Queda alguna tienda que todavía venda esas cosas? ¿Conoces alguna, {{A}}-kun?"
+
+  # C1
+  - o: "Let's look together."
+    t: "Miremos juntos."
+
+  # C2
+  - o: "We can make it ourselves."
+    t: "Podemos hacerlo nosotros mismos."
+  - o: "I see. I didn't even think of that."
+    t: "Ya veo. Ni siquiera pensé en eso."
+  - o: "I don't cook very often, but that sounds like it would be fun."
+    t: "No cocino muy a menudo, pero parece que sería divertido."
+
+  #--------------------------------------------------------------------------------------
+  - o: "About our class..."
+    t: "Sobre nuestra clase..."
+
+  - o: "What do students in our class call me now?"
+    t: "¿Cómo me llaman ahora los estudiantes de nuestra clase?"
+  - o: "The other day, I found out that I'm being called an embarrassing nickname"
+    t: "El otro día descubrí que me están poniendo un apodo vergonzoso"
+  - o: "by students in another class."
+    t: "por estudiantes de otra clase."
+  - o: "Well, I always tend to get called something weird..."
+    t: "Bueno, siempre tiendo a que me llamen de alguna manera rara..."
+  - o: "Lightning Legs, The Legendary Delinquent, The Don, The Chancellor..."
+    t: "Piernas Relámpago, Delincuente Legendaria, Don, Canciller..."
+  - o: "It's not that I'm worried about it now or anything."
+    t: "No es que esté preocupada por eso ahora ni nada."
+  - o: "I guess I'm just curious is all."
+    t: "Supongo que tengo curiosidad, eso es todo."
+
+  # C1
+  - o: "I only see you as Ms. Katayama."
+    t: "Sólo te veo como la Sra. Katayama."
+
+  # C2
+  - o: "It's a secret."
+    t: "Es un secreto."
+  - o: "Interesting. I'm curious, but maybe it's better if I don't know."
+    t: "Interesante. Tengo curiosidad, pero tal vez sea mejor si no lo sé."
+
+  - o: "Oh well, I suppose they can call me whatever they'd like."
+    t: "Bueno, supongo que pueden llamarme como quieran."
+  - o: "Maybe it's easier to talk to a teacher who you can easily give a nickname to."
+    t: "Tal vez sea más fácil hablar con un profesor al que puedas ponerle un apodo fácilmente."
+  - o: "But don't give me any weird ones, okay?"
+    t: "Pero no pongais ninguno raro, ¿vale?"
+
+  #--------------------------------------------------------------------------------------
+  - o: "My favorite game series..."
+    t: "Mi serie de juegos favorita..."
+  - o: "A new game in my favorite action game series was released."
+    t: "Se lanzó un nuevo juego de mi serie de juegos de acción favorita."
+  - o: "I was playing it all night this past weekend."
+    t: "Estuve jugando toda la noche el fin de semana pasado."
+  - o: "New games are amazing. They have so much content."
+    t: "Los nuevos juegos son increíbles. Tienen mucho contenido."
+
+  # C1
+  - o: "Two all-nighters!?"
+    t: "¿¡Dos noches enteras!?"
+  - o: "That's right. It was so good that I even forgot to eat."
+    t: "Así es. Estaba tan bueno que incluso me olvidé de comer."
+
+  # C2
+  - o: "Did you finish?"
+    t: "¿Terminaste?"
+
+  - o: "I've been a fan of this series ever since college."
+    t: "Soy fan de esta serie desde la escuela."
+  - o: "It's this story about a super strong outlaw who makes waves in the criminal underworld."
+    t: "Es esta historia sobre un forajido súper fuerte que causa sensación en el mundo criminal."
+  - o: "Filling up the heat gauge and attacking enemies with special moves is so satisfying."
+    t: "Llenar la barra de tensión y atacar a los enemigos con movimientos especiales es muy satisfactorio."
+
+  # C1
+  - o: "Sounds pretty interesting."
+    t: "Suena bastante interesante."
+
+  # C2
+  - o: "Are you getting enough sleep?"
+    t: "¿Estás durmiendo lo suficiente?"
+  - o: "I'm pretty strong, so I can withstand a little sleep deprivation."
+    t: "Soy bastante fuerte, así que puedo soportar un poco de falta de sueño."
+  - o: "I can't push myself as hard as I did during my school days, though."
+    t: "Sin embargo, no puedo forzarme tanto como lo hacía durante mis días escolares."
+
+  - o: "If you're curious, you should try it out."
+    t: "Si tienes curiosidad, deberías probarlo."
+  - o: "Just make sure it doesn't get in the way of your studies, okay?"
+    t: "Sólo asegúrate de que no interfiera con tus estudios, ¿vale?"
+
+  #--------------------------------------------------------------------------------------
+  - o: "About you living alone..."
+    t: "Sobre que vives solo..."
+
+  - o: "It's probably an exiting experience for you, I'm sure it must be lonely sometimes."
+    t: "Probablemente sea una experiencia emocionante para ti, estoy segura de que a veces debe ser muy solitaria."
+
+  # C1
+  - o: "Sounds like you can relate."
+    t: "Parece que puedes identificarte."
+
+  # C2
+  - o: "Are you lonely?"
+    t: "¿Te sientes sola?"
+
+  - o: "Masa-san taught me how to make some amazing fried rice a long time ago."
+    t: "Masa-san me enseñó a hacer un arroz frito increíble hace mucho tiempo."
+  - o: "It requires a bit of technique, and I'm not the best at it"
+    t: "Requiere un poco de técnica, no soy la mejor en ello"
+  - o: "But today was the first time I was satisfied with how it turned out."
+    t: "Pero hoy fue la primera vez que quedé satisfecha con el resultado."
+  - o: "I was so happy, but..."
+    t: "Estaba tan feliz, pero..."
+  - o: "I felt lonely since there was no one else around to share that happiness with."
+    t: "Me sentí sola porque no había nadie más con quien compartir esa felicidad."
+  - o: "That made me think about how you might be feeling."
+    t: "Eso me hizo pensar en cómo podrías sentirte."
+
+  # C1
+  - o: "I wanna eat your fried rice!"
+    t: "¡Quiero comer tu arroz frito!"
+
+  # C2
+  - o: "Let's make it together next time."
+    t: "Hagámoslo juntos la próxima vez."
+  - o: "Yeah. Let's make it together sometime if the opportunity arises."
+    t: "Sí. Hagámoslo juntos algún día si surge la oportunidad."
+
+  - o: "My place is small, so it might be a little tight for two people, though."
+    t: "Mi casa es pequeña, por lo que puede resultar un poco estrecha para dos personas."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Deep cleaning of my room..."
+    t: "Limpieza profunda de mi habitación..."
+
+  - o: "While I was doing a deep clean of my room"
+    t: "Mientras hacía una limpieza profunda de mi habitación"
+  - o: "I found my old gang uniform that I used to wear."
+    t: "Encontré mi viejo uniforme de la pandilla que solía usar."
+  - o: "I wonder what I should do with it..."
+    t: "Me pregunto qué debería hacer con él..."
+
+  # C1
+  - o: "I wanna see!"
+    t: "¡Quiero ver!"
+
+  # C2
+  - o: "You should wear it!"
+    t: "¡Deberías usarlo!"
+
+  - o: "Oh please, I am NOT going to wear it."
+    t: "Oh por favor, NO lo voy a usar."
+  - o: "That's not what I was trying to ask anyway."
+    t: "De todos modos, eso no es lo que estaba tratando de preguntar."
+  - o: "What's the right way to handle weird items like this?"
+    t: "¿Cuál es la forma correcta de manejar objetos raros como este?"
+  - o: "It's too hard for me to just go and throw it away..."
+    t: "Es demasiado difícil para mí ir y tirarlo..."
+  - o: "But it's also hard to see it as some wholesome memento given what I used it for..."
+    t: "Pero también es difícil verlo como un recuerdo bonito, dado para qué lo usé..."
+
+  # C1
+  - o: "As long as you have no regrets."
+    t: "Siempre y cuando no te arrepientas."
+
+  # C2
+  - o: "Its memories are also a part of you."
+    t: "Sus recuerdos también son parte de ti."
+  - o: "You're right. That's probably the best way to look at it."
+    t: "Tienes razón. Probablemente esa sea la mejor forma de verlo."
+
+  - o: "I think I'll reminisce for a bit longer and then think about what to do with it."
+    t: "Creo que recordaré el pasado un poco más y luego pensaré qué hacer con ello."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Your Phantom Famiglia volume..."
+    t: "Tu volumen de Phantom Famiglia..."
+
+  - o: "Sorry, but do you have a copy\nof The Phantom Famiglia?"
+    t: "Lo siento, pero ¿tienes una copia de The Phantom Famiglia?"
+
+  # C1
+  - o: "I don't have it."
+    t: "No lo tengo."
+
+  # C2
+  - o: "Only the e-book version."
+    t: "Sólo la versión de e-book."
+
+  - o: "I was rereading the series,\nbut for some reason I can't\nfind volume 3."
+    t: "Estaba releyendo la serie, pero por alguna razón no encuentro el volumen 3."
+  - o: "I'd hate to buy it again only\nto find my old copy later..."
+    t: "Odiaría comprarlo de nuevo sólo para encontrar mi copia anterior más tarde..."
+  - o: "So I thought I could borrow\nyours, but I suppose that\nwon't work."
+    t: "Así que pensé que podría tomar prestado el tuyo, pero supongo que no funcionará."
+
+  #--------------------------------------------------------------------------------------
+  - o: "I want to talk to you\nabout something..."
+    t: "Quiero hablarte de algo..."
+
+  - o: "I'd like to get your advice\non something, if that's okay?"
+    t: "Me gustaría recibir tu consejo sobre algo, si te parece bien."
+  - o: "I was thinking of getting a\npresent for my coach."
+    t: "Estaba pensando en comprarle un regalo a mi entrenadora."
+  - o: "I'm so glad she decided to\nnot retire after all, but..."
+    t: "Estoy tan contenta de que ella decidió no retirarse después de todo, pero..."
+  - o: "That makes no difference to\nthe fact that our contract is\ngoing to end."
+    t: "Eso no influye en el hecho de que nuestro contrato vaya a terminar."
+  - o: "So, I want to get her a gift\nthat'll remind her of all the\ngood times we had together."
+    t: "Entonces, quiero darle un regalo que le recuerde todos los buenos momentos que pasamos juntas."
+
+  # C1
+  - o: "How about jewelry?"
+    t: "¿Qué tal joyas?"
+  - o: "Now that's an idea. She does\nseem to like wearing\naccessories."
+    t: |-
+      Esa es una buena idea.
+      Parece que le gusta usar accesorios.
+
+  # C2
+  - o: "Why don't you ask her?"
+    t: "¿Por qué no le preguntas?"
+
+  - o: "Perhaps I should try\nindirectly asking whether\nthere's anything she likes."
+    t: "Quizás debería intentar preguntar indirectamente si hay algo que le guste."
+  - o: "Thank you for your input.\nAlthough, I might come asking\nabout this again."
+    t: |-
+      Gracias por tu ayuda.
+      Aunque puede que vuelva a preguntar sobre esto.
+
+  #--------------------------------------------------------------------------------------
+  - o: "Going to an accessory\nshop..."
+    t: "Yendo a una tienda de accesorios..."
+
+  - o: "I went to an accessory shop\nto search for a present for\nmy coach."
+    t: "Fui a una tienda de accesorios a buscar un regalo para mi entrenadora."
+  - o: "You won't believe this—I\nbumped into Coach there, who\nwas buying a gift for me."
+    t: "No lo vas a creer, allí me encontré con la entrenadora, que estaba comprando un regalo para mí."
+  - o: "Although we really wanted to\nkeep our gifts secret, we\nlaughed it off in the end."
+    t: "Aunque realmente queríamos mantener nuestros regalos en secreto, al final nos reímos."
+  - o: "So, I ended up giving her the\npresent earlier than planned,\nbut she fell in love with it."
+    t: "Entonces terminé dándole el regalo antes de lo planeado, le encantó."
+  - o: "Since it was your idea to get\nher jewelry, I just had to\ntell you."
+    t: "Como fue idea tuya regalarle joyas, tenía que decírtelo."
+
+  # C1
+  - o: "Glad she liked it."
+    t: "Me alegro que le haya gustado."
+
+  # C2
+  - o: "Thanks for letting me know."
+    t: "Gracias por hacérmelo saber."
+
+  - o: "Speaking of gifts... is there\nanything in particular you\nwant?"
+    t: "Hablando de regalos... ¿hay algo en particular que quieras?"
+  - o: "If it isn't obvious, I was\nthinking that I ought to get\nyou something, too."
+    t: "Si no es obvio, estaba pensando que debería regalarte algo también."
+
+  # C1
+  - o: "I'll tell you when we next meet."
+    t: "Te diré la próxima vez que nos veamos."
+
+  # C2
+  - o: "Can't say off the top of my head..."
+    t: "No sabría decirte así, de memoria..."
+  - o: "All right. Oh, and anything's\nfine, so think about it for\nwhen we next meet."
+    t: "Está bien. Ah, y todo está bien, así que piénsalo para la próxima vez que nos veamos."
+
+  - o: "After all, I really can't\nthank you enough for all the\nsupport you've shown me."
+    t: "Después de todo, no puedo agradecerte lo suficiente por todo el apoyo que me has dado."
+
+  #--------------------------------------------------------------------------------------
+  - o: "My socks　　　　"
+    t: "Mis calcetines"
+
+  - o: "Have you seen my socks\nanywhere? The red ones."
+    t: "¿Has visto mis calcetines por alguna parte? Los rojos."
+
+  # C2
+  - o: "What the hell are you on about?"
+    t: "¿De qué diablos estás hablando?"
+
+  - o: "Sorry, wrong number."
+    t: "Lo siento, número equivocado."
+  - o: "I meant to send that to my\ndad."
+    t: "Quería enviárselo a mi papá."
+  - o: "That's embarrassing... Please\njust forget it."
+    t: "Que vergüenza... Por favor, olvídalo."
+
+  #--------------------------------------------------------------------------------------
+  - o: "Haven't finished my report"
+    t: "No he terminado mi informe"
+
+  - o: "Shoot... I haven't finished\nthat report for my homework."
+    t: "Maldición... no he terminado\nese informe para mi tarea."
+  - o: "I had no time for it after\nwork, and it's due tomorrow."
+    t: "No tuve tiempo para ello después del trabajo y es para mañana."
+  - o: "I could use some words of\nencouragement, {{A}}."
+    t: "Necesitaría algunas palabras de apoyo, {{A}}."
+    #C1
+  - o: "Break a leg."
+    t: "Rómpete una pierna."
+    #C2
+  - o: "You've got this."
+    t: "Tú puedes."
+
+  - o: "Grazie! I'll hang in just a\nbit longer!"
+    t: "¡Grazie! ¡Aguantaré un poco más!"
