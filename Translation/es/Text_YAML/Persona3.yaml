@@ -11369,13 +11369,6 @@ entradas:
   - o: "It's about time to head back..."
     t: "Ya es hora de regresar..."
 
-  - o: "I stepped in to help a staff\nmember who spilled some\ncoffee... They were very grateful..."
-    t: "Intervine para ayudar a un miembro\ndel personal que derramó algo\nde café... Estaban muy agradecidos..."
-  - o: "I made a customer's baby laugh...\nIt brought a warm and friendly\natmosphere to the café..."
-    t: "Hice reír al bebé de un cliente...\nTrajo un ambiente cálido y\namigable en la cafetería..."
-
-
-
   - o: "Police Station"
     t: "Comisaría de Policía"
   - o: "P<color=#ff0000ff>o</color>lice Station"
@@ -12346,9 +12339,6 @@ entradas:
       ¡La grasa del cerdo asado
       simplemente se derrite
       en la sopa...!
-
-  - o: "The fat from the roast pork is\nmelting in my mouth...!"
-    t: "¡La grasa del cerdo asado\nse me está derritiendo\nen la boca...!"
 
   - o: "I ordered the shoyu ramen\nwith pork..."
     t: |-
@@ -14846,7 +14836,6 @@ entradas:
     t: "Exploración:"
   - o: "Tower of Darkness"
     t: "Torre de la Oscuridad"
-<<<<<<< Updated upstream
   - o: "Diff<sprite=18 tint=1>: <sprite=0 tint=1>"
     t: "Dific<sprite=18 tint=1>: <sprite=0 tint=1>"
   - o: "Floor: <sprite=3 tint=1>F"
@@ -14856,20 +14845,8 @@ entradas:
     t: "Piso: <sprite=1 tint=1><sprite=3 tint=1>F"
   - o: "Diff<sprite=18 tint=1>: <sprite=9 tint=1>"
     t: "Dific<sprite=18 tint=1>: <sprite=9 tint=1>"
-=======
-  - r: "^Diff<sprite=([0-9+]) tint=1>: <sprite=([0-9+]) tint=1>$"
-    t: "Dific<sprite=$1 tint=1>: <sprite=$2 tint=1>"
-  - r: "^Floor: <sprite=([0-9+]) tint=1>F$"
-    t: "Piso: <sprite=$1 tint=1>F"
->>>>>>> Stashed changes
   - o: "Infiltrate Tartarus"
     t: "Infiltrarse al Tártaro"
-  #Nuevo Por traductor
-  - r: "^Floor: <sprite=([0-9]+) tint=1><sprite=([0-9]+) tint=1>F$"
-    t: "Piso: <sprite=$1 tint=1><sprite=$2 tint=1>F"
-  - r: "^Diff<sprite=([0-9]+) tint=1>: <sprite=([0-9]+) tint=1>$"
-    t: "Dific<sprite=$1 tint=1>: <sprite=$2 tint=1>"
-
 
   - o: "Tartarus: Team"
     t: "Tártaro: Equipo"
@@ -25960,35 +25937,6 @@ entradas:
     t: "Es agradable escucharla hablar de cosas normales como esas... No le digas que dije eso."
 
   
-# Evento por completar collab P3R
-
-  - o: "Unlocks"
-    t: "Se Desbloquea"
-
-  - r: "^Complete Tartarus: Tower of Darkness on Difficulty ([0-9]+) \\(([0-9]+)/([0-9]+)\\)\\s*$"
-    t: "Completa el Tártaro: Torre de la Oscuridad en dificultad $1. ($2/$3)"
-  - r: "^Complete Tartarus: Tower of Eternal Night on Difficulty ([0-9]+) \\(([0-9]+)/([0-9]+)\\)\\s*$"
-    t: "Completa el Tártaro: Torre de la Noche Eterna en dificultad $1. ($2/$3)"
-
-  - r: "^Clear Chapter ([0-9]+) of Strike like Lightning \\(([0-9]+)/([0-9]+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Golpea como un Rayo ($2/$3)"
-  - r: "^Clear Chapter ([0-9]+) of Pierce the Night Sky \\(([0-9]+)/([0-9]+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Perfora el Cielo Nocturno ($2/$3)"
-  - r: "^Clear Chapter ([0-9]+) of Luminous Island \\(([0-9]+)/([0-9]+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Isla Luminosa ($2/$3)"
-  - r: "^Clear chapter (\\d+) of Strike like Lightning \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Golpea como un Rayo ($2/$3)"
-  - r: "^Clear chapter (\\d+) of Ice-Cold Empress \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Emperatriz de Hielo ($2/$3)"
-  - r: "^Clear chapter (\\d+) of Guiding Light \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Luz Guía ($2/$3)"
-  - r: "^Clear chapter (\\d+) of Crushing Blade \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Hoja Aplastante ($2/$3)"
-
-  - r: "^Clear chapter (\\d+) of Luminous Island \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Isla Luminosa ($2/$3)"
-  - r: "^Clear chapter (\\d+) of Pierce the Night Sky \\((\\d+)/(\\d+)\\)\\s*$"
-    t: "Completa el capítulo $1 de Perfora el Cielo Nocturno ($2/$3)"
 
  
 

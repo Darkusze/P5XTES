@@ -1903,10 +1903,7 @@ entradas:
   - o: "For every 15 Vigor stacks gained, melee attacks evolve to Batter Up, and can be used without spending a turn. This Batter Up can inflict Clean Hit on all foes, and if the target already has Clean Hit, evolve to Perfect Hit for 2 turns. When attacking foes with Perfect Hit with Scorching Strike or Razorwing Slash, spend all Perfect Hit and Clean Hit on the field and increase foes' damage taken while downed by 20% and Fire damage taken by 80% for 1 turn. Also, increase Fire Sweeper or Assassin allies' damage dealt to downed foes by 20% for 1 turn.\nAlso, even if there are no Fire Sweeper or Assassin allies in the party at the start of battle, double Junpei's Theurgy gauge increase rate."
     t: "Por cada 15 acumulaciones de Vigor obtenidas, los ataques cuerpo a cuerpo evolucionan a ¡A Batear! y se pueden usar sin perder un turno. Este ¡A Batear! puede infligir Golpe Limpio a todos los enemigos y, si el objetivo ya tiene Golpe Limpio, evoluciona a Golpe Perfecto durante 2 turnos. Al atacar a enemigos con Golpe Perfecto usando Golpe Abrasador o Corte de Ala Afilada, gasta todas las acumulaciones de Golpe Perfecto y Golpe Limpio en el campo y aumenta el daño recibido por los enemigos mientras están derribados en un 20% y el daño de Fuego recibido en un 80% durante 1 turno. Además, aumenta el daño que los aliados Barrenderos o Asesinos de Fuego infligen a los enemigos derribados en un 20% durante 1 turno.\nAdemás, incluso si no hay aliados Barrenderos o Asesinos de Fuego en el equipo al comienzo de la batalla, la tasa de aumento del indicador de Teurgia de Junpei se duplica."
   
-<<<<<<< Updated upstream
   
-=======
->>>>>>> Stashed changes
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================

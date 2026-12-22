@@ -8719,6 +8719,144 @@ entradas:
       peso muerto...
 
   # Rank 0-------------------------------------------------------------------------------
+  - o: "We're working through math\nclass, but..."
+    t: "Estamos en clase de matemáticas, pero..."
+  - o: "I feel like I'm about to fall\nasleep..."
+    t: "Siento que me voy a quedar\ndormido..."
+  - o: "...ey... {{A}}-kun?"
+    t: "...ye... ¿{{A}}-kun?"
+  - o: "I feel like someone's calling\nmy name..."
+    t: "Siento que alguien está diciendo\nmi nombre..."
+  - o: "Hey, {{A}}-kun! Wake up!"
+    t: "¡Oye, {{A}}-kun! ¡Despierta!"
+  - o: "Looks like you're finally awake. Now then,\ntry solving problem three."
+    t: "Parece que por fin despertaste. Ahora bien, intenta resolver el problema tres."
+  - o: "Settle down, everyone. We're on page 67,\n{{A}}-kun."
+    t: "Cálmense todos. Estamos en la página 67, {{A}}-kun."
+  - o: "Also... come to the Student Guidance Office\nafter school. Okay?"
+    t: "Además... ven a la Oficina de Orientación después de clases. ¿De acuerdo?"
+  - o: "I dozed off during class and\ngot scolded by Ms. Katayama..."
+    t: "Me quedé dormido en clase y\nme regañó la profesora Katayama..."
+  - o: "I must be tired from all our\nPhantom Thief work... I really\nneed to lock in..."
+    t: "Debo de estar cansado por todo\nnuestro trabajo como Ladrones Fantasma...\nDe verdad necesito concentrarme..."
+  - o: "I apologized to Ms. Katayama\nfor falling asleep in class..."
+    t: "Le pedí disculpas a la profesora Katayama por haberme quedado dormido en clase..."
+  - o: "Okay. Please be careful next time."
+    t: "Está bien. Por favor, ten más cuidado la próxima vez."
+  - o: "...That aside, I didn't call you all the way\nhere just to reprimand you."
+    t: "...Dejando eso de lado, no te llamé hasta aquí solo para regañarte."
+  - o: "I'm worried about you. It's unusual for you\nto fall asleep like that."
+    t: "Estoy preocupada por ti. No es normal que te quedes dormido así."
+  - o: "Are you getting enough sleep at night?"
+    t: "¿Estás durmiendo lo suficiente por las noches?"
+    
+    #C1
+  - o: "I'm okay, really."
+    t: "Estoy bien, de verdad."
+    #C2
+  - o: "I have weird dreams sometimes..."
+    t: "A veces tengo sueños raros..."
+    #C3
+  - o: "I was up late last night..."
+    t: "Me quedé despierto hasta tarde anoche..."
+
+  - o: "Is that so? Dreams can often be a sign of\nstress. Please let me know if something's\nbothering you, okay?"
+    t: "¿Ah, sí? Los sueños suelen ser una señal de estrés. Por favor, avísame si algo te preocupa, ¿de acuerdo?"
+  - o: "You're living alone while your parents are\ntraveling abroad, correct?"
+    t: "Vives solo mientras tus padres están de viaje en el extranjero, ¿verdad?"
+  - o: "Make sure you aren't neglecting your health.\nAre you eating properly?"
+    t: "Asegúrate de no descuidar tu salud. ¿Estás comiendo bien?"
+
+    #C1
+  - o: "I cook my own food."
+    t: "Yo mismo preparo mi comida."
+    #C2
+  - o: "There are lots of Triple Sevens..."
+    t: "Hay muchísimos Triple Seven..."
+  - o: "Just as I thought... Try to make your own\nmeals once in a while, okay?"
+    t: "Tal como pensaba... Intenta preparar tus propias comidas de vez en cuando, ¿de acuerdo?"
+  - o: "Still, I know that balancing between\nhousework and schoolwork is hard..."
+    t: "Aun así, sé que es difícil equilibrar las tareas del hogar con los estudios..."
+  - o: "Hmm... I know a teacher shouldn't say\nsomething like this, but..."
+    t: "Hmm... Sé que una profesora no debería decir algo así, pero..."
+  - o: "Well, um... As long as it's only during my\nclass, I can overlook a little nap every now\nand again."
+    t: "Bueno, eh... Mientras sea solo durante mi clase, puedo pasar por alto una pequeña siesta de vez en cuando."
+  - o: "You can't do it every day, of course! And\ndon't even think about napping in other\nclasses."
+    t: "¡Por supuesto que no puedes hacerlo todos los días! Y ni se te ocurra dormirte en otras clases."
+
+    #C2
+  - o: "But why...?"
+    t: "¿Pero por qué...?"
+
+  - o: "Hm... Maybe because you seem like you push\nyourself too hard, so I'm worried about you."
+    t: "Hm... Tal vez porque parece que te esfuerzas demasiado, así que me preocupas."
+  - o: "The same goes for {{A}} and\nKano-kun. You all tend to keep things bottled\nup inside and not rely on others."
+    t: "Lo mismo ocurre con {{A}} y Kano-kun. Todos ustedes tienden a guardarse las cosas y a no apoyarse en los demás."
+  - o: "...But those two have changed a lot since\nthey became friends with you."
+    t: "...Pero esos dos han cambiado mucho desde que se hicieron amigos tuyos."
+  - o: "They've become less standoffish and smile\nmore, like high-school students should."
+    t: "Se han vuelto menos distantes y sonríen más, como deberían hacerlo los estudiantes de preparatoria."
+  - o: "I'm grateful to you for that."
+    t: "Te estoy muy agradecida por ello."
+
+    #C1
+  - o: "I didn't do anything."
+    t: "No hice nada."
+
+    #C2
+  - o: "It's probably thanks to {{A}}..."
+    t: "Probablemente sea gracias a {{A}}..."
+
+  - o: "Ahaha, I didn't do anything. All I did was\nmope around and worry."
+    t: "Ajaja, no hice nada. Lo único que hice fue estar deprimida y preocuparme."
+  - o: "I think the one that brought the smiles back\nto their faces was you."
+    t: "Creo que quien les devolvió la sonrisa fue usted."
+  - o: "Please continue being there for them."
+    t: "Por favor, siga estando ahí para ellos."
+
+    #C2
+  - o: "You don't have to tell me twice."
+    t: "No hace falta que me lo digas dos veces."
+
+  - o: "Still, us adults should be the ones getting\nour act together and being more responsible."
+    t: "Aun así, nosotros los adultos deberíamos ser quienes pongamos las cosas en orden y seamos más responsables."
+  - o: "Please don't push yourself too hard. It's\nokay if you fall asleep in class, but..."
+    t: "Por favor, no te esfuerces demasiado. Está bien si te quedas dormido en clase, pero..."
+  - o: "If there's anything bothering you, come to\nme, okay? That's what teachers are here for."
+    t: "Si algo te preocupa, acude a mí, ¿de acuerdo? Para eso estamos los profesores."
+
+    #C1
+  - o: "I want to help you out too."
+    t: "Yo también quiero ayudarte."
+    #C2
+  - o: "I'd like you to rely on me as well."
+    t: "También me gustaría que contaras conmigo."
+
+  - o: "Ahaha, I think you've got that backwards.\nTeachers shouldn't be relying on their\nstudents."
+    t: "Ajaja, creo que lo entendiste al revés. Los profesores no deberían depender de sus estudiantes."
+  - o: "Hm, although..."
+    t: "Hm, aunque..."
+  - o: "Hmm... Well, I'm on patrol around campus\nafter school."
+    t: "Hmm... Bueno, me toca patrullar el campus después de clases."
+  - o: "If a teacher is walking around alone, it can\nlook suspicious and put students on high\nalert."
+    t: "Si un profesor anda caminando solo por ahí, puede parecer sospechoso y poner a los estudiantes en alerta máxima."
+  - o: "If you were to walk with me, I might be able\nto see other students act more naturally."
+    t: "Si caminaras conmigo, tal vez pueda ver a los demás estudiantes actuar con más naturalidad."
+  - o: "If you don't mind, could I ask you to\naccompany me on patrol after school every now\nand again?"
+    t: "Si no te importa, ¿podría pedirte que me acompañes a patrullar después de clases de vez en cuando?"
+
+    #C1
+  - o: "I'd love to help."
+    t: "Me encantaría ayudar."
+
+  - o: "Hehe, no going back now! Just kidding."
+    t: "Jeje, ¡ya no hay vuelta atrás! Es broma."
+  - o: "Spending time with Ms.\nKatayama, I feel hope rising\nwithin me..."
+    t: "Al pasar tiempo con la profesora\nKatayama, siento que crece la\nesperanza en mi interior..."
+  - o: "Okay, let's call it here for now. Hurry home\nand get some rest, got it?"
+    t: "Bien, lo dejamos aquí por ahora. Vete rápido a casa y descansa un poco, ¿entendido?"
+  - o: "Well then, I'll be counting on you,\n{{A}}-kun!"
+    t: "Bueno, entonces, ¡contaré contigo, {{A}}-kun!"
 
   # Rank 3-------------------------------------------------------------------------------
   - o: "Ah, {{A}}-kun. I'm about to go on patrol.\nWould you like to join me?"

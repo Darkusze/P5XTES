@@ -2211,7 +2211,7 @@ entradas:
   - o: "Obtain a Thief you already have"
     t: "Consigue un Ladrón que ya tengas"
   - r: "^(.+?) has joined the Phantom Thieves\\s*$"
-    t: "$1 se ha unido a los Ladrones Fantasma."
+    t: "$1 se ha unido a los Ladrones de Fantasma."
   - o: "Do you want to reset?\nAll Stellae will be reset, and your <color=#ffc000>Willpower</color> and <color=#ffc000>challenge attempts</color> spent to battle will be restored. The Stellae will be reverted to an uncleared status, so you will need to clear them again in order to take on new Stellae."
     t: "¿Quieres reiniciar? Todas las Estrellas se reiniciarán, y tu <color=#ffc000>Fuerza de Voluntad</color> y <color=#ffc000>intentos de desafío</color> Lo gastado en batalla será restaurado. Las Estrellas volverán a un estado sin completar, por lo que tendrás que completarlas de nuevo para poder enfrentar nuevas Estrellas."
   - o: "Weapons of the same name can be used as material."
@@ -2444,6 +2444,8 @@ entradas:
     t: "Grabado"
   - o: "Melee Weapon"
     t: "Arma Cuerpo a Cuerpo"
+  - o: "Abyss Zone Intel"
+    t: "Información de la Zona Abismo"
   - o: "Engraving Details"
     t: "Detalles del Grabado"
 
@@ -2563,6 +2565,9 @@ entradas:
   - o: "You won't be able to change your Characters and Personas once you begin this challenge. Are you sure you want to lock them in?"
     t: "No podrás cambiar a tus Personajes ni tus Personas una vez que empieces este desafío. ¿Estás seguro de que quieres confirmarlos?"
 
+  - o: "Tap to enter text."
+    t: "Toca para escribir."
+
   - o: "Unblock"
     t: "Desbloquear"
 
@@ -2607,11 +2612,8 @@ entradas:
     t: "La de 5★ (<color=#FFFC40>{{A}} Valquiria</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color> y <color=#FFFC40>{{D}}</color>) son los Más Buscados de estos contratos.\n\nSe usan Boletos de Platino para realizar tiradas en estos contratos.\nSi no tienes suficientes Boletos de Platino, puedes usar Metagemas o Cristales de Cognición para realizar estas tiradas.\n*Se usarán primero los Boletos de Platino, seguidos de las Metagemas y luego los Cristales de Cognición."
   - o: "<color=#f7d305>Guaranteed 5★</color> within 80 draws!"
     t: "¡<color=#f7d305>5★ garantizado</color> en un máximo de 80 tiradas!"
-<<<<<<< Updated upstream
   - o: "Draw 50 Contracts or Arms Deals (50/50)"
     t: "Realiza 50 contratos o Tratos de Armas (50/50)"
-=======
->>>>>>> Stashed changes
   - o: "An exclusive 5★ weapon for <color=#FF423F>Shieldmaiden {{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
     t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>{{A}} Valquiria</color>! Selecciona qué armas formarán parte de tu selección de armas de 5★. Pulsa [Info] para más detalles."
   - o: "An exclusive 5★ weapon for <color=#FF423F>{{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
@@ -2631,7 +2633,6 @@ entradas:
   - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get the <color=#FFE500>extra rewards</color> below!"
     t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante las <color=#FFE500>recompensas adicionales</color> de abajo!"
 
-<<<<<<< Updated upstream
     #No le se 
   - o: "Abyss Zone Exploration Team"
     t: "Equipo de Exploración de la Zona del Abismo"    
@@ -2641,14 +2642,20 @@ entradas:
     t: "Cinta de la Arrogancia"
   - o: "The fat from the roast pork is\nmelting in my mouth...!"
     t: "¡La grasa del cerdo asado se me está derritiendo en la boca...!"
+    
 
     #Efecto Manaka Vida Urbana
   - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=5><color=#ffb400>Charm</color> from City Life."
     t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=5><color=#ffb400>Encanto</color> adicional en Vida Urbana."
   - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=4><color=#ffb400>Proficiency</color> from City Life."
     t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=4><color=#ffb400>Destreza</color> extra en la Vida Urbana."
-=======
->>>>>>> Stashed changes
+
+  - o: "default"
+    t: "por defecto"
+
+  - o: "Will be used in order of Gold Ticket、Meta Jewels、Cognition Crystals"
+    t: "Se usarán en este orden: Boletos Dorado, Meta Gemas y Cristales de Cognición"
+
   # ==========================================
   # Categoría
   # ==========================================
@@ -3143,7 +3150,7 @@ entradas:
       
       ¡Kotone Shiomi de Persona 3 Portable tiene un mensaje para ti!
       ¡Échale un vistazo! ▼
-      El regalo del último día es un boleto de oro.
+      El regalo del último día es un boleto de dorado.
       ¡Jeje, enviar estos mensajes fue muy divertido!
       ¡Espero que ustedes también se hayan divertido! ¡Hasta la próxima!
       ---
@@ -3172,6 +3179,75 @@ entradas:
   - o: "The goal rewards for the Trial of the Astrolabe were not claimed. They have been delivered to you via this message."
     t: "No reclamaste las recompensas de la Prueba del Astrolabio. Te las enviamos por este mensaje."
 
+  - o: "Harmonious Gallery End Notice"
+    t: "Aviso de fin de Galería Armoniosa"
+  - o: "This season of Harmonious Gallery will soon end.\nCheck in-game for more information."
+    t: "Esta temporada de Galería Armoniosa terminará pronto.\nConsulta el juego para más información."
+
+
+  # ==========================================
+  # Configuraciones UI
+  # ==========================================
+
+  - o: "Enhances reflections in water and mirrors. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Realza los reflejos en el agua y los espejos. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances shading in the game. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora el sombreado en el juego. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Automatically optimizes the resolution for your system. This may cause your screen resolution to be lower than expected."
+    t: "Optimiza automáticamente la resolución para tu sistema. Esto puede hacer que la resolución de pantalla sea menor de lo esperado."
+  - o: "Allows you to make images smoother. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Te permite suavizar los bordes de las imágenes. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Changes the proportion of your resolution to display. Increasing render scale improves graphics settings. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Cambia la proporción de la resolución de pantalla. Aumentar la escala de renderizado mejora la calidad gráfica. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Automatically adjusts resolution and frame rate with FidelityFX Super Resolution (FSR) if supported by your system."
+    t: "Ajusta automáticamente la resolución y la tasa de fotogramas con FidelityFX Super Resolution (FSR) si tu sistema es compatible."
+  - o: "Improves graphic quality by enhancing color brightness and contrast if your system supports HDR."
+    t: "Mejora la calidad gráfica al realzar el brillo y el contraste de color si tu sistema es compatible con HDR."
+  - o: "Maintains graphics quality in fast-paced scenes by adjusting to display capabilities. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mantiene la calidad gráfica en escenas de ritmo rápido ajustándose a las capacidades de la pantalla. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances rays of light. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Realza los rayos de luz. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances depth by blurring distant objects. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora la sensación de profundidad al desenfocar los objetos distantes. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances light diffusion. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora la difusión de la luz. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Shows lens flares and enhances lighting. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Muestra destellos de lente y mejora la iluminación. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Shows party members following behind you when exploring the Metaverse. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Muestra a los miembros del grupo siguiéndote mientras exploras el Metaverso. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the quality of visual effects and overall graphics. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de los efectos visuales y los gráficos generales. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects graphic quality for distant objects. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad gráfica de los objetos distantes. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects texture quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de las texturas. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects effect quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de los efectos. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the shadow quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de las sombras. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the overall render quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad general de renderizado. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the game's frame rate (FPS). The game will appear smoother at a higher FPS. Depending on your system and other settings, your frame rate may be lower than expected."
+    t: "Selecciona la tasa de fotogramas del juego (FPS). El juego se verá más fluido con una tasa de FPS más alta. Según tu sistema y otros ajustes, la tasa de fotogramas puede ser menor de lo esperado."
+  - o: "Increases resolution to improve overall graphic quality. Depending on your system, your frame rate may be lower than expected."
+    t: "Aumenta la resolución para mejorar la calidad gráfica general. Según tu sistema, la tasa de fotogramas puede ser menor de lo esperado."
+  - o: "Selects a display to use when multiple displays are available."
+    t: "Selecciona la pantalla que deseas usar cuando hay varias conectadas."
+  - o: "Window: Shows in a window.\nFullscreen: Uses the full display.\nBorderless: Similar to fullscreen but the cursor can move off-screen."
+    t: "Ventana: Muestra el juego en una ventana.\nPantalla completa: Usa toda la pantalla.\nSin bordes: Similar a pantalla completa, pero permite mover el cursor fuera de la pantalla."
+  - r: "^Turning on VSync will set the frame rate to (\\d+) FPS\\. Do you want to continue\\?$"
+    t: "Al activar VSync se establecerá la velocidad de fotogramas en $1 FPS. ¿Quieres continuar?"
+
+  - o: "Adjusts the volume for the overall game."
+    t: "Ajusta el volumen general del juego."
+  - o: "Adjusts the volume for background music in-game."
+    t: "Ajusta el volumen de la música de fondo del juego."
+  - o: "Adjusts the volume for sound effects in-game."
+    t: "Ajusta el volumen de los efectos de sonido del juego."
+  - o: "Adjusts the volume for voiced lines in-game."
+    t: "Ajusta el volumen de las voces del juego."
+  - o: "Adjust the volume for environmental sounds in-game."
+    t: "Ajusta el volumen de los sonidos ambientales del juego."
 
   # ==========================================
   # Mementos
@@ -3504,6 +3580,8 @@ entradas:
   - r: "^Lucky letter for Marthym's Lucky (\\d+)$"
     t: "Letra de la suerte para Lucky $1 de Marthym"
 
+  - r: "^Thank you for playing Persona5: The Phantom X\\.\\n\\nHere is your lucky letter for the drawing for Marthym's Lucky 5\\.\\n\\nYour letter is 「([A-Za-z0-9]+)\\.?」\\n\\nA lucky letter will be drawn on the official Persona X-Stream broadcast\\.\\nIf your lucky letter matches the letter drawn, your winnings will be doubled\\.\\n\\nWe hope you continue to enjoy Persona5: The Phantom X\\.$"
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nAquí tienes tu letra de la suerte para el sorteo de Lucky 5 de Marthym.\n\nTu letra es 「$1」.\n\nSe sorteará una letra de la suerte en la transmisión oficial de Persona X-Stream.\nSi tu letra de la suerte coincide con la letra sorteada, tus premios se duplicarán.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
 
 
   # ==========================================
@@ -3565,6 +3643,9 @@ entradas:
 
   - o: "It seems that Ayaka, Miyu has something they want to talk about."
     t: "Parece que Ayaka, Miyu tienen algo de lo que quieren hablar."
+
+  - o: "It seems that Beachflower Minami, Frostgale Kotone has something they want to talk about."
+    t: "Parece que Minami Flor Costera y Kotone Vientogélido tienen algo de lo que quieren hablar."
 
   # ==========================================
   # días despejados
@@ -4687,6 +4768,27 @@ entradas:
     t: "Realiza entrenamiento de habilidades de Persona 500 veces."
   - o: "Purchase a round food at Iwatodai Strip Mall. "
     t: "Compra comida redonda en el Centro Comercial Iwatodai."
+
+  # ==========================================
+  # Pop-up Lugares y Personas
+  # ==========================================
+  - o: "Bulletin Board"
+    t: "Tablón de anuncios"
+  - o: "Part-Timer Boy"
+    t: "Chico a Tiempo Parcial"
+  - o: "Nonchalant Girl"
+    t: "Chica Despreocupada"
+  - o: "T<color=#ff0000ff>r</color>oubled Girl"
+    t: "C<color=#ff0000ff>h</color>ica con Problemas"
+  - o: "G<color=#ff0000ff>o</color>ssiping Student"
+    t: "E<color=#ff0000ff>s</color>tudiante Chismosa"
+  - o: "U<color=#ff0000ff>n</color>abashedly Curious Student"
+    t: "E<color=#ff0000ff>s</color>tudiante Descaradamente Curiosa"
+    
+  - o: "A<color=#ff0000ff>u</color>diovisual Room"
+    t: "S<color=#ff0000ff>a</color>la Audiovisual"
+  - o: "Audiovisual Room"
+    t: "Sala Audiovisual"
 
 
   # ==========================================
@@ -9398,10 +9500,13 @@ entradas:
       Gracias por jugar Persona5: The Phantom X.
       
       ¡El 21 de noviembre es el cumpleaños de Shoki Ikenami!
-      Para celebrarlo, te enviamos un Conjunto de Cartas Revelación de Prosperidad - Naranja y un Conjunto de Cartas Revelación de Ganancia - Naranja para sus Sets Recomendados.
+      Para celebrarlo, te enviamos un Conjunto de Cartas Revelación de Prosperidad - Naranja y un Conjunto de Cartas Revelación de Ganancia - Naranja para sus Conjuntos Recomendados.
       
       Esperamos que sigas disfrutando de Persona5: The Phantom X.
 
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nDec 20 is Ayaka Sakai’s birthday!\nTo celebrate, we’re sending you the Recommended Set: Power Revelation - Orange.\n\nWe hope you continue to enjoy Persona5: The Phantom X."
+    t: "Gracias por jugar a Persona5: The Phantom X.\n\n¡El 20 de diciembre es el cumpleaños de Ayaka Sakai!\nPara celebrarlo, te enviamos un Conjunto de Cartas Revelación de Poder - Naranja.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+    
   - o: "Distribution of Crystal Cognigems"
     t: "Distribución de Cognigema de Cristal"
   - o: "Thank you for playing Persona5: The Phantom X.\n\nWe are sending Crystal Cognigems to all players who have drawn the same 5★ Phantom Thief at least 8 times prior to the beginning of maintenance on July 30, 2026.\nFor details on the amount of Crystal Cognigems provided, please see the Ver. 4.6 Update Information notice.\n\nWe hope you continue to enjoy Persona5: The Phantom X."
@@ -9714,6 +9819,11 @@ entradas:
   - o: "Puppet Returns"
     t: "Vuelve Puppet"
 
+
+  - o: "Berry Returns"
+    t: "El regreso de Berry"
+  - o: "<color=#0F69CA><size=36>Most Wanted Phantom Idol Contract: Kyun Kyun Cutie</size></color>\n\nThe exclusive 5★ Ichigo Shikano has returned!\nThe Ichigo-only 5★ weapon My Destiny has also been made available again in Most Wanted Silent Pistol Arms Deals!"
+    t: "<color=#0F69CA><size=36>Contrato de los Phantom Idols más buscados: Kyun Kyun Cutie</size></color>\n\n¡La exclusiva Ladrón Fantasma de 5★ Ichigo Shikano ha regresado!\n¡El arma de 5★ exclusiva de Ichigo, Mi Destino, también vuelve a estar disponible en Armas de Pistola Silenciosa Más Buscadas!"
 
   # ==========================================
   # Banner
@@ -10065,6 +10175,3 @@ entradas:
     t: |-
       Durante $1 combates, llena el indicador de Highlight en un $2% al comienzo de cada combate.
       *La cantidad aumentada puede variar según cuántos combates hayan transcurrido. (Al usar.)
-
-  - r: "^Lv<sprite=([0-9]+) tint=1>$"
-    t: "Nv<sprite=$1 tint=1>"

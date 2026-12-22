@@ -2233,7 +2233,6 @@ entradas:
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================
   
-<<<<<<< Updated upstream
   #Creditos a Hachimitsu
 
   - o: "Shieldmaiden {{A}} has a special Highlight called Pierce the Dark. Pierce the Dark can be used when Shieldmaiden {{B}} has gained 3 or more Light or Shadow stacks. It does not spend the Highlight gauge and does not have a cooldown time. Also, it can be activated multiple times and can inflict critical hits.\nAt the start of Shieldmaiden {{C}}'s action, gain 1 Light stack. Also, when activating certain skills, gain corresponding Light or Shadow stacks. Light and Shadow stack up to a combined total of 6 times.\nWhen activating Pierce the Dark, spend a total of 3 Light and Shadow stacks (prioritizing Light stacks), and activate additional effects based on the Light and Shadow spent."
@@ -2242,93 +2241,11 @@ entradas:
       Al empezar su turno, obtiene 1 acumulación de Luz; y, al usar ciertas habilidades, también obtiene una acumulación de Luz o Sombra correspondiente. El total combinado de Luz y Sombra tiene un límite de 6 acumulaciones.
       Al activar «Perforatinieblas», consume un total de 3 acumulaciones de Luz y Sombra (priorizando las acumulaciones de Luz) y activa efectos adicionales según las acumulaciones de Luz y Sombra consumidas.
   
-=======
-  # ==========================================
-  # Motoha Valquiria (Shieldmaiden Motoha)
-  # ==========================================
-  
-  #Creditos a Hachimitsu
-
-  - o: "Shieldmaiden {{A}} has a special Highlight called Pierce the Dark. Pierce the Dark can be used when Shieldmaiden {{B}} has gained 3 or more Light or Shadow stacks. It does not spend the Highlight gauge and does not have a cooldown time. Also, it can be activated multiple times and can inflict critical hits.\nAt the start of Shieldmaiden {{C}}'s action, gain 1 Light stack. Also, when activating certain skills, gain corresponding Light or Shadow stacks. Light and Shadow stack up to a combined total of 6 times.\nWhen activating Pierce the Dark, spend a total of 3 Light and Shadow stacks (prioritizing Light stacks), and activate additional effects based on the Light and Shadow spent."
-    t: |-
-      Motoha Valquiria posee un Highlight especial, «Perforatinieblas», que se puede usar cuando Motoha haya obtenido 3 o más acumulaciones de Luz o Sombra. Esta habilidad no consume del medidor de Highlight, no tiene tiempo de recarga, puede ser activado varias veces y puede asestar golpes críticos.
-      Al empezar su turno, obtiene 1 acumulación de Luz; y, al usar ciertas habilidades, también obtiene una acumulación de Luz o Sombra correspondiente. El total combinado de Luz y Sombra tiene un límite de 6 acumulaciones.
-      Al activar «Perforatinieblas», consume un total de 3 acumulaciones de Luz y Sombra (priorizando las acumulaciones de Luz) y activa efectos adicionales según las acumulaciones de Luz y Sombra consumidas.
-  
->>>>>>> Stashed changes
   - r: "^Deal Electric damage to all foes equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack \\(this damage is distributed equally among all foes\\), and inflict <link=\"s\\|104\"><u>Shock</u></link> and Flashbind on targets for 2 turns\\.\\nGain <link=\"s\\|289\"><u>Light</u></link>\\.\\nFlashbind: Increase damage taken by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\n<b><size=28><color=#850101>With a lance clad in thunder, dash through the enemy lines, dealing Electric damage to all\\.</color></size></b>$"
     t: |-
       Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a todos los enemigos (distribuido equitativamente entre todos ellos), y les aplica <link="s|104"><u>Electrocución</u></link> y «Descarga envolvente» durante 2 turnos. Además, Motoha obtiene <link="s|289"><u>Luz</u></link>.
       «Descarga envolvente»: aumenta el daño recibido en un <color=#FFFC40>$2%</color>.
       <b><size=28><color=#850101>Con una lanza envuelta en relámpagos, atraviesa las filas enemigas e inflige daño eléctrico a todos.</color></size></b>
-<<<<<<< Updated upstream
-=======
-  
-  - r: "^Grant 1 Down Point to all allies\\.\\nUntil the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, grant a shield to all allies equal to <color=#FFFC40>(\\d{4})</color>, inflict <link=\"s\\|143\"><u>Taunt</u></link> on all foes, and increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s damage reduction by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.\\nAt the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, automatically activate the damage effect of Thunderstruck on all foes, and for each skill damage taken from foes \\(between inflicting Taunt and until this skill is activated\\), increase the skill damage of Thunderstruck by 5%\\.\\nGain <link=\"s\\|289\"><u>Shadow</u></link>\\.\\n<b><size=28><color=#850101>Raise high the glittering disc of the sun, granting a shield to your allies\\.</color></size></b>$"
-    t: |-
-      Otorga un escudo de <color=#FFFC40>$1</color> y 1 Punto de Derribo a todos los aliados, <link="s|143"><u>Provoca</u></link> a todos los enemigos y reduce el daño recibido de Motoha Valquiria en un <color=#FFFC40>$2%</color>, hasta el inicio de su siguiente turno.
-      Al inicio de su siguiente turno, activa automáticamente el daño de «Rayo fulminante» contra todos los enemigos; y por cada daño de habilidad de un enemigo que reciba Motoha (desde la Provocación hasta que se activa este efecto), el daño de habilidad de este Rayo fulminante aumenta en un 5%. Además, Motoha obtiene <link="s|289"><u>Sombra</u></link>.
-      <b><size=28><color=#850101>Alza bien en alto el radiante disco del sol, que sirva de escudo a tus aliados.</color></size></b>
-
-  - r: "^Immediately enter the Go-Getter state for 2 turns\\.\\nDeal Electric damage to 2 foes \\(the same foe can be selected twice\\) equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack\\. If the target is in the <link=\"s\\|293\"><u>Flashbind</u></link> state, this skill deals 120% of its original damage\\.\\nGo-Getter: When activating a Highlight, increase skill multiplier by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.\\n<b><size=28><color=#850101>Surging forward with firm resolve, strike two enemies down with lightning\\.</color></size></b>$"
-    t: |-
-      Entra inmediatamente al estado «Valquiria resuelta» durante 2 turnos. 
-      Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a 2 objetivos (puede seleccionarse al mismo enemigo 2 veces). Si el objetivo tiene el estado <link="s|293"><u>«Descarga envolvente»</u></link>, el daño de esta habilidad aumenta al 120% del daño original.
-      «Valquiria resuelta»: al activar un Highlight, aumenta su multiplicador de daño en un <color=#FFFC40>$2%</color>.
-      <b><size=28><color=#850101>Avanza con firme determinación y derriba a dos enemigos de un rayo.</color></size></b>
-
-   #HL.  
-  - r: "^(\\s*)Highlight\\s*[:：]\\s*Pierce the Dark can be used when Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\}) has gained 3 or more <link=\"s\\|289\"><u>Light or Shadow</u></link> stacks, targets 2 foes \\(the same foe can be selected twice\\), and activates Spear of Light on the first target and Spear of Shadow against the second\\.\\nSpear of Light\\s*[:：]\\s*Deal Electric damage equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack\\.\\nSpear of Shadow\\s*[:：]\\s*Deal <link=\"s\\|294\"><u>fixed damage</u></link> equal to 100% of the damage dealt by Spear of Light, and reduce the target's Down Points by 1, ignoring affinities\\.\\nWhen Spear of Light and Spear of Shadow hit different foes, they deal 115% of the original damage\\. When they hit the same foe, increase critical damage by 30%\\.\\nWhen activating Pierce the Dark, spend 3 Light or Shadow stacks \\(prioritizing Light stacks\\), and for each Light stack spent, increase Attack by <color=#FFFC40>(\\d{2}\\.\\d)%</color> when Spear of Light is activated\\. For each Shadow stack spent, grant all allies a shield equal to <color=#FFFC40>(\\d{3})</color> for 2 turns\\.\\n1 MORE\\s*[:：]\\s*Deal Electric damage to 1 foe\\.\\nMelee Attack\\s*[:：]\\s*Deal Physical damage to 1 foe\\.\\nRanged Attack\\s*[:：]\\s*Deal Gun damage to 1 foe\\. Can fire until out of ammo\\.$"
-    t: |-
-      $1Highlight: «Perforatinieblas» puede ser usado al tener al menos 3 acumulaciones de <link="s|289"><u>Luz o Sombra</u></link>. Elige 2 objetivos (puede seleccionarse al mismo enemigo 2 veces) y activa «Lanza de luz» en el primer objetivo, y «Lanza de sombra» en el segundo.
-      «Lanza de luz»: Inflige daño eléctrico equivalente al <color=#FFFC40>$2%</color> del Ataque.
-      «Lanza de sombra»: Inflige 100% del <link="s|294"><u>daño fijo</u></link> de «Lanza de luz», y reduce 1 Punto de Derribo del objetivo, ignorando afinidades.
-      Si «Lanza de luz» y «Lanza de sombra» impactan a 2 objetivos distintos, el daño de esta habilidad aumenta al 115% del daño original; si impactan al mismo objetivo, aumenta el daño crítico en un 30%.
-      Al activar «Perforatinieblas», consume 3 acumulaciones de Luz o Sombra (priorizando las acumulaciones de Luz), y, por cada acumulación de Luz consumida, aumenta el Ataque en un <color=#FFFC40>$3%</color> al activar «Lanza de luz». Por cada acumulación de Sombra consumida, otorga un escudo de <color=#FFFC40>$4</color> a todos los aliados durante 2 turnos.
-      1 MORE: Inflige daño eléctrico a 1 enemigo.
-      Ataque cuerpo a cuerpo: Inflige daño físico a 1 enemigo.
-      Ataque a distancia: Inflige daño de disparo a 1 enemigo. Se puede disparar hasta quedarse sin munición.
-
-  - r: "^At the start of battle, enter the <link=\"s\\|290\"><u>Go-Getter</u></link> state for 2 turns\\. While in the Go-Getter state, increase pierce rate by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color>\\.$"
-    t: |- 
-      Entra al estado <link="s|290"><u>«Valquiria resuelta»</u></link> al iniciar el combate, durante 2 turnos. 
-      Mientras Motoha tenga el estado «Valquiria resuelta», su Tasa de Perforación aumenta en un <color=#FFFC40>$1%</color>.
-      
-  - r: "^When dealing damage to foes in the <link=\"s\\|293\"><u>Flashbind</u></link> state, increase Attack by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.$" 
-    t: Aumenta el Ataque en un <color=#FFFC40>$1%</color> al infligir daño a enemigos con el estado <link="s|293"><u>«Descarga envolvente»</u></link>.    
-
-
-  # ==========================================
-  # ANRI (Aran Hirano)
-  # ==========================================
-  - r: "^\\s*Deal Curse damage to (\\d+) foe equal to <color=#FFFC40>([\\d\\.]+)%</color>\\.\\nIf the target is in the Judgment state, inflict (\\d+) Mortal Sin stacks?, and also replicate all Mortal Sin stacks and inflict them on other foes in the Judgment state\\.\\nWhen the target is in the Mortal Sin state, increase this attack's skill damage by ([\\d\\.]+)%\\.\\nMortal Sin: Decrease Defense by <color=#FFFC40>([\\d\\.]+)%</color>\\. Decrease Defense more based on Aran's ailment accuracy \\(counts up to <color=#FFFC40>([\\d\\.]+)%</color> of ailment accuracy, up to a maximum of <color=#FFFC40>([\\d\\.]+)%</color>\\)\\. Lasts (\\d+) turns?\\. Stacks up to (\\d+) times?\\.\\n<b><size=28><color=#850101>Inflict the forbidden tome's curse upon a sinner, dealing Curse damage to an enemy\\.</color></size></b>\\s*$"
-    t: |-
-      Inflige daño de Maldición a $1 enemigo igual al <color=#FFFC40>$2%</color>.
-      Si el objetivo está en estado de Juicio, inflige $3 acumulaciones de Pecado Mortal y además replica todas las acumulaciones de Pecado Mortal y las inflige a otros enemigos en estado de Juicio.
-      Cuando el objetivo está en estado de Pecado Mortal, aumenta el daño de habilidad de este ataque en un $4%.
-      Pecado Mortal: Reduce la Defensa en un <color=#FFFC40>$5%</color>. Reduce aún más la Defensa según la precisión de estados alterados de Aran (cuenta hasta un <color=#FFFC40>$6%</color> de la precisión de dolencias, hasta un máximo del <color=#FFFC40>$7%</color>). Dura $8 turnos. Se acumula hasta $9 veces.
-      <b><size=28><color=#850101>Inflige la maldición del tomo prohibido sobre un pecador, infligiendo daño de Maldición a un enemigo.</color></size></b>
-  - r: "^\\s*Change all allies' affinities to Repel, and increase ratio of Repel damage from ([\\d\\.]+)% to ([\\d\\.]+)%\\. Also, increase Repel damage ratio more based on Aran's ailment accuracy \\(counts up to <color=#FFFC40>([\\d\\.]+)%</color> of ailment accuracy, up to a maximum of <color=#FFFC40>([\\d\\.]+)%</color>\\)\\. Lasts for (\\d+) turns?\\.\\nThis effect is lost on Aran's next action, or after skill damage is repelled once\\.\\nWhen damage is repelled, if the target is in the Judgment state, inflict (\\d+) Mortal Sin stacks?\\.\\nThis repel effect cannot repel certain special damage\\. Also, it cannot negate some debuffs inflicted by damage taken\\.\\n<b><size=28><color=#850101>Unveil an infernal mirror that reflects the truth, changing all allies' affinities to Repel\\.</color></size></b>\\s*$"
-    t: |-
-      Cambia las afinidades de todos los aliados a Repeler y aumenta la proporción de daño repelido del $1% al $2%. Además, aumenta aún más la proporción de daño repelido según la precisión de dolencias de Aran (cuenta hasta un <color=#FFFC40>$3%</color> de la precisión de dolencias, hasta un máximo del <color=#FFFC40>$4%</color>). Dura $5 turnos.
-      Este efecto se pierde en la siguiente acción de Aran, o después de que se repela daño de habilidad una vez.
-      Cuando se repele daño, si el objetivo está en estado de Juicio, inflige $6 acumulaciones de Pecado Mortal.
-      Este efecto de repeler no puede repeler cierto daño especial. Tampoco puede anular algunas debilitaciones infligidas por el daño recibido.
-      <b><size=28><color=#850101>Revela un espejo infernal que refleja la verdad, cambiando las afinidades de todos los aliados a Repeler.</color></size></b>
-  - r: "^\\s*Select (\\d+) foes? \\(can be the same foe\\), and inflict Judgment on both of them\\.\\nWhen reactivated: You can reselect the target of Judgment\\.\\nThis skill does not cost an action, but it can only be used once per turn \\(this skill is not treated as a normal skill\\)\\.\\nIncrease Judgment's damage replication effect by <color=#FFFC40>([\\d\\.]+)%</color>\\. Increase damage replication effect more based on Aran's ailment accuracy \\(up to <color=#FFFC40>([\\d\\.]+)%</color> of ailment accuracy, up to <color=#FFFC40>([\\d\\.]+)%</color>\\)\\.\\n<b><size=28><color=#850101>The eyes of retribution pierce through foes, inflicting Judgment on two targets\\.</color></size></b>\\s*$"
-    t: "Selecciona $1 enemigos (pueden ser el mismo enemigo) e inflige Juicio en ambos.\nAl reactivarse: Puedes volver a seleccionar el objetivo de Juicio.\nEsta habilidad no consume una acción, pero solo puede usarse una vez por turno (no cuenta como una habilidad normal).\nAumenta el efecto de replicación de daño de Juicio en un <color=#FFFC40>$2%</color>. Aumenta aún más el efecto de replicación de daño según la precisión de dolencias de Aran (hasta un <color=#FFFC40>$3%</color> de la precisión de dolencias, hasta un <color=#FFFC40>$4%</color>).\n<b><size=28><color=#850101>Los ojos de la retribución atraviesan a los enemigos, infligiendo Juicio en dos objetivos.</color></size></b>"
-
-  - r: "^\\s*Highlight：Deal <color=#FFFC40>([\\d\\.]+)%</color> Curse damage to (\\d+) foe\\. When the foe is in the Judgment state, increase Highlight damage taken by <color=#FFFC40>([\\d\\.]+)%</color>, and replicate this effect on other foes in the Judgment state\\. Lasts for (\\d+) turns?\\.\\n1 MORE：Deal Curse damage to (\\d+) foe\\.\\nMelee Attack：Deal Physical damage to (\\d+) foe\\.\\nRanged Attack：Deal Gun damage to (\\d+) foe\\. Can fire until out of ammo\\.\\s*$"
-    t: |-
-      Highlight: Inflige un <color=#FFFC40>$1%</color> de daño de Maldición a $2 enemigo. Cuando el enemigo está en estado de Juicio, aumenta el daño de Highlight recibido en un <color=#FFFC40>$3%</color> y replica este efecto en otros enemigos en estado de Juicio. Dura $4 turnos.
-      1 MORE: Inflige daño de Maldición a $5 enemigo.
-      Ataque Cuerpo a Cuerpo: Inflige daño Físico a $6 enemigo.
-      Ataque a Distancia: Inflige daño de Arma de Fuego a $7 enemigo. Puede disparar hasta quedarse sin munición.
-  - r: "^When Aran is on the field, increase party's damage dealt to foes in the Judgment state by <color=#FFFC40>([\\d\\.]+)%</color>\\.$"
-    t: "Cuando Aran está en el campo, aumenta el daño infligido por el grupo a los enemigos en estado de Juicio en un <color=#FFFC40>$1%</color>."
-  - r: "^When Aran is on the field, for each foe in the Judgment state, increase party's Attack by <color=#FFFC40>([\\d\\.]+)%</color>\\.$"
-    t: "Cuando Aran está en el campo, por cada enemigo en estado de Juicio, aumenta el Ataque del grupo en un <color=#FFFC40>$1%</color>."
->>>>>>> Stashed changes
   
   - r: "^Grant 1 Down Point to all allies\\.\\nUntil the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, grant a shield to all allies equal to <color=#FFFC40>(\\d{4})</color>, inflict <link=\"s\\|143\"><u>Taunt</u></link> on all foes, and increase Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s damage reduction by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.\\nAt the start of Shieldmaiden (?:Motoha|\\{\\{[A-Z]\\}\\})'s next turn, automatically activate the damage effect of Thunderstruck on all foes, and for each skill damage taken from foes \\(between inflicting Taunt and until this skill is activated\\), increase the skill damage of Thunderstruck by 5%\\.\\nGain <link=\"s\\|289\"><u>Shadow</u></link>\\.\\n<b><size=28><color=#850101>Raise high the glittering disc of the sun, granting a shield to your allies\\.</color></size></b>$"
     t: |-

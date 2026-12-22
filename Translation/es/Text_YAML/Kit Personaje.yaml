@@ -827,10 +827,8 @@ entradas:
   - r: "^Restore\\s+party's\\s+HP\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\\\nAlso\\s+increase\\s+party's\\s+max\\s+HP\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
     t: "Restaura los PS del grupo ($1% ATQ + $2). También aumenta los PS máximos del grupo un $3% ($4 turnos)."
 
-  - r: "^Psy\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\),\\s+and\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\),\\s+(\\d+)\\s+hit\\s+each,\\s+can\\s+crit\\.\\\\nIncrease\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+for\\s+Justine\\s+&\\s+Caroline\\s+and\\s+ally\\s+with\\s+highest\\s+Atk\\s+\\(prioritizing\\s+Assassins\\s+and\\s+Sweepers,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño Psíquico a $1 enemigo ($2% ATQ) y daño Nuclear ($3% ATQ), $4 golpe cada uno, puede ser crítico.
-      Aumenta el ATQ un $5% para Justine y Caroline y el aliado con mayor ATQ (priorizando Asesinos y Barrenderos, $6 turnos).
+  - r: "^Psy\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\(([\\d.]+)%\\s+Atk\\),\\s+and\\s+Nuke\\s+dmg\\s+\\(([\\d.]+)%\\s+Atk\\),\\s+(\\d+)\\s+hit\\s+each,\\s+can\\s+crit\\.\\nIncrease\\s+Atk\\s+([\\d.]+)%\\s+for\\s+Justine\\s+&\\s+Caroline\\s+and\\s+ally\\s+with\\s+highest\\s+Atk\\s+\\(prioritizing\\s+Assassins\\s+and\\s+Sweepers,\\s+(\\d+)\\s+turns?\\)\\.\\s*$"
+    t: "Daño Psíquico a $1 enemigo ($2% de ATQ) y daño Nuclear ($3% de ATQ), $4 golpe cada uno, puede ser crítico.\nAumenta el ATQ un $5% para Justine y Caroline y el aliado con mayor ATQ (priorizando Asesinos y Barrenderos, $6 turnos)."
 
   - r: "^Fire\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\s+and\\s+Ice\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\),\\s+(\\d+)\\s+hit\\s+each\\s+\\(increase\\s+this\\s+skill's\\s+effect\\s+(\\d+\\.?\\d*)%\\s+per\\s+1\\s+Desire\\s+Level\\)\\.\\s+Increase\\s+party's\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+per\\s+100\\s+Desire\\s+Level\\s+\\((\\d+)\\s+turns\\)\\.\\s+Gain\\s+Facade\\s+of\\s+Mischief\\s+&\\s+Innocence\\.\\s*$"
     t: |-
@@ -1155,10 +1153,8 @@ entradas:
   # ==========================================
   # Makoto Yuki
   # ==========================================
-  - r: "Fire dmg to (\\d+) foe \\(([\\d\\.]+)% Atk, (\\d+) hits\\)\\. Also, gain (\\d+) Moon Phase \\((\\d+) turns, max (\\d+) stacks\\)\\.\\nAlso, when spending Moon Phase to use Scarlet Hades, increase skill multiplier ([\\d\\.]+)% \\((\\d+) turns\\)\\."
-    t: |-
-      Daño de Fuego a $1 enemigo ($2% de ATQ, $3 golpes). Además, gana $4 Fase Lunar ($5 turnos, máx. $6 acumulaciones).
-      Además, al gastar Fase Lunar para usar Hades Escarlata, aumenta el multiplicador de habilidad en un $7% ($8 turnos).
+  - r: "^Fire dmg to (\\d+) foe \\(([\\d.]+)% Atk, (\\d+) hits\\)\\. Also, gain (\\d+) Moon Phase \\((\\d+) turns?, max (\\d+) stacks\\)\\.\\nAlso, when spending Moon Phase to use Scarlet Hades, increase skill mult(?:iplier)? ([\\d.]+)% \\((\\d+) turns?\\)\\.$"
+    t: "Daño de Fuego a $1 enemigo ($2% de ATQ, $3 golpes). Además, gana $4 de Fase Lunar ($5 turnos, máx. $6 acumulaciones).\nAdemás, al gastar Fase Lunar para usar Hades Escarlata, aumenta el multiplicador de habilidad en un $7% ($8 turnos)."
 
   - r: "Increase party's crit dmg ([\\d\\.]+)%, and increase Makoto's Atk ([\\d\\.]+)% \\((\\d+) turns\\)\\.\\nAlso, gain (\\d+) Moon Phase \\((\\d+) turns, max (\\d+) stacks\\)\\."
     t: |-
@@ -1623,12 +1619,9 @@ entradas:
       Inflige daño de Bendición a todos los enemigos ($1% del ATQ) y aumenta el daño crítico de Shoki de las Tinieblas en un $2% ($3 turnos).
       Obtiene $4 acumulaciones de Bendición Nocturna. Si los PS de Shoki de las Tinieblas están por debajo del $5%, obtiene $6 acumulaciones más de Bendición Nocturna.
 
-  - r: "^Gain shield \\(([\\d\\.]+)% Atk \\+ (\\d+)\\), up to a maximum of ([\\d\\.]+)% of max HP per skill use \\((\\d+) turns\\)\\. Gain (\\d+) Stellato\\.\\nAfter using this skill, Tenebre Shoki can use another skill in same turn\\.\\nThis skill does not count as normal skill, and spends HP instead of SP when used\\.\\nStellato: Increase dmg ([\\d\\.]+)%\\. When using Scolpire, spend all Stellato to increase skill dmg\\. Max (\\d+) stacks\\.\\s*$"
-    t: |-
-      Obtiene un escudo ($1% ATQ + $2), hasta un máximo del $3% de los PS máximos por uso de habilidad ($4 turnos). Obtiene $5 acumulación de Stellato.
-      Después de usar esta habilidad, Shoki de las Tinieblas puede usar otra habilidad en el mismo turno.
-      Esta habilidad no cuenta como una habilidad normal y gasta PS en lugar de PE al usarse.
-      Stellato: Aumenta el daño en un $6%. Al usar Scolpire, gasta todas las acumulaciones de Stellato para aumentar el daño de habilidad. Máx. $7 acumulaciones.
+  - r: "^Gain\\s+shield\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+),\\s+max\\s+([\\d.]+)%\\s+of\\s+max\\s+HP\\s+per\\s+skill\\s+use,\\s+(\\d+)\\s+turns?\\)\\.\\s+Gain\\s+(\\d+)\\s+Stellato\\.\\nAfter\\s+using\\s+this\\s+skill,\\s+Tenebre\\s+Shoki\\s+can\\s+use\\s+another\\s+skill\\s+in\\s+same\\s+turn\\.\\nThis\\s+skill\\s+does\\s+not\\s+count\\s+as\\s+normal\\s+skill,\\s+and\\s+spends\\s+HP\\s+instead\\s+of\\s+SP\\s+when\\s+used\\.\\nStellato:\\s+Increase\\s+dmg\\s+([\\d.]+)%\\.\\s+When\\s+using\\s+Scolpire,\\s+spend\\s+all\\s+Stellato\\s+to\\s+increase\\s+skill\\s+dmg\\.\\s+Max\\s+(\\d+)\\s+stacks?\\.\\s*$"
+    t: "Obtiene un escudo ($1% de ATQ + $2, máx. $3% de los PS máximos por uso de habilidad, $4 turnos). Obtiene $5 acumulación de Stellato.\nDespués de usar esta habilidad, Shoki de las Tinieblas puede usar otra habilidad en el mismo turno.\nEsta habilidad no cuenta como una habilidad normal y gasta PS en lugar de PE al usarse.\nStellato: Aumenta el daño un $6%. Al usar Scolpire, gasta todas las acumulaciones de Stellato para aumentar el daño de habilidad. Máx. $7 acumulaciones."
+
 
   - r: "^Bless dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. With (\\d+)\\+ Nocturnal Blessing, deal (\\d+) more hit of Bless dmg \\(([\\d\\.]+)% Atk\\)\\. Increase this skill's dmg ([\\d\\.]+)% per Stellato\\.\\nAfter activating this skill, spend all Stellato, and restore HP \\(([\\d\\.]+)% of Tenebre Shoki's max HP x total number of Nocturnal Blessing\\)\\.\\s*$"
     t: |-
@@ -1671,6 +1664,11 @@ entradas:
 
   - r: "^(\\s*)Gun dmg to all foes \\(([\\d\\.]+)% of Gunslinger ([^\\n]+?)'s max HP\\)\\. Increase party's dmg dealt based on Gunslinger ([^\\n]+?)'s max HP \\(up to (\\d+) of max HP, up to ([\\d\\.]+)%, (\\d+) turns?\\)\\.(\\s*)$"
     t: "$1Daño de Arma de Distancia a todos los enemigos ($2% de los PS máximos de $3 Pistolero). Aumenta el daño infligido por el grupo según los PS máximos de $4 Pistolero (hasta $5 de PS máximos, hasta un $6%, $7 turnos).$8"
+
+  - o: "Suppressor Ranged Attack"
+    t: "Ataque a distancia supresor"
+  - o: "Deal Gun damage to all foes. This attack is a guaranteed critical. Can fire until out of ammo. After a ranged attack, other skills can be used on the same turn. When dealing damage, reduce target's Down Points by 1 regardless of affinity, and decrease target's Defense for 2 turns. Stacks up to 2 times. Also, increase damage taken by downed foes, damage taken, and critical damage taken for 1 turn. These effects stack up to 3 times. The third Buckshot deals fixed non-attribute damage."
+    t: "Inflige daño de arma a distancia a todos los enemigos. Este ataque es un golpe crítico garantizado. Puede disparar hasta quedarse sin munición. Tras realizar un ataque a distancia, se pueden usar otras habilidades en el mismo turno. Al infligir daño, reduce los Puntos de Derribo del objetivo en 1 sin importar su afinidad y disminuye su DEF durante 2 turnos (se acumula hasta 2 veces). Además, aumenta el daño recibido al estar derribado, el daño recibido y el daño crítico recibido durante 1 turno (se acumula hasta 3 veces). El tercer Perdigón inflige daño fijo sin afinidad."
 
   - o: "Immune to knock down. When HP is reduced or spent, Gunslinger {{A}} can take dmg instead."
     t: "Inmune al derribo. Cuando los PS se reduzcan o se gasten, {{A}} Pistolero puede recibir el daño en su lugar."
@@ -1779,13 +1777,7 @@ entradas:
 
   #[Estados]
   - o: "Go-Getter"
-<<<<<<< Updated upstream
     t: "Valquiria resuelta"
-=======
-    t: "Valquiria Resuelta"
-  - o: "G<color=#000000>o</color>-Getter"
-    t: "V<color=#000000>a</color>lquiria Resuelta"
->>>>>>> Stashed changes
   - o: "When activating a Highlight, increase skill multiplier."
     t: "Al activar un Highlight, aumenta su multiplicador de daño."
 
@@ -1796,7 +1788,6 @@ entradas:
   - o: "Spend 3 Light or Shadow stacks to activate the Highlight Pierce the Dark."
     t: "Consume 3 acumulaciones de Luz o Sombra para activar el Highlight Perforatinieblas"
 
-<<<<<<< Updated upstream
   #P1
   - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
     t: Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%.
@@ -1812,29 +1803,6 @@ entradas:
   #A1 (Falta descripción, no encuentro borrow)
   - o: "Penumbra"
     t: Penumbra
-=======
-  #Valquiria del rayo
-  - o: "When in Go-Getter state, increase crit rate by 15%."
-    t: "Cuando está en estado de Valquiria Resuelta, aumente la Probabilidad Cítica un 15%."
-
-  #P1
-  - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
-    t: "Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%."
-  #S2
-  - o: "Gain 1 stack each time skill dmg is taken from foes. For each stack, increase Thunderstruck dmg on next turn by 5%."
-    t: "Obtiene 1 acumulación cada que reciba daño de habilidad de enemigos. Cada acumulación aumenta en 5% el daño del Rayo fulminante del siguiente turno."
-  #S3
-  - o: "Flashbind"
-    t: "Descarga envolvente"
-  #Electrocución, no lo habían traducido manualmente
-  - o: "Increase rate of taking crit hits by 10%."
-    t: "Aumenta la probabilidad de recibir golpes críticos en un 10%."
-  #A1 (Falta descripción, no encuentro borrow)
-  - o: "Penumbra"
-    t: "Penumbra"
-  - o: "When spending Penumbra, gain effects of spending Light and Shadow simultaneously."
-    t: "Al gastar Penumbra, obtienes los efectos de gastar Luz y Sombra simultáneamente."
->>>>>>> Stashed changes
   #A6 (Falta descripción)
   - o: "Overhaul"
     t: Renacimiento
@@ -1842,12 +1810,6 @@ entradas:
   # ==========================================
   # ANRI (Aran Hirano)
   # ==========================================
-<<<<<<< Updated upstream
-=======
-  - o: "Gentileschi"
-    t: "Gentileschi"
-
->>>>>>> Stashed changes
   - r: "^Curse dmg to (\\d+) foe \\(([\\d.]+)%\\)\\.\\nIf target is in Judgment state, inflict (\\d+) Mortal Sin, and also replicate all Mortal Sin and inflict them on other foes in Judgment state\\.\\nWhen target is in Mortal Sin state, increase this attack's skill dmg (\\d+)%\\.\\nMortal Sin: Decrease Def ([\\d.]+)%\\. Decrease Def more based on Aran's ailment acc \\(up to ([\\d.]+)% of ailment acc, up to a maximum of ([\\d.]+)%, (\\d+) turns?, max (\\d+) stacks?\\)\\.$"
     t: "Daño de Maldición a $1 enemigo ($2%).\nSi el objetivo está en estado de Juicio, inflige $3 acumulaciones de Pecado Mortal y además replica todas las acumulaciones de Pecado Mortal y las inflige a otros enemigos en estado de Juicio.\nCuando el objetivo esté en estado de Pecado Mortal, aumenta el daño de habilidad de este ataque en un $4%.\nPecado Mortal: Reduce la DEF en un $5%. Reduce aún más la DEF según la precisión de dolencias de Aran (hasta un $6% de su precisión de dolencias, hasta un máximo del $7%, $8 turnos, máx. $9 acumulaciones)."
 
