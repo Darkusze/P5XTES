@@ -211,6 +211,10 @@ entradas:
   - o: "{{A}}! Hey, don't leave me\nbehind...!"
     t: "¡{{A}}! ¡Oye, no me dejes atrás...!"
 
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
   - o: "A<color=#000000>t</color>tack Down"
     t: "A<color=#000000>t</color>aque Bajo"
   - o: "M<color=#ff0000ff>a</color>koto Yuki & Shun"
@@ -401,6 +405,10 @@ entradas:
     t: "¡Sí! ¡Esta es nuestra oportunidad!"
   - o: "Time to do this! Let's go, everyone!"
     t: "¡Es hora de hacerlo! ¡Vamos, todos!"    
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
   - o: "2303420(textId) error"
     t: "2303420(textId) error"
   - o: "2303067(textId) error"
@@ -4921,7 +4929,10 @@ entradas:
   - o: "V<color=#000000>o</color>ltage Up"
     t: "S<color=#000000>u</color>bida de Voltaje"
 
+<<<<<<< Updated upstream
 
+=======
+>>>>>>> Stashed changes
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================
@@ -5097,6 +5108,7 @@ entradas:
   - o: "M<color=#000000>o</color>rtal Sin"
     t: "P<color=#000000>e</color>cado Mortal"
 
+<<<<<<< Updated upstream
 
 
 
@@ -5109,3 +5121,5 @@ entradas:
 
 
 
+=======
+>>>>>>> Stashed changes
