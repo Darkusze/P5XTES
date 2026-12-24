@@ -2939,7 +2939,7 @@ entradas:
       Multiplicador de habilidad $9%→<color=#FEDA00>$10%</color>
       Multiplicador de bonificación de daño $11%→<color=#FEDA00>$12%</color>
       
-      <link=thiefInnateSkill|$13|$14><u>Me llamo La Ladrona de Belleza</u></link>
+      <link=thiefInnateSkill|$13|$14><u>Me llamo La Bella Ladrona</u></link>
       Aumenta el daño de ataque a distancia en un $15%→<color=#FEDA00>$16%</color> del ATQ.
 
   - r: "<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>Midnight Magic</u></link>\\nSkill Multiplier ([\\d\\.]+)%\\n\\n<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>Highlight</u></link>\\nHighlight Skill Multiplier ([\\d\\.]+)%"

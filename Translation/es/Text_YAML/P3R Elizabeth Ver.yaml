@@ -1,0 +1,232 @@
+entradas:
+
+  # ==========================================
+  # Historia Evento
+  # ==========================================
+
+
+
+
+
+
+
+
+
+  # ==========================================
+  # Eventos
+  # ==========================================
+    ## Evento Principal P3R x P5X - Elizabeth
+  - o: "Recommended to start after clearing past P3R special events."
+    t: "Se recomienda empezar después de completar los eventos especiales anteriores de P3R."
+
+  #- Tutorial
+  - o: "Visions in Velvet"
+    t: "Visiones en Terciopelo"
+  - o: "<color=#FFD145>Event Introduction</color>\nThe Persona 3 Reload special event Visions in Velvet includes 6 sub-events: Once in a Blue Moon, Elizabeth's Requests, Recollections Under Moonlight, Login Bonus, Goals, and Exchange Shop.\n\n<color=#FFD145>Event Duration</color>\nThis is a limited-time event.\nWhen the event is over, Once in a Blue Moon and Elizabeth's Requests can still be played in Past Events.\n\n<color=#FFD145>Once in a Blue Moon</color>\nPlay through the event story to earn rewards.\n\n<color=#FFD145>Elizabeth's Requests</color>\nComplete the requests to earn rewards.\nElizabeth's Requests can be unlocked by meeting special conditions.\n\n<color=#FFD145>Recollections Under Moonlight</color>\nDefeat the boss to earn rewards.\n\n<color=#FFD145>Login Bonus</color>\nLog in daily to claim login bonuses. Rewards will be unlocked sequentially according to your cumulative login days, and rewards for the day will refresh at 8 PM UTC.\n\n<color=#FFD145>Goals</color>\nComplete set goals to earn a variety of rewards.\n\n<color=#FFD145>Exchange Shop</color>\nTrade Vows of Time for a variety of items.\nWhen the event ends, the Exchange Shop will be closed and all unused Vows of Time will be converted into Konpaku Gems."
+    t: "<color=#FFD145>Introducción del evento</color>\nEl evento especial de Persona 3 Reload, Visiones en Terciopelo, incluye 6 subeventos: Una Vez en una Luna Azul, Peticiones de Elizabeth, Recuerdos Bajo la Luz de la Luna, Bono de inicio de sesión, Objetivos y Tienda de intercambio.\n\n<color=#FFD145>Duración del evento</color>\nEste es un evento por tiempo limitado.\nCuando el evento termine, Una Vez en una Luna Azul y Peticiones de Elizabeth seguirán disponibles en Eventos pasados.\n\n<color=#FFD145>Una Vez en una Luna Azul</color>\nCompleta la historia del evento para ganar recompensas.\n\n<color=#FFD145>Peticiones de Elizabeth</color>\nCompleta las peticiones para ganar recompensas.\nPeticiones de Elizabeth se desbloquea al cumplir condiciones especiales.\n\n<color=#FFD145>Recuerdos Bajo la Luz de la Luna</color>\nDerrota al jefe para ganar recompensas.\n\n<color=#FFD145>Bono de inicio de sesión</color>\nInicia sesión a diario para reclamar bonos de inicio de sesión. Las recompensas se desbloquearán secuencialmente según tus días de inicio de sesión acumulados, y las recompensas diarias se actualizarán a las 8:00 p. m. (UTC).\n\n<color=#FFD145>Objetivos</color>\nCompleta los objetivos establecidos para ganar diversas recompensas.\n\n<color=#FFD145>Tienda de intercambio</color>\nIntercambia Votos del Tiempo por diversos objetos.\nCuando el evento finalice, la Tienda de intercambio cerrará y todos los Votos del Tiempo sin usar se convertirán en Gemas Konpaku."
+
+    ## Evento P3R - Metas Por completar
+  - r: '^Complete Tartarus: Tower of Eternal Night on Difficulty (\d+) \((\d+)/(\d+)\)$'
+    t: "Completa Tártaro: Torre de la Noche Eterna en Dificultad $1 ($2/$3)"
+  - r: '^Clear chapter (\d+) of Crushing Blade \((\d+)/(\d+)\)$'
+    t: "Completa el capítulo $1 de Hoja Aplastante ($2/$3)"
+
+  ## Wonder-ful Chrismatime 
+  - o: "Select 1."
+    t: "Selecciona 1."
+  - r: '^Rewards will be sent when Total reaches (\d+)\.$'
+    t: "Las recompensas se enviarán cuando el Total llegue a $1."
+  - o: "Collect ornaments and decorate your Christmas tree!"
+    t: "¡Reúne adornos y decora tu árbol de Navidad!"
+    # --- Objeto de Evento ---
+  - o: "Christmas Snow Globe"
+    t: "Esfera de Nieve Navideña"
+
+  # --- Pestañas / Categorías del Árbol ---
+  - o: "Trims"
+    t: "Cintas"
+  - o: "Ribbon and Lights"
+    t: "Cintas y Luces"
+  - o: "Ornaments"
+    t: "Adornos"
+  - o: "Presents"
+    t: "Regalos"
+  - o: "Felt"
+    t: "Fieltro"
+  - o: "Tree Toppers"
+    t: "Punta del Árbol"
+
+  # --- Opciones Sin Decoración ---
+  - o: "No Decorations"
+    t: "Sin decoraciones"
+  - o: "No Present Pile"
+    t: "Sin pila de regalos"
+  - o: "No Felt Ornaments"
+    t: "Sin adornos de fieltro"
+
+  # --- Cintas y Guirnaldas ---
+  - o: "Paper Garland"
+    t: "Guirnalda de Papel"
+  - o: "Elegant Draping"
+    t: "Drapeado Elegante"
+  - o: "Sweets Trail"
+    t: "Rastro de Dulces"
+  - o: "Gold Ribbon"
+    t: "Listón de Oro"
+  - o: "Red Ribbon"
+    t: "Listón Rojo"
+
+  # --- Adornos y Calcetines ---
+  - o: "Snowy Bell"
+    t: "Campana Nevada"
+  - o: "Christmas Bell"
+    t: "Campana de Navidad"
+  - o: "Fireplace Stocking"
+    t: "Calcetín de Chimenea"
+  - o: "Snowy Stocking"
+    t: "Calcetín Nevado"
+
+  # --- Regalos y Base del Árbol ---
+  - o: "Gingerbread House"
+    t: "Casa de Jengibre"
+  - o: "Christmas Presents"
+    t: "Regalos de Navidad"
+  - o: "Fairy Tale Town"
+    t: "Pueblo de Cuento de Hadas"
+  - o: "Winter Surprise"
+    t: "Sorpresa de Invierno"
+
+  # --- Punta del Árbol ---
+  - o: "Christmas Star"
+    t: "Estrella de Navidad"
+  - o: "Christmas Lollipop"
+    t: "Paleta de Navidad"
+  - o: "Mistletoe Wreath"
+    t: "Corona de Muérdago"
+  - o: "Star of Bethlehem"
+    t: "Estrella de Belén"
+
+  # --- Espacios / Ranuras de Decoración ---
+  - r: "^Small Decoration (\\d+)$"
+    t: "Decoración pequeña $1"
+  - r: "^Medium Decoration (\\d+)$"
+    t: "Decoración mediana $1"
+  - r: "^Large Decoration (\\d+)$"
+    t: "Decoración grande $1"
+  - r: "^Decoration (\\d+)$"
+    t: "Decoración $1"
+
+  #- Recompensas a complentar
+  - o: "Clear Trials from the Sea of Souls"
+    t: "Completa Pruebas del Mar de Almas"
+  - o: "Clear Gates of the Nightmare Catcher"
+    t: "Completa Portal del Cazapesadillas"
+
+   #- Tutorial
+  - o: "Wonder-ful Christmastime"
+    t: "Una Wonder-llosa Navidad "
+  - o: "<color=#FFD145>Event Rules</color>\nTo prepare for the Christmas season, collect decorations, create your very own Christmas tree just the way you like, and add some sparkling light to your Christmas night!\nDuring the event, complete event missions to obtain the limited-time event item Christmas Snow Globes.\nWhen you've collected enough Christmas Snow Globes, you can earn incredible rewards.\n\n<color=#FFD145>Christmas Wishes</color>\nDuring the event period, you can select your favorite Gift.\nWhen you've collected a certain number of Christmas Snow Globes, the gift you selected will be delivered to your mailbox.\nOnce your wish is confirmed, it cannot be changed, so please choose carefully.\n\n<color=#FFD145>Christmas Tree Decorating</color>\nDuring the event period, use the Decorate button to go to the Christmas Tree decoration screen.\nOn the decoration screen, you can choose your preferred ribbons, tree ornaments, presents, felt, and lights to create your own Christmas tree.\nWhen your Christmas Snow Globes reach a certain number, you can create and receive a special item based on the current design of your Christmas tree.\nAfter you've unlocked the Display function, you can display your Christmas tree on the first floor of your house.\nOnce obtained, you cannot change the design of your Christmas Tree, so please choose carefully."
+    t: "<color=#FFD145>Reglas del evento</color>\nPara prepararte para la temporada navideña, ¡recolecta decoraciones, crea tu propio árbol de Navidad tal como te guste y añade un poco de luz brillante a tu noche navideña!\nDurante el evento, completa las misiones del evento para obtener el objeto de evento por tiempo limitado: Esferas de Nieve Navideñas.\nCuando hayas recolectado suficientes Esferas de Nieve Navideñas, podrás ganar recompensas increíbles.\n\n<color=#FFD145>Deseos de Navidad</color>\nDurante el periodo del evento, puedes seleccionar tu Regalo favorito.\nCuando hayas recolectado una cierta cantidad de Esferas de Nieve Navideñas, el regalo que seleccionaste se enviará a tu buzón.\nUna vez confirmado tu deseo, no podrá cambiarse, así que elige con cuidado.\n\n<color=#FFD145>Decoración del Árbol de Navidad</color>\nDurante el periodo del evento, usa el botón Decorar para ir a la pantalla de decoración del Árbol de Navidad.\nEn la pantalla de decoración, puedes elegir tus cintas, adornos, regalos, fieltro y luces preferidos para crear tu propio árbol de Navidad.\nCuando tus Esferas de Nieve Navideñas alcancen cierta cantidad, podrás crear y recibir un objeto especial basado en el diseño actual de tu árbol de Navidad.\nTras desbloquear la función Exhibir, podrás exhibir tu árbol de Navidad en el primer piso de tu casa.\nUna vez obtenido, no podrás cambiar el diseño de tu Árbol de Navidad, así que elige con cuidado."
+
+    ## Conjunto SEES para Nagisa Evento
+  - o: "Outfit Name: "
+    t: "Nombre del atuendo: "
+  - o: "Std. Price:"
+    t: "Precio estándar:"
+  - r: '^Sale Ends:\s*(.+)$'
+    t: "La oferta termina el $1"
+
+    ## Evento Aniversario 1.5
+  # --- Misiones de Inicio de Sesión ---
+  - r: '^Log in for 1 day\.? (\(.*\))$'
+    t: "Inicia sesión durante 1 día $1"
+  - r: '^Log in for (\d+) days\.? (\(.*\))$'
+    t: "Inicia sesión durante $1 días $2"
+
+  # --- Misiones de Tareas ---
+  - r: '^Complete a task\.? (\(.*\))$'
+    t: "Completa una tarea $1"
+  - r: '^Complete (\d+) tasks\.? (\(.*\))$'
+    t: "Completa $1 tareas $2"
+
+  # --- Misiones de estamina y Puntos de Acción ---
+  - r: '^Use ([\d,]+) stamina\.? (\(.*\))$'
+    t: "Usa $1 de estamina $2"
+  - r: '^Use (\d+) Action Points\.? (\(.*\))$'
+    t: "Usa $1 Puntos de Acción $2"
+
+  # --- Misiones de Modos de Combate ---
+  - r: '^Pass any Stella in Trial of the Astrolabe\.? (\(.*\))$'
+    t: "Supera cualquier Estrella en Prueba del Astrolabio $1"
+  - r: '^Clear Gates of the Nightmare Catcher\.? (\(.*\))$'
+    t: "Completa Portal Cazapesadilla $1"
+  - r: '^Clear Trials from the Sea of Souls\.? (\(.*\))$'
+    t: "Completa Pruebas del Mar de Almas $1"
+
+  #- Tutorial
+  - o: "Anniversary"
+    t: "Aniversario"
+  - o: "Celebratory Popper"
+    t: "Lanzaconfeti de celebración"
+  - o: "<color=#FFD145>Event Overview</color>\nDuring the event, you can earn rewards for clearing event missions.\nYou can also earn rewards by collecting Celebratory Poppers, which can be obtained by completing event missions."
+    t: "<color=#FFD145>Resumen del evento</color>\nDurante el evento, puedes ganar recompensas por completar misiones de evento.\nTambién puedes obtener recompensas al recolectar Lanzaconfetis de celebración, los cuales se consiguen completando las misiones."
+
+  ## Stickers Evento
+  - o: "Participate in an event."
+    t: "Participa en un evento."
+  - o: "Rewards Available"
+    t: "Recompensas disponibles"
+  - o: "Left today"
+    t: "Restantes hoy"
+  - o: "Post stickers to earn rewards."
+    t: "Publica stickers para ganar recompensas."
+  - o: "Collect all stickers in a horizontal or vertical line to earn rewards!"
+    t: "¡Reúne todos los stickers en una línea horizontal o vertical para ganar recompensas!"
+  - r: '^<color=#FF423F>Sticker Packs Available</color>(\d+)$'
+    t: "<color=#FF423F>Paquetes de stickers disponibles</color>$1"
+
+  #- Tutorial
+  - o: "<color=#FFD145>Event Rules</color>\n• Try to collect all 25 stickers.\nPost stickers vertically and horizontally and get rewards for each column or row you complete.\n• Collect all the stickers to obtain the completion reward.\n• All stickers appear at random in Sticker Packs.\n\n\n<color=#FFD145>Sticker Packs</color>\n• During the event, you share Sticker Packs via chat.\n• You can obtain stickers by opening your own Sticker Packs or opening shared Sticker Packs via chat.\n• You can receive up to 40 Sticker Packs (5 per day) from other players during the event.\n• The stickers you receive from Sticker Packs are random.\n• If you consecutively receive a sticker you already own, the next sticker will be one you have not obtained.\n• You can receive Sticker Packs during anniversary events.\nAfter the event ends, any unused stickers and Sticker Packs will be lost."
+    t: "<color=#FFD145>Reglas del evento</color>\n• Intenta coleccionar los 25 stickers.\nPublica stickers en vertical y horizontal para obtener recompensas por cada columna o fila que completes.\n• Colecciona todos los stickers para obtener la recompensa por completar el tablero.\n• Todos los stickers aparecen al azar en los Paquetes de stickers.\n\n\n<color=#FFD145>Paquetes de stickers</color>\n• Durante el evento, puedes compartir Paquetes de stickers por el chat.\n• Puedes obtener stickers abriendo tus propios Paquetes de stickers o los que compartan otros jugadores en el chat.\n• Puedes recibir hasta 40 Paquetes de stickers (5 por día) de otros jugadores durante el evento.\n• Los stickers que recibes en los Paquetes de stickers son aleatorios.\n• Si recibes de forma consecutiva un sticker que ya tienes, el siguiente será uno que aún no hayas obtenido.\n• Puedes recibir Paquetes de stickers durante los eventos de aniversario.\nAl finalizar el evento, los stickers y Paquetes de stickers sin usar se perderán."
+
+    ## Tienda de Aniversario - Tutorial
+  - o: "<color=#FFD145>Event Rules</color>\nExclusive items will be available in the Event Shop that can only be purchased during the event period.\nItems have a purchase limit."
+    t: "<color=#FFD145>Reglas del evento</color>\nEn la Tienda del evento habrá objetos exclusivos que solo podrán comprarse durante el periodo del evento.\nLos objetos tienen un límite de compra."
+
+  # ==========================================
+  # Noticias
+  # ==========================================
+  - o: "Christmas Event"
+    t: "Evento de Navidad"
+  - o: "Event Ongoing"
+    t: "Evento en curso"
+  - o: "1.5 Year Anniversary"
+    t: "1.5 Aniversario"
+
+
+
+  # ==========================================
+  # Tienda
+  # ==========================================
+  - o: "SEES Uniform Set"
+    t: "Conjunto de Uniforme de SEES"
+  - o: "Ltd. Illustration Set 2"
+    t: "Conjunto de Ilustraciones Limitado 2"
+  - o: "Anni Joy Set"
+    t: "Conjunto Alegría de Aniversario"
+
+
+  # ==========================================
+  # Banner
+  # ==========================================
+  - o: "5★ Elizabeth is in the Most Wanted lineup! Press [Info] for more details."
+    t: "¡Elizabeth de 5★ está en la lista de los Más Buscados! Presiona [Info] para más detalles."
+    
+  - r: '^Do you want to use the following to perform Woman in Blue (\d+) times?\?$'
+    t: "¿Quieres usar lo siguiente para realizar Dama de Azul $1 veces?"
+
+  - r: '^<color=#f7d305>Guaranteed Elizabeth</color> within (\d+) contracts?!$'
+    t: "¡<color=#f7d305>Elizabeth garantizada</color> en $1 contratos!"
+
+  - o: "An exclusive 5★ weapon for <color=#FF423F>Elizabeth</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
+    t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>Elizabeth</color>! Selecciona qué armas estarán en tu lista de armas de 5★. Presiona [Info] para más detalles."

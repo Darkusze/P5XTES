@@ -1284,6 +1284,11 @@ entradas:
   - o: "Permission changes have been completed."
     t: "Los cambios de permiso se han completado."
 
+
+  - r: '^Earn rewards when more Companio members participate! Current total: <color=#eade10>(\d+)</color>$'
+    t: "¡Obtén recompensas cuando participen más miembros de Companio! Total actual: <color=#eade10>$1</color>"
+
+
   # ==========================================
   # Ranking
   # ==========================================
@@ -1530,13 +1535,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.0
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.1
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.0
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.1
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -2656,6 +2661,13 @@ entradas:
   - o: "Will be used in order of Gold Ticket、Meta Jewels、Cognition Crystals"
     t: "Se usarán en este orden: Boletos Dorado, Meta Gemas y Cristales de Cognición"
 
+  - o: "Clear 5★ Thief Select Ticket"
+    t: "Ticket de selección de Ladrones 5★"
+
+  - r: '^Draw Targeted Arms Deals <color=#FFD145>(\d+)/(\d+)</color> times to obtain 5★ Weapon Chance <size=40><sprite=40></size> x(\d+)\. When used, you can <color=#FFD145>select</color> two weapons, and obtain one of them at <color=#FFD145>random</color>\.$'
+    t: "Realiza <color=#FFD145>$1/$2</color> tiradas en Trato de Armas Dirigido para obtener Probabilidad de Arma de 5★ <size=40><sprite=40></size> x$3. Al usarlo, puedes <color=#FFD145>seleccionar</color> dos armas y obtener una de ellas al <color=#FFD145>azar</color>."
+
+
   # ==========================================
   # Categoría
   # ==========================================
@@ -2697,6 +2709,20 @@ entradas:
     t: "Clasificación de Nivel Wonder"
   - r: "^Trials from the Sea of Souls Ranking (\\d+)★\\s*$"
     t: "Clasificación de las Pruebas del Mar de las Almas $1★"
+
+  # ==========================================
+  # Forja de Arma para Wonder
+  # ==========================================
+
+  - o: "A special crystal used to forge Cursed Ties."
+    t: "Un cristal especial que se usa para forjar Vínculos Malditos."
+  - o: "Do you want to use Cursed Ties Shard and forge?"
+    t: "¿Quieres usar Fragmento de Vínculos Malditos para forjarlo?"
+
+  - o: "Hotshot Shard"
+    t: "Fragmento de Hotshot"
+  - o: "A special crystal used to forge Hotshot."
+    t: "Un cristal especial que se usa para forjar Hotshot."
 
 
   # ==========================================
@@ -2843,7 +2869,8 @@ entradas:
   - o: "Vicissitude Ink\nAffixes a main attribute to a Moon, Star, or Sky Revelation Card."
     t: "Tinta de Vicisitud\nFija un atributo principal a una Carta de Revelación de Luna, Estrella o Cielo."
 
-
+  - r: '^Add (\d+) new Sub-Attributes?$'
+    t: "Se añadieron $1 Sub-Atributos nuevos"
     
   - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Satiety x(\\d+)</color>\\?$"
     t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Saciedad x$1</color>?"
@@ -3023,6 +3050,31 @@ entradas:
   - r: "^On Dec (\\d+), (\\d+), you had some unclaimed rewards from Cycle of Fate\\. They have been delivered directly to you via this message\\.\\s*$"
     t: "El $1 de diciembre de $2, tenías algunas recompensas sin reclamar de Ciclo del destino. Se te han entregado directamente a través de este mensaje."
 
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Jan (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de enero (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Feb (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de febrero (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Mar (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de marzo (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Apr (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de abril (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on May (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de mayo (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Jun (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de junio (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Jul (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de julio (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Aug (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de agosto (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Sep (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de septiembre (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Oct (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de octubre (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Nov (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de noviembre (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+  - r: '^Thank you for playing Persona5:\s*The Phantom X\.\n\nWe have sent you a gift out of appreciation for your patience during the maintenance held on Dec (\d+) \(UTC\)\.\n\nWe hope you continue to enjoy Persona5: The Phantom X\.$'
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nTe hemos enviado un regalo como agradecimiento por tu paciencia durante el mantenimiento del $1 de diciembre (UTC).\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
   - o: "Unclaimed Trial of the Astrolabe Goal Rewards"
     t: "Recompesas sin reclamar de las Pruebas del Astrolabio"
   - o: "The goal rewards for the Trial of the Astrolabe were not claimed. They have been delivered to your mailbox, so please check them."
@@ -3184,6 +3236,12 @@ entradas:
   - o: "This season of Harmonious Gallery will soon end.\nCheck in-game for more information."
     t: "Esta temporada de Galería Armoniosa terminará pronto.\nConsulta el juego para más información."
 
+  - o: "All read mail has been deleted."
+    t: "Se ha eliminado todo el correo leído."
+  - o: "Palace Exploration Reward"
+    t: "Recompensa de exploración del Palacio"
+  - o: "White Christmas"
+    t: "Blanca Navidad"
 
   # ==========================================
   # Configuraciones UI
@@ -3347,9 +3405,9 @@ entradas:
       *En los eventos con tienda de intercambio, la tienda también cerrará cuando termine el evento. Asegúrate de canjear tus recompensas lo antes posible.
 
   - o: "Gates of the Nightmare Catcher End Notice"
-    t: "Aviso de fin del Portal Cazapesadilla"
+    t: "Aviso de fin del Portal del Cazapesadillas"
   - o: "This season of Gates of the Nightmare Catcher will soon end.\nCheck in-game for more information."
-    t: "Esta temporada del Portal Cazapesadilla terminará pronto. Revisa el juego para más información."
+    t: "Esta temporada del Portal del Cazapesadillas terminará pronto. Revisa el juego para más información."
   - o: "Can be claimed at login tomorrow."
     t: "Puedes reclamarlo al iniciar sesión mañana."
 
@@ -3440,6 +3498,44 @@ entradas:
     t: "¿Quieres cambiar la Caja de Regalo de Armas x1 por Efímera x1?"
   - o: "Do you want to trade Weapon Gift Box x1 for Jolting Pulse x1?"
     t: "¿Quieres cambiar la Caja de Regalo de Armas x1 por Pulso de Sacudido x1?"
+
+  - r: '^Do you want to trade Clear 5★ Thief Select Ticket x(\d+) for (.+) x(\d+)\?$'
+    t: "¿Quieres intercambiar Ticket de selección de Ladrón de 5★ x$1 por $2 x$3?"
+
+  - o: "{{A}}'s Cognitite 2"
+    t: "Cognición de {{A}} 2"
+  - o: "Tomoko's Cognitite 2"
+    t: "Cognición de Tomoko 2"
+  - o: "Kotone's Cognitite 2"
+    t: "Cognición de Kotone 2"
+
+  - r: '^(.+)-only melee weapon\.$'
+    t: "Arma cuerpo a cuerpo exclusiva para $1."
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Shadowkiller x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Asesino Sombrío x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Cyber Jammers x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Interferencias cibernéticas x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for {{A}} Dagger x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Daga {{A}} x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Moonlit Feather x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Pluma de luna x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for {{A}} Heart x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Corazón de {{A}} x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Superstar x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Superestrella x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Nuclear Finisher x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Finalizador nuclear x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Sweet Pickaxe x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Picota dulce x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Infinite Moment x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Momento infinito x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Rosethorn x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Espina de rosa x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Revenge Axe x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Hacha de venganza x1?"
+  - o: "Do you want to trade Gift 5★ Weapon Case x1 for Golden Legacy x1?"
+    t: "¿Quieres cambiar un Estuche de Arma de 5★ de Regalo x1 por Legado dorado x1?"
+
 
   - o: "Shun/Shoki Weapon Case"
     t: "Estuche de Armas de Shun/Shoki"
@@ -8641,7 +8737,7 @@ entradas:
 
 
   # ==========================================
-  # Portal Cazapesadillas
+  # Portal del Cazapesadillas
   # ==========================================
   - o: "When a foe is <color=#FFFC40>knocked down</color>, increase final damage by 80%."
     t: "Cuando un enemigo es <color=#FFFC40>derribado</color>, su daño final recibido aumenta un 80%."
@@ -8714,6 +8810,37 @@ entradas:
       Veneno: Al finalizar la acción de un Ladrón Fantasma, pierde cierta cantidad de PS por cada acumulación, pero también aumenta su Ataque en un 10%.
       El Veneno no se puede disipar y se puede acumular hasta 3 veces.
       3. Cuando estén Debilitados, el daño infligido a los enemigos se suma a tu puntuación.
+
+  - o: "Party's <color=#FFFC40>Highlight</color> damage is increased by 50%."
+    t: "El daño de <color=#FFFC40>Highlight</color> del equipo aumenta en un 50 %."
+
+  - o: "Atavaka has different weaknesses and resistances than normal.\nWhen Atavaka takes damage from a skill, it gains a Mark based on that skill's <color=#FF423F>attribute</color>.\nThe maximum number of Marks is 7.\nWhen it has collected 3 Marks of the same attribute, Atavaka spends all Marks to summon a {{A}}.\nWhen {{B}} is defeated, the corresponding attribute damage of all Phantom Thieves is increased.\nAtavaka can summon {{C}} up to 2 times."
+    t: "Atavaka tiene debilidades y resistencias diferentes de lo normal.\nCuando Atavaka recibe daño de una habilidad, obtiene una Marca basada en el <color=#FF423F>atributo</color> de dicha habilidad.\nEl número máximo de Marcas es 7.\nCuando ha recolectado 3 Marcas del mismo atributo, Atavaka consume todas las Marcas para invocar un {{A}}.\nCuando {{B}} es derrotado, el daño del atributo correspondiente de todos los Ladrones Fantasma aumenta.\nAtavaka puede invocar a {{C}} hasta 2 veces."
+
+  - o: "Rank within the top 50% during a set period after a Gates of the Nightmare Catcher season starts."
+    t: "Clasifica entre el 50% superior durante un periodo determinado tras el inicio de una temporada de Portal del Cazapesadillas."
+
+  - o: "<color=#FFC000>Phantom Thief</color> currently locked. They cannot be removed or changed until the challenge is reset."
+    t: "<color=#FFC000>Ladrón Fantasma</color> actualmente bloqueado. No puede ser retirado ni cambiado hasta que se reinicie el desafío."
+
+  - o: "Raging Surge"
+    t: "Oleada Furiosa"
+
+  - o: "B<color=#000000>e</color>rserk Wave"
+    t: "O<color=#000000>l</color>a Berserker"
+
+  - o: "Berserk Wave"
+    t: "Ola Berserker"
+
+  - o: "For each selected target, increase final damage dealt by 20%."
+    t: "Por cada objetivo seleccionado, aumenta el daño final infligido en un 20%."
+
+  - o: "Thundering Vitality"
+    t: "Vitalidad Atronadora"
+
+  - o: "View Extra Rewards"
+    t: "Ver recompensas adicionales"
+
 
 
   # ==========================================
@@ -9383,6 +9510,11 @@ entradas:
     t: "Después de activar una Theurgy, aumenta el daño del grupo en<color=#2899ff>10%</color> durante 3 turnos."
   - o: "At the start of battle, if the user is the 3rd/4th ally in the turn order, increase Attack by <color=#2899ff>24%/30%</color>."
     t: "Al inicio de la batalla, si el usuario es el 3.er/4.º aliado en el orden de turno, aumenta el Ataque en<color=#2899ff>24%/30%</color>."
+
+  - o: "Phantom Thief Shun"
+    t: "Ladrón Fantasma Shun"
+  - o: "Beachwear Shun"
+    t: "Ropa de Playa de Shun"
 
   - o: "Acuity Revelation - Blue"
     t: "Revelación de Agudeza - Azul"

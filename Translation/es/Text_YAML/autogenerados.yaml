@@ -55,6 +55,11 @@ textos:
   "Friend the official LINE account ": "Agrega como amigo la cuenta oficial de LINE"
   "击碎可破坏物击碎可破坏物击碎物击": "Destruye objetos destructiblesDestruye objetos destructiblesDestruye objetos Destruye"
   "击败5只水坝宫殿的阴影": "Derrota a 5 Sombras del Palacio de la Presa"
+  "第1层随机奖励": "Recompensa aleatoria del nivel 1"
+  "WONDERWORLD": "Mundo Maravilla"
+  "探索度碎可破坏物": "Exploración y objetos destructibles"
+  "the eight wastes and the one thought of the oneajsiodj": "los ocho desperdicios y el pensamiento único de los oneajsiodj"
+  "我": "Yo"
 
   "Gift 5★ Cognitite Case": "Regalo: Estuche de Cognición de 5★"
 
@@ -70,11 +75,48 @@ textos:
   "Illusory Ideals": "Ideales Ilusorios"
   "S<color=#000000>e</color>ductive Breath": "A<color=#000000>l</color>iento Seductor"
 
+  "S<color=#ff0000ff>t</color>udent by the Blackboard": "E<color=#ff0000ff>s</color>tudiante junto al pizarrón"
+
+
   "Gain {1} Visitor EXP\nevery {0} s": "Gana {1} EXP de Visitante cada {0} s"
 
 
 
   
+
+
+
+
+
+
+
+
+
+
+
+
+ #Pendiente - Recuerdos
+  "My Name is Beauty Thief!": "¡Mi nombre es La Bella Ladrona!"
+
+#Otras cosas entre porta cazapesadilla y mar de almas
+
+
+
+
+
+
+
+
+
+
+
+
+  #Nueva version texto
+
+
+
+  "Ultramarine Path": "Camino Ultramarino"
+
 
 
 

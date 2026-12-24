@@ -782,6 +782,12 @@ entradas:
     t: "Reduce el daño recibido de enemigos <link=$1><u>Congelados</u></link> en un <color=#2899FF>$2%</color>."
 
 
+  - o: "[Arm of the Soul]"
+    t: "[Brazo del Alma]"
+  - o: "Arm of the Soul"
+    t: "Brazo del Alma"
+
+
   # ==========================================
   # Firecracker Yaoling
   # ==========================================

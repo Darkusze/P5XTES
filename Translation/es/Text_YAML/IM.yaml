@@ -1851,6 +1851,9 @@ entradas:
   - o: "This is Katayama."
     t: "Soy Katayama."
 
+  - o: "This is your homeroom teacher, Katayama."
+    t: "Soy tu profesora tutora, Katayama."
+
   - o: "Thank you for your contact information."
     t: "Gracias por tu información de contacto."
 

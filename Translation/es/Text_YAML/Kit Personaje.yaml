@@ -564,51 +564,30 @@ entradas:
   - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Increase\\s+target's\\s+dmg\\s+taken\\s+based\\s+on\\s+how\\s+many\\s+different\\s+elemental\\s+ailments\\s+target\\s+has\\s+\\((\\d+\\.?\\d*)%\\s+of\\s+([^\\s]+)'s\\s+ailment\\s+accuracy,\\s+up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+max\\s+(\\d+)\\s+ailments,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
     t: "Daño nuclear a $1 enemigo ($2% ATQ). Aumenta el daño recibido por el objetivo según cuántas dolencias elementales distintas tenga ($3% de la precisión de dolencias de $4, hasta $5%, máximo $6 dolencias, durante $7 turnos)."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nChance\\s+to\\s+inflict\\s+(\\d+)\\s+random\\s+elemental\\s+ailments\\s+on\\s+target\\.\\s*$"
-    t: |-
-      Daño nuclear a $1 enemigo ($2% ATQ).
-      Probabilidad de infligir $3 dolencias elementales aleatorias al objetivo.
+  - r: '^Nuke\s+dmg\s+to\s+(\d+)\s+foe\s+\((\d+\.?\d*)%\s+Atk\)\.\nChance\s+to\s+inflict\s+(\d+)\s+random\s+elemental\s+ailments\s+on\s+target\.\s*$'
+    t: "Daño nuclear a $1 enemigo ($2% ATQ). Probabilidad de infligir $3 dolencias elementales aleatorias al objetivo."
+
 
 
   # ==========================================
   # Makoto Nijima
   # ==========================================
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+(\\d+)\\s+hits\\)\\.\\s*Inflict\\s+random\\s+elemental\\s+ailments\\s+on\\s+foes\\s+per\\s+hit\\s+\\(prioritize\\s+ones\\s+target\\s+does\\s+not\\s+have\\)\\.\\s*Change\\s+dmg\\s+to\\s+(\\d+)%\\s+for\\s+hits\\s+on\\s+same\\s+target\\.\\\\nIf\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nInflict\\s+Radiation\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño Nuclear a los enemigos ($1 % del ATQ, $2 golpes). Inflige estados alterados elementales aleatorios por golpe (prioriza los que el objetivo no tenga). El daño se reduce a $3 % en golpes al mismo objetivo.
-      Si el objetivo tiene un estado elemental, se activa Técnico y se inflige daño Nuclear adicional ($4 % del ATQ).
-      Inflige Radiación al objetivo principal ($5 turnos).
+  - r: '^Nuke dmg to 1 foe \((\d+(?:\.\d+)?)% Atk\)\.\nIf target has elemental ailment, activate Technical for each different ailment and deal bonus Nuke dmg \((\d+(?:\.\d+)?)% Atk, up to 3 hits\)\.$'
+    t: "Daño Nuclear a 1 enemigo ($1% ATQ). Si el objetivo tiene un dolencia elemental, activa Técnico por cada estado diferente y causa daño Nuclear adicional ($2% ATQ, hasta 3 golpes)."
 
-  - r: "(?s)Restore (\\d+) ally's HP \\((\\d+[\\d.]*)% of (.+?)'s Atk \\+ (\\d+)\\)\\. Increase (.+?)'s Atk (\\d+[\\d.]*)% for (\\d+) turns\\.\\nAlso gain (\\d+) Tenacity, and gain more Tenacity per elemental ailment on foes\\."
-    t: |-
-      Restaura el PS de $1 aliado ($2% del ATQ de $3 + $4). Aumenta el ATQ de $5 un $6% durante $7 turnos.
-      También gana $8 de Tenacidad, y obtiene más Tenacidad por cada afección elemental en los enemigos.
+  - r: '^Restore 1 ally''s HP \((\d+(?:\.\d+)?)% of Makoto''s Atk \+ (\d+)\)\. Increase Makoto''s Atk (\d+(?:\.\d+)?)% for 2 turns\.\nAlso gain 3 Tenacity, and gain more Tenacity per elemental ailment on foes\.$'
+    t: "Restaura los PS de 1 aliado ($1% del ATQ de Makoto + $2). Aumenta el ATQ de Makoto un $3% durante 2 turnos. También obtiene 3 de Tenacidad y gana más Tenacidad por cada dolencia elemental en los enemigos."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+(\\d+)\\s+hits\\)\\.\\s+Inflict\\s+random\\s+elemental\\s+ailment\\s+with\\s+each\\s+hit,\\s+prioritizing\\s+ones\\s+target\\s+doesn't\\s+have\\.\\s+Change\\s+damage\\s+to\\s+(\\d+)%\\s+for\\s+hits\\s+on\\s+same\\s+target\\.\\\\nWhen\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nInflict\\s+Radiation\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño nuclear a enemigos ($1% ATQ, $2 golpes). Cada golpe inflige una dolencia elemental aleatoria, priorizando las que el objetivo no tenga. El daño se reduce al $3% en golpes al mismo objetivo.
-      Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño nuclear adicional ($4% ATQ).
-      Inflige Radiación al objetivo principal ($5 turnos).
+  - r: '^Nuke dmg to foes \((\d+(?:\.\d+)?)% Atk, 5 hits\)\. Inflict random elemental ailments on foes per hit \(prioritize ones target does not have\)\. Change dmg to 20% for hits on same target\.\nIf target has elemental ailment, activate Technical and deal bonus Nuke dmg \((\d+(?:\.\d+)?)% Atk\)\.\nInflict Radiation on main target \(2 turns\)\.$'
+    t: "Daño Nuclear a los enemigos ($1% ATQ, 5 golpes). Inflige estados alterados elementales aleatorios a los enemigos por cada golpe (prioriza los que el objetivo no tenga). El daño cambia al 20% en los golpes contra el mismo objetivo. Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño Nuclear adicional ($2% ATQ). Inflige Radiación al objetivo principal (2 turnos)."
 
-  - r: "^Restore\\s+(\\d+)\\s+ally's\\s+HP\\s+\\((\\d+\\.?\\d*)%\\s+of\\s+Makoto's\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+Increase\\s+Makoto's\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+for\\s+(\\d+)\\s+turns\\.\\\\nGain\\s+(\\d+)\\s+Tenacity,\\s+and\\s+gain\\s+more\\s+Tenacity\\s+per\\s+elemental\\s+ailment\\s+on\\s+foes\\.\\s*$"
-    t: |-
-      Restaura los PS de $1 aliado ($2% del ATQ de Makoto + $3). Aumenta el ATQ de Makoto en $4% durante $5 turnos.
-      Obtiene $6 de Tenacidad y gana más Tenacidad por cada dolencia elemental en los enemigos.
+  - r: '^Nuke dmg to 1 foe \((\d+(?:\.\d+)?)% Atk\)\. Gain 2 Frenzied Voltage\.\nImmediately spend Frenzied Voltage to inflict up to 2 elemental ailments on foes\.\nSpend all remaining Frenzied Voltage to increase this skill''s damage 20% per stack\.$'
+    t: "Daño nuclear a 1 enemigo ($1% ATQ). Gana 2 de Voltaje Frenético. Consume inmediatamente Voltaje Frenético para infligir hasta 2 estados alterados elementales a los enemigos. Consume todo el Voltaje Frenético restante para aumentar el daño de esta habilidad un 20% por acumulación."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Gain\\s+(\\d+)\\s+Tenacity\\.\\\\nIf\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nWith\\s+Crash\\s+Out,\\s+evolve\\s+to\\s+Thermonuclear\\s+Fury\\.\\s*$"
-    t: |-
-      Daño nuclear a $1 enemigo ($2% ATQ). Obtiene $3 de Tenacidad.
-      Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño nuclear adicional ($4% ATQ).
-      Con Estallido, evoluciona a Furia Termonuclear.
+  - r: "^Increase next skill's Nuke dmg by ([\\d\\.]+)%\\.$"
+    t: "Aumenta el daño nuclear de la siguiente habilidad en un $1%."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Gain\\s+(\\d+)\\s+Frenzied\\s+Voltage\\.\\s+Immediately\\s+spend\\s+Frenzied\\s+Voltage\\s+to\\s+inflict\\s+up\\s+to\\s+(\\d+)\\s+elemental\\s+ailments\\s+on\\s+foes\\.\\s+Spend\\s+all\\s+remaining\\s+Frenzied\\s+Voltage\\s+to\\s+increase\\s+this\\s+skill's\\s+damage\\s+(\\d+)%\\s+per\\s+stack\\.\\s*$"
-    t: "Daño nuclear a $1 enemigo ($2% ATQ). Obtiene $3 cargas de Voltaje Frenético. Gasta inmediatamente el Voltaje Frenético para infligir hasta $4 dolencias elementales a los enemigos. Gasta todas las cargas restantes para aumentar el daño de esta habilidad en un $5% por carga."
-
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nIf\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+for\\s+each\\s+different\\s+ailment\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+hits\\)\\.\\s*$"
-    t: |-
-      Daño nuclear a $1 enemigo ($2% ATQ).
-      Si el objetivo tiene dolencias elementales, activa Técnico por cada dolencia distinta y aplica daño nuclear adicional ($3% ATQ, hasta $4 golpes).
 
 
   # ==========================================
@@ -750,8 +729,8 @@ entradas:
       Cuando un aliado inflige daño a un enemigo afectado por este efecto con una habilidad, Resonancia, Highlight o Teúrgia, gana un $7% de Progreso de Análisis.
       Al alcanzar el $8% de Progreso de Análisis, también otorga Tormenta de Datos a todos los aliados ($9 turnos).
 
-  - r: "^Usable\\s+when\\s+allies\\s+have\\s+Data\\s+Storm\\.\\s+For\\s+(\\d+)\\s+turns,\\s+increase\\s+(\\d+)\\s+ally's\\s+Atk\\s+by\\s+(\\d+);\\s+increase\\s+Atk\\s+(\\d+\\.?\\d*)\\s+more\\s+per\\s+(\\d+)\\s+points\\s+of\\s+Futaba's\\s+Atk\\s+\\(up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\)\\.\\s+Inflict\\s+Virus\\s+on\\s+all\\s+foes\\s+\\((\\d+)\\s+turn\\),\\s+based\\s+on\\s+targeted\\s+ally's\\s+attribute\\.\\s*$"
-    t: "Usable cuando los aliados tienen Tormenta de Datos. Durante $1 turnos, aumenta el ATQ de $2 aliado en $3; incrementa el ATQ en $4 adicionales por cada $5 puntos de ATQ de Futaba (hasta un máximo de $6 de ATQ). Inflige Virus a todos los enemigos ($7 turno), basado en el atributo del aliado objetivo."
+  - r: '^Usable\s+when\s+allies\s+have\s+Data\s+Storm\.\s+Increase\s+(\d+)\s+ally''s\s+Atk\s+by\s+(\d+);\s+increase\s+Atk\s+(\d+\.?\d*)\s+more\s+per\s+(\d+)\s+points\s+of\s+Futaba''s\s+Atk\s+\((\d+)\s+turns,\s+up\s+to\s+(\d+)\s+of\s+Atk\)\.\s+Inflict\s+Virus\s+on\s+all\s+foes\s+\((\d+)\s+turn\),\s+based\s+on\s+targeted\s+ally''s\s+attribute\.\s*$'
+    t: "Usable cuando los aliados tienen Tormenta de Datos. Aumenta el ATQ de $1 aliado en $2; incrementa el ATQ en $3 adicionales por cada $4 puntos de ATQ de Futaba ($5 turnos, hasta un máximo de $6 de ATQ). Inflige Virus a todos los enemigos ($7 turno), basado en el atributo del aliado objetivo."
 
 
   # ==========================================
