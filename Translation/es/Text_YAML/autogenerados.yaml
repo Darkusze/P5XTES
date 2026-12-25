@@ -60,6 +60,7 @@ textos:
   "探索度碎可破坏物": "Exploración y objetos destructibles"
   "the eight wastes and the one thought of the oneajsiodj": "los ocho desperdicios y el pensamiento único de los oneajsiodj"
   "我": "Yo"
+  "拥有印记：30": "Marcas obtenidas: 30"
 
   "Gift 5★ Cognitite Case": "Regalo: Estuche de Cognición de 5★"
 
@@ -114,10 +115,21 @@ textos:
   #Nueva version texto
 
 
-
-  "Ultramarine Path": "Camino Ultramarino"
-
-
-
+  "Elizabeth": "Elizabeth"
+  "Elizabeth's Selection": "Selección de Elizabeth"
+  "Ultramarine Path": "Senda Ultramar"
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+  "Two <size=34><sprite=1 tint=1></size> or <size=34><sprite=5 tint=1></size> Thieves": "Dos <size=34><sprite=1 tint=1></size> o <size=34><sprite=5 tint=1></size> Ladrones Fantasma"

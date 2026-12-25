@@ -50,12 +50,12 @@ entradas:
 
   - r: "^Deal\\s+Electric\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+<link=\"s\\|(\\d+)\"><u>Shock</u></link>\\s+on\\s+the\\s+main\\s+target\\s+for\\s+(\\d+)\\s+turns\\.\\nIf\\s+an\\s+ally\\s+has\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>,\\s+deal\\s+bonus\\s+Electric\\s+damage\\s+to\\s+the\\s+main\\s+target\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+that\\s+ally's\\s+Attack\\s+\\((\\d+)\\s+hit\\)\\.\\n<b><size=28><color=#850101>An\\s+explosive\\s+chord\\s+sends\\s+sound\\s+waves\\s+rippling\\s+through\\s+the\\s+air,\\s+dealing\\s+Electric\\s+damage\\s+to\\s+an\\s+enemy\\.</color></size></b>$"
     t: |-
-      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Costar</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
+      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Coprotagonista</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
       <b><size=28><color=#850101>Un acorde explosivo envía ondas sonoras que ondulan por el aire e infligen daño Eléctrico a un enemigo.</color></size></b>
 
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\n<b><size=28><color=#850101>Two\\s+stars\\s+take\\s+the\\s+stage\\s+and\\s+perform\\s+in\\s+perfect\\s+unison,\\s+increasing\\s+allies'\\s+Attack\\.</color></size></b>$"
     t: |-
-      Subvención <link="s|$1"><u>Costar</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
+      Subvención <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez.
       <b><size=28><color=#850101>Dos estrellas suben al escenario y actúan al unísono perfecto, aumentando el Ataque de los aliados.</color></size></b>
 
   - r: "^Highlight：For\\s+(\\d+)\\s+ally\\s+actions,\\s+increase\\s+the\\s+party's\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\s*While\\s+active,\\s+fill\\s+the\\s+Highlight\\s+gauge\\s+by\\s+(\\d+)%\\s+after\\s+an\\s+ally\\s+acts\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*1\\s+MORE：Deal\\s+Electric\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Melee\\s+Attack：Deal\\s+Physical\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Ranged\\s+Attack：Deal\\s+Gun\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Can\\s+fire\\s+until\\s+out\\s+of\\s+ammo\\.$"
@@ -70,7 +70,7 @@ entradas:
   - r: "When an ally uses a Highlight or Theurgy, increase target's Attack by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen the target has <link=\"s\\|(\\d+)\"><u>Costar</u></link>, increase effect by ([\\d\\.]+) times\\."
     t: |-
       Cuando un aliado usa un Highlight o Teúrgia, aumenta el Ataque del objetivo en un <color=#FFFC40>$1%</color> durante $2 turno.
-      Cuando el objetivo tiene <link="s|$3"><u>Costar</u></link>, el efecto aumenta $4 veces.
+      Cuando el objetivo tiene <link="s|$3"><u>Coprotagonista</u></link>, el efecto aumenta $4 veces.
 
   - r: "After an ally uses a Highlight or Theurgy, the ally with the lowest HP recovers HP equal to <color=#FFFC40>([\\d\\.]+)%</color> of Ayaka's Attack \\+ <color=#FFFC40>(\\d+)</color>\\."
     t: "Después de que un aliado use Highlight o Teúrgia, el aliado con menos PS recupera PS igual al <color=#FFFC40>$1%</color> del Ataque de Ayaka + <color=#FFFC40>$2</color>."

@@ -299,13 +299,13 @@ entradas:
   - r: "^(\\s*)Increase Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. At the start of battle, fill Highlight [Gg]auge by <color=#2899FF>([\\d\\.]+)%</color>\\.\\nIncrease <link=(.+?)><u>Costar</u></link>'s Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. Each time an ally uses a Highlight(?: or Theurgy)?, increase Costar's Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. Stacks up to (\\d+) times\\.(\\s*)$"
     t: |-
       $1Aumenta el Ataque en <color=#2899FF>$2%</color>. Al comienzo de la batalla, llena el medidor de Highlight en un <color=#2899FF>$3%</color>.
-      Aumenta el Ataque de <link=$4><u>Costar</u></link> en <color=#2899FF>$5%</color>. Cada vez que un aliado usa un Highlight o Teúrgia, aumenta el Ataque de Costar en <color=#2899FF>$6%</color>. Se acumula hasta $7 veces.$8
+      Aumenta el Ataque de <link=$4><u>Coprotagonista</u></link> en <color=#2899FF>$5%</color>. Cada vez que un aliado usa un Highlight o Teúrgia, aumenta el Ataque de Coprotagonista en <color=#2899FF>$6%</color>. Se acumula hasta $7 veces.$8
 
 
   - r: "Increase Attack by <color=#2899FF>([\\d.]+)%</color>\\.\\nAfter using Catchy Hook, increase Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\."
     t: |-
       Aumenta el Ataque en <color=#2899FF>$1%</color>.
-      Después de usar Gancho Pegadizo, aumenta el Ataque en <color=#2899FF>$2%</color> durante $3 turnos.
+      Después de usar Estribillo Pegadizo, aumenta el Ataque en <color=#2899FF>$2%</color> durante $3 turnos.
 
   - r: "After an ally uses a skill, increase own Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\."
     t: "Después de que un aliado use una habilidad, aumenta el Ataque propio en <color=#2899FF>$1%</color> durante $2 turnos."

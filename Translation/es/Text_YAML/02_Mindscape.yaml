@@ -57,17 +57,17 @@ entradas:
 
   - r: "^Deal\\s+Electric\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+<link=\"s\\|(\\d+)\"><u>Shock</u></link>\\s+on\\s+the\\s+main\\s+target\\s+for\\s+(\\d+)\\s+turns\\.\\\\nIf\\s+an\\s+ally\\s+has\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>,\\s+deal\\s+bonus\\s+Electric\\s+damage\\s+to\\s+the\\s+main\\s+target\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+that\\s+ally's\\s+Attack\\s+\\((\\d+)\\s+hit\\)\\.\\\\n<b><size=28><color=#024068>An\\s+explosive\\s+chord\\s+sends\\s+sound\\s+waves\\s+rippling\\s+through\\s+the\\s+air,\\s+dealing\\s+Electric\\s+damage\\s+to\\s+an\\s+enemy\\.</color></size></b>\\s*$"
     t: |-
-      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Costar</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
+      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Coprotagonista</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
       <b><size=28><color=#024068>Un acorde explosivo envía ondas sonoras que ondulan por el aire e infligen daño Eléctrico a un enemigo.</color></size></b>
   - r: "^Deal\\s+Electric\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+<link=\"s\\|(\\d+)\"><u>Shock</u></link>\\s+on\\s+the\\s+main\\s+target\\s+for\\s+(\\d+)\\s+turns\\.\\\\nIf\\s+an\\s+ally\\s+has\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>,\\s+deal\\s+bonus\\s+Electric\\s+damage\\s+to\\s+the\\s+main\\s+target\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+that\\s+ally's\\s+Attack\\s+\\((\\d+)\\s+hit\\)\\.\\s*$"
-    t: "Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link=\"s|$3\"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link=\"s|$5\"><u>Costar</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe)."
+    t: "Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link=\"s|$3\"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link=\"s|$5\"><u>Coprotagonista</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe)."
 
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\\\n<b><size=28><color=#024068>Two\\s+stars\\s+take\\s+the\\s+stage\\s+and\\s+perform\\s+in\\s+perfect\\s+unison,\\s+increasing\\s+allies'\\s+Attack\\.</color></size></b>\\s*$"
     t: |-
-      Subvención <link="s|$1"><u>Costar</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
+      Subvención <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez.
       <b><size=28><color=#024068>Dos estrellas suben al escenario y actúan al unísono perfecto, aumentando el Ataque de los aliados.</color></size></b>
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\s*$"
-    t: "Subvención <link=\"s|$1\"><u>Costar</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez."
+    t: "Subvención <link=\"s|$1\"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez."
 
   - r: "^For\\s+(\\d+)\\s+ally\\s+actions,\\s+increase\\s+the\\s+party's\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\s*While\\s+active,\\s+fill\\s+the\\s+Highlight\\s+gauge\\s+by\\s+(\\d+)%\\s+after\\s+an\\s+ally\\s+acts\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*$"
     t: |-
@@ -2812,7 +2812,7 @@ entradas:
       <link=thiefInnateSkill|$1|$2><u>Notas al unísono</u></link>
       Límite de aumento de ATQ $3→<color=#FEDA00>$4</color>
       
-      <link=thiefInnateSkill|$5|$6><u>Gancho pegadizo</u></link>
+      <link=thiefInnateSkill|$5|$6><u>Estribillo Pegadizo</u></link>
       Aumento de daño $7%→<color=#FEDA00>$8%</color>
       
       

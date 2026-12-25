@@ -3181,6 +3181,14 @@ entradas:
   - o: "Hmm, what should I\nhave to eat...?"
     t: "Hmm, ¿qué debería comer...?"
 
+  - o: "I don't get much allowance, but I don't want to have to work after school either..."
+    t: "No recibo mucha mesada, pero tampoco quiero tener que trabajar después de clases..."
+  - o: "Have you thought about being a content\ncreator? I hear you can make money even\nif you just post random stuff."
+    t: "¿Has pensado en ser creador de contenido? He oído que puedes ganar dinero incluso si solo publicas cualquier tontería."
+  - o: "That sounds like even more trouble than a regular part-time job..."
+    t: "Eso suena todavía más complicado que un trabajo de medio tiempo normal..."
+
+
   # ==========================================
   # Nombres
   # ==========================================

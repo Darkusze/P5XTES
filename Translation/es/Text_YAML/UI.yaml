@@ -1004,6 +1004,8 @@ entradas:
   # ==========================================
   - o: "Harmonious pulse"
     t: "Harmonious pulse"
+  - o: "Rivers In the Desert"
+    t: "Rivers In the Desert"
   - o: "Hymn of the Soul (Persona 5 Special Big Band Remix)"
     t: "Hymn of the Soul (Persona 5 Special Big Band Remix)"
   - o: "Aria of the Soul"
@@ -1535,13 +1537,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.1
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.2
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.1
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.2
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -3242,6 +3244,17 @@ entradas:
     t: "Recompensa de exploración del Palacio"
   - o: "White Christmas"
     t: "Blanca Navidad"
+
+  - o: "Emergency maintenance on Dec 24 and 25"
+    t: "Mantenimiento de emergencia del 24 y 25 de diciembre"
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nWe will distribute the items listed below as compensation for the unscheduled maintenance on December 24 and 25. We sincerely apologize for the inconvenience.\n\n▽ Compensation for the Dec 24 Unscheduled Maintenance\nMeta Jewels x 100\nCoffee Aid x 1\n\n▽ Compensation for the Dec 25 Unscheduled Maintenance\nMeta Jewels x 300\nCoffee Aid x 3\n\nWe hope you continue to enjoy Persona5: The Phantom X. "
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nDistribuiremos los siguientes objetos como compensación por el mantenimiento no programado de los días 24 y 25 de diciembre. Lamentamos sinceramente las molestias causadas.\n\n- Compensación por el mantenimiento no programado del 24 de dic.\nMeta Gemas x 100\nCafé de Auxilio x 1\n\n- Compensación por el mantenimiento no programado del 25 de dic.\nMeta Gemas x 300\nCafé de Auxilio x 3\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
+  - o: "We need your feedback!"
+    t: "¡Necesitamos tus comentarios!"
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nWe are currently conducting a Customer Survey.\nWe will be offering the following gift to all players who complete this survey.\n■ Gifts:\nCrystal Cognigem x2\nPlatinum Milicoin x1\n\n■ Survey closes:\n8:59 AM on Jan 5, 2027\n\nPlease check the notice titled \"\"We need your feedback!\"\" for more information.\nWe hope you continue to enjoy Persona5: The Phantom X."
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nActualmente estamos realizando una encuesta de satisfacción.\nEntregaremos el siguiente regalo a todos los jugadores que completen esta encuesta.\n■ Regalos:\nCognigema de Cristal x2\nMilimoneda de Platino x1\n\n■ Cierre de la encuesta:\n5 de enero de 2027 a las 8:59 a. m.\n\nPor favor, revisa el aviso titulado \"\"¡Necesitamos tus comentarios!\"\" para más información.\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
 
   # ==========================================
   # Configuraciones UI
@@ -5620,6 +5633,8 @@ entradas:
   - r: "^Raise Spada della Vita or Frontier Justice to Forge (\\d+) to get\\s*$"
     t: "Consigue Spada della Vita o Justicia Fronteriza $1 veces en Fusión para obtener"
 
+  - o: "Scan the QR code and subscribe to the official YouTube channel to receive a gift!"
+    t: "¡Escanea el código QR y suscríbete al canal oficial de YouTube para recibir un regalo!"
 
   # ==========================================
   # Marcos y Avatar
@@ -9536,6 +9551,7 @@ entradas:
     t: "Marionette Dancer (Letra: Hiragi, Música: Hiragi)"
   - o: "Play-With-Fire (Lyrics: Camellia, Music: Camellia)"
     t: "Play-With-Fire (Letra: Camellia, Música: Camellia)"
+    
   - o: "Broken Arrow -another version-"
     t: "Broken Arrow -otra versión-"
   - o: "Freedom and Peace"

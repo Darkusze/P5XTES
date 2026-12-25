@@ -347,9 +347,34 @@ entradas:
 
   - o: "Maximizer"
     t: "Maximizador"
+  - r: '^Increase Attack of Costar ally by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\. Also, if they are an Electric ally, increase their damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> and critical damage by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.$'
+    t: "Aumenta el Ataque del aliado Coprotagonista en un <color=#FFFC40>$1%</color>. Además, si es un aliado Eléctrico, aumenta su daño infligido en un <color=#FFFC40>$2%</color> y su daño crítico en un <color=#FFFC40>$3%</color>."
+
   - o: "Overdrive"
     t: "Sobrecarga"
+  - r: '^When activating Catchy Hook, increase target''s Highlight or Theurgy final damage amplification by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ their Awareness Level x (\d+(?:\.\d+)?)%, and Attack by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ their Awareness Level x (\d+(?:\.\d+)?)%\.$'
+    t: "Al activar Estribillo Pegadizo, aumenta la amplificación de daño final de Highlight o Teúrgia del objetivo en un <color=#FFFC40>$1%</color> + su Nivel de Conciencia × $2%, y el Ataque en un <color=#FFFC40>$3%</color> + su Nivel de Conciencia × $4%."
+
   - o: "Unlock new Talent:\n<link=thiefInnateSkill|1321|132172><u>Maximizer</u></link>"
     t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1321|132172><u>Maximizador</u></link>"
+
   - o: "Unlock new Talent:\n<link=thiefInnateSkill|1321|132171><u>Overdrive</u></link>"
     t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1321|132171><u>Sobrecarga</u></link>"
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132171><u>Overdrive</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1321|132171><u>Sobrecarga</u></link> a Nv. $1"
+
+  - r: "^\\s*Atk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nDmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nCrit Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de ATQ $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño $3%→<color=#FEDA00>$4%</color>
+      Aumento de Daño Crítico $5%→<color=#FEDA00>$6%</color>
+
+  - r: "^\\s*Highlight/Theurgy Final Dmg Amp Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Amp. Daño Final Highlight/Teúrgia $1%→<color=#FEDA00>$2%</color>
+      Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
+      
+  - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132172><u>Maximizer</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1321|132172><u>Maximizador</u></link> a Nv. $1"
+

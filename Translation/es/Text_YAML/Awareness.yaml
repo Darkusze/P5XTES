@@ -262,20 +262,20 @@ entradas:
 
   - o: "When using Catchy Hook, increase Ayaka's Attack by 20% (up to 40%) for that battle.\nCatchy Hook has a cooldown time of 1 turn before it can be used. Increase the cooldown time each time Catchy Hook is used (up to 3 turns)."
     t: |-
-      Al usar Gancho Pegadizo, aumenta el Ataque de Ayaka en un 20% (hasta un 40%) durante esa batalla.
-      Gancho Pegadizo tiene un tiempo de enfriamiento de 1 turno antes de poder usarse. Aumenta el tiempo de enfriamiento cada vez que se use Gancho Pegadizo (hasta 3 turnos).
+      Al usar Estribillo Pegadizo, aumenta el Ataque de Ayaka en un 20% (hasta un 40%) durante esa batalla.
+      Estribillo Pegadizo tiene un tiempo de enfriamiento de 1 turno antes de poder usarse. Aumenta el tiempo de enfriamiento cada vez que se use Estribillo Pegadizo (hasta 3 turnos).
 
   - o: "At the start of battle, grant <link=\"s|190\"><u>Costar</u></link> to the ally with the highest Attack for 3 turns (prioritizing Assassins and Sweepers).\nIncrease that ally's critical rate by 15%."
-    t: "Al comienzo de la batalla, otorga <link=\"s|190\">Costar</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%."
+    t: "Al comienzo de la batalla, otorga <link=\"s|190\">Coprotagonista</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%."
 
   - o: "When using Catchy Hook, increase targeted ally's damage by 30% for 2 turns."
-    t: "Al usar Gancho Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos."
+    t: "Al usar Estribillo Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos."
 
   - o: "When using Catchy Hook, increase targeted ally's damage by 30% for 1 turn."
-    t: "Al usar Gancho Pegadizo, aumenta el daño del aliado objetivo un 30% durante 1 turno."
+    t: "Al usar Estribillo Pegadizo, aumenta el daño del aliado objetivo un 30% durante 1 turno."
 
   - o: "Increase the skill levels of Distortion and Catchy Hook by 3."
-    t: "Aumenta el nivel de habilidad de Distorsión y Gancho Pegadizo en 3."
+    t: "Aumenta el nivel de habilidad de Distorsión y Estribillo Pegadizo en 3."
 
   - o: "Highlight Enhanced: Increase effect duration to 6 ally actions.\nFill the Highlight gauge to 60%, and decrease Highlight activation cooldown for all other allies by 1 turn."
     t: "Highlight Mejorado: aumenta la duración del efecto a 6 acciones de aliado. Llena el indicador de Highlight al 60% y reduce el tiempo de enfriamiento de activación de Highlight de todos los demás aliados en 1 turno."
@@ -285,8 +285,8 @@ entradas:
 
   - o: "At the start of battle, Catchy Hook can be used immediately. Cooldown time is permanently decreased to 1 turn and won't increase.\nEvery time Catchy Hook is used, increase the party's damage by 20% (up to 2 stacks)."
     t: |-
-      Al inicio de la batalla, se puede usar Gancho Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
-      Cada vez que se use Gancho Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
+      Al inicio de la batalla, se puede usar Estribillo Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
+      Cada vez que se use Estribillo Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
 
 
   # ==========================================

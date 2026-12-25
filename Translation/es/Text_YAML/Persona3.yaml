@@ -18178,15 +18178,15 @@ entradas:
   - o: "Raise Ayaka Sakai to Awareness 1.\nAwareness 1 Effect: At the start of battle, grant <link=\"s|190\"><u>Costar</u></link> to the ally with the highest Attack for 3 turns (prioritizing Assassins and Sweepers).\nIncrease that ally's critical rate by 15%."
     t: |-
       Aumenta la Conciencia de Ayaka Sakai a 1.
-      Efecto de Conciencia 1: Al comienzo de la batalla, otorga <link="s|190">Costar</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%.
+      Efecto de Conciencia 1: Al comienzo de la batalla, otorga <link="s|190">Coprotagonista</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%.
   - o: "Raise Ayaka Sakai to Awareness 2.\nAwareness 2 Effect: When using Catchy Hook, increase targeted ally's damage by 30% for 2 turns."
     t: |-
       Aumenta la Conciencia de Ayaka Sakai a 2.
-      Efecto de Conciencia 2: Al usar Gancho Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos.
+      Efecto de Conciencia 2: Al usar Estribillo Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos.
   - o: "Raise Ayaka Sakai to Awareness 3.\nAwareness 3 Effect: Increase the skill levels of Distortion and Catchy Hook by 3."
     t: |-
       Aumenta la Conciencia de Ayaka Sakai a 3.
-      Efecto de Conciencia 3: Aumenta el nivel de habilidad de Distorsión y Gancho Pegadizo en 3.
+      Efecto de Conciencia 3: Aumenta el nivel de habilidad de Distorsión y Estribillo Pegadizo en 3.
   - o: "Raise Ayaka Sakai to Awareness 4.\nAwareness 4 Effect: Highlight Enhanced: Increase effect duration to 6 ally actions.\nFill the Highlight gauge to 60%, and decrease Highlight activation cooldown for all other allies by 1 turn."
     t: |-
       Aumenta la Conciencia de Ayaka Sakai a 4.
@@ -18198,8 +18198,8 @@ entradas:
   - o: "Raise Ayaka Sakai to Awareness 6.\nAwareness 6 Effect: At the start of battle, Catchy Hook can be used immediately. Cooldown time is permanently decreased to 1 turn and won't increase.\nEvery time Catchy Hook is used, increase the party's damage by 20% (up to 2 stacks)."
     t: |-
       Aumenta la Conciencia de Ayaka Sakai a 6.
-      Efecto de Conciencia 6: Al inicio de la batalla, se puede usar Gancho Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
-      Cada vez que se use Gancho Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
+      Efecto de Conciencia 6: Al inicio de la batalla, se puede usar Estribillo Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
+      Cada vez que se use Estribillo Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
 
   # cherish
   - o: "Raise Masaki Ashiya to Awareness 1.\nAwareness 1 Effect: At the start of battle, gain 3 Heroism stacks. <link=\"s|202\"><u>Garden of Promises</u></link> requires 3 Heroism stacks to activate.\nIncrease party's pierce rate by 20%."

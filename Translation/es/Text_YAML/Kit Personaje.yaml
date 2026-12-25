@@ -617,10 +617,10 @@ entradas:
   # ==========================================
 
   - r: "^Elec\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+Shock\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s+If\\s+ally\\s+has\\s+Costar,\\s+deal\\s+bonus\\s+Elec\\s+dmg\\s+to\\s+main\\s+target\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Eléctrico a todos los enemigos ($1% Ataque). $2% de probabilidad de infligir Electrocución al objetivo principal ($3 turnos). Si el aliado tiene Costar, inflige daño Eléctrico adicional al objetivo principal ($4 de daño)."
+    t: "Daño Eléctrico a todos los enemigos ($1% Ataque). $2% de probabilidad de infligir Electrocución al objetivo principal ($3 turnos). Si el aliado tiene Coprotagonista, inflige daño Eléctrico adicional al objetivo principal ($4 de daño)."
 
   - r: "^Grant\\s+Costar\\s+to\\s+(\\d+)\\s+ally\\s+and\\s+increase\\s+target's\\s+Atk\\s+by\\s+(\\d+)%\\s+of\\s+Ayaka's\\s+Atk\\s+\\(up\\s+to\\s+(\\d+),\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Otorga Costar a $1 aliado y aumenta el ATQ del objetivo un $2% del ATQ de Ayaka (hasta $3, $4 turnos)."
+    t: "Otorga Coprotagonista a $1 aliado y aumenta el ATQ del objetivo un $2% del ATQ de Ayaka (hasta $3, $4 turnos)."
 
   - r: "^Immediately activate the selected ally's Highlight and increase its damage by ([\\d\\.]+)%\\.\\nIf the selected character has a Theurgy, the next time they activate a Theurgy, increase final damage amplification by ([\\d\\.]+)%\\.\\s*$"
     t: |-
