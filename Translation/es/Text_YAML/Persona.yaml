@@ -93,9 +93,22 @@ entradas:
   - o: "D<color=#000000>a</color>nse Macabre"
     t: "D<color=#000000>a</color>nza Macabra"
 
+  - o: "Ocean's Blade Bearer III"
+    t: "Portador de la Espada del Océano III"
+
+  - o: "S<color=#000000>h</color>ark's Blade"
+    t: "H<color=#000000>o</color>ja de Tiburón"
+
+  - o: "Unlocked after obtaining Deconstruct"
+    t: "Se desbloquea tras obtener Deconstruir"
+  - o: "Deconstruct"
+    t: "Deconstruir"
+
+  - r: "^Tundra's Judgment (I|II|III|IV|V|VI)$"
+    t: "Juicio de la Tundra $1"
 
   # ==========================================
-  # Pasivas
+  # Pasivas y habilidades
   # ==========================================
   - r: "^Increase Defense by ([\\d.]+)%\\. When Sandalphon is present, increase shielded allies' Defense by ([\\d.]+)%, and when not present, increase shielded allies' Defense by ([\\d.]+)%\\. When using a unique skill, decrease HP cost by ([\\d.]+)%\\.\\s*$"
     t: "Aumenta la Defensa un $1%. Cuando Sandalphon está presente, aumenta la Defensa de los aliados con escudo un $2% y, cuando no está presente, aumenta la Defensa de los aliados con escudo un $3%. Al usar una habilidad única, reduce el coste de PS un $4%."
@@ -109,6 +122,8 @@ entradas:
   - r: "^<nobr>Increase crit dmg ([\\d\\.]+)%\\. When allies use Elec skills, Resonance, Highlights, or Theurgy, gain (\\d+) Thunder Lord's Majesty \\(max (\\d+) stacks, (\\d+) turns\\)\\. After dealing Elec dmg and Thunder Lord's Majesty is at (\\d+) stacks, increase all foes' Elec dmg taken (\\d+)% and Elec crit dmg taken (\\d+)% \\((\\d+) turns\\)\\.\\s*$"
     t: "<nobr>Aumenta el daño crítico un $1%. Cuando los aliados usan habilidades Eléctricas, Resonancia, Highlights o Teúrgia, obtiene $2 acumulación de Majestad del Señor del Trueno (máx. $3 acumulaciones, $4 turnos). Tras infligir daño Eléctrico y tener $5 acumulaciones de Majestad del Señor del Trueno, aumenta el daño Eléctrico recibido por todos los enemigos un $6% y el daño crítico Eléctrico recibido un $7% ($8 turnos)."
 
+  - o: "Deal Ice damage to all foes equal to <color=#fffc40>105.0%</color> of Attack. Also, increase the targets' Resonance damage amplification taken by <color=#fffc40>8.4%</color>, and Ice damage taken by <color=#fffc40>8.4%</color> for 2 turns."
+    t: "Inflige daño de Hielo a todos los enemigos igual al <color=#fffc40>105.0%</color> del Ataque. Además, aumenta la amplificación de daño de Resonancia que reciben los objetivos en un <color=#fffc40>8.4%</color> y el daño de Hielo que reciben en un <color=#fffc40>8.4%</color> por 2 turnos."
 
   # ==========================================
   # Habilidades Nivel
@@ -185,6 +200,22 @@ entradas:
 
   - r: "^Triple Down Lv\\.(\\d+)\\s*$"
     t: "Triple Caída Nv.$1"
+
+  - o: "One-Fathom Fang"
+    t: "Colmillo de Una Braza"
+
+
+  - r: "^Increase Def(?:ense by)? ([\\d\\.]+)%\\. When Sandalphon is present, increase shielded allies' Def(?:ense by)? ([\\d\\.]+)%, and when not present, increase shielded allies' Def(?:ense by)? ([\\d\\.]+)%\\. When using (?:a )?unique skill, decrease HP cost (?:to )?([\\d\\.]+)%\\.\\s*$"
+    t: "Aumenta la Defensa un $1%. Cuando Sandalphon esté presente, aumenta la Defensa de los aliados con escudo un $2%, y si no está presente, aumenta la Defensa de los aliados con escudo un $3%. Al usar una habilidad única, reduce el costo de PS un $4%."
+
+  - r: "^Increase Defense by ([\\d\\.]+)%\\. When granting a shield to an ally, either increase main target's Defense by ([\\d\\.]+)% or Ice damage by ([\\d\\.]+)% for (\\d+) turns?\\.\\s*$"
+    t: "Aumenta la Defensa un $1%. Al otorgar un escudo a un aliado, aumenta la Defensa del objetivo principal un $2% o el daño de Hielo un $3% durante $4 turnos."
+
+  - r: "^Increase Defense by ([\\d\\.]+)%\\. When granting a shield to an ally, increase main target's Defense by ([\\d\\.]+)% and Ice damage by ([\\d\\.]+)% for (\\d+) turns?\\.\\s*$"
+    t: "Aumenta la Defensa un $1%. Al otorgar un escudo a un aliado, aumenta la Defensa del objetivo principal un $2% y el daño de Hielo un $3% durante $4 turnos."
+
+
+
 
 
   # ==========================================

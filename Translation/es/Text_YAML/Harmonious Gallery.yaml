@@ -172,6 +172,24 @@ entradas:
   - o: "{{A}}'s Attack increased!"
     t: "¡El Ataque de {{A}} aumentó!"
 
+  - r: '^Exchange Harmony Prisms a total of (\d+) times$'
+    t: "Intercambia Prismas de Armonía un total de $1 veces"
+  - r: '^Crushing Avalanche (\(.*\)) waves defeated$'
+    t: "Oleadas derrotadas de Avalancha Aplastante $1"
+  - r: '^Pandemic Pestilence (\(.*\)) waves defeated$'
+    t: "Oleadas derrotadas de Peste Pandémica $1"
+
+  - o: "Crushing Avalanche"
+    t: "Avalancha Aplastante"
+  - o: "When allies use a skill, Highlight, or Theurgy to deal weakness damage, gain 17 Energy.\nWhen Energy reaches 100, forcibly knock down all foes, and greatly increase All-Out Attack damage at this time."
+    t: "Cuando los aliados usen una habilidad, un Highlight o una Teúrgia para infligir daño de debilidad, ganan 17 de Energía.\nCuando la Energía llegue a 100, derriba por la fuerza a todos los enemigos y aumenta enormemente el daño del Ataque Combinado en ese momento."
+
+  - o: "At the start of battle, Physical and Ice allies and {{A}} are granted Final Damage Up. For every Ice ally present, increase final damage by 80%, and for every Physical ally present, increase final damage by 40%."
+    t: "Al inicio de la batalla, los aliados Físicos y de Hielo, además de {{A}}, reciben Daño Final ↑. Por cada aliado de Hielo presente, el daño final aumenta un 80%, y por cada aliado Físico presente, el daño final aumenta un 40%."
+
+
+  - o: "Pandemic Pestilence"
+    t: "Peste Pandémica"
 
   - o: "1. In Harmonious Gallery, Shadows will attack in <color=#FF423F>9</color> waves. After defeating each wave, new Shadows will appear.\n2. At the start of each Shadow's first turn, <color=#FF423F>Elemental Pulse</color> will activate 1 time, dealing damage equal to 20% of max HP to all allies. After wave 6, damage increases to 40% of max HP.\n3. Shadows gain 1 <color=#FF423F>Fauve</color> stack at the end of their turn. Based on the number of <color=#FF423F>Fauve</color> stacks, Shadows' damage greatly increases, and damage from Elemental Pulse also increases.\nWave 1-5: At 2 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 6-8: At 3 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 9: At 4 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\n4. Harmonious Gallery Shadows are in the Soul Link state. At the start of wave 7 and 9, all allies recover 100 SP."
     t: |-
@@ -219,3 +237,20 @@ entradas:
 
   - r: "^(\\s*)Each time damage is dealt with a skill, increase the user's Fire damage by <color=#2899ff>([\\d\\.]+)%</color>\\. This effect lasts (\\d+) turns? and stacks up to (\\d+) times?\\. When at (\\d+) stacks?, increase user's critical rate by <color=#2899ff>([\\d\\.]+)%</color>\\.(\\s*)$"
     t: "$1Cada vez que se inflija daño con una habilidad, aumenta el daño de Fuego del usuario en un <color=#2899ff>$2%</color>. Este efecto dura $3 turnos y se acumula hasta $4 veces. Al alcanzar $5 acumulaciones, aumenta la probabilidad de crítico del usuario en un <color=#2899ff>$6%</color>.$7"
+
+
+  - o: "Not enough Energy to activate."
+    t: "No hay suficiente Energía para activarla."
+
+  - o: "Final Damage Amplification:\n<size=40><sprite=4></size>+80%, <size=40><sprite=18>a</size>+40%"
+    t: "Amplificación de daño final:\n<size=40><sprite=8></size>+80%, <size=40><sprite=18></size>+40%"
+
+  - r: '^Final Damage Amplification:\n<size=40><sprite=21></size>\+(\d+)%, <size=40><sprite=17></size>\+(\d+)%$'
+    t: "Amplificación de daño final:\n<size=40><sprite=21></size>+$1%, <size=40><sprite=17></size>+$2%"
+  - r: '^Final Damage Amplification:\n<size=40><sprite=4></size>\+(\d+)%, <size=40><sprite=18>a</size>\+(\d+)%$'
+    t: "Amplificación de daño final:\n<size=40><sprite=4></size>+$1%, <size=40><sprite=18></size>+$2%"
+
+  - o: "Ends in<sprite=18 tint=1> "
+    t: "Termina en<sprite=18 tint=1> "
+  - o: "Group<sprite=18 tint=1> <sprite=4 tint=1>"
+    t: "Grupo<sprite=18 tint=1> <sprite=4 tint=1>"

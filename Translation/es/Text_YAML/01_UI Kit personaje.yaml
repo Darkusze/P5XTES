@@ -121,13 +121,14 @@ entradas:
 
 
   # ==========================================
-  # Tomoko Seaside
+  # Tomoko Veraniega (Tomoko Seaside)
   # ==========================================
 
-  - r: "^Deal\\s+Psy\\s+damage\\s+to\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\s+\\((\\d+)\\s+hits\\)\\.\\s*From\\s+the\\s+second\\s+hit,\\s+prioritize\\s+new\\s+targets\\s+and\\s+inflict\\s+(\\d+)\\s+<link=\"s\\|(\\d+)\"><u>Sparks</u></link>\\s+stack\\s+per\\s+hit\\.\\s*Deal\\s+(\\d+)%\\s+damage\\s+for\\s+hits\\s+on\\s+the\\s+same\\s+target\\.\\nPassive:\\s+Increase\\s+<link=\"s\\|(\\d+)\"><u>Summer\\s+Reminiscence</u></link>\\s+skill\\s+damage\\s+multiplier\\s+and\\s+healing\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\n<b><size=28><color=#850101>A\\s+freezing\\s+cold\\s+drink\\s+that\\s+jolts\\s+the\\s+drinker\\s+wide\\s+awake,\\s+dealing\\s+Psychokinesis\\s+damage\\s+to\\s+foes\\.</color></size></b>$"
+  - r: "^Deal\\s+Psy\\s+damage\\s+to\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\s+\\((\\d+)\\s+hits?\\)\\.\\s*From\\s+the\\s+second\\s+hit,\\s+prioritize\\s+new\\s+targets\\s+and\\s+inflict\\s+(\\d+)\\s+<link=\"s\\|(\\d+)\"><u>Sparks</u></link>\\s+stacks?\\s+per\\s+hit\\.\\s*(?:Change\\s+damage\\s+to\\s+(\\d+)%|Deal\\s+(\\d+)%\\s+damage)\\s+for\\s+hits\\s+on\\s+the\\s+same\\s+target\\.\\nPassive:\\s+Increase\\s+<link=\"s\\|(\\d+)\"><u>Summer\\s+Reminiscence</u></link>\\s+skill\\s+damage\\s+multiplier\\s+and\\s+healing\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\n<b><size=28><color=#850101>A\\s+freezing\\s+cold\\s+drink\\s+that\\s+jolts\\s+the\\s+drinker\\s+wide\\s+awake,\\s+dealing\\s+Psychokinesis\\s+damage\\s+to\\s+foes\\.</color></size></b>$"
     t: |-
-      Inflige daño psíquico a los enemigos igual a <color=#FFFC40>$1%</color> de Ataque ($2 golpes). A partir del segundo impacto, da prioridad a nuevos objetivos e inflige $3 <link="s|$4"><u>Chispas</u></link> por golpe. Inflige un $5% de daño al golpear al mismo objetivo. Pasiva: Aumenta <link="s|$6"><u>Recuerdos del verano</u></link> multiplicador de daño de habilidad y curación por <color=#FFFC40>$7%</color>.
-      <b><size=28><color=#850101>Una bebida helada que despierta al bebedor e inflige daño de Psicoquinesis a los enemigos.</color></size></b>
+      Inflige daño Psíquico a los enemigos igual al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). A partir del segundo golpe, da prioridad a nuevos objetivos e inflige $3 acumulación de <link="s|$4"><u>Chispas</u></link> por golpe. Cambia el daño al $5$6% en los golpes contra el mismo objetivo.
+      Pasiva: Aumenta el multiplicador de daño de habilidad y la curación de <link="s|$7"><u>Recuerdos del Verano</u></link> en un <color=#FFFC40>$8%</color>.
+      <b><size=28><color=#850101>Una bebida helada que despierta bruscamente al consumidor, infligiendo daño de Psicoquinesis a los enemigos.</color></size></b>
 
   - r: "^Restore\\s+(\\d+)\\s+ally's\\s+HP\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Seaside\\s+Tomoko's\\s+Attack\\s+\\+\\s+<color=#FFFC40>(\\d+)</color>\\.\\s*For\\s+(\\d+)\\s+turns,\\s+increase\\s+the\\s+target's\\s+Attack\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>,\\s+ailment\\s+accuracy\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>,\\s+and\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+)%</color>\\.\\s*Also,\\s+increase\\s+Attack\\s+\\(up\\s+to\\s+(\\d+\\.?\\d*)%\\)\\s+by\\s+(\\d+)%\\s+of\\s+the\\s+target's\\s+ailment\\s+accuracy\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*Inflict\\s+(\\d+)\\s+<link=\"s\\|(\\d+)\"><u>Sparks</u></link>\\s+stack\\s+for\\s+each\\s+time\\s+skill\\s+damage\\s+is\\s+dealt\\s+to\\s+a\\s+foe\\.\\s*Sparks\\s+from\\s+this\\s+effect\\s+can\\s+stack\\s+up\\s+to\\s+(\\d+)\\s+times\\.\\n<b><size=28><color=#850101>Gentle\\s+care\\s+and\\s+consideration\\s+ensures\\s+a\\s+fun-filled\\s+summer,\\s+healing\\s+all\\s+allies\\.</color></size></b>$"
     t: |-
@@ -139,20 +140,23 @@ entradas:
       Inflige daño psíquico a todos los enemigos igual a <color=#FFFC40>$1%</color> de Ataque. Durante $2 turnos, aumenta el daño recibido por los enemigos en <color=#FFFC40>$3%</color> e infligir $4 <link="s|$5"><u>Chispas</u></link> Se acumulan cuando los enemigos reciben daño de habilidad. Al inicio del turno de Tomoko Veraniega, reduce la duración de este efecto en $6. Chispas se acumula hasta $7 veces y no recibe daño de esta habilidad.
       <b><size=28><color=#850101>Deslumbrantes Fuegos artificiales abrasan el ojo de la mente, infligiendo daño de Psicoquinesis a todos los enemigos.</color></size></b>
 
-  - r: "^Highlight：Deal\\s+Psy\\s+damage\\s+to\\s+random\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\s+\\((\\d+)\\s+hits\\)\\.\\s*Prioritize\\s+attacking\\s+foes\\s+that\\s+have\\s+not\\s+been\\s+hit\\s+by\\s+this\\s+skill\\s+and\\s+inflict\\s+(\\d+)\\s+<link=\"s\\|(\\d+)\"><u>Sparks</u></link>\\s+stack\\s+per\\s+damage\\s+dealt\\.\\s*Repeated\\s+hits\\s+on\\s+the\\s+same\\s+target\\s+deal\\s+(\\d+)%\\s+damage\\.\\s*1\\s+MORE：Deal\\s+Psychokinesis\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Melee\\s+Attack：Deal\\s+Physical\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Ranged\\s+Attack：Deal\\s+Gun\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Can\\s+fire\\s+until\\s+out\\s+of\\s+ammo\\.$"
+  - r: "^Highlight：Deal\\s+Psy\\s+damage\\s+to\\s+random\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\s+\\((\\d+)\\s+hits?\\)\\.\\s*Prioritize\\s+attacking\\s+foes\\s+that\\s+have\\s+not\\s+been\\s+hit\\s+by\\s+this\\s+skill\\s+and\\s+inflict\\s+(\\d+)\\s+<link=\"s\\|(\\d+)\"><u>Sparks</u></link>\\s+stacks?\\s+per\\s+damage\\s+dealt\\.\\s*(?:Change\\s+damage\\s+to\\s+(\\d+)%\\s+for\\s+hits\\s+on\\s+the\\s+same\\s+target|Repeated\\s+hits\\s+on\\s+the\\s+same\\s+target\\s+deal\\s+(\\d+)%\\s+damage)\\.\\n1\\s+MORE：Deal\\s+Psychokinesis\\s+damage\\s+to\\s+(\\d+)\\s+foes?\\.\\nMelee\\s+Attack：Deal\\s+Physical\\s+damage\\s+to\\s+(\\d+)\\s+foes?\\.\\nRanged\\s+Attack：Deal\\s+Gun\\s+damage\\s+to\\s+(\\d+)\\s+foes?\\.\\s*Can\\s+fire\\s+until\\s+out\\s+of\\s+ammo\\.\\s*$"
     t: |-
-      Highlight：Causa daño Psíquico a enemigos aleatorios igual al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Prioriza a enemigos que no hayan sido alcanzados por esta habilidad e inflige $3 acumulación de <link="s|$4"><u>Chispas</u></link> por cada golpe.
-      Los golpes repetidos al mismo objetivo causan un $5% de daño.
-      1 MÁS：Causa daño de Psicoquinesis a $6 enemigo\.
-      Ataque cuerpo a cuerpo：Causa daño Físico a $7 enemigo.
-      Ataque a distancia：Inflige daño de Arma a Distancia a $8 enemigo. Puede disparar hasta quedarse sin munición.
+      Highlight：Causa daño Psíquico a enemigos aleatorios igual al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Prioriza atacar a los enemigos que no hayan sido golpeados por esta habilidad e inflige $3 acumulación de <link="s|$4"><u>Chispas</u></link> por cada daño infligido. Cambia el daño al $5$6% en los golpes contra el mismo objetivo.
+      1 MORE：Causa daño de Psicoquinesis a $7 enemigo.
+      Ataque cuerpo a cuerpo：Causa daño Físico a $8 enemigo.
+      Ataque a distancia：Inflige daño de Armas a Distancia a $9 enemigo. Puede disparar hasta quedarse sin munición.
 
   - r: "^When\\s+activating\\s+Hale\\s+Summer\\s+Days,\\s+increase\\s+the\\s+main\\s+target's\\s+max\\s+HP\\s+by\\s+<color=#FFFC40>(\\d+)</color>\\s+for\\s+(\\d+)\\s+turns\\.\\s*Restore\\s+HP\\s+of\\s+the\\s+ally\\s+with\\s+the\\s+lowest\\s+HP,\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+)%</color>\\s+of\\s+skill\\s+healing\\.$"
-    t: "Al activar Días de Verano en Hale, aumenta los PS máximos del objetivo principal en <color=#FFFC40>$1</color> durante $2 turnos. Restaura los PS del aliado con menos PS, igual a <color=#FFFC40>$3%</color> de curación de habilidades."
+    t: "Al activar Días Radiantes de Verano, aumenta los PS máximos del objetivo principal en <color=#FFFC40>$1</color> durante $2 turnos. Restaura los PS del aliado con menos PS, igual a <color=#FFFC40>$3%</color> de curación de habilidades."
 
   - r: "^During\\s+battle,\\s+increase\\s+Seaside\\s+Tomoko's\\s+damage\\s+and\\s+max\\s+HP\\s+based\\s+on\\s+her\\s+HP\\s+recovery\\.\\s*When\\s+HP\\s+recovery\\s+is\\s+at\\s+up\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>,\\s+increase\\s+Psy\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+and\\s+max\\s+HP\\s+by\\s+<color=#FFFC40>(\\d+)</color>\\.$"
     t: "Durante la batalla, aumenta el daño y los PS máximos de Tomoko Veraniega en función de su recuperación de PS. Cuando la recuperación de PS llega a <color=#FFFC40>$1%</color> aumenta el daño psíquico en <color=#FFFC40>$2%</color> y PS máximo por <color=#FFFC40>$3</color>."
 
+  - o: "<color=#72C5FF>Sparks</color>"
+    t: "<color=#72C5FF>Chispas</color>"
+  - o: "<color=#72C5FF>Resonance</color>"
+    t: "<color=#72C5FF>Resonancia</color>"
 
   # ==========================================
   # Haru (Milady) (Beuty Thief)
@@ -1624,11 +1628,11 @@ entradas:
       Enfriamiento: $6 turnos.
       <b><size=28><color=#850101>Una actuación improvisada ayuda a tus compañeros de escena a responder a cualquier situación, reforzando su Defensa.</color></size></b>
 
-  - r: "Increase party's Attack by (\\d+)% of Shoki's Attack \\(up to a maximum of <color=#FFFC40>(\\d+)</color>\\) for (\\d+) turns\\.\\nAlso, based on Shoki's Improv state, grant the following additional effect to the main target\\.\\nBlazing Passion: Increase the main target's continuous damage effect by <color=#FFFC40>([\\d.]+)%</color>, and increase ailment accuracy by (\\d+)% for (\\d+) turns\\.\\nChilling Intensity: Increase the main target's Technical Precision by <color=#FFFC40>(\\d+)</color> for (\\d+) turns\\. Also, when activating a technical, increase Attack by (\\d+)%\\.\\nElectrifying Performance: Increase the main target's critical damage by <color=#FFFC40>([\\d.]+)%</color> for (\\d+) turns\\.\\nTempestuous Drama: Increase the main target's pierce rate by <color=#FFFC40>([\\d.]+)%</color> for (\\d+) turns\\.\\n<b><size=28><color=#850101>(.+?)</color></size></b>"
+  - r: "Increase party's Attack by (\\d+)% of Shoki's Attack \\(up to a maximum of <color=#FFFC40>(\\d+)</color>\\) for (\\d+) turns\\.\\nAlso, based on Shoki's Improv state, grant the following additional effect to the main target\\.\\nBlazing Passion: Increase the main target's continuous damage(?: effect)? by <color=#FFFC40>([\\d.]+)%</color>, and increase ailment accuracy by (\\d+)% for (\\d+) turns\\.\\nChilling Intensity: Increase the main target's Technical Precision by <color=#FFFC40>(\\d+)</color> for (\\d+) turns\\. Also, when activating a technical, increase Attack by (\\d+)%\\.\\nElectrifying Performance: Increase the main target's critical damage by <color=#FFFC40>([\\d.]+)%</color> for (\\d+) turns\\.\\nTempestuous Drama: Increase the main target's pierce rate by <color=#FFFC40>([\\d.]+)%</color> for (\\d+) turns\\.\\n<b><size=28><color=#850101>(.+?)</color></size></b>"
     t: |-
       Aumenta el Ataque del grupo en un $1% del Ataque de Shoki (hasta un máximo de <color=#FFFC40>$2</color>) por $3 turnos.
       Además, según el estado Improvisación de Shoki, otorga el siguiente efecto adicional al objetivo principal.
-      Pasión Ardiente: Aumenta el efecto de daño continuo del objetivo principal en <color=#FFFC40>$4%</color>, y aumenta la precisión de dolencia en un $5% por $6 turnos.
+      Pasión Ardiente: Aumenta el daño continuo del objetivo principal en un <color=#FFFC40>$4%</color>, y aumenta la precisión de dolencia en un $5% por $6 turnos.
       Intensidad Gélida: Aumenta la Precisión Técnica del objetivo principal en <color=#FFFC40>$7</color> por $8 turnos. Además, al activar un técnico, aumenta el Ataque en un $9%.
       Interpretación Electrizante: Aumenta el daño crítico del objetivo principal en <color=#FFFC40>$10%</color> por $11 turnos.
       Drama Tempestuoso: Aumenta la tasa de perforación del objetivo principal en <color=#FFFC40>$12%</color> por $13 turnos.
@@ -2008,12 +2012,8 @@ entradas:
       Cuando esté en el estado de <link="s|308"><u>Fortuna</u></link>, la duración del efecto de esta habilidad se extiende $12 turnos más.
       <b><size=28><color=#850101><color=#F16A8E>Quema el miedo que habita en tu interior para fortalecer a tus aliados, lo que aumenta el daño crítico del grupo y te otorga un potenciador.</color></color></size></b>
 
-  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is reduced below (\\d+), increase damage by (\\d+)% per reduced foe\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) {{A}}ful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.\\n<b><size=28><color=#850101><color=#F16A8E>Pluck the strings of the lyre to unleash the flames of the soul, dealing Fire damage to all enemies\\.</color></color></size></b>$"
-    t: |-
-      Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos se reduce por debajo de $3, aumenta el daño un $4% por cada enemigo menos.
-      Si el aliado en el estado de <link="s|307"><u>Vínculo de Arcana</u></link> tiene $5 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta un máximo de <color=#FFFC40>$6</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$7%</color> durante $8 turno.
-      Cuando esté en el estado de <link="s|308"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$9%</color> adicional y extiende su duración $10 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$11</color> sin importar sus afinidades.
-      <b><size=28><color=#850101><color=#F16A8E>Toca las cuerdas de la lira para desatar las llamas del alma, lo que inflige daño de Fuego a todos los enemigos.</color></color></size></b>
+  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is below (\\d+), increase damage by (\\d+)% for each foe subtracted from (\\d+)\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) Powerful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.\\n<b><size=28><color=#850101><color=#F16A8E>Pluck the strings of the lyre to unleash the flames of the soul, dealing Fire damage to all enemies\\.</color></color></size></b>$"
+    t: "Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos es menor que $3, aumenta el daño un $4% por cada enemigo restado de $5. Si el aliado en el estado de <link=\"s|307\"><u>Vínculo de Arcana</u></link> tiene $6 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta <color=#FFFC40>$7</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$8%</color> durante $9 turno. Cuando esté en el estado de <link=\"s|308\"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$10%</color> adicional y extiende su duración $11 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$12</color> sin importar sus afinidades.\n<b><size=28><color=#850101><color=#F16A8E>Toca las cuerdas de la lira para desatar las llamas del alma, infligiendo daño de Fuego a todos los enemigos.</color></color></size></b>"
 
   - r: "^Based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase party's Attack by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nIf the main target is an ally without the Arcana Link state \\(excluding Kotone Shiomi\\), copy <link=\"s\\|310\"><u>certain buffs' effects</u></link> granted by the target to the Arcana Link ally with a <color=#FFFC40>([\\d\\.]+)%</color> <link=\"s\\|311\"><u>copy multiplier</u></link> of their original effectiveness\\. These effects last for (\\d+) turn, and certain effects cannot be copied\\.\\nWhen in the Fortune state, extend this skill's effect duration by (\\d+) turn\\.\\nCooldown Time: (\\d+) turns \\(does not count extra actions\\)\\.\\n<b><size=28><color=#850101><color=#F16A8E>Evoking the radiance of passing days, share the buffs granted to your Arcana Link companion with another ally\\.</color></color></size></b>$"
     t: |-
@@ -2311,7 +2311,74 @@ entradas:
   - r: "^When Aran is on the field, for each foe in the Judgment state, increase party's Attack by <color=#FFFC40>([\\d\\.]+)%</color>\\.$"
     t: "Cuando Aran está en el campo, por cada enemigo en estado de Juicio, aumenta el Ataque del grupo en un <color=#FFFC40>$1%</color>."
 
+  # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+  ### Traducción por Hachimitsu
+  #S1
+  - r: "^At the start of the action, draw 3 Persona Cards from the deck, which can be used for skills on this action\\.\\nLaevateinn Card: Deal Fire damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nSnowball Card: Deal Ice damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nMjolnir Card: Deal Electric damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nGae Bolg Card: Deal Wind damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nVoice of God Card: Deal Bless damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nTragic Death Card: Deal Curse damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nAlso, when Elizabeth uses each attribute skill, gain 1 corresponding Element, and activate the following effects\\.\\nFire: Increase party's Attack for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2,3}\\.\\d)%</color>\\)\\.\\nIce: Grant all allies a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nElectric: Increase party's damage dealt for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\.\\nWind: Restore party's HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nBless: Increase party's critical damage for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\. Does not stack with the same effect from Curse\\), and restore HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nCurse: Increase party's critical damage for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\. Does not stack with the same effect from Bless\\), and grant a shield to all allies equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nThe chance of drawing Voice of God or Tragic Death is low, but increases based on the number of draws without drawing them, and on the 6th time drawing one of these cards is guaranteed\\. Resets to the original rate after one of these card is used\\. Voice of God and Tragic Death cannot be drawn at the same time\\.\\n<b><size=28><color=#C0C0C0>Deal damage to 1 foe based on the attribute of the summoned Persona\\.</color></size></b>$"
+    t: |-
+      Al empezar su turno, Elizabeth saca 3 «cartas de Persona» del mazo, que determinan las habilidades que puede usar durante ese turno.
+      «Carta Laevateinn»: inflige daño de fuego equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo.
+      «Carta Bola de nieve»: inflige daño de hielo equivalente al <color=#FFFC40>$2%</color> del Ataque a 1 enemigo.
+      «Carta Mjolnir»: inflige daño eléctrico equivalente al <color=#FFFC40>$3%</color> del Ataque a 1 enemigo.
+      «Carta Gae Bolg»: inflige daño de viento equivalente al <color=#FFFC40>$4%</color> del Ataque a 1 enemigo
+      «Carta Voz de Dios»: inflige daño de bendición equivalente al <color=#FFFC40>$5%</color> del Ataque a 1 enemigo.
+      «Carta Muerte trágica»: inflige daño de maldición equivalente al <color=#FFFC40>$6%</color> del Ataque a 1 enemigo.
+      Además, al usar cada habilidad, Elizabeth obtiene su «Elemento» correspondiente y activa los siguientes efectos:
+      Fuego: aumenta el Ataque del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$8%</color> con <color=#FFFC40>$7</color> de Ataque de Elizabeth).
+      Hielo: otorga un escudo al equipo equivalente al <color=#FFFC40>$9%</color> del Ataque de Elizabeth + <color=#FFFC40>$10</color> durante 3 turnos.
+      Eléctrico: aumenta el daño infligido por el equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$12%</color> con <color=#FFFC40>$11</color> de Ataque de Elizabeth).
+      Viento: restaura los PS del equipo equivalente al <color=#FFFC40>$13%</color> del Ataque de Elizabeth + <color=#FFFC40>$14</color>.
+      Bendición: aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$16%</color> con <color=#FFFC40>$15</color> de Ataque de Elizabeth; no se acumula con el otorgado por maldición) y restaura los PS del equipo equivalente al <color=#FFFC40>$17%</color> del Ataque de Elizabeth + <color=#FFFC40>$18</color>.
+      Maldición: aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$20%</color> con <color=#FFFC40>$19</color> de Ataque de Elizabeth; no se acumula con el otorgado por bendición) y otorga a todos los aliados un escudo equivalente al <color=#FFFC40>$21%</color> del Ataque de Elizabeth + <color=#FFFC40>$22</color> durante 3 turnos.
+      La probabilidad de que salga «Voz de Dios» o «Muerte trágica» es baja, pero aumenta cada vez que no salen. A más tardar en el 6to intento, Elizabeth saca con certeza una de las dos. La probabilidad vuelve a su valor original al usar una de ellas, y ambas nunca pueden salir a la vez.
+      <b><size=28><color=#C0C0C0>Inflige daño a 1 enemigo basado en el atributo de la Persona invocada.</color></size></b>
 
+  #S2
+  - r: "^When Fire and Ice Elements are gained, they can be spent at the end of an action to activate\\.\\nDeal Almighty damage to all foes equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack\\. If the target count is below 5, increase damage by 25% for each target subtracted from 5\\. Also, grant all allies besides Elizabeth <link=\"s\\|272\"><u>Skill Amplification</u></link> equal to <color=#FFFC40>(\\d{2}\\.\\d)%</color> for 2 turns\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any of these to enhance: Extend this skill's effect duration to 4 turns, and grant Ultramarine Ripples to all allies for 4 turns\\. When allies in this state deal skill, Highlight, Theurgy, or Resonance damage, increase <link=\"s\\|315\"><u>skill damage addition</u></link> once per activation\\. This increase counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack and is equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\. Increase this by 25% for each target of this attack subtracted from 5\\.\\n<b><size=28><color=#C0C0C0>Summon the Persona Masakado, and use {{A}}on to deal Almighty damage to all foes\\.</color></size></b>$"
+    t: |-
+      Al obtener los «Elementos» de fuego y hielo, se pueden consumir al final del turno para activar esta habilidad.
+      Inflige daño todopoderoso equivalente al <color=#FFFC40>$1%</color> del Ataque a todos los enemigos. 
+      Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos. 
+      Además, otorga a todos los aliados, a excepción de Elizabeth, un <color=#FFFC40>$2%</color> de <link="s|272"><u>Amplificación de Habilidad</u></link> durante 2 turnos.
+      Si al activar esta habilidad se tiene el «Elemento» de bendición o de maldición, se consume uno de ellos para potenciarla: Extiende la duración de los efectos de esta habilidad a 4 turnos y otorga «Ondas ultramar» a todos los aliados durante 4 turnos.
+      Cada vez que un aliado con «Ondas ultramar» inflige daño con una habilidad, Highlight, Teúrgia o Resonancia, se añade un <link="s|315"><u>Daño de Habilidad Adicional</u></link>, que se aplica una sola vez por activación. El valor añadido al daño base equivale al <color=#FFFC40>$4%</color> del Ataque de Elizabeth (se considera hasta <color=#FFFC40>$3</color> de Ataque), y si hay menos de 5 enemigos, se incrementa este efecto un 25% por cada enemigo menos.
+      <b><size=28><color=#C0C0C0>Invoca al Persona Masakado y usa Megidolaon para infligir daño todopoderoso a todos los enemigos.</color></size></b>
+
+  #S3
+  - r: "^When Electric and Wind Elements are gained, they can be spent at the end of an action to activate\\.\\nDeal Almighty damage to all foes equal to <color=#FFFC40>(\\d{3}\\.\\d)%</color> of Attack\\. If the target count is below 5, increase damage by 25% for each target subtracted from 5\\. Also, grant all allies Fae Ripples for 3 turns\\. Allies in this state restore HP equal to <color=#FFFC40>(\\d{2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{3,4})</color> at the end of each action\\. This HP restoring effect activates 1 more time if remaining HP is below 50%\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any of these to enhance: When this skill deals damage, deal bonus Almighty damage equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\. This effect scales based on the highest Attack, Damage Mult\\. \\+, critical rate, and critical multiplier among allies\\. Also, Fae Ripples becomes permanent\\.\\n<b><size=28><color=#C0C0C0>Summon the Persona (?:Pixie|\\{\\{A\\}\\}), and use (?:Megidola|\\{\\{B\\}\\})on to deal Almighty damage to all foes\\.</color></size></b>$"
+    t: |-
+      Al obtener los «Elementos» eléctrico y de viento, se pueden consumir al final del turno para activar esta habilidad.
+      Inflige daño todopoderoso equivalente al <color=#FFFC40>$1%</color> del Ataque a todos los enemigos. 
+      Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos.  
+      Además, otorga «Ondas feéricas» a todos los aliados durante 3 turnos.
+      Al finalizar su turno, cada aliado con «Ondas feéricas» restaura sus propios PS en una cantidad equivalente al <color=#FFFC40>$2%</color> del Ataque de Elizabeth + <color=#FFFC40>$3</color>. Si le queda menos del 50% de PS, este efecto de restauración se activa 1 vez más.
+      Si al activar esta habilidad se tiene el «Elemento» de bendición o de maldición, se consume uno de ellos para potenciarla: Esta habilidad inflige daño todopoderoso adicional equivalente al <color=#FFFC40>$4%</color> del Ataque. 
+      Este daño adicional se calcula a partir de los valores más altos de Ataque, Bonificación de Daño, Probabilidad de Crítico y Daño Crítico entre los aliados. 
+      Además, «Ondas feéricas» se vuelve permanente.
+      <b><size=28><color=#C0C0C0>Invoca al Persona Pixie y usa Megidolaon para infligir daño todopoderoso a todos los enemigos.</color></size></b>
+
+  #HL
+  - r: "^Highlight：Increase party's Attack by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color>, Defense by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color>, damage dealt by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color>, critical rate by <color=#FFFC40>(\\d\\.\\d)%</color>, critical damage by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color>, and pierce rate by <color=#FFFC40>(\\d\\.\\d)%</color> for 3 turns\\.\\nRestore party's HP equal to <color=#FFFC40>(\\d{4})</color>, and restore 5 SP\\.\\n1 MORE：Deal Almighty damage to 1 foe\\.\\nMelee Attack：Deal Physical damage to 1 foe\\.\\n$"
+    t: |-
+      Highlight: Aumenta el Ataque del equipo un <color=#FFFC40>$1%</color>, la Defensa un <color=#FFFC40>$2%</color>, la Bonificación de Daño un <color=#FFFC40>$3%</color>, la Probabilidad de Crítico un <color=#FFFC40>$4%</color>, el Daño Crítico un <color=#FFFC40>$5%</color>, y la Tasa de Perforación un <color=#FFFC40>$6%</color> durante 3 turnos.
+      Además, restaura <color=#FFFC40>$7</color> PS al equipo y 5 PE.
+      1 MORE: Inflige daño todopoderoso a 1 enemigo.
+      Ataque cuerpo a cuerpo: Inflige daño físico a 1 enemigo.
+  
+  #P1
+  - r: "^When dealing Almighty damage, increase damage by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\. Also, increase Elizabeth's damage by <color=#FFFC40>(\\d\\.\\d)%</color> for every 1% of the target's decreased Defense, and by <color=#FFFC40>(\\d\\.\\d{1,2})%</color> for every 1% of Elizabeth's pierce rate \\(up to a maximum of <color=#FFFC40>(\\d{2,3}\\.\\d)%</color>\\)\\.$"
+    t: |-
+      Al infligir daño todopoderoso, el daño aumenta un <color=#FFFC40>$1%</color>. 
+      Además, el daño de Elizabeth aumenta un <color=#FFFC40>$2%</color> por cada 1% de reducción de Defensa del objetivo, y un <color=#FFFC40>$3%</color> por cada 1% de la Tasa de Perforación de Elizabeth (hasta un aumento máximo de <color=#FFFC40>$4%</color>).
+  
+  #P2
+  - r: "^When dealing damage of different attributes to foes, increase party's damage by <color=#FFFC40>(\\d\\.\\d)%</color> for 3 turns. Stacks up to 6 times.$"
+    t: |-
+      Al infligir daño de distintos atributos, aumenta el daño infligido del equipo un <color=#FFFC40>$1%</color> durante 3 turnos. Se acumula hasta 6 veces.
+
+  
   # ==========================================
   # Wonder
   # ==========================================

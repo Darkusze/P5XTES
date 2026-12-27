@@ -18093,7 +18093,7 @@ entradas:
     t: |-
       Aumenta la Conciencia de Tomoko Veraniega a 1.
       Efecto de Conciencia 1: Cada vez que un enemigo recibe un efecto de <link="s|194"><u>Recuerdos del Verano</u></link>, reduce la Defensa del enemigo en un 15% durante 3 turnos. Se acumula hasta 3 veces.
-      Los efectos de curación de Días de Verano en Hale se aplican a todos los aliados.
+      Los efectos de curación de Días Radiantes de Verano se aplican a todos los aliados.
   - o: "Raise Seaside Tomoko to Awareness 2.\nAwareness 2 Effect: Every 2 times a <link=\"s|194\"><u>Summer Reminiscence</u></link> effect is activated, inflict 1 <link=\"s|193\"><u>Sparks</u></link> stack on 1 random foe.\nEach time Sparks is inflicted on a foe, permanently increase party's Attack by 2%. Stacks up to 15 times."
     t: |-
       Aumenta la Conciencia de Tomoko Veraniega a 2.
@@ -18101,7 +18101,7 @@ entradas:
   - o: "Raise Seaside Tomoko to Awareness 3.\nAwareness 3 Effect: Increase the skill levels of Have a Cold Drink and Hale Summer Days by 3."
     t: |-
       Aumenta la Conciencia de Tomoko Veraniega a 3.
-      Efecto de Conciencia 3: Aumenta los niveles de habilidad de Tome una Bebida Fría y Días de Verano en Hale en 3.
+      Efecto de Conciencia 3: Aumenta los niveles de habilidad de Tome una Bebida Fría y Días Radiantes de Verano en 3.
   - o: "Raise Seaside Tomoko to Awareness 4.\nAwareness 4 Effect: Highlight Enhanced: Deal bonus damage (2 hits) and inflict 1 <link=\"s|193\"><u>Sparks</u></link> stack per hit."
     t: |-
       Aumenta la Conciencia de Tomoko Veraniega a 4.

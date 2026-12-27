@@ -1,24 +1,13 @@
 textos:
-  "Special Exchange Ticket 2": "Ticket de canje especial 2"
-  "Special Invitation Ticket 2": "Ticket de invitación especial 2"
   "Rank-Up Status: ": "Rango actual:"
   "Total Player Points: ": "Puntos totales del jugador:"
   "Player High Score: ": "Puntuación máxima del jugador:"
   "Companio Rank: ": "Rango de Confidente:"
   "Current Companio Participation": "Participación actual de Confidente"
-  "Repression Skip Ticket": "Ticket de Salto de Represión"
-  "Item required to quick clear Realm of Repression.": "Objeto necesario para el salto rápido en el Reino de la Represión."
-  "Recollections Skip Ticket": "Ticket de Salto de Recuerdos"
-  "Item required to quick clear Recollections.": "Objeto necesario para el salto rápido en Recuerdos."
-  "One <size=34><sprite=2 tint=1></size> Thief": "Un <size=34><sprite=2 tint=1></size> Ladrón Fantasma"
   "Realm of Repression: Garden of Fragrance": "Reino de la Represión: Jardín de Fragancias"
   "Garden of Fragrance I": "Jardín de Fragancias I"
   "Garden of Fragrance II": "Jardín de Fragancias II"
   "Garden of Fragrance III": "Jardín de Fragancias III"
-
-  "哈": "Je"
-
-
 
 
   "Lv<sprite=15 tint=1>": "Nv<sprite=15 tint=1>"
@@ -61,6 +50,8 @@ textos:
   "the eight wastes and the one thought of the oneajsiodj": "los ocho desperdicios y el pensamiento único de los oneajsiodj"
   "我": "Yo"
   "拥有印记：30": "Marcas obtenidas: 30"
+  "普通的猫头鹰呀": "Un búho común."
+  "哈": "Je"
 
   "Gift 5★ Cognitite Case": "Regalo: Estuche de Cognición de 5★"
 
@@ -99,26 +90,12 @@ textos:
  #Pendiente - Recuerdos
   "My Name is Beauty Thief!": "¡Mi nombre es La Bella Ladrona!"
 
-#Otras cosas entre porta cazapesadilla y mar de almas
-
-
-
-
-
-
-
-
-
-
 
 
   #Nueva version texto
+  "Cherish": "Atesorar"
 
-
-  "Elizabeth": "Elizabeth"
-  "Elizabeth's Selection": "Selección de Elizabeth"
-  "Ultramarine Path": "Senda Ultramar"
-
+  
 
 
 
@@ -132,4 +109,92 @@ textos:
 
 
 
-  "Two <size=34><sprite=1 tint=1></size> or <size=34><sprite=5 tint=1></size> Thieves": "Dos <size=34><sprite=1 tint=1></size> o <size=34><sprite=5 tint=1></size> Ladrones Fantasma"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

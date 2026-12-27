@@ -1977,22 +1977,20 @@ entradas:
     t: |-
       Jeje, ha pasado mucho tiempo desde que vine aquí.
       Casi hasta se siente nostálgico.
-  - o: "...Huh? That poster over there... Could that\nb..."
+  - o: "...Huh? That poster over there... Could that\nbe..."
     t: "¿Eh...? Ese poster de allí... Podría ser..."
   - o: "It is! It's the movie I saw as a kid!"
     t: "¡Lo es! ¡Es de la película que vi de niña!"
-  - o: "I watched it a long time ago with my parents.\nBut ... what's it doing here now?"
+  - o: "I watched it a long time ago with my parents.\nBut... what's it doing here now?"
     t: |-
       La vi hace mucho tiempo con mis padres.
       Pero... ¿que está haciendo ahí ahora?
   - o: "Oh, I see. They're doing a re-release of the\ndigital remastered version."
     t: |-
-      Oh, ya veo. Están haciendo un relanzamiento de la versión
-      digital remasterizada.
+      Oh, ya veo. Están haciendo un relanzamiento de la versión digital remasterizada.
   - o: "Then, it's decided! I'm going to come here\nagain to watch that movie!"
     t: |-
-      Entonces, ¡está decidido! ¡Voy a venir de nuevo aquí a ver
-      de nuevo esa película!
+      Entonces, ¡está decidido! ¡Voy a venir de nuevo aquí a ver de nuevo esa película!
   - o: "If you're free, I'd love you to join me next\ntime, too."
     t: |-
       Si estás libre, me encantaría que vieneras conmigo

@@ -4,13 +4,1560 @@ entradas:
   # Historia Evento
   # ==========================================
 
+#- Parte 1
+  - o: "A Pleasant Meeting"
+    t: "Un Encuentro Agradable"
+  
+  - o: "After entering Paulownia Mall, {{A}} comes across a sleeping woman in a deep blue outfit. She awakens, and introduces herself as Elizabeth..."
+    t: "Tras entrar al Centro Comercial Paulownia, {{A}} se encuentra con una mujer dormida con un atuendo azul intenso. Ella despierta y se presenta como Elizabeth..."
+
+  - o: "Makoto and his friends\naren't here..."
+    t: "Makoto y sus amigos\nno están aquí..."
+
+    #C1 - Algo se siente diferente
+
+    #C2
+  - o: "Was the mall always like this...?"
+    t: "¿El centro comercial siempre fue así...?"
+
+  - o: "There's a woman sleeping\non that bench..."
+    t: "Hay una mujer durmiendo\nen esa banca..."
+
+  - o: "Woman in Blue"
+    t: "Mujer de Azul"
+  - o: "*snore*... *snore*..."
+    t: "*ronquido*... *ronquido*..."
+
+  - o: "Her clothes are like {{A}}'s..."
+    t: "Su ropa es como la de {{A}}..."
+
+  - o: "That outfit looks familiar..."
+    t: "Ese atuendo me resulta familiar..."
+
+  - o: "*snore*... *snore*..."
+    t: "*ronquido*... *ronquido*..."
+  - o: "*snore*... *snore*... Honk... Shoo..."
+    t: "*ronquido*... *ronquido*... Ronk... Fiuuu..."
+
+  - o: "I should probably\nwake her up..."
+    t: "Debería\ndespertarla..."
+  - o: "If she's here, she might be\na friend of Makoto's..."
+    t: "Si está aquí, tal vez sea\nuna amiga de Makoto..."
+
+    #C1
+  - o: "...Hello?"
+    t: "...¿Hola?"
+
+    #C2
+  - o: "Rise and shine...!"
+    t: "¡Despierta, bella durmiente...!"
+
+  - o: "Zzz... Hehe... I couldn't eat another bite..."
+    t: "Zzz... Jeje... No podría comer ni un bocado más..."
+  - o: "She's sleep talking in an\nalmost cliché manner..."
+    t: "Está hablando dormida de\nuna forma casi cliché..."
+
+    #C1
+  - o: "Wake up, please!"
+    t: "¡Despierta, por favor!"
+    #C2
+  - o: "Good morning!"
+    t: "¡Buenos días!"
+    #C3
+  - o: "Sun's up!"
+    t: "¡Ya salió el sol!"
+
+  - o: "My apologies. It seems as though I was\nenveloped in a world of pleasant dreams..."
+    t: "Mis disculpas. Parece que estaba sumida en un mundo de agradables sueños..."
+  - o: "I have several questions I would like to\nask... but let us begin\nwith introductions."
+    t: "Tengo varias preguntas que me gustaría hacer... pero comencemos con las presentaciones."
+  - o: "You may call me..."
+    t: "Puedes llamarme..."
+  - o: "<color=#FF423F>Elizabeth</color>. Pleased to meet you."
+    t: "<color=#FF423F>Elizabeth</color>. Un placer conocerte."
+
+#- Parte 2
+  - o: "Falling Down"
+    t: "Cayendo"
+
+  - o: "Elizabeth traversed the rift and fell into this strange version of Paulownia Mall. In order to return to their realities, the two must work together to escape..."
+    t: "Elizabeth atravesó la grieta y cayó en esta extraña versión del Centro Comercial Paulownia. Para poder regresar a sus realidades, ambos deberán trabajar juntos para escapar..."
+
+  - o: "You may call me Elizabeth. Pleased to meet\nyou."
+    t: "Puedes llamarme Elizabeth. Un placer conocerte."
+  - o: "Now, may I ask for your name?"
+    t: "Ahora, ¿podría preguntarte tu nombre?"
+
+  #C1 - Soy {{A}}
+
+  #C2 - Nombre Protagonista
+
+  - o: "Hm, {{A}}... I shall henceforth\naddress you as {{B}}."
+    t: "Mmm, {{A}}... De ahora en adelante me dirigiré a ti como {{B}}."
+
+    #C1
+  - o: "Interesting sleep routine..."
+    t: "Qué rutina de sueño tan interesante..."
+
+    #C2
+  - o: "What were you doing there...?"
+    t: "¿Qué estabas haciendo ahí...?"
+
+  - o: "\"When in Rome, do as the Romans do\"..."
+    t: "\"Donde fueres, haz lo que vieres\"..."
+  - o: "I was simply attempting to imitate the\nbehavior of those who sleep on benches."
+    t: "Simplemente intentaba imitar el comportamiento de quienes duermen en las bancas."
+  - o: "Leaning against the back, arms and legs\nspread wide... A truly bold and unique pose."
+    t: "Apoyada contra el respaldo, con los brazos y las piernas bien abiertos... Una postura realmente audaz y singular."
+  - o: "This was a once-in-a-lifetime experience. I\ncould not resist the opportunity."
+    t: "Era una experiencia única en la vida. No pude resistirme a la oportunidad."
+  - o: "She has a... unique personality..."
+    t: "Tiene una personalidad... muy peculiar..."
+  - o: "{{A}}, I sense the presence of a Persona\nwithin you."
+    t: "{{A}}, siento la presencia de una Persona en tu interior."
+  - o: "What's more, you have the power to wield\nmultiple Personas... Am I mistaken?"
+    t: "Es más, posees el poder de invocar múltiples Personas... ¿Me equivoco?"
+
+    #C1 - Sí
+
+    #C2
+  - o: "I can, yes."
+    t: "Así es, puedo."
+
+  - o: "Hehe, just as I thought."
+    t: "Jeje, tal como pensaba."
+  - o: "For you, who possesses the power of the\nwild card... I'd like to ask for a favor."
+    t: "A ti, que posees el poder del Comodín... me gustaría pedirte un favor."
+
+  - o: "To put it bluntly, I am someone who \"fell\"\nhere from a different place."
+    t: "Para ser directa, soy alguien que \"cayó\" aquí desde un lugar distinto."
+  - o: "For example, this Paulownia Mall... It looks\nvery similar to the one I remember..."
+    t: "Por ejemplo, este Centro Comercial Paulownia... Se ve muy parecido al que yo recuerdo..."
+  - o: "However, it seems to be a different place\nfrom the one that I know. It is similar, yet\nnot the same."
+    t: "Sin embargo, parece ser un lugar distinto al que yo conozco. Es similar, pero no es el mismo."
+  - o: "To explain to you in detail, it would require\napproximately 127 hours, 37 minutes, and 10\nseconds..."
+    t: "Para explicártelo en detalle, necesitaría aproximadamente 127 horas, 37 minutos y 10 segundos..."
+  - o: "Hehe, that was a joke. Well now, we should\nrefrain from standing whilst talking.\nPlease..."
+    t: "Jeje, era una broma. Ahora bien, no deberíamos seguir hablando de pie. Por favor..."
+
+  - o: "Usually, I await my guests in a space between\ndream and reality, mind and matter..."
+    t: "Por lo general, aguardo a mis invitados en un espacio entre el sueño y la realidad, entre la mente y la materia..."
+  - o: "I sensed a curious phenomenon in the\nreal-life Paulownia Mall and went to\ninvestigate."
+    t: "Percibí un curioso fenómeno en el Centro Comercial Paulownia del mundo real y fui a investigar."
+  - o: "There, I witnessed something mysterious that\nonly I could detect."
+    t: "Allí presencié algo misterioso que solo yo podía detectar."
+
+    #C1
+  - o: "\"Something\"?"
+    t: "¿\"Algo\"?"
+    
+    #C2
+  - o: "What exactly was it?"
+    t: "¿Qué era exactamente?"
+
+  - o: "Well... it could be described as a tear, or a\nrift of sorts..."
+    t: "Bueno... podría describirse como un desgarro, o una especie de grieta..."
+  - o: "It was as if it had been created by tearing\nopen another dimension... That was what\nhad appeared."
+    t: "Era como si se hubiera creado al rasgar otra dimensión... Eso fue lo que apareció."
+  - o: "The reason for its appearance is unknown, but\nthe danger it could cause necessitates its\nclosure."
+    t: "Se desconoce el motivo de su aparición, pero el peligro que podría provocar hace necesario cerrarla."
+  - o: "I attempted to touch it while yelling\n\"Seiya!\", and that is how I fell into this\nplace."
+    t: "Intenté tocarla mientras gritaba \"¡Seiya!\", y así fue como caí en este lugar."
+  - o: "However, after searching, it appears the\n\"rift\" is nowhere to be found on this side."
+    t: "Sin embargo, tras buscar, parece que la \"grieta\" no se encuentra por ninguna parte en este lado."
+  - o: "Perhaps it is a \"one-way street\" of sorts."
+    t: "Quizá sea algo así como una \"calle de un solo sentido\"."
+  - o: "I was searching for another exit out of this\nlocation, but it appears this space is\ncompletely isolated..."
+    t: "Estaba buscando otra salida de este lugar, pero parece que este espacio está completamente aislado..."
+  - o: "After tiring from my search, I decided to\ntake a nap on this bench... and the rest is\nyour history."
+    t: "Tras cansarme de buscar, decidí echarme una siesta en esta banca... y el resto ya es historia."
+  - o: "If I may, {{A}}, do you have any\nfamiliarity with this \"rift\" that I speak of?"
+    t: "Si me lo permites, {{A}}, ¿estás familiarizado con esta \"grieta\" de la que hablo?"
+  - o: "A rift..."
+    t: "Una grieta..."
+  - o: "Oh my, are you quite well?"
+    t: "Vaya, ¿te encuentras bien?"
+
+    #C1
+  - o: "I'm okay..."
+    t: "Estoy bien..."
+
+    #C2
+  - o: "Just a small headache..."
+    t: "Solo es un leve dolor de cabeza..."
+
+  - o: "I told Elizabeth that I've\nnever seen or heard of\nany \"rift\" before..."
+    t: "Le dije a Elizabeth que nunca\nhabía visto ni oído hablar\nde ninguna \"grieta\" antes..."
+  - o: "In order to fulfill what I must do, I must\nreturn to where I originated."
+    t: "Para cumplir con lo que debo hacer, debo regresar al lugar de donde provengo."
+  - o: "There may well be another rift somewhere..."
+    t: "Es muy probable que haya otra grieta en algún lugar..."
+  - o: "And I would greatly appreciate your help in\nfinding it."
+    t: "Y te agradecería enormemente tu ayuda para encontrarla."
+
+    #C1
+  - o: "Something feels off..."
+    t: "Siento que algo anda mal..."
+
+    #C2
+  - o: "I think our interests align..."
+    t: "Creo que nuestros intereses coinciden..."
+
+  - o: "Oh? Please, elaborate..."
+    t: "¿Ah, sí? Por favor, cuéntame más..."
+  - o: "I understand. Even for you, this place has a\ndifferent atmosphere than usual."
+    t: "Entiendo. Incluso para ti, este lugar tiene una atmósfera distinta a la habitual."
+  - o: "And so, our goals are the same. We both wish\nto return to where we came from..."
+    t: "Así pues, nuestros objetivos son los mismos. Ambos deseamos regresar al lugar del que venimos..."
+  - o: "I would like us to form a united front to\nachieve our shared goal."
+    t: "Me gustaría que formáramos un frente común para alcanzar nuestra meta compartida."
+
+    #C1 - Por Supuesto
+
+    #C2
+  - o: "Look forward to working with you."
+    t: "Será un placer trabajar contigo." 
+
+  - o: "Now, pardon for changing the subject... but\ndo you recognize \"that\"?"
+    t: "Ahora bien, perdona que cambie de tema... pero ¿reconoces \"eso\"?"
+
+    #C1
+  - o: "The door!?"
+    t: "¡¿La puerta?!"
+    #C2
+  - o: "Another one...!"
+    t: "¡Otra más...!"
+
+  - o: "Door...?"
+    t: "¿Una puerta...?"
+  - o: "Hmm... The design looks familiar, but\nsomething about it feels different..."
+    t: "Mmm... El diseño me resulta familiar, pero hay algo en ella que se siente distinto..."
+  - o: "Are you familiar with this door?"
+    t: "¿Estás familiarizado con esta puerta?"
+
+    #C1
+  - o: "It leads to a strange place..."
+    t: "Conduce a un lugar extraño..."
+
+    #C2
+  - o: "It's connected to another space..."
+    t: "Está conectada con otro espacio..."
+
+  - o: "I see. A door that brings you to a seemingly\nimpossible destination..."
+    t: "Ya veo. Una puerta que te lleva a un destino aparentemente imposible..."
+  - o: "As I mentioned earlier, there is seemingly no\nway to leave this place."
+    t: "Como mencioné anteriormente, parece no haber forma de salir de este lugar."
+  - o: "However, thanks to this door, we may be able\nto exit this location after all..."
+    t: "Sin embargo, gracias a esta puerta, tal vez podamos salir de este lugar después de todo..."
+  - o: "A stroke of luck, so to speak."
+    t: "Un golpe de suerte, por así decirlo."
+
+    #C1
+  - o: "Time to move forward."
+    t: "Es hora de seguir adelante."
+
+    #C2
+  - o: "Exit, here we come!"
+    t: "¡Salida, allá vamos!"
+  - o: "Indeed. \"Exit, here we go!\" as they say."
+    t: "En efecto. \"¡Salida, allá vamos!\", como suelen decir."
+
+
+    #C3 - Procedamos con precaución
+
+  - o: "Indeed. Well then, let's begin."
+    t: "En efecto. Pues bien, comencemos."
+  - o: "Well then, let us enter."
+    t: "Muy bien, entremos."
+
+  - o: "Tartarus...? However, this place is..."
+    t: "¿Tártaro...? Sin embargo, este lugar es..."
+  - o: "...No. Like the previous Paulownia Mall, this\nplace is similar, but not the same."
+    t: "...No. Al igual que el Centro Comercial Paulownia anterior, este lugar es similar, pero no es el mismo."
+
+    #C1
+  - o: "The cognitive world..."
+    t: "El mundo cognitivo..."
+    #C2
+  - o: "It might be from our cognition..."
+    t: "Podría ser producto de nuestra cognición..."
+
+  - o: "Cognition...?"
+    t: "¿Cognición...?"
+  - o: "...I understand. So it's an alternate world\nborn from our memories."
+    t: "...Ya entiendo. Así que es un mundo alterno nacido de nuestros recuerdos."
+  - o: "Thank you for your explanation. Now, let us\nbegin our exploration."
+    t: "Gracias por tu explicación. Ahora, comencemos nuestra exploración."
+  - o: "I ventured into Tartarus with\nElizabeth...!"
+    t: "¡Me aventuré en el Tártaro\ncon Elizabeth...!"
+    
+    #C1
+  - o: "There's a gatekeeper..."
+    t: "Hay un guardián..."
+    #C2
+  - o: "We'll need to fight this one..."
+    t: "Tendremos que pelear contra este..."
+
+  - o: "The only way forward is to defeat this\nShadow, yes?"
+    t: "La única forma de avanzar es derrotar a esta Sombra, ¿verdad?"
+  - o: "I deeply apologize... It appears that I won't\nbe able to make use of my usual powers."
+    t: "Te pido una profunda disculpa... Parece que no podré hacer uso de mis poderes habituales."
+  - o: "Could this be related to the feeling of\nunwellness I experienced when traversing\nworlds? If I were to describe it..."
+    t: "¿Podría estar relacionado con el malestar que experimenté al atravesar mundos? Si tuviera que describirlo..."
+  - o: "It is as though my stomach and back are being\npressed tightly together. A truly\nunparalleled feeling of hunger..."
+    t: "Es como si el estómago se me pegara a la espalda. Una sensación de hambre... verdaderamente incomparable."
+  - o: "I apologize for causing further\ninconvenience, but may I entrust this\nencounter to you, {{A}}?"
+    t: "Te pido disculpas por causarte más molestias, pero ¿podría confiarte este combate a ti, {{A}}?"
+
+    #C1
+  - o: "Guess there's no other option."
+    t: "Supongo que no queda otra opción."
+
+    #C2
+  - o: "As long as you have my back."
+    t: "Mientras me cubras las espaldas."
+
+  - o: "Thank you. Please, allow me to provide\nsupport for you."
+    t: "Gracias. Por favor, permíteme brindarte apoyo."
+  - o: "Now then, I shall let you take the lead."
+    t: "Ahora bien, dejaré que tú tomes la iniciativa."
+  - o: "An albeit hasty combination, but I trust that\nit will all work out."
+    t: "Una alianza algo improvisada, pero confío en que todo saldrá bien."
+  - o: "The battle has concluded. Your skill in\nbattle was truly impressive, {{A}}."
+    t: "La batalla ha concluido. Tu destreza en combate fue realmente impresionante, {{A}}."
+
+    #C1 - Igualmente
+
+    #C2
+  - o: "You were a huge help."
+    t: "Fuiste de gran ayuda."
+
+  - o: "Hehe, I'm delighted to hear that I was able\nto be of assistance."
+    t: "Jeje, me complace saber que pude ser de utilidad."
+  - o: "Now then, shall we move on for now?"
+    t: "Ahora bien, ¿continuamos por el momento?"
+  - o: "According to your experience, I trust that\nthere is a high probability that the next\ndoor will appear in this Tartarus...?"
+    t: "Según tu experiencia, ¿debo suponer que existe una alta probabilidad de que la siguiente puerta aparezca en este Tártaro...?"
+  - o: "Thank you for confirming. Now, let us be on\nthe go!"
+    t: "Gracias por confirmarlo. ¡Ahora, pongámonos en marcha!"
+
+  - o: "...Is there something the matter?"
+    t: "...¿Ocurre algo?"
+
+    #C1
+  - o: "You just reminded me of someone."
+    t: "Me acabas de recordar a alguien."
+
+    #C2
+  - o: "You look like someone I know."
+    t: "Te pareces a alguien que conozco."
+
+  - o: "Hmm... I see..."
+    t: "Mmm... Ya veo..."
+  - o: "I do have a few sisters, as well as a younger\nbrother... Are you perhaps acquainted with\none of them?"
+    t: "Ciertamente tengo algunas hermanas, además de un hermano menor... ¿Acaso conoces a alguno de ellos?"
+  - o: "Hehe. Perhaps we should refrain from this\ndiscussion."
+    t: "Jeje. Quizá deberíamos abstenernos de seguir con esta conversación."
+
+    #C1 - ¿Por qué?
+
+    #C2
+  - o: "You're not curious?"
+    t: "¿No tienes curiosidad?"
+
+  - o: "Quite simply, those who watch over you may\nnot appreciate my meddling in your affairs."
+    t: "Dicho de forma sencilla, quienes velan por ti podrían no ver con buenos ojos que me entrometa en tus asuntos."
+  - o: "However, once you have finished your journey\nand hold happiness within your grasp..."
+    t: "Sin embargo, una vez que hayas concluido tu viaje y tengas la felicidad en tus manos..."
+  - o: "Perhaps I can pay you another visit and offer\nmy greetings. I truly hope that such an\nopportunity arises."
+    t: "Tal vez pueda hacerte otra visita y ofrecerte mis saludos. De verdad espero que surja tal oportunidad."
+  - o: "It looks like Elizabeth has a\nlot on her mind..."
+    t: "Parece que Elizabeth tiene\nmuchas cosas en la\ncabeza..."
+  - o: "Elizabeth and I continued\ndefeating Shadows as we made\nour way through Tartarus..."
+    t: "Elizabeth y yo seguimos derrotando\nSombras mientras avanzábamos\npor el Tártaro..."
+  - o: "Oh my... It appears that our path is\nblocked..."
+    t: "Vaya... Parece que nuestro camino está bloqueado..."
+  - o: "This is truly the pinnacle of mystery. A\nlight that seems familiar, but remains\nunknown..."
+    t: "Esto es verdaderamente el colmo del misterio. Una luz que resulta familiar, pero sigue siendo desconocida..."
+  - o: "...Just like the previous door, this one\nseems to lead to another place."
+    t: "...Al igual que la puerta anterior, esta parece conducir a otro lugar."
+  - o: "Does this door function similarly to a\n\"rift\"...?"
+    t: "¿Funcionará esta puerta de manera similar a una \"grieta\"...?"
+    
+    #C1
+  - o: "Should we go in?"
+    t: "¿Deberíamos entrar?"
+
+    #C2
+  - o: "Looks like we only have one option."
+    t: "Parece que solo tenemos una opción."
+
+  - o: "I have no objections. I'm not detecting any\nother exits on this floor..."
+    t: "No tengo objeción alguna. No detecto ninguna otra salida en este piso..."
+  - o: "I, too, am curious as to where this door will\nlead."
+    t: "Yo también siento curiosidad por saber adónde nos llevará esta puerta."
+  - o: "I only hope that it takes us somewhere both\nexciting and thrilling."
+    t: "Solo espero que nos lleve a algún lugar emocionante y lleno de adrenalina."
+
+
+#- Parte 3
+  - o: "Intriguing"
+    t: "Intrigante"
+
+  - o: "The two pass through a mysterious door and find themselves in Shibuya. Wonder explores Shibuya alongside Elizabeth, however..."
+    t: "Los dos cruzan una puerta misteriosa y se encuentran en Shibuya. Wonder explora Shibuya junto a Elizabeth, pero..."
+
+  - o: "This is...?"
+    t: "¿Esto es...?"
+
+    #C1
+  - o: "I know this place."
+    t: "Conozco este lugar."
+
+    #C2
+  - o: "I shop here pretty often."
+    t: "Compro aquí a menudo."
+
+  - o: "I see. A place frequented by {{A}}..."
+    t: "Ya veo. Un lugar frecuentado por {{A}}..."
+  - o: "But just how did that door lead us here...?"
+    t: "Pero ¿cómo es que esa puerta nos condujo hasta aquí...?"
+  - o: "Truly a mysterious mystery."
+    t: "Verdaderamente un misterio muy misterioso."
+  - o: "The door that we travelled through has\ndisappeared... Does that mean that we must\nfind another door to return?"
+    t: "La puerta a través de la cual viajamos ha desaparecido... ¿Significa eso que debemos encontrar otra puerta para regresar?"
+  - o: "I told Elizabeth everything I\nknew about the door..."
+    t: "Le conté a Elizabeth todo lo que\nsabía sobre la puerta..."
+  - o: "Hm... In short, we must do \"something\" in\nthis place for the next door to appear."
+    t: "Mmm... En resumen, debemos hacer \"algo\" en este lugar para que aparezca la siguiente puerta."
+  - o: "You don't seem to know what that something\nis, either. In that case, the only option we\nhave is to push forward."
+    t: "Tampoco parece que sepas qué es ese algo. En ese caso, la única opción que tenemos es seguir adelante."
+  - o: "I'd like for you to give me tour of this\nplace... Would you be my escort, so to speak?"
+    t: "Me gustaría que me dieras un recorrido por este lugar... ¿Serías mi acompañante, por así decirlo?"
+  - o: "I previously became interested in places like\nPaulownia Mall when I was escorted there..."
+    t: "Anteriormente me interesé por lugares como el Centro Comercial Paulownia cuando me acompañaron allí..."
+  - o: "It greatly deepened my understanding of the\nworld in which humans live."
+    t: "Aquello profundizó enormemente mi comprensión del mundo en el que viven los humanos."
+  - o: "Despite this being a facsimile of the real\nworld... it is a new place. My intellectual\ncuriosity is practically overflowing."
+    t: "A pesar de que esto es una réplica del mundo real... es un lugar nuevo. Mi curiosidad intelectual prácticamente se desborda."
+  - o: "With your expert advisement, I will be able\nto experience a great deal..."
+    t: "Con tu experta orientación, podré experimentar muchísimo..."
+  - o: "And perhaps, a door will open for us. What do\nyou think?"
+    t: "Y tal vez se abra una puerta para nosotros. ¿Qué opinas?"
+
+    #C1
+  - o: "If you put it that way..."
+    t: "Si lo pones de esa manera..."
+    #C2
+  - o: "Allow me to be your guide!"
+    t: "¡Permíteme ser tu guía!"
+
+  - o: "Thank you. Let us be off."
+    t: "Gracias. Pongámonos en marcha."
+  - o: "On that subject, where should we start?"
+    t: "A propósito, ¿por dónde deberíamos empezar?"
+  - o: "\"Mammoth lottery\"..."
+    t: "\"Lotería gigante\"..."
+  - o: "A... treasure lottery, I believe that\nmeans..."
+    t: "Una lotería de tesoros, supongo que eso significa..."
+  - o: "Treasures from all corners of this world\ncollect in this establishment..."
+    t: "Tesoros de todos los rincones de este mundo se reúnen en este establecimiento..."
+  - o: "The customer's eyes are covered, and they\nmust choose a treasure from a box using only\ntheir sense of touch!"
+    t: "¡Al cliente se le cubren los ojos y debe elegir un tesoro de una caja usando únicamente su sentido del tacto!"
+  - o: "That is accurate, is it not?"
+    t: "Es correcto, ¿no es así?"
+  - o: "While I've never played, I\nexplained the general details\nas best as I could..."
+    t: "Aunque nunca he jugado,\nexpliqué los detalles generales\nlo mejor que pude..."
+  - o: "My... A game where you wager everything on\nyour own luck."
+    t: "Vaya... Un juego en el que lo apuestas todo a tu propia suerte."
+  - o: "What's more, there are many kinds of tickets\non offer. Now I'm curious."
+    t: "Es más, hay muchos tipos de boletos disponibles. Ahora siento curiosidad."
+  - o: "Commemorations are important, but you can\nonly experience such a thrilling moment when\nyou've bet everything."
+    t: "Las conmemoraciones son importantes, pero solo puedes vivir un momento tan emocionante cuando lo has apostado todo."
+  - o: "In the event that I might encounter a\nscenario such as this, I brought some of this\nworld's currency with me."
+    t: "En caso de encontrarme ante una situación como esta, traje conmigo algo de dinero de este mundo."
+  - o: "I have a mix of coins and banknotes, totaling\naround 2 million yen."
+    t: "Tengo una mezcla de monedas y billetes que suman alrededor de 2 millones de yenes."
+  - o: "I will utilize all of the money in my\npossession in order to achieve my dreams."
+    t: "Emplearé todo el dinero que poseo para alcanzar mis sueños."
+  - o: "Excuse me. This \"numbered lottery...\""
+    t: "Disculpe. Esta \"lotería numerada...\"" 
+
+    #C1
+  - o: "Cheer up..."
+    t: "Ánimo..."
+
+    #C2
+  - o: "I didn't expect this..."
+    t: "No me esperaba esto..."
+
+  - o: "Yes... I did not expect that I wouldn't be\nable to so much as reach the starting line\nthat was purchasing the ticket."
+    t: "Sí... No esperaba no poder siquiera cruzar la línea de salida, que consistía en comprar el boleto."
+  - o: "However, it is as you explained. They are\nbeings who cannot be communicated with..."
+    t: "Sin embargo, es tal y como me explicaste. Son seres con los que resulta imposible entablar comunicación..."
+  - o: "Having had this opportunity, I believe I have\ndeepened my understanding of this mysterious\nworld of mystery."
+    t: "Gracias a esta oportunidad, creo haber profundizado mi comprensión de este misterioso mundo de misterio."
+  - o: "Now, let us resume our course and go to the\nnext location. I look forward to your escort."
+    t: "Ahora bien, retomemos nuestro rumbo y dirijámonos al siguiente lugar. Cuento con tu grata compañía."
+
+    #C1
+  - o: "This is a sports gym."
+    t: "Este es un gimnasio."
+
+    #C2
+  - o: "You can work out here."
+    t: "Aquí puedes hacer ejercicio."
+
+  - o: "I see. So this is where you normally go to\nexercise."
+    t: "Ya veo. Así que aquí es adonde sueles acudir a hacer ejercicio."
+  - o: "There's a rather strange doll here..."
+    t: "Hay un muñeco bastante peculiar aquí..."
+  - o: "It has a head... and two branches... Are\nthose meant to be arms...?"
+    t: "Tiene una cabeza... y dos ramas... ¿Se supone que son brazos...?"
+  - o: "However, they appear to be sticking out of\nthe front of the torso..."
+    t: "Sin embargo, parecen sobresalir de la parte frontal del torso..."
+  - o: "I have a proposal."
+    t: "Tengo una propuesta."
+  - o: "And thus, linking the arms like so, much like\noffering a shoulder to a friend..."
+    t: "Y así, entrelazando los brazos de este modo, tal como si le ofrecieras el hombro a un amigo..."
+  - o: "Linking... like so..."
+    t: "Entrelazándolos... de este modo..."
+  - o: "Even when you try and lift it, the base gets\nin the way."
+    t: "Incluso cuando intentas levantarlo, la base estorba."
+  - o: "I showed Elizabeth the right\nway to use it..."
+    t: "Le enseñé a Elizabeth la forma\ncorrecta de usarlo..."
+  - o: "I never could have imagined it was a device\nfor combat training."
+    t: "Jamás habría imaginado que se trataba de un dispositivo para entrenamiento de combate."
+  - o: "It is clear to me that you fervently dedicate\nyour time towards training, {{A}}."
+    t: "Me queda claro que dedicas tu tiempo con fervor al entrenamiento, {{A}}."
+  - o: "Still, a doll that can be used to simulate\nbattle against an imagined enemy... The\npossibilities seem endless."
+    t: "Aun así, un muñeco que puede emplearse para simular combates contra un enemigo imaginario... Las posibilidades parecen infinitas."
+  - o: "I shall consult with my master and confirm\nwhether or not we can have such an object\ninstalled in the Velvet Room."
+    t: "Consultaré con mi amo y confirmaré si podemos instalar un objeto semejante en la Habitación Terciopelo."
+  - o: "Now then, could you inform me as to the\nnature of that device?"
+    t: "Ahora bien, ¿podrías informarme sobre la naturaleza de ese otro aparato?"
+  - o: "So you use it... like this...? And hold it\nthis way...?"
+    t: "Así que se utiliza... ¿de este modo...? ¿Y se sostiene así...?"
+  - o: "Ah. It can be controlled with a simple press\nof a button... How convenient."
+    t: "Ah. Se puede controlar con solo pulsar un botón... Qué conveniente."
+  - o: "This too may also prove to be a valuable\naddition to the Velvet Room. Let's add it to\nour list of suggestions."
+    t: "Esto también podría resultar una valiosa incorporación para la Habitación Terciopelo. Añadámoslo a nuestra lista de sugerencias."
+  - o: "*phew*... I've thoroughly enjoyed my time here at this \"training gym.\""
+    t: "*Uff*... He disfrutado muchísimo de mi estancia aquí, en este \"gimnasio de entrenamiento\"."
+
+    #C1 - Me alegra escucharlo.
+
+    #C2 - Fue muy divertido.
+
+  - o: "Indeed. While I do not wish to leave, it is\ntime to move to the next location."
+    t: "En efecto. Aunque no deseo marcharme, es hora de pasar al siguiente lugar."
+  - o: "This is... the door, yes?"
+    t: "Esta es... la puerta, ¿verdad?"
+  - o: "Did my increased understanding of this city\nhave an effect on its materialization\nhere...?"
+    t: "¿Acaso mi mayor comprensión de esta ciudad habrá influido en su materialización aquí...?"
+    
+    #C1 - Me Pregunto...
+
+    #C2
+  - o: "Who can say...?"
+    t: "¿Quién sabe...?"
+
+  - o: "If I ever find myself in a city similarly\nunknown to me, I shall be sure to try this\nmethod again."
+    t: "Si alguna vez me encuentro en una ciudad igual de desconocida para mí, me aseguraré de probar este método de nuevo."
+  - o: "Additionally, wandering around this\nunfamiliar place with you as my guide..."
+    t: "Además, pasear por este lugar desconocido contigo como mi guía..."
+  - o: "...has been thoroughly enjoyable. Just like\nwit—"
+    t: "...ha sido sumamente agradable. Tal como con—"
+
+    #C1
+  - o: "Elizabeth?"
+    t: "¿Elizabeth?"
+
+    #C2 - ¿Todo bien?
+
+  - o: "...My deepest apologies."
+    t: "...Mis más profundas disculpas."
+  - o: "Now! Let us proceed to the next space. I very\nmuch hope that Shadows appear..."
+    t: "¡Ahora bien! Procedamos al siguiente espacio. Confío en que aparezcan Sombras..."
+  - o: "That was a joke."
+    t: "Era una broma."
+
+#- Parte 4
+  - o: "Full of Curiosity"
+    t: "Lleno de Curiosidad"
+
+  - o: "The duo find themselves in Akihabara. Elizabeth is astounded by the area known as \"Electric Town,\" packed with all manner of sights to behold. Wonder accompanies Elizabeth, explaining various things to her as they go around..."
+    t: "El dúo se encuentra en Akihabara. Elizabeth queda asombrada por la zona conocida como \"Ciudad Eléctrica\", repleta de toda clase de maravillas por contemplar. Wonder acompaña a Elizabeth y le explica diversas cosas mientras recorren el lugar..."
+
+  - o: "Yet another area I have never visited. Just\nwhat kind of place is this?"
+    t: "Otra zona más que jamás he visitado. ¿Qué clase de lugar es este?"
+
+    #C1
+  - o: "It's known as \"Electric Town\"."
+    t: "Se le conoce como \"Ciudad Eléctrica\"."
+  - o: "Electric Town..."
+    t: "Ciudad Eléctrica..."
+  - o: "Could it be... a town where electricity runs\nrampant through the streets, bringing danger\nto passing humans...?"
+    t: "¿Acaso será... una ciudad donde la electricidad corre desenfrenada por las calles, poniendo en peligro a los humanos que transitan por ellas...?"
+  - o: "...I see. A town that sells electric\nappliances and components used in electrical\nwork."
+    t: "...Ya veo. Una ciudad donde se venden electrodomésticos y componentes utilizados en trabajos eléctricos."
+  - o: "In that case, it seems like a good\nopportunity to come across hitherto unknown\nitems."
+    t: "En ese caso, parece una buena oportunidad para encontrar artículos hasta ahora desconocidos."
+
+    #C2
+  - o: "One with lots of cafés."
+    t: "Uno con muchísimos cafés."
+  - o: "I am familiar with cafés. I have visited one\nin Paulownia Mall."
+    t: "Estoy familiarizada con los cafés. He visitado uno en el Centro Comercial Paulownia."
+  - o: "Hehe, now that you've explained it, I am\ncurious. A café that defies all\nexpectations..."
+    t: "Jeje, ahora que me lo has explicado, siento curiosidad. Un café que desafía toda expectativa..."
+  - o: "If I were to make a guess..."
+    t: "Si tuviera que aventurar una suposición..."
+  - o: "Is it the kind of establishment in which we\ncustomers serve the staff, who in turn, are\nsitting at our tables?"
+    t: "¿Acaso es el tipo de establecimiento en el que nosotros, los clientes, servimos al personal, que a su vez está sentado a nuestras mesas?"
+
+    #C3
+  - o: "This is where gamers gather."
+    t: "Aquí es donde se reúnen los jugadores."
+  - o: "I am aware of the existence of arcades."
+    t: "Soy consciente de la existencia de los salones recreativos."
+  - o: "A place where a wide variety of game machines\nstand ready to accept the 100-yen coins of\nhuman customers..."
+    t: "Un lugar donde una gran variedad de máquinas recreativas aguardan listas para aceptar las monedas de 100 yenes de los clientes humanos..."
+  - o: "I have heard of a cultural phenomenon called\n\"continuous play\" that is practiced there."
+    t: "He oído hablar de un fenómeno cultural denominado \"juego continuo\" que se practica allí."
+  - o: "In this case, we must experience it for\nourselves. I would be in your debt if you\ncould be my guide once again."
+    t: "En tal caso, debemos experimentarlo por nosotros mismos. Te quedaría sumamente agradecida si pudieras ser mi guía una vez más."
+
+  - o: "Additionally, allow me to again review the\nappearance of this \"door\"..."
+    t: "Además, permíteme repasar una vez más la aparición de esta \"puerta\"..."
+  - o: "On our previous encounter, your tour of the\ncity provided me with valuable insights."
+    t: "En nuestra experiencia anterior, tu recorrido por la ciudad me brindó valiosos conocimientos."
+  - o: "There might have been some key external\nstimuli involved, but that cannot be\ndetermined at this time."
+    t: "Es posible que intervinieran algunos estímulos externos clave, pero eso no puede determinarse por el momento."
+  - o: "And so, in order to ascertain whether or not\nthis outcome can be replicated, I would like\nto request your escort once again."
+    t: "Por lo tanto, a fin de comprobar si este resultado puede replicarse o no, me gustaría solicitar tu compañía una vez más."
+  - o: "Then, let us be off..."
+    t: "Entonces, pongámonos en marcha..."
+  - o: "The arcade... An establishment that loosens\nthe purse strings of humans by stimulating\ntheir appetite for material possessions."
+    t: "El salón recreativo... Un establecimiento que afloja la bolsa de los humanos al estimular su apetito por las posesiones materiales."
+  - o: "Now appears to be a good time to utilize the\nremaining funds from our last encounter."
+    t: "Ahora parece un momento propicio para emplear los fondos restantes de nuestro encuentro anterior."
+  - o: "I have heard tales about this \"continuous\nplay\"... Finally, I will be able to\nexperience it for myself."
+    t: "He oído relatos sobre este \"juego continuo\"... Por fin podré experimentarlo por mí misma."
+  - o: "...How exactly does one engage in \"continuous\nplay\"?"
+    t: "...¿Cómo exactamente participa uno en el \"juego continuo\"?"
+  - o: "I taught Elizabeth the meaning\nof \"continuous play\"..."
+    t: "Le expliqué a Elizabeth el significado\ndel \"juego continuo\"..."
+  - o: "I also explained how to play\ncrane games..."
+    t: "También le expliqué cómo jugar\nen las máquinas de gancho..."
+  - o: "First, I shall insert a coin..."
+    t: "Primero, insertaré una moneda..."
+  - o: "Then, I shall use this button to operate the\narm, and rescue the creatures that are\ntrapped inside of the glass box."
+    t: "A continuación, emplearé este botón para accionar el brazo y rescatar a las criaturas atrapadas dentro de la caja de cristal."
+  - o: "The machine has begun operating. Now, for the\nbutton..."
+    t: "La máquina ha comenzado a funcionar. Ahora, a por el botón..."
+  - o: "Hah!"
+    t: "¡Ja!"
+  - o: "Marvelous...! The arm is moving..."
+    t: "¡Maravilloso...! El brazo se está moviendo..."
+  - o: "It's grabbed onto the box perfectly. Hehe, it\nseems as though I won't need to experience\ncontinuous play after—"
+    t: "Se ha sujetado a la caja a la perfección. Jeje, parece que no necesitaré experimentar el juego continuo a fin de cuent—"
+  - o: "What!? I was certain the claw had gripped the\nbox..."
+    t: "¡¿Qué?! Estaba segura de que la garra había sujetado la caja..."
+  - o: "...I see. Clearing the game in a single\nattempt would be far too trivial, after all."
+    t: "...Ya veo. Completar el juego en un solo intento sería demasiado trivial, después de todo."
+  - o: "Very well. I will now engage in continuous\nplay!"
+    t: "Muy bien. ¡Ahora participaré en el juego continuo!"
+  - o: "Now then... prepare yourself...!"
+    t: "Ahora bien... ¡prepárate...!"
+  - o: "No...! Once more...!"
+    t: "¡No...! ¡Una vez más...!"
+  - o: "I believe that I almost secured it that\ntime..."
+    t: "Creo que casi lo consigo esa vez..."
+  - o: "This battle has only just begun... What if I\nwere to use this angle...?"
+    t: "Esta batalla no ha hecho más que empezar... ¿Y si probara desde este ángulo...?"
+  - o: "And... now...!"
+    t: "¡Y... ahora...!"
+  - o: "Since it's her first time,\nshe must be struggling with\njudging the distance..."
+    t: "Como es su primera vez,\nle debe de estar costando\ncalcular la distancia..."
+
+    #C1
+  - o: "Look at it from the side too."
+    t: "Míralo también desde un lado."
+
+    #C2
+  - o: "Push the button in short bursts."
+    t: "Presiona el botón con toques cortos."
+
+  - o: "Oh, an interesting technique...!"
+    t: "¡Oh, qué técnica tan interesante...!"
+  - o: "Thank you, {{A}}. I shall put it into\npractice, post-haste..."
+    t: "Gracias, {{A}}. La pondré en práctica de inmediato..."
+  - o: "Finally... Triumph is within my grasp..."
+    t: "Por fin... El triunfo está al alcance de mi mano..."
+  - o: "Thank you for your guidance. I was finally\nable to rescue this poor child thanks to you."
+    t: "Gracias por tu guía. Por fin pude rescatar a esta pobre criatura gracias a ti."
+  - o: "Still, this \"continuous play\"... it is rather\nexciting, isn't it?"
+    t: "Aun así, esto del \"juego continuo\"... resulta bastante emocionante, ¿no crees?"
+  - o: "I have come to realize that arcades are dens\nof greed, designed to extract as much profit\nfrom customers as possible."
+    t: "He llegado a comprender que los salones recreativos son antros de codicia, diseñados para extraer la mayor ganancia posible de los clientes."
+  - o: "Now then, with this liberated child in hand,\nlet us be off."
+    t: "Ahora bien, con esta criatura liberada en mano, pongámonos en marcha."
+  - o: "A peculiar shape..."
+    t: "Una forma peculiar..."
+  - o: "Where and when did this come from...? Are you\naware?"
+    t: "¿De dónde y cuándo habrá salido esto...? ¿Lo sabes?"
+  - o: "The sign appears to read \"Cat's Claw\"..."
+    t: "El letrero parece decir \"Garra Miau Miau\"..."
+
+    #C1
+  - o: "It's a café."
+    t: "Es un café."
+  - o: "It is...!? My heart is already pounding."
+    t: "¡¿En verdad...?! Ya me late el corazón con fuerza."
+
+    #C2
+  - o: "It's paradise incarnate."
+    t: "Es el paraíso en persona."
+  - o: "Paradise, you say...!? Do you mean to suggest\nthat you may experience a dreamlike state\nhere...?"
+    t: "¡¿Paraíso, dices...?! ¿Acaso sugieres que uno puede experimentar un estado de ensueño aquí...?"
+  - o: "We must not delay. Quickly, let us enter."
+    t: "No debemos demorarnos. Deprisa, entremos."
+
+  - o: "What is the meaning of this...!?"
+    t: "¡¿Qué significa esto...?!"
+    
+    #C1
+  - o: "Here, of all places..."
+    t: "<size=26>Justo aquí, de entre todos los lugares...</size>"
+
+    #C2
+  - o: "That's a real shame..."
+    t: "Qué verdadera lástima..."
+
+  - o: "I do not know whether I should be joyed at\nits appearance, or in despair at the missed\nopportunity of this café..."
+    t: "No sé si debería alegrarme por su aparición o desesperarme por la oportunidad perdida de conocer este café..."
+  - o: "I am indeed disappointed... *sigh*"
+    t: "Ciertamente estoy decepcionada... *suspiro*"
+
+    #C1
+  - o: "Visit after we escape, maybe?"
+    t: "¿Y si lo visitas cuando escapemos?"
+
+    #C2
+  - o: "You could go in the real world."
+    t: "Podrías ir en el mundo real."
+
+  - o: "Of course...! This space was indeed based\nupon reality..."
+    t: "¡Por supuesto...! Este espacio, en efecto, estaba basado en la realidad..."
+  - o: "Meaning it is possible to visit the real\nversion of this location. A very constructive\nproposal."
+    t: "Lo que significa que es posible visitar la versión real de este lugar. Una propuesta sumamente constructiva."
+  - o: "Thank you very much, {{A}}. I am no longer\nin \"poor spirits.\""
+    t: "Muchas gracias, {{A}}. Ya no estoy de \"mal humor.\""
+  - o: "Even in this state, you can still admire the\nloving and unique interior of this place."
+    t: "Incluso en este estado, aún se puede admirar el interior tan afectuoso y singular de este lugar."
+  - o: "It is deeply regrettable that we will be\nunable to enjoy it to its full potential..."
+    t: "Es profundamente lamentable que no podamos disfrutarlo en todo su potencial..."
+  - o: "I comforted Elizabeth and we\npassed through the door..."
+    t: "Consolé a Elizabeth y cruzamos\nla puerta..."
+
+#- Parte 5
+  - o: "Summer Night's Dream"
+    t: "Sueño de una Noche de Verano"
+
+  - o: "Elizabeth and Wonder find themselves at Iwatodai Strip Mall. As Wonder listens to Elizabeth's boast about her past visit to the area, they hear a familiar voice..."
+    t: "Elizabeth y Wonder se encuentran en el Centro Comercial de Iwatodai. Mientras Wonder escucha a Elizabeth alardear sobre su visita anterior a la zona, oyen una voz conocida..."
+
+    #C1
+  - o: "Is this the strip mall?"
+    t: "¿Es este el centro comercial?"
+
+    #C2
+  - o: "So we're here now..."
+    t: "Así que ya estamos aquí..."
+
+  - o: "This does appear to be the Iwatodai Station\nStrip Mall... A place I am indeed familiar\nwith."
+    t: "Este parece ser el Centro Comercial de la Estación de Iwatodai... Un lugar con el que, en efecto, estoy familiarizada."
+  - o: "It appears that it is now my turn to escort\nyou, wouldn't you agree, {{A}}?"
+    t: "Parece que ahora es mi turno de acompañarte, ¿no estás de acuerdo, {{A}}?"
+  - o: "Please entrust this experience to me. I have\nconquered every single store in this\nlocation..."
+    t: "Por favor, confíame esta experiencia. He conquistado cada una de las tiendas de este lugar..."
+  - o: "Let us choose a business that will best match\nyour personal preferences."
+    t: "Elijamos un establecimiento que se adapte mejor a tus preferencias personales."
+  - o: "That assumes, of course, that we may actually\nconduct our patronage here."
+    t: "Eso suponiendo, por supuesto, que realmente podamos realizar nuestras compras aquí."
+  - o: "For example, something truly exceptional,\nfeaturing ingredients that emit a divine\naroma..."
+    t: "Por ejemplo, algo verdaderamente excepcional, con ingredientes que desprenden un aroma divino..."
+  - o: "I hope that you can experience cuisine so\nscrumptious that your jaw will drop off..."
+    t: "Espero que puedas probar una cocina tan exquisita que te deje boquiabierto..."
+
+    #C1
+  - o: "I'll leave it in your hands."
+    t: "Lo dejo en tus manos."
+
+    #C2
+  - o: "Counting on you, escort."
+    t: "Cuento contigo, guía."
+
+  - o: "I, Elizabeth, hope to provide you with a\ntruly satisfying experience..."
+    t: "Yo, Elizabeth, espero brindarte una experiencia verdaderamente satisfactoria..."
+  - o: "{{A}} and... Elizabeth? That's an\nunexpected pairing."
+    t: "{{A}} y... ¿Elizabeth? Qué combinación tan inesperada."
+  - o: "...Makoto?"
+    t: "...¿Makoto?"
+  - o: "...? Yeah, it's me..."
+    t: "...? Sí, soy yo..."
+  - o: "...No. I'm... mistaken."
+    t: "...No. Me... equivoqué."
+  - o: "This Iwatodai Strip Mall\nis similar to the\ncognitive world..."
+    t: "Este Centro Comercial de Iwatodai\nes similar al\nmundo cognitivo..."
+  - o: "Which means..."
+    t: "Lo que significa que..."
+
+    #C1
+  - o: "Elizabeth, he's not Makoto..."
+    t: "Elizabeth, él no es Makoto..."
+
+    #C2
+  - o: "This Makoto is..."
+    t: "Este Makoto es..."
+
+  - o: "...A \"cognitive being\"?"
+    t: "...¿Un \"ser cognitivo\"?"
+  - o: "I see... So they are beings of fiction\ncreated from our cognition."
+    t: "Ya veo... Así que son seres ficticios creados a partir de nuestra cognición."
+  - o: "So too were the towns, stores, and people we\nsaw. All of it."
+    t: "Lo mismo ocurría con las ciudades, las tiendas y la gente que vimos. Todo ello."
+  - o: "As for him, he was created based on the\noverlapping cognitions of the Makoto that you\nknow and the Makoto that I know..."
+    t: "En cuanto a él, fue creado a partir de la superposición entre la cognición del Makoto que tú conoces y la del Makoto que yo conozco..."
+  - o: "...I understand. Thank you for the\nexplanation."
+    t: "...Entiendo. Gracias por la explicación."
+  - o: "...Elizabeth?"
+    t: "...¿Elizabeth?"
+  - o: "...Even if you are not the same Makoto that I\nwas able to spend a most cherished time\nwith..."
+    t: "...Aunque no seas el mismo Makoto con el que pude compartir un tiempo tan preciado..."
+  - o: "No matter the form, getting to meet you again\nlike this... has made me very, very happy."
+    t: "Sin importar la forma, volver a encontrarme contigo así... me ha hecho muy, muy feliz."
+  - o: "My apologies. Now then, let us return to our\ntour of the strip mall."
+    t: "Mis disculpas. Ahora bien, retomemos nuestro recorrido por el centro comercial."
+  - o: "Makoto, would you like to join us?"
+    t: "Makoto, ¿te gustaría acompañarnos?"
+  - o: "Are you sure? In that case, I'll tag along,\nthen."
+    t: "¿Estás segura? En ese caso, los acompaño."
+  - o: "Hm... An identical scent as before... and the\nprice has also remained quite affordable."
+    t: "Mmm... Un aroma idéntico al de antes... y el precio también sigue siendo bastante asequible."
+  - o: "Welcome! You three in the mood for some\ntakoyaki?"
+    t: "¡Bienvenidos! ¿Les apetece un poco de takoyaki a los tres?"
+  - o: "How shocking... Unlike our previous\nencounters, it appears we can communicate\nthis time."
+    t: "Qué sorprendente... A diferencia de nuestros encuentros anteriores, parece que esta vez sí podemos comunicarnos."
+  - o: "Yet another stroke of luck. Let us make haste\nin placing our order."
+    t: "Otro golpe de suerte. Démonos prisa en realizar nuestro pedido."
+  - o: "Three orders of takoyaki, please."
+    t: "Tres raciones de takoyaki, por favor."
+  - o: "Thanks! Three orders, comin' right up!"
+    t: "¡Gracias! ¡Tres raciones, marchando!"
+  - o: "Now then, {{A}}. This is the takoyaki\nthat I mentioned would make your jaw drop\noff..."
+    t: "Ahora bien, {{A}}. Este es el takoyaki que te mencioné que te dejaría boquiabierto..."
+  - o: "It is an exquisite dish which features a\nchewy exterior, and the distinct texture of\na certain something..."
+    t: "Es un plato exquisito que posee un exterior tierno y la textura inconfundible de cierto ingrediente..."
+  - o: "I was wondering about it before, but what is\nthat \"certain something\"?"
+    t: "Me lo preguntaba antes, pero ¿qué es ese \"cierto ingrediente\"?"
+  - o: "Hehe... It's better if you don't know... for\nthe sake of your physical and psychological\nwell-being."
+    t: "Jeje... Es mejor que no lo sepas... por el bien de tu salud física y psicológica."
+    
+    #C1
+  - o: "It's safe to eat, right?"
+    t: "Es seguro comerlo, ¿verdad?"
+
+    #C2
+  - o: "It looks normal to me..."
+    t: "A mí me parece normal..."
+
+  - o: "Although it is rarely used as a cooking\ningredient, I believe it will suit both of\nyour tastes."
+    t: "Aunque rara vez se emplea como ingrediente culinario, creo que será del agrado de ambos."
+  - o: "You may eat it much in the same way that you\neat normal takoyaki."
+    t: "Pueden comerlo prácticamente de la misma manera en que se come el takoyaki normal."
+  - o: "...! My mouth is... burning hot...!"
+    t: "... ¡Tengo la boca... ardiendo...!"
+  - o: "Well, it tastes good, so it's probably fine."
+    t: "Bueno, sabe bien, así que seguramente no pase nada."
+
+    #C1 - Sí
+
+    #C2
+  - o: "Ignorance is bliss..."
+    t: "La ignorancia es la felicidad..."
+
+  - o: "This is a ramen establishment that Makoto\noften frequented on his way home from school."
+    t: "Este es un establecimiento de ramen que Makoto solía frecuentar de camino a casa al salir de clase."
+  - o: "He taught me a great deal when he escorted me\nhere before."
+    t: "Me enseñó muchísimo cuando me acompañó aquí anteriormente."
+
+    #C1
+  - o: "You came here with Makoto?"
+    t: "¿Viniste aquí con Makoto?"
+
+    #C2
+  - o: "So he's who you came here with."
+    t: "Así que es con él con quien viniste."
+
+  - o: "That's right. I took Elizabeth wherever she\nwanted to go, like Paulownia Mall, and the\nshrine...."
+    t: "Así es. Llevaba a Elizabeth adonde ella quisiera ir, como al Centro Comercial Paulownia y al santuario..."
+  - o: "Our strip mall visit was... awe-inspiring."
+    t: "Nuestra visita al centro comercial fue... sobrecogedora."
+  - o: "On that occasion, I was able to taste a wide\nrange of dishes, and have a \"complete\"\nexperience."
+    t: "En aquella ocasión, pude degustar una amplia variedad de platos y vivir una experiencia \"completa\"."
+  - o: "I thought my stomach was going to explode..."
+    t: "Pensé que me iba a explotar el estómago..."
+  - o: "That's right. We ate literally everything."
+    t: "Así es. Literalmente nos lo comimos todo."
+  - o: "I thought that I had a large appetite... but\nI learned that there's always a bigger fish."
+    t: "Pensé que tenía buen apetito... pero aprendí que siempre hay alguien con más hambre."
+  - o: "Elizabeth was completely fine, despite how\nmany calories we ingested."
+    t: "Elizabeth estaba como si nada, a pesar de todas las calorías que ingerimos."
+  - o: "Is that so strange?"
+    t: "¿Tan extraño es?"
+  - o: "...Ah, it seems our ramen is getting cold.\n*slurp*"
+    t: "...Ah, parece que nuestro ramen se está enfriando. *Sorbo*"
+  - o: "What's next..."
+    t: "¿Qué será lo siguiente...?"
+  - o: "This establishment has something called a\n\"drink bar.\""
+    t: "Este establecimiento cuenta con algo llamado \"barra de bebidas\"."
+  - o: "Here, you can attempt to eat a tower-shaped\nhamburger that happens to resemble\nTartarus..."
+    t: "Aquí puedes intentar comerte una hamburguesa con forma de torre que, casualmente, se asemeja al Tártaro..."
+  - o: "Next, here is a dish that has become one of\nmy all-time favorites..."
+    t: "A continuación, he aquí un plato que se ha convertido en uno de mis favoritos de todos los tiempos..."
+  - o: "Elizabeth guided us around the\nvarious shops at the strip\nmall..."
+    t: "Elizabeth nos guio por las\ndiversas tiendas del centro\ncomercial..."
+  - o: "Now, all that remains is Azuki Arai Sweets."
+    t: "Ahora, solo queda Dulces Azuki Arai."
+  - o: "When Makoto escorted me last time, I had the\nopportunity to experience every product at\nthis store as well..."
+    t: "Cuando Makoto me acompañó la última vez, también tuve la oportunidad de probar cada producto de esta tienda..."
+  - o: "That's... That's not possible...!?"
+    t: "¡¿Eso... Eso no puede ser...?!"
+  - o: "What is it, Elizabeth...!?"
+    t: "¡¿Qué ocurre, Elizabeth...?!"
+
+    #C1
+  - o: "It's not closed, is it!?"
+    t: "¡¿No estará cerrado, verdad?!"
+
+    #C2
+  - o: "Is it their day off!?"
+    t: "¡¿Es su día libre?!"
+
+  - o: "Please, observe...!"
+    t: "¡Por favor, observen...!"
+  - o: "Let's see... \"Information about our\nlimited-time menu\"...?"
+    t: "A ver... ¿\"Información sobre nuestro menú por tiempo limitado\"...?"
+  - o: "This menu item was not available when I\nvisited last time."
+    t: "Este plato no estaba disponible la última vez que vine."
+  - o: "I didn't even consider that the menu could\nchange. I'm beside myself..."
+    t: "Ni siquiera consideré que el menú pudiera cambiar. No quepo en mí de emoción..."
+  - o: "I cannot claim completion with things as they\nare. I must order this item from their menu."
+    t: "No puedo dar por concluida mi conquista tal como están las cosas. Debo pedir este plato de su menú."
+  - o: "Are your stomachs prepared for what is to\ncome? Let us enter."
+    t: "¿Están sus estómagos preparados para lo que se avecina? Entremos."
+  - o: "Oh...! So this is the limited menu...!"
+    t: "¡Oh...! ¡Así que este es el menú limitado...!"
+  - o: "It looks delicious. That's a great start."
+    t: "Tiene una pinta deliciosa. Es un buen comienzo."
+  - o: "Hehe... Perhaps this sweetness can also make\nmy jaw drop off."
+    t: "Jeje... Tal vez esta dulzura también me deje boquiabierta."
+  - o: "The three of us enjoyed our\ntime eating desert together..."
+    t: "Los tres disfrutamos del rato\ncomiendo postre juntos..."
+  - o: "...Now then, I can safely declare that I have\nachieved my second conquest of these stores."
+    t: "...Ahora bien, puedo declarar con seguridad que he logrado mi segunda conquista de estas tiendas."
+  - o: "So, perhaps..."
+    t: "Así que, tal vez..."
+  - o: "A door appeared..."
+    t: "Ha aparecido una puerta..."
+  - o: "As we supposed, it's a phenomenon that only\nemerges after one explores the area and\nexperiences certain things..."
+    t: "Tal como suponíamos, es un fenómeno que solo surge tras explorar la zona y experimentar ciertas cosas..."
+  - o: "...Although our time was short, Makoto, being\nable to visit this place with you again..."
+    t: "...Aunque nuestro tiempo juntos haya sido breve, Makoto, poder volver a visitar este lugar contigo..."
+  - o: "...has made me... so very happy."
+    t: "...me ha hecho... inmensamente feliz."
+  - o: "Elizabeth...?"
+    t: "¿Elizabeth...?"
+  - o: "If I were to remain here like this... I could\ncontinue to spend time with you."
+    t: "Si permaneciera aquí de este modo... podría seguir pasando tiempo contigo."
+  - o: "There's something that I must do."
+    t: "Hay algo que debo hacer."
+  - o: "Additionally, I made a promise to {{A}}\nthat we would escape this place together."
+    t: "Además, le hice una promesa a {{A}} de que escaparíamos juntos de este lugar."
+    
+    #C1 - ¿Elizabeth...?
+
+    #C2
+  - o: "Are you okay...?"
+    t: "¿Estás bien...?"
+
+  - o: "...I'm fine."
+    t: "...Estoy bien."
+  - o: "In any case..."
+    t: "En cualquier caso..."
+  - o: "While it is difficult for me to leave, let us\nmove forward, {{A}}. And..."
+    t: "Aunque me resulte difícil marcharme, sigamos adelante, {{A}}. Y..."
+  - o: "Makoto... I promise... that we shall meet\nagain."
+    t: "Makoto... Te prometo... que nos volveremos a ver."
+  - o: "On the dawn of the next limited-time menu,\nperhaps... Thank you for joining me once\nagain."
+    t: "Al alba del próximo menú por tiempo limitado, quizá... Gracias por acompañarme una vez más."
+  - o: "I don't really understand... but it sounds\nlike you two have something important to do."
+    t: "No entiendo muy bien qué ocurre... pero parece que ustedes dos tienen algo importante que hacer."
+  - o: "Good luck. I'll be rooting for you."
+    t: "Buena suerte. Estaré apoyándolos."
+  - o: "Thank you so much, Makoto..."
+    t: "Muchas gracias, Makoto..."
+
+#- Parte 6
+  - o: "I bring you Megidolaon"
+    t: "Te traigo Megidolaon"
+    
+  - o: "After finally reaching what appears to be an exit, a powerful enemy blocks their path. As they endure through a difficult battle, Elizabeth regains her powers at long last..."
+    t: "Tras llegar finalmente a lo que parece ser una salida, un poderoso enemigo les bloquea el paso. Mientras resisten en una ardua batalla, Elizabeth recupera al fin sus poderes..."
+
+  - o: "Investigate Mementos"
+    t: "Investigar Mementos"
+  - o: "I Bring You Megidolaon"
+    t: "Te traigo Megidolaon"
+
+  - o: "And this is...?"
+    t: "¿Y esto es...?"
+
+    #C1 - Mementos...
+
+    #C2
+  - o: "Another Metaverse..."
+    t: "Otro Metaverso..."
+
+  - o: "Hmm... I see, I see..."
+    t: "Mmm... Ya veo, ya veo..."
+  - o: "Much like with Tartarus, this is a place that\nis overrun with Shadows."
+    t: "Al igual que el Tártaro, este es un lugar infestado de Sombras."
+  - o: "In a place such as this, we are less likely\nto encounter anything quite as intriguing\nas before..."
+    t: "En un sitio como este, es menos probable que nos topemos con algo tan intrigante como antes..."
+  - o: "But just to be certain... there aren't any\nfacilities here such as a gym or a café, are\nthere...?"
+    t: "Pero solo por cerciorarnos... no habrá por aquí instalaciones como un gimnasio o un café, ¿verdad...?"
+
+    #C1
+  - o: "That would be nice..."
+    t: "Eso estaría genial..."
+
+    #C2
+  - o: "Afraid not..."
+    t: "Me temo que no..."
+
+  - o: "Just as I surmised..."
+    t: "Tal como sospechaba..."
+  - o: "...Still, I sense a presence."
+    t: "...Aun así, percibo una presencia."
+  - o: "It feels remarkably similar to the rift I\nobserved in my own world..."
+    t: "Se siente sumamente similar a la grieta que observé en mi propio mundo..."
+  - o: "And it seems different in nature from the\ndoors we've passed through so far."
+    t: "Y parece ser de una naturaleza distinta a la de las puertas que hemos cruzado hasta ahora."
+  - o: "{{A}}, would you be so kind as to\naccompany me there?"
+    t: "{{A}}, ¿serías tan amable de acompañarme hasta allí?"
+
+    #C1 - De Acuerdo    
+
+    #C2
+  - o: "Let's escape together!"
+    t: "¡Escapemos juntos!"
+
+  - o: "Thank you for your dependable response."
+    t: "Gracias por tan fiable respuesta."
+  - o: "Now, that presence..."
+    t: "Ahora bien, esa presencia..."
+  - o: "...It appears to be coming from over there.\nLet us go and investigate."
+    t: "...Parece provenir de allí. Vayamos a investigar."
+  - o: "It appears that we must defeat them before we\ncan proceed."
+    t: "Parece que debemos derrotarlos antes de poder proseguir."
+  - o: "Perhaps a good omen is upon us. But first,\nlet us focus on the enemy at hand."
+    t: "Quizá nos aguarde un buen presagio. Pero primero, centrémonos en el enemigo que tenemos ante nosotros."
+  - o: "Phew... As I suspected..."
+    t: "Uff... Tal como sospechaba..."
+
+    #C1
+  - o: "Your power..."
+    t: "Tu poder..."
+
+    #C2
+  - o: "Feeling a little stronger?"
+    t: "¿Te sientes un poco más fuerte?"
+
+  - o: "Indeed. It seems my faculties are gradually\nreturning to me."
+    t: "En efecto. Parece que mis facultades están regresando a mí poco a poco."
+  - o: "Perhaps it is because we are nearing the\nrift... Or perhaps you..."
+    t: "Quizá se deba a que nos estamos acercando a la grieta... O quizá tú..."
+  - o: "...No. I should withhold any speculation at\nthis moment in time."
+    t: "...No. Debería abstenerme de especular en este momento."
+  - o: "In any event, it seems I shall burden you no\nlonger, {{A}}."
+    t: "En cualquier caso, parece que ya no seré una carga para ti, {{A}}."
+  - o: "The presence is very close now. The door must\nbe nearby."
+    t: "La presencia está muy cerca ahora. La puerta debe de estar por aquí."
+  - o: "Once again, I would like to thank you for\naccompanying me this far."
+    t: "Una vez más, me gustaría agradecerte por haberme acompañado hasta aquí."
+  - o: "I do not know why you and I met in this\nmysterious world of mystery..."
+    t: "No sé por qué tú y yo nos conocimos en este misterioso mundo de misterio..."
+  - o: "But encountering you has been a great\nblessing. A truly wonderful experience..."
+    t: "Pero haberme cruzado contigo ha sido una gran bendición. Una experiencia verdaderamente maravillosa..."
+  - o: "An unfamiliar city, with unfamiliar stores,\nand unfamiliar food..."
+    t: "Una ciudad desconocida, con tiendas desconocidas y comida desconocida..."
+  - o: "Even the places I had visited and the dishes\nI had eaten before... I truly enjoyed them\nall."
+    t: "Incluso los lugares que ya había visitado y los platos que había comido antes... De verdad los disfruté todos."
+  - o: "...Both you and Makoto also seemed to enjoy\nyourselves, and I found myself smiling at\nthat as well."
+    t: "...Tanto tú como Makoto también parecían estar disfrutando, y yo misma me descubrí sonriendo ante ello."
+
+    #C1
+  - o: "I had a lot of fun."
+    t: "Me divertí bastante."
+
+    #C2
+  - o: "I'm glad that we met."
+    t: "<size=27>Me alegra que nos hayamos conocido.</size>"
+
+  - o: "Hehe."
+    t: "Jeje."
+  - o: "...My, have I been talking too much? Perhaps\nwe should continue forward."
+    t: "...Vaya, ¿he estado hablando demasiado? Tal vez deberíamos seguir adelante."
+
+    #C1
+  - o: "Is that the exit...?"
+    t: "¿Esa es la salida...?"
+    #C2
+  - o: "Can we get out through there...?"
+    t: "¿Podemos salir por ahí...?"
+
+  - o: "As with the previous doors, let us\ninvestigate."
+    t: "Al igual que con las puertas anteriores, investiguemos."
+  - o: "I see... So we cannot pass through so easily."
+    t: "Ya veo... Así que no podemos pasar tan fácilmente."
+  - o: "However, those figures... A Shadow I\nrecognize standing alongside a Shadow\nentirely unfamiliar to me..."
+    t: "Sin embargo, esas figuras... Una Sombra que reconozco junto a una Sombra por completo desconocida para mí..."
+  - o: "Perhaps our cognitions have intersected\nsomehow... Yes, that very well may be the\ncase."
+    t: "Tal vez nuestras cogniciones se hayan entrelazado de algún modo... Sí, es muy probable que así sea."
+  - o: "That said, this does not change the fact that\nthey stand in our path."
+    t: "Dicho esto, ello no cambia el hecho de que se interponen en nuestro camino."
+  - o: "We must force our way through. I am prepared\nfor battle."
+    t: "Debemos abrirnos paso por la fuerza. Estoy lista para la batalla."
+  - o: "Let us offer them their last rites!"
+    t: "¡Ofrezcámosles los últimos ritos!"
+  - o: "I apologize for the delay."
+    t: "Disculpa la demora."
+  - o: "Allow me to show you my true power."
+    t: "Permíteme mostrarte mi verdadero poder."
+  - o: "Prepare yourself, so as to not bite off your\nown tongue from the impact."
+    t: "Prepárate, no sea que te muerdas\nla lengua por el impacto."
+  - o: "I bring you, Megidolaon!"
+    t: "¡Te traigo Megidolaon!"
+  - o: "...What did you think?"
+    t: "...¿Qué te pareció?"
+
+    #C1
+  - o: "It's glowing..."
+    t: "Está brillando..."
+
+    #C2
+  - o: "It looks different than before..."
+    t: "Se ve diferente a como era antes..."
+
+  - o: "Perhaps defeating the Shadows guarding the\nrift caused some sort of reaction."
+    t: "Tal vez derrotar a las Sombras que custodiaban la grieta haya provocado algún tipo de reacción."
+  - o: "Oh? Is this...?"
+    t: "¿Oh? ¿Esto es...?"
+  - o: "...something that Shadow dropped? I sense a\nstrange power coming from it..."
+    t: "...¿algo que dejó caer esa Sombra? Percibo un poder extraño emanando de ello..."
+  - o: "If you don't mind, {{A}}, I would like you\nto keep it in your possession for the time\nbeing."
+    t: "Si no te importa, {{A}}, me gustaría que lo conservaras en tu poder por el momento."
+
+    #C1 - ¿Estás Seguro?
+
+    #C2
+  - o: "But you defeated them..."
+    t: "Pero si tú los derrotaste..."
+
+  - o: "I cannot quite explain why..."
+    t: "No sabría explicar muy bien por qué..."
+  - o: "But I have a feeling that it should remain\nwith you."
+    t: "Pero tengo el presentimiento de que debe quedarse contigo."
+  - o: "Now then... While I lament our departure, I\nbelieve the time has come."
+    t: "Ahora bien... Aunque lamento nuestra despedida, creo que ha llegado el momento."
+  - o: "Thank you for accompanying me on this\nwonderful journey."
+    t: "Gracias por acompañarme en este maravilloso viaje."
+  - o: "...While this is only speculation..."
+    t: "...Aunque esto no sea más que una suposición..."
+  - o: "We came here from different realms. If we\npass through this rift and return to where we\nboth belong..."
+    t: "Vinimos aquí desde reinos distintos. Si cruzamos esta grieta y regresamos adonde pertenecemos..."
+  - o: "We may lose all memory of the time we spent\nhere."
+    t: "Es posible que perdamos todo recuerdo del tiempo que pasamos aquí."
+  - o: "I am unsure if even the fragment will remain\nin your possession..."
+    t: "No estoy segura de si siquiera el fragmento permanecerá en tu poder..."
+  - o: "But I would be truly delighted if the\nmemories of this encounter were to remain\ndeep within your heart."
+    t: "Pero me llenaría de profunda alegría que los recuerdos de este encuentro permanecieran en lo más hondo de tu corazón."
+
+    #C1 - A mi también
+
+    #C2
+  - o: "I don't want to forget..."
+    t: "No quiero olvidarlo..."
+
+  - o: "...Indeed."
+    t: "...En efecto."
+  - o: "If someday we should meet again somewhere...\nplease accompany me to that café."
+    t: "Si algún día volvemos a encontrarnos en algún lugar... por favor, acompáñame a ese café."
+  - o: "Hehe. Thank you."
+    t: "Jeje. Gracias."
+
+    #C1
+  - o: "Thanks, Elizabeth."
+    t: "Gracias, Elizabeth."
+
+    #C2
+  - o: "Until next time!"
+    t: "¡Hasta la próxima!"
+
+  - o: "I look forward to the day we meet again,\n{{A}}."
+    t: "Espero con ansias el día en que volvamos a encontrarnos, {{A}}."
+
+#- Parte 7
+  - o: "I Will Never Leave You"
+    t: "Nunca te Dejaré"
+
+  - o: "A text message arrives from Merope. For some reason Wonder feels a strong urge to see Merope, and hurries off to see her..."
+    t: "Llega un mensaje de texto de Merope. Por alguna razón, Wonder siente un fuerte impulso de verla y sale apresurado a su encuentro..."
+
+  - o: "Wasn't I talking about this\ncafé earlier...?"
+    t: "¿No estaba hablando de este\ncafé antes...?"
+
+    #C1
+  - o: "Who was it with...?"
+    t: "¿Con quién hablaba...?"
+
+    #C2
+  - o: "When was that...?"
+    t: "¿Cuándo fue eso...?"
+
+  - o: "My memory is hazy, like it's\nwrapped in fog..."
+    t: "Mi memoria está borrosa,\ncomo si estuviera envuelta\nen niebla..."
+  - o: "Not to mention..."
+    t: "Y eso sin contar..."
+  - o: "...Why do I have this\nfragment?"
+    t: "...¿Por qué tengo este\nfragmento?"
+  - o: "I don't know why, but I can't\nshake the feeling something\nfun happened..."
+    t: "No sé por qué, pero no puedo\nquitarme la sensación de que\npasó algo divertido..."
+  - o: "There is something I wish to confirm with you. I would ask that we meet in Shibuya."
+    t: "Hay algo que deseo confirmar contigo. Te pediría que nos reuniéramos en Shibuya."
+
+    #C1 - Voy para allá.
+
+    #C2
+  - o: "Give me a minute."
+    t: "Dame un minuto."
+
+  - o: "Thank you for readily agreeing to my request."
+    t: "Gracias por aceptar mi petición de inmediato."
+  - o: "I should go see {{A}}..."
+    t: "Debería ir a ver a {{A}}..."
+  - o: "I called you here because I had a question\nregarding the cognitive world."
+    t: "Te pedí que vinieras porque tenía una pregunta sobre el mundo cognitivo."
+  - o: "Within a place born from your cognition, I\nsensed something akin to an anomaly."
+    t: "Dentro de un lugar nacido de tu cognición, percibí algo similar a una anomalía."
+  - o: "Do you have any recollection of this?"
+    t: "¿Tienes algún recuerdo de ello?"
+
+    #C1 En realidad no...
+
+    #C2
+  - o: "I feel like I had a dream..."
+    t: "Siento como si hubiera tenido un sueño..."
+  - o: "A dream...?"
+    t: "¿Un sueño...?"
+  - o: "Dreams are phenomena caused by the brain\norganizing information during sleep. I do not\nbelieve that to be related."
+    t: "Los sueños son fenómenos causados por el cerebro al organizar la información mientras duermes. No creo que guarde relación."
+
+  - o: "I am investigating the cause of the\ndisturbance..., but there is likely no reason\nfor alarm."
+    t: "Estoy investigando la causa de la perturbación... pero es probable que no haya motivo de alarma."
+  - o: "Since it is a world based on your\ncognition, a degree of instability is to be\nexpected."
+    t: "Dado que es un mundo basado en tu cognición, es de esperar cierto grado de inestabilidad."
+  - o: "If anything comes to mind, do not hesitate to\ncontact me."
+    t: "Si algo acude a tu mente, no dudes en contactarme."
+  - o: "That is all for now."
+    t: "Eso es todo por ahora."
+  - o: "Is there something that you need? In that\ncase, let us head to the Velvet Room"
+    t: "¿Se te ofrece algo? En ese caso, dirijámonos a la Habitación Terciopelo."
+
+    #C1 - No exactamente...
+
+    #C2
+  - o: "No, but..."
+    t: "No, pero..."
+
+  - o: "I invited {{A}} to go out\nwith me somewhere..."
+    t: "Invité a {{A}} a salir conmigo\na algún lado..."
+  - o: "...You and I?"
+    t: "...¿Tú y yo?"
+
+  - o: "Naruru is not performing today, so I have no\nschedule constraints..."
+    t: "Naruru no tiene presentación hoy, así que no tengo restricciones de horario..."
+  - o: "However, why me? Do you have a specific\nreason?"
+    t: "Sin embargo, ¿por qué yo? ¿Tienes algún motivo en particular?"
+
+    #C1
+  - o: "Just because..."
+    t: "Solo porque sí..."
+  - o: "A rather simple explanation... I will permit\nit for today."
+    t: "Una explicación bastante simple... Lo permitiré por hoy."
+
+    #C2
+  - o: "I was just thinking of you."
+    t: "Solo estaba pensando en ti."
+  - o: "Of me, you say? I believe this is known as a\nstroke of good fortune."
+    t: "¿De mí, dices? Creo que esto es lo que se conoce como un golpe de buena suerte."
+  - o: "To know that among your wide circle of\nconnections, your concierge occupies such a\nspace in your mind..."
+    t: "Saber que, entre tu amplio círculo de allegados, tu concierge ocupa un lugar así en tu mente..."
+  - o: "I am elated to hear this. *chuckle*"
+    t: "Me complace mucho oír eso. *risita*"
+
+    #C3
+  - o: "Do I need one?"
+    t: "¿Necesito alguno?"
+  - o: "...! Y-Your diction...!"
+    t: "... ¡T-Tu forma de hablar...!"
+  - o: "An exact line from a certain idol magazine's\nlist of phrases to \"make your heart skip a\nbeat when said with an upturned gaze\"!"
+    t: "¡Una línea exacta de una lista de cierta revista de idols sobre expresiones para \"hacer que te dé un vuelco el corazón al decirlas mirando hacia arriba\"!"
+  - o: "I must admit total defeat... You are an idol\nwho shines like a star..."
+    t: "Debo admitir mi derrota total... Eres un idol que brilla como una estrella..."
+
+  - o: "To that end, where do you intend to take me?"
+    t: "Y bien, ¿adónde tienes pensado llevarme?"
+
+    #C1
+  - o: "Let's start with Shibuya."
+    t: "Empecemos por Shibuya."
+  - o: "A strategy of starting close by... Not a bad\nidea."
+    t: "Una estrategia de empezar por algo cercano... No es mala idea."
+
+    #C2
+  - o: "First stop: Akihabara."
+    t: "Primera parada: Akihabara."
+  - o: "Since it is a city I frequent, are you hoping\nto discover something new?"
+    t: "Dado que es una ciudad que frecuento, ¿esperas descubrir algo nuevo?"
+
+    #C3
+  - o: "Anywhere you want to go?"
+    t: "¿Adónde quieres ir?"
+  - o: "Where I would like to go...?"
+    t: "¿Adónde me gustaría ir...?"
+  - o: "If possible, I would like to visit somewhere\nwe have never gone to together before."
+    t: "De ser posible, me gustaría visitar algún lugar al que nunca hayamos ido juntos."
+
+  - o: "Hehe... I have no objections."
+    t: "Jeje... No tengo objeciones."
+  - o: "Spending time with you is both precious and\nimportant to me."
+    t: "Pasar tiempo contigo es algo valioso e importante para mí."
+  - o: "Well then, I shall rely on you as my escort."
+    t: "Pues bien, confiaré en ti como mi acompañante."
+
+    #C1
+  - o: "It's nothing."
+    t: "No es nada."
+
+    #C2
+  - o: "Just thinking..."
+    t: "Solo pensaba..."
+
+  - o: "Hm... If you insist."
+    t: "Mmm... Si insistes."
+  - o: "Time marches on in this world. We should\nseize this opportunity at once."
+    t: "El tiempo sigue su curso en este mundo. Deberíamos aprovechar esta oportunidad de inmediato."
+  - o: "I sincerely look forward to you...\nentertaining me."
+    t: "Espero sinceramente que... me entretengas."
+
+
+#- Parte 8
+  - o: "Born from a Dream"
+    t: "Nacido de un Sueño"
 
 
 
 
 
+  - o: "Request from the Metaverse"
+    t: "Petición del Metaverso"
 
 
+  - o: "Past Events"
+    t: "Eventos Pasados"
+
+#- Merry Merry Christmas (al momento de comprar el Conjunto Navideño)
+
+  - o: "Elizabeth called me over to Paulownia Mall, but..."
+    t: "Elizabeth me llamó para que\nfuera al Centro Comercial\nPaulownia, pero..."
+  - o: "I don't see her anywhere..."
+    t: "No la veo por ningún lado..."
+
+    #C1
+  - o: "Oh, hey Makoto."
+    t: "Ah, hola, Makoto."
+
+    #C2 - Hola ¿que tal?
+
+  - o: "Did Elizabeth call you here?"
+    t: "¿Te llamó Elizabeth para que vinieras aquí?"
+  - o: "Same for me. She messaged me saying there\nwas something she wanted to show me..."
+    t: "A mí también. Me mandó un mensaje diciendo que había algo que quería enseñarme..."
+  - o: "I wonder what it could be..."
+    t: "Me pregunto qué será..."
+  - o: "A Christmas song started\nplaying out of nowhere...!"
+    t: "¡Una canción de Navidad empezó\na sonar de la nada...!"
+  - o: "That reminds me, it's almost\nChristmas..."
+    t: "Eso me recuerda que ya casi\nes Navidad..."
+  - o: "Is this some sort of effect\nfrom my cognition...?"
+    t: "¿Será algún tipo de efecto\nde mi cognición...?"
+  - o: "We wish you a merry Christmas, and a Happy\nNew Year!♪"
+    t: "¡Te deseamos una Feliz Navidad y un Próspero Año Nuevo!♪"
+
+    #C1
+  - o: "Is that...!?"
+    t: "¡¿Eso es...?!"
+
+    #C2
+  - o: "Well, this is unexpected..."
+    t: "Bueno, esto es inesperado..."
+
+  - o: "Um... What's with those clothes?"
+    t: "Eh... ¿Y esa ropa?"
+  - o: "The festivities relating to the annual event\nknown as \"Christmas\" are growing ever lively."
+    t: "Las festividades relacionadas con el evento anual conocido como \"Navidad\" se están volviendo cada vez más animadas."
+  - o: "Twinkling lights line the city streets,\nlarge poultry sit atop dining tables..."
+    t: "Luces centelleantes adornan las calles de la ciudad, grandes aves de corral presiden las mesas de comedor..."
+  - o: "A single night where a benevolent,\nwhite-bearded elder enters one's chimney to\nleave gifts for children without sin!"
+    t: "¡Una única noche en la que un anciano bondadoso de barba blanca se adentra por la chimenea para dejar obsequios a los niños libres de pecado!"
+  - o: "...Is this a correct assessment?"
+    t: "...¿Es correcta esta apreciación?"
+
+    #C1
+  - o: "Pretty much, yeah."
+    t: "Básicamente, sí."
+
+    #C2 - Más o Menos
+
+  - o: "Hehe, I am elated to hear it."
+    t: "Jeje, me complace sobremanera oírlo."
+  - o: "But although it is Christmas, I felt as if\nthe day was passing by like any other..."
+    t: "Pero aunque sea Navidad, sentía como si el día transcurriera como cualquier otro..."
+  - o: "Fearing a potential waste of the occasion, I\nput forth all of my efforts into preparing my\nvery own festive garments..."
+    t: "Temiendo desperdiciar tal ocasión, puse todo mi empeño en preparar mi propio atuendo festivo..."
+  - o: "They are fashioned in the style of the one\nand only \"Santa Claus.\" What do you think?"
+    t: "Está confeccionado al estilo del único e inigualable \"Santa Claus\". ¿Qué te parece?"
+  - o: "I'm so used to seeing you in blue, so I was\ninitially surprised..."
+    t: "Estoy tan acostumbrado a verte de azul que al principio me sorprendí..."
+  - o: "But I think it suits you, Elizabeth."
+    t: "Pero creo que te queda muy bien, Elizabeth."
+
+    #C1
+  - o: "The color change is a nice look."
+    t: "Te sienta genial el cambio de color."
+
+    #C2
+  - o: "Just like Santa."
+    t: "Igualito a Santa."
+
+  - o: "I cannot overstate the degree of confidence\nyour words have imbued in me."
+    t: "No alcanzo a expresar el grado de confianza que me han infundido sus elogios."
+  - o: "However, my efforts did not stop there.\nWhat's more..."
+    t: "Sin embargo, mis esfuerzos no se detuvieron ahí. Es más..."
+  - o: "Th-There's more...!?"
+    t: "¡¿H-Hay más...?!"
+  - o: "I have also prepared this!"
+    t: "¡También he preparado esto!"
+  - o: "A beard...!?"
+    t: "¡¿Una barba...?!"
+  - o: "Yesh. Thish ish Santa's beard... Vehry\nfluhfy... Hrm..."
+    t: "Shí. Eshta esh la barba de Shanta... Muy eshponjosha... Mmm..."
+    
+    #C1
+  - o: "Is it too long...?"
+    t: "¿Está muy larga...?"
+
+    #C2
+  - o: "Got some hair in your mouth?"
+    t: "¿Se te metió un pelo en la boca?"
+
+  - o: "Elizabeth removed the beard\nin silence..."
+    t: "Elizabeth se quitó la barba\nen silencio..."
+  - o: "I guess it must have made it\nhard for her to speak..."
+    t: "Supongo que le resultaba difícil\nhablar con eso puesto..."
+  - o: "What was I thinking...? Perhaps I was too\nfocused on emphasizing my visual appearance."
+    t: "¿En qué estaba pensando...? Tal vez me centré demasiado en resaltar mi apariencia visual."
+  - o: "Well, even just the red clothes and red hat\nhave a strong Santa-like, or rather, a\nChristmas-like atmosphere to them."
+    t: "Bueno, incluso solo la ropa roja y el gorro rojo ya transmiten un aire muy de Santa o, mejor dicho, muy navideño."
+  - o: "It's not like you're going to be giving out\npresents or anything, so I think your outfit\nis fine the way it is."
+    t: "Tampoco es que vayas a ir repartiendo regalos ni nada por el estilo, así que creo que tu atuendo está bien tal como está."
+  - o: "My struggle with that beard caused me to\nforget. I must fulfill my final duty as Santa\nClaus."
+    t: "Mi percance con aquella barba hizo que lo olvidara. Debo cumplir con mi último deber como Santa Claus."
+  - o: "Makoto, {{A}}, these are for you."
+    t: "Makoto, {{A}}, esto es para ustedes."
+
+    #C1
+  - o: "Are these...?"
+    t: "¿Estos son...?"
+
+    #C2
+  - o: "Wait, you actually...!?"
+    t: "Espera, ¡¿de verdad...?!"
+
+  - o: "Are these... Christmas presents for us...?"
+    t: "¿Estos son... regalos de Navidad para nosotros...?"
+  - o: "Indeed. I am eternally grateful for the\nassistance I have received from both of you\nthus far..."
+    t: "En efecto. Les estoy eternamente agradecida por la ayuda que ambos me han brindado hasta ahora..."
+  - o: "I have packed my feelings of gratitude fully\ninto these presents."
+    t: "He volcado por completo mis sentimientos de gratitud en estos regalos."
+  - o: "They are, in a manner of speaking, absolutely\nfilled to the brim."
+    t: "Por así decirlo, están absolutamente llenos hasta el tope."
+  - o: "To the brim...?"
+    t: "¿Hasta el tope...?"
+  - o: "Thank you, Elizabeth. It makes me happy to\nsee you've prepared all of this just for us."
+    t: "Gracias, Elizabeth. Me alegra ver que preparaste todo esto solo para nosotros."
+  - o: "Should we save opening them until later?"
+    t: "¿Deberíamos esperar para abrirlos más tarde?"
+  - o: "After all, it's a Christmas present straight\nfrom Santa Claus."
+    t: "Después de todo, es un regalo de Navidad directo de Santa Claus."
+  - o: "It's only right to open it on Christmas\nmorning, don't you think?"
+    t: "Lo propio es abrirlo en la mañana de Navidad, ¿no crees?"
+
+    #C1 - De acuerdo.
+
+    #C2
+  - o: "I'll do the same!"
+    t: "¡Yo haré lo mismo!"
+
+  - o: "...Thank you very much."
+    t: "...Muchas gracias."
+  - o: "I put away the present\nI received from Elizabeth..."
+    t: "Guardé el regalo que recibí de Elizabeth..."
+  - o: "I am truly overjoyed to hear that my first\nmission as Santa Claus has been such a\nsuccess."
+    t: "Me llena de inmensa alegría saber que mi primera misión como Santa Claus ha sido todo un éxito."
+  - o: "You know... I don't think they have chicken,\nbut we can probably order some cake at\nChagall..."
+    t: "Sabes... No creo que tengan pollo, pero probablemente podamos pedir algo de pastel en Chagall..."
+  - o: "How about we have a Christmas party, just the\nthree of us?"
+    t: "¿Qué tal si hacemos una fiesta de Navidad, solo nosotros tres?"
+
+    #C1
+  - o: "Sounds like a plan!"
+    t: "¡Suena a un gran plan!"
+
+    #C2
+  - o: "Christmas cake time!"
+    t: "¡Hora del pastel de Navidad!"
+
+
+  ## NPC 
+  - o: "Lottery Attendant"
+    t: "Encargado de la Lotería"
+  - o: "Composed Boy's Voice"
+    t: "Voz de Chico Tranquilo"
 
   # ==========================================
   # Eventos
@@ -19,11 +1566,94 @@ entradas:
   - o: "Recommended to start after clearing past P3R special events."
     t: "Se recomienda empezar después de completar los eventos especiales anteriores de P3R."
 
+  #- Misiones
+  - o: "Once in a Blue Moon"
+    t: "Una Vez en una Luna Azul"
+  - r: '^Clear chapter (\d+) of Once in a Blue Moon$'
+    t: "Completa el capítulo $1 de Una Vez en una Luna Azul"
+
+  - o: "Elizabeth's Requests"
+    t: "Peticiones de Elizabeth"
+  - r: '^Complete (\d+) of Elizabeth''s Requests$'
+    t: "Completa $1 de las Peticiones de Elizabeth"
+  - o: "Complete all of Elizabeth's Requests"
+    t: "Completa todas las Peticiones de Elizabeth"
+
+  - o: "Clear Summer Night's Dream in Once in a Blue Moon"
+    t: "Completa Sueño de una Noche de Verano en Una Vez en una Luna Azul"
+
+#- Combate Jefe Wyrm
+
+  - o: "1. At the start of battle, Fafnir has a certain number of Wyrmscale stacks. When Fafnir has Wyrmscale stacks, its final damage taken is greatly decreased. Each time Fafnir takes damage, it loses 1 Wyrmscale stack. If it takes damage from an attribute it has not yet taken damage from, it loses 1 more stack.\n2. When Fafnir loses all Wyrmscale stacks, it will fall asleep, and Right Hand of Hindrance appears. When Fafnir takes damage from attacks or when Right Hand of Hindrance is defeated, Fafnir will wake up (if it wakes up from taking an attack, the Right Hand of Hindrance will flee). The Phantom Thief who defeats Right Hand of Hindrance will gain Wyrm's Treasure Hoard, increasing final damage dealt and granting immunity to damage from Fafnir.\n3. When Fafnir wakes up, its attacks intensify."
+    t: "1. Al iniciar la batalla, Fafnir tiene una cierta cantidad de acumulaciones de Escama de Wyrm. Mientras tenga acumulaciones de Escama de Wyrm, el daño final que recibe disminuye drásticamente. Cada vez que Fafnir reciba daño, perderá 1 acumulación de Escama de Wyrm. Si recibe daño de un atributo que aún no ha recibido antes, perderá 1 acumulación más.\n2. Cuando Fafnir pierda todas sus acumulaciones de Escama de Wyrm, se quedará dormido y aparecerá Mano Derecha del Estorbo. Cuando Fafnir reciba daño por ataques o cuando Mano Derecha del Estorbo sea derrotada, Fafnir despertará (si despierta al recibir un ataque, Mano Derecha del Estorbo huirá). El Ladrón Fantasma que derrote a Mano Derecha del Estorbo obtendrá Tesoro del Wyrm, lo que aumentará el daño final infligido y le otorgará inmunidad al daño de Fafnir.\n3. Cuando Fafnir despierte, sus ataques se intensificarán."
+
+  - o: "Wyrm's Rebellion"
+    t: "Rebelión del Wyrm"
+
+  - o: "Treasure Hoarder"
+    t: "Acaparador de Tesoros"
+
+  - o: "Fafnir is glaring!"
+    t: "¡Fafnir te mira con furia!"
+
+  - o: "Wyrm's Gaze"
+    t: "Mirada del Wyrm"
+
+  - o: "Wyrm's Fury"
+    t: "Furia del Wyrm"
+
+  - o: "Wyrm's Bellow"
+    t: "Rugido del Wyrm"
+
+  - o: "Woke up!"
+    t: "¡Se despertó!"
+
+  - o: "Final damage increased!"
+    t: "¡El daño final aumentó!"
+
+  - o: "<color=#FF0000>Fafnir</color> lost all Wyrmscale stacks, and fell asleep..."
+    t: "<color=#FF0000>Fafnir</color> perdió todas las acumulaciones de Escama de Wyrm y se quedó dormido..."
+  - o: "W<color=#000000>y</color>rmscale"
+    t: "E<color=#000000>s</color>cama de Wyrm"
+  - o: "W<color=#000000>y</color>rm's Gaze"
+    t: "M<color=#000000>i</color>rada del Wyrm"
+  - o: "W<color=#000000>y</color>rm's Bellow"
+    t: "R<color=#000000>u</color>gido del Wyrm"
+  - o: "<color=#FF0000>Right Hand of Hindrance</color> is about to flee..."
+    t: "<color=#FF0000>Mano Derecha del Estorbo</color> está a punto de huir..."
+
+
+  #- Objetos de Evento
+  - o: "Vow of Time"
+    t: "Voto del Tiempo"
+  - o: "Can be gained by participating in the Visions in Velvet event, and can be exchanged for items in the event exchange shop."
+    t: "Se puede obtener participando en el evento Visiones en Terciopelo y se puede canjear por objetos en la tienda de intercambio del evento."
+
+  - o: "Christmas Elizabeth Set"
+    t: "Conjunto Navideño de Elizabeth"
+  - o: "Obtain the Christmas Elizabeth costume and the Christmas Elizabeth Avatar.\nCan play the event story after exchanging."
+    t: "Obtén el atuendo navideño de Elizabeth y el avatar navideño de Elizabeth.\nPodrás jugar la historia del evento tras canjearlos."
+  - o: "Changes Elizabeth's appearance to her Christmas attire.\nCan be obtained by spending Vow of Time in the Event Exchange shop for Visions in Velvet."
+    t: "Cambia la apariencia de Elizabeth a su atuendo navideño.\nSe puede obtener gastando Voto del Tiempo en la Tienda de intercambio del evento Visiones en Terciopelo."
+
+  - o: "Trade at Visions in Velvet"
+    t: "Canjea en Visiones en Terciopelo"
+
+  - o: "Christmas Elizabeth"
+    t: "Elizabeth Navideña"
+  - o: "Christmas Elizabeth Avatar"
+    t: "Avatar de Elizabeth Navideña"
+
   #- Tutorial
   - o: "Visions in Velvet"
     t: "Visiones en Terciopelo"
   - o: "<color=#FFD145>Event Introduction</color>\nThe Persona 3 Reload special event Visions in Velvet includes 6 sub-events: Once in a Blue Moon, Elizabeth's Requests, Recollections Under Moonlight, Login Bonus, Goals, and Exchange Shop.\n\n<color=#FFD145>Event Duration</color>\nThis is a limited-time event.\nWhen the event is over, Once in a Blue Moon and Elizabeth's Requests can still be played in Past Events.\n\n<color=#FFD145>Once in a Blue Moon</color>\nPlay through the event story to earn rewards.\n\n<color=#FFD145>Elizabeth's Requests</color>\nComplete the requests to earn rewards.\nElizabeth's Requests can be unlocked by meeting special conditions.\n\n<color=#FFD145>Recollections Under Moonlight</color>\nDefeat the boss to earn rewards.\n\n<color=#FFD145>Login Bonus</color>\nLog in daily to claim login bonuses. Rewards will be unlocked sequentially according to your cumulative login days, and rewards for the day will refresh at 8 PM UTC.\n\n<color=#FFD145>Goals</color>\nComplete set goals to earn a variety of rewards.\n\n<color=#FFD145>Exchange Shop</color>\nTrade Vows of Time for a variety of items.\nWhen the event ends, the Exchange Shop will be closed and all unused Vows of Time will be converted into Konpaku Gems."
     t: "<color=#FFD145>Introducción del evento</color>\nEl evento especial de Persona 3 Reload, Visiones en Terciopelo, incluye 6 subeventos: Una Vez en una Luna Azul, Peticiones de Elizabeth, Recuerdos Bajo la Luz de la Luna, Bono de inicio de sesión, Objetivos y Tienda de intercambio.\n\n<color=#FFD145>Duración del evento</color>\nEste es un evento por tiempo limitado.\nCuando el evento termine, Una Vez en una Luna Azul y Peticiones de Elizabeth seguirán disponibles en Eventos pasados.\n\n<color=#FFD145>Una Vez en una Luna Azul</color>\nCompleta la historia del evento para ganar recompensas.\n\n<color=#FFD145>Peticiones de Elizabeth</color>\nCompleta las peticiones para ganar recompensas.\nPeticiones de Elizabeth se desbloquea al cumplir condiciones especiales.\n\n<color=#FFD145>Recuerdos Bajo la Luz de la Luna</color>\nDerrota al jefe para ganar recompensas.\n\n<color=#FFD145>Bono de inicio de sesión</color>\nInicia sesión a diario para reclamar bonos de inicio de sesión. Las recompensas se desbloquearán secuencialmente según tus días de inicio de sesión acumulados, y las recompensas diarias se actualizarán a las 8:00 p. m. (UTC).\n\n<color=#FFD145>Objetivos</color>\nCompleta los objetivos establecidos para ganar diversas recompensas.\n\n<color=#FFD145>Tienda de intercambio</color>\nIntercambia Votos del Tiempo por diversos objetos.\nCuando el evento finalice, la Tienda de intercambio cerrará y todos los Votos del Tiempo sin usar se convertirán en Gemas Konpaku."
+
+  #- Tutorial Recuerdo del Desino
+  - o: "<color=#FFD145>Event Overview</color>\nWhen you defeat bosses, you will unlock their corresponding Distortion Level challenges.\n\n<color=#FFD145>Distortion Level</color>\nEach boss battle has multiple distortion levels.\nWhen you eliminate a boss at a certain level, a new level is unlocked, and you will receive rewards corresponding to the current distortion level.\nBosses become more powerful at higher distortion levels.\nYou can switch between challenge mode and stamina mode.\nClearing a difficulty level for the first time on challenge mode will unlock that difficulty level on stamina mode, as well as all lower difficulty levels.\nChallenging on stamina mode will expend stamina, but grant rewards for clearing.\nIn stamina mode, you will be granted special effects in order to support you in the boss challenge.\n\n<color=#FFD145>Challenge Record</color>\nYou will receive rewards and Vows of Time for challenge goals cleared before the end of the event period.\nVows of Time can be exchanged for rewards through the Exchange Shop.\n\n<color=#FFD145>Highest Difficulty</color>\nThe Highest Difficulty challenge is available for certain events. It is unlocked after the specified time has passed, and can only be attempted by players who have cleared Difficulty Lv. 30.\nOn the Highest Difficulty, you will be able to battle the boss up to three times, and the boss's HP will be recorded each time you fight it.\nEach Phantom Thief can only be used in battle a certain number of times, and once they've reached that battle count, they won't be able to battle again. By using the reset option, you can reset the thieves' battle count and the boss's HP.\nDuring the battle, when the boss has used all of its actions, the battle will end, and the number of actions for that battle will be recorded. If allies are defeated in battle, the number of turns will be added.\nAfter the event ends, all players who attempted the Highest Difficulty will be awarded with a badge."
+    t: "<color=#FFD145>Resumen del evento</color>\nCuando derrotes a los jefes, desbloquearás sus desafíos de Nivel de Distorsión correspondientes.\n\n<color=#FFD145>Nivel de Distorsión</color>\nCada batalla contra jefe tiene múltiples niveles de distorsión.\nCuando elimines a un jefe en un nivel determinado, se desbloqueará un nuevo nivel y recibirás recompensas correspondientes al nivel de distorsión actual.\nLos jefes se vuelven más poderosos en niveles de distorsión más altos.\nPuedes alternar entre el modo desafío y el modo estamina.\nSuperar un nivel de dificultad por primera vez en el modo desafío desbloqueará ese mismo nivel en el modo estamina, así como todos los niveles inferiores.\nDesafiar en el modo estamina consumirá estamina, pero otorgará recompensas al completarlo.\nEn el modo estamina, recibirás efectos especiales para ayudarte en el desafío contra el jefe.\n\n<color=#FFD145>Registro de desafíos</color>\nRecibirás recompensas y Votos del Tiempo por los objetivos de desafío completados antes de que finalice el periodo del evento.\nLos Votos del Tiempo se pueden canjear por recompensas en la Tienda de intercambio.\n\n<color=#FFD145>Dificultad Máxima</color>\nEl desafío de Dificultad Máxima está disponible en determinados eventos. Se desbloquea tras cumplirse el tiempo especificado y solo pueden intentarlo los jugadores que hayan superado la Dificultad Nv. 30.\nEn Dificultad Máxima, podrás enfrentarte al jefe hasta tres veces, y los PS del jefe quedarán registrados tras cada combate.\nCada Ladrón Fantasma solo puede participar en combate un número limitado de veces; una vez alcanzado ese límite, no podrá volver a luchar. Mediante la opción de reinicio, puedes restablecer el contador de combates de los ladrones y los PS del jefe.\nDurante el combate, cuando el jefe haya agotado todas sus acciones, la batalla finalizará y se registrará el número de acciones de ese encuentro. Si algún aliado cae derrotado en combate, se sumarán turnos adicionales.\nAl finalizar el evento, todos los jugadores que hayan intentado la Dificultad Máxima recibirán una insignia."
+
 
     ## Evento P3R - Metas Por completar
   - r: '^Complete Tartarus: Tower of Eternal Night on Difficulty (\d+) \((\d+)/(\d+)\)$'
@@ -41,6 +1671,8 @@ entradas:
     # --- Objeto de Evento ---
   - o: "Christmas Snow Globe"
     t: "Esfera de Nieve Navideña"
+  - o: "A snow globe containing a winter wonderland that fits in the palm of your hand."
+    t: "Una bola de nieve con un mundo invernal que cabe en la palma de tu mano."
 
   # --- Pestañas / Categorías del Árbol ---
   - o: "Trims"
@@ -85,6 +1717,17 @@ entradas:
     t: "Calcetín de Chimenea"
   - o: "Snowy Stocking"
     t: "Calcetín Nevado"
+  - o: "Sugar Snowflake"
+    t: "Copo de Nieve de Azúcar"
+  - o: "Red Pom Pom"
+    t: "Pompón Rojo"
+  - o: "Gold Pom Pom"
+    t: "Pompón Dorado"
+  - o: "Party Star"
+    t: "Estrella Festiva"
+  - o: "Strawberry Snowflake"
+    t: "Copo de Nieve de Fresa"
+
 
   # --- Regalos y Base del Árbol ---
   - o: "Gingerbread House"
@@ -137,11 +1780,25 @@ entradas:
     t: "La oferta termina el $1"
 
     ## Evento Aniversario 1.5
+
+  - o: "You do not have enough Special Exchange Ticket 2 to purchase this product."
+    t: "No tienes suficientes Boleto de Intercambio Especial 2 para comprar este producto."
+  - o: "Special Exchange Ticket 2\nObtainable from 1.5 Year Anniversary Present. Can be exchanged for various items at the Exchange Shop."
+    t: "Boleto de Intercambio Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
+  - o: "Special Invitation Ticket 2\nObtainable from 1.5 Year Anniversary Present. Can be exchanged for various items at the Exchange Shop."
+    t: "Boleto de Invitación Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
+  - o: "Special Exchange Ticket 2"
+    t: "Boleto de Canje Especial 2"
+  - o: "Special Invitation Ticket 2"
+    t: "Boleto de Invitación Especial 2"
+
+
   # --- Misiones de Inicio de Sesión ---
   - r: '^Log in for 1 day\.? (\(.*\))$'
     t: "Inicia sesión durante 1 día $1"
   - r: '^Log in for (\d+) days\.? (\(.*\))$'
     t: "Inicia sesión durante $1 días $2"
+    
 
   # --- Misiones de Tareas ---
   - r: '^Complete a task\.? (\(.*\))$'
@@ -184,6 +1841,32 @@ entradas:
     t: "¡Reúne todos los stickers en una línea horizontal o vertical para ganar recompensas!"
   - r: '^<color=#FF423F>Sticker Packs Available</color>(\d+)$'
     t: "<color=#FF423F>Paquetes de stickers disponibles</color>$1"
+  - o: "Sticker Pack"
+    t: "Paquete de stickers"
+  - o: "A pack containing stickers. There are 25 possible stickers to obtain."
+    t: "Un paquete que contiene stickers. Hay 25 stickers distintos que puedes obtener."
+  - o: "Press to open"
+    t: "Presiona para abrir"
+  - o: "Open the pack and share!"
+    t: "¡Abre el paquete y compártelo!"
+  - o: "Do you want to share a sticker pack?"
+    t: "¿Quieres compartir un paquete de stickers?"
+  - o: "Please try again tomorrow."
+    t: "Por favor, inténtalo de nuevo mañana."
+  - o: "You have reached the maximum\nnumber of claims."
+    t: "Has alcanzado el número máximo de reclamos."
+  - o: "All claimed."
+    t: "Todos reclamados."
+  - o: "from the following:"
+    t: "de lo siguiente:"
+  - o: "You can get sticker packs"
+    t: "Puedes conseguir paquetes de stickers"
+  - o: "Phantom Thief {{A}} Sticker"
+    t: "Sticker de Ladrón Fantasma {{A}}"
+  - o: "Sticker Packs"
+    t: "Paquetes de Stickers"
+  - o: "Collect stickers and use them in chat to earn rewards."
+    t: "Colecciona stickers y úsalos en el chat para ganar recompensas."
 
   #- Tutorial
   - o: "<color=#FFD145>Event Rules</color>\n• Try to collect all 25 stickers.\nPost stickers vertically and horizontally and get rewards for each column or row you complete.\n• Collect all the stickers to obtain the completion reward.\n• All stickers appear at random in Sticker Packs.\n\n\n<color=#FFD145>Sticker Packs</color>\n• During the event, you share Sticker Packs via chat.\n• You can obtain stickers by opening your own Sticker Packs or opening shared Sticker Packs via chat.\n• You can receive up to 40 Sticker Packs (5 per day) from other players during the event.\n• The stickers you receive from Sticker Packs are random.\n• If you consecutively receive a sticker you already own, the next sticker will be one you have not obtained.\n• You can receive Sticker Packs during anniversary events.\nAfter the event ends, any unused stickers and Sticker Packs will be lost."
@@ -210,8 +1893,6 @@ entradas:
   - o: "<color=#0F69CA><size=36>Half-Year Anniversary</size></color>\n\nClear event missions and collect the event item, Celebratory Poppers, in order to earn various rewards.\nRewards include Meta Jewels, Fortune Revelations, Sticker Packs, and the Shimmering Miracle badge.\n\nYou can share the Sticker Packs you’ve obtained via the Stickers feature.\nYou may send up to 5 packs per day in the chat, and when claiming a Sticker Pack, you will receive one sticker from a variety of available designs!\nYou can claim a maximum of 5 packs per day.\nCollecting stickers earns you rewards, and if you collect them all, you will receive an Anni 5★ Cognitite Case, which allows you to choose a Cognitite for a specific Phantom Thief.\n\nAdditionally, the Rewind feature is now available, allowing you to look back on your in-game feats. If you view your Rewind until the end and share it, you can earn Meta Jewels and a special Time Flies frame."
     t: "<color=#0F69CA><size=36>Aniversario de Medio Año</size></color>\n\nCompleta las misiones del evento y recolecta el objeto del evento, Lanzaconfetis festivos, para ganar diversas recompensas.\nLas recompensas incluyen Meta Gemas, Revelaciones de Fortuna, Paquetes de stickers y la insignia Milagro Destellante.\n\nPuedes compartir los Paquetes de stickers que hayas obtenido mediante la función Stickers.\nPuedes enviar hasta 5 paquetes al día en el chat, ¡y al reclamar un Paquete de stickers, recibirás un sticker de entre una variedad de diseños disponibles!\nPuedes reclamar un máximo de 5 paquetes al día.\nColeccionar stickers te otorga recompensas, y si los reúnes todos, recibirás un Estuche de Cognición de 5★ de Aniversario, que te permite elegir una Cognición para un Ladrón Fantasma específico.\n\nAdemás, ya está disponible la función Rewind, que te permite repasar tus hazañas en el juego. Si ves tu Rewind hasta el final y lo compartes, podrás ganar Meta Gemas y un marco especial El Tiempo Vuela."
 
-  - o: "A Guest"
-    t: "Un Invitado"
   - o: "<color=#0F69CA><size=36>Most Wanted Idol Contract: Woman in Blue</size></color>\n\nThis is your chance to get the exclusive 5★ Elizabeth!\nYou can also get her exclusive 5★ weapon Ultramarine Path in Silent Pistol Arms Deals!\n\nElizabeth is a 5★ Almighty Virtuoso.\nAt the start of the turn, Elizabeth can draw Persona cards, and use them to deal damage of various attribute types to foes, and also gain Elements of the corresponding attribute.\nBy collecting a certain lineup of Elements, she can deal bonus Almighty damage, as well as grant skill amplification, healing, and a variety of other useful buffs to the party.\nAlso, just by obtaining Elizabeth, the protagonist's skill levels will increase.\n\nWhen equipped with her 5★ weapon Ultramarine Path, her critical rate increases, and her allies' critical damage is buffed as well.\nElizabeth knows several effective ways of inflicting pain, and is ready to assist all distinguished guests of the Velvet Room in any way she can.\n\nAlso, from the version 4.14.0 update, the Targeted draw system has been added to Silent Pistol Arms Deals.\nThe previous draw system has been renamed to Chance arms deals.\nFor more details on each draw system, press [Info] on the Arms Deals screen.\n*The Most Wanted weapons among the 3 weapons you select in Chance Arms Deals will be the same as in Targeted Arms Deals."
     t: "<color=#0F69CA><size=36>Contrato de Idol Más Buscada: Dama de Azul</size></color>\n\n¡Esta es tu oportunidad de obtener a la exclusiva Elizabeth de 5★!\n¡También puedes conseguir su arma exclusiva de 5★, Senda Ultramar, en Trato de Armas de Pistola Silenciosa!\n\nElizabeth es una Virtuosa Todopoderoso de 5★.\nAl inicio del turno, Elizabeth puede robar cartas de Persona, usarlas para infligir daño de varios tipos de atributos a los enemigos y obtener Elementos del atributo correspondiente.\nAl reunir una combinación específica de Elementos, puede infligir daño Todopoderoso adicional, además de otorgar amplificación de habilidades, curación y otras mejoras útiles al equipo.\nAdemás, con solo obtener a Elizabeth, aumentarán los niveles de habilidad del protagonista.\n\nAl equipar su arma de 5★, Senda Ultramar, aumenta su probabilidad crítica y también se potencia el daño crítico de sus aliados.\nElizabeth conoce varias formas eficaces de infligir dolor y está lista para asistir de cualquier manera posible a todos los distinguidos invitados de la Habitación Terciopelo.\n\nAsimismo, a partir de la actualización 4.14.0, se ha añadido el sistema de obtención Dirigido a Trato de Armas de Pistola Silenciosa.\nEl sistema anterior ha pasado a llamarse Trato de Armas Aleatorio.\nPara más detalles sobre cada sistema, presiona [Info] en la pantalla de Trato de Armas.\n*Las armas Más Buscadas entre las 3 armas que selecciones en Trato de Armas Aleatorio serán las mismas que en Trato de Armas Dirigido."
 

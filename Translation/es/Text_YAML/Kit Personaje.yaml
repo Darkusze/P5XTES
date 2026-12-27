@@ -174,7 +174,7 @@ entradas:
 
 
   # ==========================================
-  # Yosuke
+  # Yusuke
   # ==========================================
 
   - r: "^Ice dmg to random foes \\(([0-9]+\\.[0-9]+)% Def, ([0-9]+) hits\\)\\. When Yusuke has shield, increase dmg ([0-9]+)%\\.\\\\nRepeated hits on same foe deal ([0-9]+)% decreased dmg per hit \\(min ([0-9]+)% of Def\\)\\.\\s*$"
@@ -182,6 +182,13 @@ entradas:
       Daño de Hielo a enemigos aleatorios ($1% DEF, $2 hits).
       Cuando Yusuke tiene escudo, aumenta el daño $3%.
       Los golpes repetidos en el mismo enemigo infligen un $4% menos de daño por golpe (mínimo $5% de DEF).
+
+    #S2 = Inspiración
+  - r: "^Ice dmg to foes \\(([\\d\\.]+)% Def, (\\d+) hits?\\)\\. When Yusuke has shield, increase dmg ([\\d\\.]+)%\\.\\nDecrease dmg by ([\\d\\.]+)% for each hit on same foe \\(max decrease to ([\\d\\.]+)% of Def\\)\\.\\s*$"
+    t: |-
+      Daño de Hielo a enemigos ($1% DEF, $2 golpes). Si Yusuke tiene escudo, aumenta el daño un $3%.
+      Reduce el daño un $4% por cada golpe al mismo enemigo (reducción máx. al $5% de la DEF).
+
 
   - r: "^Ice dmg to all foes \\(([0-9]+\\.[0-9]+)% Def\\)\\. Inflict Freeze on main target \\(([0-9]+) turns\\)\\.\\s*$"
     t: |-
@@ -206,6 +213,15 @@ entradas:
 
   - r: "^Ice\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Def,\\s+(\\d+)\\s+hits\\)\\.\\s*When\\s+Yusuke\\s+has\\s+shield,\\s+increase\\s+dmg\\s+(\\d+)%\\.\\\\nDecrease\\s+dmg\\s+by\\s+(\\d+)%\\s+for\\s+each\\s+hit\\s+on\\s+same\\s+foe\\s+\\(max\\s+decrease\\s+to\\s+(\\d+)%\\s+of\\s+Def\\)\\.\\s*$"
     t: "Daño de Hielo a los enemigos ($1% DEF, $2 golpes). Cuando Yusuke tiene escudo, aumenta el daño un $3%. Disminuye los daños un $4% cada vez que golpeas al mismo enemigo (reducción máxima del $5% de la DEF)."
+
+  - o: "P<color=#000000>a</color>ssionate Brushstroke"
+    t: "P<color=#000000>i</color>ncelada Apasionada"
+  - o: "S<color=#000000>n</color>ow Flower"
+    t: "F<color=#000000>l</color>or de Nieve"
+  - o: "Snow Flower"
+    t: "Flor de Nieve"
+  - o: "At the start of the turn, apply buffs to party based on number of stacks."
+    t: "Al inicio del turno, aplica mejoras al grupo según el número de acumulaciones."
 
 
   # ==========================================
@@ -593,11 +609,11 @@ entradas:
   # ==========================================
   # Phoebe
   # ==========================================
-  - r: "^Increase\\s+party's\\s+Atk\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Yumi's\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\s+\\((\\d+)\\s+turns\\)\\.\\\\nWhen\\s+a\\s+skill\\s+is\\s+activated,\\s+spend\\s+(\\d+)\\s+Cocktail\\s+to\\s+strengthen\\s+skill's\\s+effects\\.\\s+Spend\\s+higher-quality\\s+Cocktail\\s+first\\.\\\\nTailor-Made,\\s+Standard,\\s+and\\s+Basic\\s+Cocktail\\s+increase\\s+skill\\s+effect\\s+(\\d+)%\\\\/(\\d+)%\\\\/(\\d+)%\\.\\s*$"
+  - r: "^Increase\\s+party's\\s+Atk\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Yumi's\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\s+\\((\\d+)\\s+turns?\\)\\.\\nWhen\\s+a\\s+skill\\s+is\\s+activated,\\s+spend\\s+(\\d+)\\s+Cocktail\\s+to\\s+strengthen\\s+skill's\\s+effects\\.\\s+Spend\\s+higher-quality\\s+Cocktail\\s+first\\.\\nTailor-Made,\\s+Standard,\\s+and\\s+Basic\\s+Cocktail\\s+increase\\s+skill\\s+effect\\s+(\\d+)%/(\\d+)%/(\\d+)%\\.\\s*$"
     t: |-
-      Aumenta el Ataque del grupo en un $1% del Ataque de Yumi, hasta un máximo de $2 puntos de Ataque (durante $3 turno).
+      Aumenta el Ataque del grupo en un $1% del Ataque de Yumi, hasta un máximo de $2 puntos de Ataque (durante $3 turnos).
       Al activar una habilidad, se consume $4 Cóctel para potenciar sus efectos. Se gasta primero el Cóctel de mayor calidad.
-      Los Cócteles Personalizado, Estándar y Básico aumentan el efecto de la habilidad en $5%/$6%/$7%, respectivamente.
+      Los Cócteles Hecho a Medida, Estándar y Básico aumentan el efecto de la habilidad en $5%/$6%/$7%, respectivamente.
 
   - r: "Increase\\s+1\\s+ally\\'s\\s+damage\\s+([\\d\\.]+)%\\s+per\\s+(\\d+)\\s+of\\s+Yumi\\'s\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk,\\s+and\\s+their\\s+max\\s+HP\\s+([\\d\\.]+)%\\s+\\((\\d+)\\s+turns\\)\\.[\\s\\n\\r]+When\\s+target\\s+deals\\s+dmg\\s+to\\s+foe,\\s+restore\\s+target\\'s\\s+HP\\s+\\(([\\d\\.]+)%\\s+of\\s+dmg\\s+dealt,\\s+(\\d+)\\s+turn\\)\\.\\s+When\\s+activating\\s+skill,\\s+spend\\s+(\\d+)\\s+Basic\\s+or\\s+Standard\\s+Cocktail\\s+to\\s+gain\\s+(\\d+)\\s+Tailor-Made\\s+Cocktail\\."
     t: |-
@@ -1114,7 +1130,7 @@ entradas:
       Aumenta la DEF de $1 aliado (excepto Shoki) en un $2% por cada $3 de ATQ de Shoki (máx. $4%) y anula Mareo, Sueño, Confusión y Olvido ($5 turnos).
       Enfriamiento: $6 turnos.
 
-  - r: "Increase party's Atk \\((\\d+)% of Shoki's Atk, max (\\d+), (\\d+) turns\\)\\.\\nAlso, based on Improv, grant additional effect to main target\\.\\nBlazing Passion: Increase main target's continuous dmg ([\\d.]+)%, and increase ailment accuracy (\\d+)% \\((\\d+) turns\\)\\.\\nChilling Intensity: Increase main target's Technical Precision (\\d+)\\. Also, when activating technical, increase Atk (\\d+)% \\((\\d+) turns\\)\\.\\nElectrifying Performance: Increase main target's crit dmg ([\\d.]+)% \\((\\d+) turns\\)\\.\\nTempestuous Drama: Increase main target's pierce rate ([\\d.]+)% \\((\\d+) turns\\)\\."
+  - r: "Increase party's Atk \\((\\d+)% of Shoki's Atk, max (\\d+), (\\d+) turns\\)\\.\\nAlso, based on Improv, grant additional effect to main target\\.\\nBlazing Passion: Increase main target's continuous dmg ([\\d.]+)%, and increase ailment (?:accuracy|acc) (\\d+)% \\((\\d+) turns\\)\\.\\nChilling Intensity: Increase main target's Technical Precision (\\d+)\\. Also, when activating technical, increase Atk (\\d+)% \\((\\d+) turns\\)\\.\\nElectrifying Performance: Increase main target's crit dmg ([\\d.]+)% \\((\\d+) turns\\)\\.\\nTempestuous Drama: Increase main target's pierce rate ([\\d.]+)% \\((\\d+) turns\\)\\."
     t: |-
       Aumenta el ATQ del grupo ($1% del ATQ de Shoki, máx. $2, $3 turnos).
       Además, basado en Improvisación, otorga un efecto adicional al objetivo principal.
@@ -1472,11 +1488,8 @@ entradas:
       3: La amplificación de daño final aumenta un $12%.
       Con Fortuna, la duración del efecto se extiende $13 turnos más.
 
-  - r: "^Fire dmg to all foes equal to ([\\d\\.]+)% of Atk \\((\\d+) hits\\)\\. If enemy count is reduced below (\\d+), increase dmg (\\d+)% per reduced foe\\.\\nIf Arcana Link ally has (\\d+) ([^\\n]+?)ful Bond, based on Kotone Shiomi's Atk \\(max\\. (\\d+)\\), increase all foes' dmg taken up to ([\\d\\.]+)%\\.\\nWith Fortune, increase this skill's dmg ([\\d\\.]+)% more, extend duration by (\\d+) turns, and decrease Down Points of all targets that take dmg by (\\d+) regardless of affinities\\.\\s*$"
-    t: |-
-      Inflige daño de Fuego a todos los enemigos equivalente al $1% del Ataque ($2 golpes). Si el número de enemigos se reduce por debajo de $3, aumenta el daño un $4% por cada enemigo menos.
-      Si el aliado con Vínculo de Arcana tiene $5 Vínculos Poderosos, según el Ataque de Kotone Shiomi (máx. $7), aumenta el daño recibido por todos los enemigos hasta en un $8%.
-      Con Fortuna, aumenta el daño de esta habilidad en un $9% adicional, extiende su duración $10 turnos más y disminuye los puntos de derribo de todos los objetivos que reciban daño en $11, sin importar sus afinidades.
+  - r: "^Fire dmg to all foes equal to ([\\d\\.]+)% of Atk \\((\\d+) hits\\)\\. If enemy count is below (\\d+), increase dmg (\\d+)% per foe less than (\\d+)\\.\\nIf Arcana Link ally has (\\d+) ([^\\n]+?)ful Bond, based on Kotone Shiomi's Atk \\(max\\. (\\d+)\\), increase all foes' dmg taken up to ([\\d\\.]+)%\\.\\nWith Fortune, increase this skill's dmg ([\\d\\.]+)% more, extend duration by (\\d+) turns, and decrease Down Points of all targets that take dmg by (\\d+) regardless of affinities\\.\\s*$"
+    t: "Inflige daño de Fuego a todos los enemigos equivalente al $1% del ATQ ($2 golpes). Si el número de enemigos es menor que $3, aumenta el daño un $4% por cada enemigo menos de $5. Si el aliado con Vínculo de Arcana tiene $6 Vínculos Poderosos, según el ATQ de Kotone Shiomi (máx. $8), aumenta el daño recibido por todos los enemigos hasta en un $9%. Con Fortuna, aumenta el daño de esta habilidad en un $10% adicional, extiende su duración $11 turnos más y disminuye los puntos de derribo de todos los objetivos que reciban daño en $12, sin importar sus afinidades."
 
   - r: "^Based on Kotone Shiomi's Atk \\(max (\\d+)\\), increase party's Atk up to ([\\d\\.]+)% \\((\\d+) turn\\)\\.\\nIf main target does not have Arcana Link \\(excluding Kotone Shiomi\\), copy certain buffs' effects granted by target to Arcana Link ally with ([\\d\\.]+)% copy multiplier of original effectiveness \\((\\d+) turn\\)\\. Certain effects cannot be copied\\.\\nWith Fortune, extend effect duration by (\\d+) turn\\.\\nCooldown Time: (\\d+) turns \\(does not count extra actions\\)\\.\\s*$"
     t: |-
@@ -1534,6 +1547,20 @@ entradas:
     t: |-
       Aumenta las estadísticas del grupo en un $1% de las de Elucidador ($2 turnos).
       Daño de Hielo a 1 enemigo ($3% de ATQ). Aumenta el daño de la habilidad en un $4% por cada Confinamiento de Escarcha. Además, si el objetivo tiene $5 o más Confinamiento de Escarcha, aumenta el daño de esta habilidad en un $6% y la probabilidad de crítico en un $7%.
+
+  - r: "^Inflict Charged Mark on (\\d+) foes? \\((\\d+) turns?\\)\\.\\nThe first time that each ally attacks foe with Charged Mark, increase Theurgy gauge by ([\\d\\.]+) if ally has Theurgy, or increase Highlight gauge by ([\\d\\.]+)% if ally has Highlight\\.\\s*$"
+    t: |-
+      Inflige Marca de Carga a $1 enemigo ($2 turnos).
+      La primera vez que cada aliado ataque a un enemigo con Marca de Carga, aumenta la barra de Teúrgia en $3 si el aliado tiene Teúrgia, o aumenta la barra de Highlight en un $4% si el aliado tiene Highlight.
+
+  - o: "Snowbound"
+    t: "Bloqueo de Nieve"
+  - o: "Can activate Frostbound effects from all skills and Iceblade."
+    t: "Puede activar los efectos de Confinamiento de Escarcha de todas las habilidades y Hoja de Hielo."
+  - o: "Charged Mark"
+    t: "Marca de Carga"
+  - o: "When a SEES ally or Phantom Thief attacks for the first time, recover Theurgy or Highlight Gauge."
+    t: "Cuando un aliado de SEES o un Ladrón Fantasma ataque por primera vez, recupera la barra de Teúrgia o Highlight."
 
   - o: "When transferring, all debuffs inflicted by Mitsuru will also transfer."
     t: "Al transferirse, todas las desventajas infligidas por Mitsuru también se transferirán."
@@ -1813,7 +1840,123 @@ entradas:
   - r: "^Increase Judgment's dmg replication effect by ([\\d.]+)%\\.$"
     t: "Aumenta el efecto de replicación de daño de Juicio en un $1%."
 
-
+  # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+#Fuego
+  - o: Laevateinn Card
+    t: Carta Laevateinn
+  - r: "^Deal Fire damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Fire Element\\.\\nIncrease party's Attack for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\.$"
+    t: |-
+      Inflige daño de fuego equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de fuego:
+      Aumenta el Ataque del equipo durante 2 turnos (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth).
+  - r: "^Fire dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Fire Element\\.\\nIncrease party's Atk \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\)\\.$"
+    t: |-
+      Daño de fuego a 1 enemigo ($1% ATQ), y obtiene el Elemento de fuego:
+      Aumenta el ATQ del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+#Hielo
+  - o: Snowball Card
+    t: Carta Bola de nieve
+  - r: "^Deal Ice damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Ice Element\\.\\nGrant all allies a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.$"
+    t: |-
+      Inflige daño de hielo equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de hielo:
+      Otorga un escudo al equipo equivalente al <color=#FFFC40>$2%</color> del Ataque de Elizabeth + <color=#FFFC40>$3</color> durante 3 turnos.
+  - r: "^Ice dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Ice Element\\.\\nGrant all allies shield \\((\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3}), 3 turns\\)\\.$"
+    t: |-
+      Daño de hielo a 1 enemigo ($1% ATQ), y obtiene el Elemento de hielo:
+      Otorga un escudo al equipo ($2% ATQ de Elizabeth + $3, 3 turnos)
+#Viento
+  - o: Gae Bolg Card
+    t: Carta Gae Bolg
+  - r: "^Deal Wind damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Wind Element\\.\\nRestore party's HP by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.$"
+    t: |-
+      Inflige daño de viento equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de viento:
+      Restaura los PS del equipo equivalente al <color=#FFFC40>$2%</color> del Ataque de Elizabeth + <color=#FFFC40>$3</color>
+  - r: "^Wind dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Wind Element\\.\\nRestore party's HP by (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3})\\.$"
+    t: |-
+      Daño de viento a 1 enemigo ($1% ATQ), y obtiene el Elemento de viento:
+      Restaura los PS del equipo ($2% ATQ de Elizabeth + $3).
+#Eléctrico
+  - o: Mjolnir Card
+    t: Carta Mjolnir
+  - r: "^Deal Electric damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Electric Element\\.\\nIncrease party's damage dealt for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\."
+    t: |-
+      Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» eléctrico:
+      Aumenta el daño infligido durante 2 turnos (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth).
+  - r: "^Elec dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Electric Element\\.\\nIncrease party's dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\)\\.$"
+    t: |-
+      Daño eléctrico a 1 enemigo ($1% ATQ), y obtiene el Elemento eléctrico:
+      Aumenta el daño infligido del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+#Bendición
+  - o: Voice of God Card
+    t: Carta Voz de Dios
+  - r: "^Deal Bless damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Bless Element\\.\\nIncrease party's critical damage for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\), and also restore HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nCritical damage increase does not stack with the same effect gained from Curse\\.$"
+    t: |-
+      Inflige daño de bendición equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de bendición:
+      Aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth) y restaura los PS del equipo equivalente al <color=#FFFC40>$4%</color> del Ataque de Elizabeth + <color=#FFFC40>$5</color>.
+      El aumento de Daño Crítico no se acumula con el otorgado por el «Elemento» de maldición.
+  - r: "^Bless dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Bless Element\\.\\nIncrease party's crit dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\), and also restore HP equal to (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3})\\.\\nCrit dmg increase doesn't stack with same effect from Curse\\.$"
+    t:  |-
+      Daño de bendición a 1 enemigo ($1% ATQ), y obtiene el Elemento de bendición:
+      Aumenta el Daño Crítico del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+      Además, restaura los PS del equipo ($4% ATQ de Elizabeth + $5).
+      El aumento de Daño Crítico no se acumula con el otorgado por el Elemento de maldición.
+#Maldición
+  - o: Tragic Death Card
+    t: Carta Muerte trágica
+  - r: "^Deal Curse damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Curse Element\\.\\nIncrease party's critical damage for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\), and also grant a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nCritical damage increase does not stack with the same effect gained from Bless\\.$"
+    t: |-
+      Inflige daño de maldición equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de maldición:
+      Aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth) y otorga un escudo al equipo equivalente al <color=#FFFC40>$4%</color> del Ataque de Elizabeth + <color=#FFFC40>$5</color> durante 3 turnos.
+      El aumento de Daño Crítico no se acumula con el otorgado por el «Elemento» de bendición.
+  - r: "^Curse dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Curse Element\\.\\nIncrease party's crit dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\), and also grant shield equal to (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3}) \\(3 turns\\)\\.\\nCrit dmg increase doesn't stack with same effect from Bless\\.$"
+    t: |-
+      Daño de maldición a 1 enemigo ($1% ATQ), y obtiene el Elemento de maldición:
+      Aumenta el Daño Crítico del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+      Además, otorga un escudo al equipo ($4% ATQ de Elizabeth + $5, 3 turnos).
+      El aumento de Daño Crítico no se acumula con el otorgado por el Elemento de bendición.
+#Final heroico
+  - r: "^When Fire and Ice Elements are gained, can spend at end of action to activate\\.\\nAlmighty dmg to all foes \\((\\d{3}\\.\\d)% Atk\\)\\. If target count is below 5, increase dmg 25% per target less than 5\\. Also, grant all allies besides Elizabeth (\\d{2}\\.\\d)% Skill Amp \\(2 turns\\)\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any to enhance: Extend this skill's effect duration to 4 turns, and grant Ultramarine Ripples to all allies \\(4 turns\\)\\. When allies in this state deal skill, Highlight, Theurgy, or Resonance dmg, increase skill dmg addition once per activation \\(counts up to (\\d{4}) of Elizabeth's Atk, equal to (\\d{2,3}\\.\\d)% of Atk\\)\\. Increase this 25% per target of this attack less than 5\\.$"
+    t: |-
+      Al obtener los Elementos de fuego y hielo, se pueden consumir al final del turno para activar esta habilidad:
+      Daño todopoderoso a todos los enemigos ($1% ATQ). Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos. 
+      Además, otorga a todos los aliados, a excepción de Elizabeth, $2% de Amplificación de Habilidad (2 turnos).
+      Si al activar esta habilidad se tiene el Elemento de bendición o de maldición, se consume uno de ellos para potenciarla: Extiende los efectos de esta habilidad a 4 turnos y otorga Ondas ultramar a todos los aliados (4 turnos).
+      Cada vez que un aliado con Ondas ultramar inflige daño con una habilidad, Highlight, Teúrgia o Resonancia, se añade un Daño de Habilidad Adicional, una vez por activación. El valor añadido equivale al $4% del Ataque de Elizabeth (se considera hasta $3 de Ataque), y si hay menos de 5 enemigos, se incrementa este efecto un 25% por cada enemigo menos.
+#Final feérico
+  - r: "^When Electric and Wind Elements are gained, can spend at end of action to activate\\.\\nAlmighty dmg to all foes \\((\\d{3}\\.\\d)% Atk\\)\\. If target count is below 5, increase dmg 25% per target less than 5\\. Also, grant all allies Fae Ripples \\(3 turns\\)\\. Allies in this state restore HP \\((\\d{2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{3,4})\\) at end of each action\\. Effect activates 1 more time if remaining HP is below 50%\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any to enhance: When this skill deals dmg, bonus Almighty dmg \\((\\d{2,3}\\.\\d)% Atk\\)\\. This effect scales based on highest Atk, Dmg Mult\\. \\+, crit rate, and crit mult among allies\\. Also, Fae Ripples becomes permanent\\.$"
+    t: |-
+      Al obtener los Elementos eléctrico y de viento, se pueden consumir al final del turno para activar esta habilidad:
+      Daño todopoderoso a todos los enemigos ($1% ATQ). Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos. 
+      Además, otorga Ondas feéricas a todos los aliados (3 turnos).
+      Al finalizar su turno, cada aliado con Ondas feéricas restaura sus propios PS ($2% ATQ de Elizabeth + $3). Si le queda menos del 50% de PS, este efecto de restauración se activa 1 vez más.
+      Si al activar esta habilidad se tiene el Elemento de bendición o de maldición, se consume uno de ellos para potenciarla: Inflige daño todopoderoso adicional ($4% ATQ). Este daño se calcula a partir de los valores más altos de ATQ, Bonificación de Daño, Probabilidad de Crítico y Daño Crítico entre los aliados. 
+      Además, Ondas feéricas se vuelve permanente.
+#HL
+  - r: "^Increase party's Atk (\\d{1,2}\\.\\d)%, Def (\\d{1,2}\\.\\d)%, dmg dealt (\\d{1,2}\\.\\d)%, crit rate (\\d\\.\\d)%, crit dmg (\\d{1,2}\\.\\d)% , and pierce rate (\\d{1,2}\\.\\d)% \\(3 turns\\)\\.\\nRestore (\\d{4}) HP to party, and restore 5 SP\\.$"
+    t: |-
+      Aumenta el ATQ del equipo un $1%, la DEF un $2%, la Bonificación de Daño un $3%, la Probabilidad de Crítico un $4%, el Daño Crítico $5%, y la Tasa de Perforación un $6% (3 turnos).
+      Además, restaura $7 PS y 5 PE al equipo.
+  - o: Draw
+    t: Barajar
+  - o: Shuffle
+    t: Barajar
+#Finales, guía
+  - o: "Activating skills of each attribute grants resources with the corresponding <color=#FF423F>Element</color>.\nIf Elizabeth has <color=#FF423F>Fire</color> + <color=#FF423F>Ice</color> Elements at the end of her action, she can use them to activate <color=#FF423F>Hero's Last Act</color>.\nIf she has <color=#FF423F>Electric</color> + <color=#FF423F>Wind</color> Elements, she can use them to activate <color=#FF423F>Fairy's Last Act</color>."
+    t: |-
+      Al activar las habilidades de cada atributo, obtiene como recurso el <color=#FF423F>Elemento</color> correspondiente. Si al finalizar su turno Elizabeth tiene los Elementos de <color=#FF423F>fuego</color> + <color=#FF423F>hielo</color>, puede consumirlos para activar <color=#FF423F>Final heroico</color>. Y si tiene los Elementos <color=#FF423F>eléctrico</color> + <color=#FF423F>viento</color>, puede consumirlos para activar <color=#FF423F>Final feérico</color>.
+#Estados
+  - o: Ultramarine Ripples
+    t: Ondas ultramar
+  - r: "^Increase skill, Highlight, Theurgy, and Resonance skill dmg addition by (\\d{1,5})\\.$"
+    t: Otorga $1 de Daño de Habilidad Adicional a las habilidades, Highlight, Teúrgia y Resonancia.
+  - o: Fae Ripples
+    t: Ondas feéricas
+  - o: Recover HP at end of action.
+    t: Restaura PS al finalizar el turno.
+#A2
+  - o: Luminous
+    t: Luminosidad
 
   # ==========================================
   # Persona for Protagonist

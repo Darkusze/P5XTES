@@ -174,7 +174,8 @@ entradas:
     t: "<size=55><sprite=17 tint=0></size>Personajes de Todopoderoso"
   - o: "<size=55><sprite=11 tint=0></size>Utility Characters"
     t: "<size=55><sprite=11 tint=0></size>Personajes de Utilidad"
-
+  - o: "<size=55><sprite=11 tint=0></size>Elucidator Characters"
+    t: "<size=55><sprite=11 tint=0></size>Personajes Elucidador"
 
   - o: "Phantom Thief: Mindscape Core"
     t: "Ladrón Fantasma: Mindscape Núcleo "
@@ -217,6 +218,7 @@ entradas:
 
   - o: "Select 3 Phantom Thieves."
     t: "Selecciona a 3 Ladrones Fantasma."
+
 
 
 
@@ -316,6 +318,11 @@ entradas:
   - o: "Yumi Harmony Fractal"
     t: "Fractal de Armonía de Yumi"
 
+  - o: "Straight Up"
+    t: "Directo y Claro"
+  - o: "Bespoke"
+    t: "A Medida"
+
   - o: "<color=#72C5FF>Tailor-Made</color>"
     t: "<color=#72C5FF>Hecho a Medida</color>"
   - o: "<color=#72C5FF>Cocktail</color>"
@@ -337,6 +344,21 @@ entradas:
 
   - r: '^At the start of battle, for each ally with the same attribute \(excluding \{\{A\}\}\), increase the Attack for allies with that attribute by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\. If there are 3 or 2 allies with the same attribute, increase the pierce rate for allies with that attribute by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> or <color=#FFFC40>(\d+(?:\.\d+)?)%</color> respectively\.\nWhen Yumi gains a <link="s\|180"><u>Cocktail</u></link>, grant all allies'' the corresponding buff effect based on the Cocktail gained for 2 turns\. Stacks up to 3 times\.\n<link="s\|182"><u>Tailor-Made</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.\n<link="s\|183"><u>Standard</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.\n<link="s\|184"><u>Basic</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.$'
     t: "Al inicio de la batalla, por cada aliado con el mismo atributo (excluyendo a {{A}}), aumenta el ATQ de los aliados con ese atributo en un <color=#FFFC40>$1%</color>. Si hay 3 o 2 aliados con el mismo atributo, aumenta la tasa de perforación de los aliados con ese atributo en un <color=#FFFC40>$2%</color> o <color=#FFFC40>$3%</color> respectivamente.\nCuando Yumi obtiene un <link=\"s|180\"><u>Cóctel</u></link>, otorga a todos los aliados el efecto de mejora correspondiente según el Cóctel obtenido durante 2 turnos. Se acumula hasta 3 veces.\n<link=\"s|182\"><u>Hecho a Medida</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$4%</color>.\n<link=\"s|183\"><u>Estándar</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$5%</color>.\n<link=\"s|184\"><u>Básico</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$6%</color>."
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1311\\|131171><u>Straight Up</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1311|131171><u>Directo y Claro</u></link> a Nv. $1"
+  - r: "^Upgrade <link=thiefInnateSkill\\|1311\\|131172><u>Bespoke</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1311|131172><u>A Medida</u></link> a Nv. $1"
+  - r: "^\\s*Atk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nTailor-Made Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nStandard Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBasic Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de ATQ $1%→<color=#FEDA00>$2%</color>
+      Aumento de Tasa de Perforación $3%→<color=#FEDA00>$4%</color>
+      Aumento de Tasa de Perforación $5%→<color=#FEDA00>$6%</color>
+      Aumento de Daño a Medida $7%→<color=#FEDA00>$8%</color>
+      Aumento de Daño Estándar $9%→<color=#FEDA00>$10%</color>
+      Aumento de Daño Básico $11%→<color=#FEDA00>$12%</color>
+  - r: "^Skill Effect Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: "Aumento de Efecto de Habilidad $1%→<color=#FEDA00>$2%</color>"
 
 
   # ==========================================
@@ -374,7 +396,59 @@ entradas:
     t: |-
       Amp. Daño Final Highlight/Teúrgia $1%→<color=#FEDA00>$2%</color>
       Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
-      
+
   - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132172><u>Maximizer</u></link> to Lv\\. (\\d+)$"
     t: "Mejora <link=thiefInnateSkill|1321|132172><u>Maximizador</u></link> a Nv. $1"
+
+  # ==========================================
+  # Tomoko Veraniega (Tomoko Seaside)
+  # ==========================================
+
+  - o: "Tomoko Harmony Fractal"
+    t: "Fractal de Armonía de Tomoko"
+
+  - o: "Summer Twilight"
+    t: "Crepúsculo de Verano"
+  - r: "^Sparkling Memories also increases foes' critical damage taken by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turns?\\.\\nHale Summer Days also increases all allies' Attack by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turns?\\.\\nWhen Seaside Tomoko is present, increase all allies' Attack by (\\d+)% of their own ailment accuracy \\(up to <color=#FFFC40>([\\d\\.]+)%</color>\\)\\.\\s*$"
+    t: |-
+      Recuerdos Chispeantes también aumenta el daño crítico recibido por los enemigos en un <color=#FFFC40>$1%</color> durante $2 turnos.
+      Días Radiantes de Verano también aumenta el Ataque de todos los aliados en un <color=#FFFC40>$3%</color> durante $4 turnos.
+      Cuando Tomoko Veraniega está presente, aumenta el Ataque de todos los aliados un $5% de su propia precisión de dolencia (hasta un <color=#FFFC40>$6%</color>).
+
+  - o: "Dreamy Summer Days"
+    t: "Días de Verano Soñadores"
+  - r: "^Summer Reminiscence also increases foes' damage taken by <color=#FFFC40>([\\d\\.]+)%</color> \\+ user's Awareness Level x ([\\d\\.]+)% for (\\d+) turns?\\. Increase skill damage of Summer Reminiscence by <color=#FFFC40>([\\d\\.]+)%</color> \\+ user's Awareness Level x ([\\d\\.]+)%\\.\\s*$"
+    t: "Recuerdos del Verano también aumenta el daño recibido por los enemigos en un <color=#FFFC40>$1%</color> + Nivel de Conciencia del usuario × $2% durante $3 turnos. Aumenta el daño de habilidad de Recuerdos del Verano en un <color=#FFFC40>$4%</color> + Nivel de Conciencia del usuario × $5%."
+
+  - r: "^Unlock new Talent:\\n<link=thiefInnateSkill\\|1102\\|110271><u>Summer Twilight</u></link>$"
+    t: |-
+      Desbloquea un nuevo Talento:
+      <link=thiefInnateSkill|1102|110271><u>Crepúsculo de Verano</u></link>
+
+  - r: "^Unlock new Talent:\\n<link=thiefInnateSkill\\|1102\\|110272><u>Dreamy Summer Days</u></link>$"
+    t: |-
+      Desbloquea un nuevo Talento:
+      <link=thiefInnateSkill|1102|110272><u>Días de Verano Soñadores</u></link>
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1102\\|110271><u>Summer Twilight</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1102|110271><u>Crepúsculo de Verano</u></link> a Nv. $1"
+    
+  - r: "^Upgrade <link=thiefInnateSkill\\|1102\\|110272><u>Dreamy Summer Days</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1102|110272><u>Días de Verano Soñadores</u></link> a Nv. $1"
+
+  - r: "^Crit Dmg Taken Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: |-
+      Aumento de Daño Crítico Recibido $1%→<color=#FEDA00>$2%</color>
+      Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
+      Aumento de ATQ $5%→<color=#FEDA00>$6%</color>
+
+  - r: "^Dmg Taken Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nSkill Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: |-
+      Aumento de Daño Recibido $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño de Habilidad $3%→<color=#FEDA00>$4%</color>
+
+  - o: "Increase Psy Mult. + by 4%.\nDecrease Psychokinetic Damage Taken5%"
+    t: "Aumento de mult. Psíquico +4%.\nDisminución de daño de Psicoquinesis recibido un 5%."
+
+
 

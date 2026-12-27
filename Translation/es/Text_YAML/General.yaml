@@ -10673,11 +10673,11 @@ entradas:
     t: "Valiente"
   - o: "Read and Learn"
     t: "Leer y aprender"
-  - o: "Right, so the earth makes a full revolution\naround the sun once per day, yes?"
-    t: "Bien, entonces... ¿La Tierra da una revolución completa alrededor del sol una vez al día, sí?"
+  - o: "Right, so the earth makes a full revolution\naround the sun once a year, yes?"
+    t: "Bien, entonces la Tierra da una vuelta completa alrededor del sol una vez al año, ¿sí?"
   - o: "Everybody knows this now, but presenting the\ntheory was no walk in the park at first."
     t: "Ahora todos lo saben, pero presentar la teoría no fue un paseo al principio."
-  - o: "Before that, everyone thought things revolved\naround Earth... ...so I guess you could say\nthey had their world turned upside down!"
+  - o: "Before that, everyone thought things revolved\naround Earth... so I guess you could say\nthey had their world turned upside down!"
     t: |-
       Antes se creía que todo giraba en torno a la Tierra...
       Así que, podríamos decir que su mundo se puso patas arriba.
@@ -50980,7 +50980,7 @@ entradas:
   - o: "A fan... So this is how it feels."
     t: "Un fan... Así es como se siente."
   - o: "The Cat's Claw concept café... If we pay a\nvisit, we'll surely meet her again."
-    t: "El Café temático Garras del Gato.... Si hacemos una visita, seguro que volveremos a verla."
+    t: "El Café temático Garra Miau Miau.... Si hacemos una visita, seguro que volveremos a verla."
   - o: "I shall invite you there next time."
     t: "Te invitaré la próxima vez."
   - o: "I am sure it will be beneficial for you to\nlearn from her about idols."
@@ -52229,7 +52229,7 @@ entradas:
   - o: "What must I do?"
     t: "¿Qué debo hacer?"
   - o: "Is that so...?"
-    t: "¿Es así...?"
+    t: "¿Ah, sí...?"
   - o: "Don't worry. As long as you are patient\nwith him, you will come to understand him\nnaturally."
     t: "No se preocupe. Si tienes paciencia con él, llegarás a comprenderle de forma natural."
   - o: "Meooow meow! Meow meow."
@@ -53585,7 +53585,7 @@ entradas:
   - o: "I do apologize for the short notice, but I\nhope that you will accompany me."
     t: "Le pido disculpas por la poca antelación, pero espero que me acompañe."
   - o: "Hello! Welcome to The Cat's Claw Café!"
-    t: "¡Hola! Bienvenidos al Café de la Uña del Gato."
+    t: "¡Hola! Bienvenidos al Café Garra Miau Miau."
   - o: "Oh, didn't I meet you two the other day?"
     t: "Oh, ¿no os conocí el otro día?"
   - o: "I'm honored that you remember. We have come\nto patronize your establishment."
@@ -56249,7 +56249,7 @@ entradas:
   - o: "Super Level"
     t: "Nivel Super"
   - o: "Super Schema Points Obtained"
-    t: "Puntos Super Schema obtenidos"
+    t: "Puntos Super Esquema obtenidos"
   - o: "Go with the Phantom Thieves to Victory Kitchen. <size=30>(0/1)</size>"
     t: "Ve con los Ladrones Fantasma al Victory Kitchen. <size=30>(0/1)</size>"
   - o: "The First Taste"
@@ -61998,9 +61998,9 @@ entradas:
   - o: "You cannot change {{A}}'s weapon or Personas for this battle."
     t: "No se puede cambiar el arma de {{A}} o Personas para esta batalla."
   - o: "Hale Summer Days"
-    t: "Días de Verano en Hale"
+    t: "Días Radiantes de Verano"
   - o: "H<color=#000000>a</color>le Summer Days"
-    t: "D<color=#000000>í</color>as de verano en Hale"
+    t: "D<color=#000000>í</color>as Radiantes de Verano"
   - o: "S<color=#000000>o</color>othing Waves"
     t: "O<color=#000000>l</color>as Tranquilas"
   - o: "Hassou Tobi"
@@ -62658,10 +62658,7 @@ entradas:
     t: "Se puede utilizar para seleccionar y obtener un arma de ciertas armas."
   - o: "Used to select and obtain one Orange-rarity Space Revelation Card."
     t: "Se utiliza para seleccionar y obtener una Carta Revelación Espacial de rareza Naranja."
-  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Resolve x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Comercio: <color=#FFDE00>Revelación Espacial Resolver x1</color>. ¿Quieres confirmarlo?
+
   - o: "Tropical {{A}} Only"
     t: "Sólo Para Tropical {{A}}"
   - o: "Please select"
@@ -74305,10 +74302,7 @@ entradas:
       4. Cuando Yamata-no-Orochi es derrotado, aparecen 4 Sombras.
   - o: "Final Judgment"
     t: "Sentencia definitiva"
-  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Wisdom x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Comercio: <color=#FFDE00>Revelación Espacial Sabiduría x1</color>. ¿Quieres confirmarlo?
+
   - o: "Mindful Release"
     t: "Liberación Consciente"
   - o: "Precise Volley"
@@ -76089,7 +76083,9 @@ entradas:
   - o: "Increase Charms sold at the <link=\"s|1010\"><u>Station Shop</u></link> by 2."
     t: "Aumentar los Charms vendidos en el <link=\"s|1010\"><u>Tienda de la estación</u></link> por 2."
   - o: "Super Schema Points"
-    t: "Puntos Super Schema"
+    t: "Puntos Super Esquema"
+  - o: "Obtainable when leveling up Wonder's super level (unlocked after Wonder reaches Lv. 80). Used to level up schema skills."
+    t: "Se obtiene al subir el nivel superior de Wonder (se desbloquea cuando Wonder llega al Nv. 80). Se usa para subir el nivel de las habilidades de esquema."
   - o: "[Status] Allies healed using skills gain Starfire, increasing Attack for 1 turn."
     t: "[Estado] Los aliados curados usando habilidades ganan Fuego Estelar, aumentando el Ataque durante 1 turno."
   - o: "Unlock the song \"Seize the Light.\""
@@ -83003,7 +82999,7 @@ entradas:
   - o: "Okay, everyone... Cheers! Merry, Merry,\nMerry Christmas!"
     t: "Bien, ¡salud a todos...! ¡Y que tengan una muy, muy, muy Feliz Navidad!"
   - o: "Merry, Merry, Merry Christmas!"
-    t: "¡Muy, muy, muy feliz Navidad!"
+    t: "¡Muy, muy, muy Feliz Navidad!"
   - o: "Cheers to Christmas!"
     t: "¡Salud por la Navidad!"
   - o: "...Is that number of Merries really\nnecessary?"
@@ -92607,7 +92603,7 @@ entradas:
   - o: "The Cat's Paw Café."
     t: "Café de la Patita del Gato"
   - o: "The Cat's Claw Café."
-    t: "El Café Garras del Gato."
+    t: "El Café Garra Miau Miau."
   - o: "The Dog's Paw Café."
     t: "El Café de la Patita del Perro."
   - o: "Great work, that's right! Okay, next\nquestion!"
@@ -94959,9 +94955,9 @@ entradas:
   - o: "Realm of Repression: Sky Archive"
     t: "Reino de la Represión: Archivo Celeste"
   - o: "4 Set Effect：When dealing skill damage, if the attribute is different to the damage of the last used skill, increase the skill's damage dealt by <color=#2899ff>25%</color>."
-    t: "Efecto de 4 piezas: Al infligir daño de habilidad, si el atributo es diferente al del daño de la última habilidad usada, aumenta el daño infligido por la habilidad en un <color=#2899ff>25%</color>."
+    t: "4 piezas: Al infligir daño de habilidad, si el atributo es diferente al del daño de la última habilidad usada, aumenta el daño infligido por la habilidad en un <color=#2899ff>25%</color>."
   - o: "4 Set Effect：Increase ailment accuracy by <color=#2899ff>30%</color> for 2 turns. Reapply effect after dealing a Technical."
-    t: "Efecto de 4 piezas：Aumenta la precisión de dolencias en <color=#2899ff>30%</color> durante 2 turnos. Reactiva el efecto tras infligir un Técnico."
+    t: "4 piezas：Aumenta la precisión de dolencias en <color=#2899ff>30%</color> durante 2 turnos. Reactiva el efecto tras infligir un Técnico."
   - o: "Receive from Sky Archive"
     t: "Recibir del Archivo Celeste"
   - o: "Let's think about this\ncarefully."
@@ -123110,6 +123106,19 @@ entradas:
 
   - o: "Purity Revelation - Blue"
     t: "Revelación de Pureza - Azul"
+  - o: "Purity"
+    t: "Pureza"
+  - o: "Purity & Change"
+    t: "Pureza y Cambio"
+  - o: "After activating a Highlight, increase Attack by <color=#2899ff>30%</color> and damage by <color=#2899ff>25%</color>."
+    t: "Tras activar un Highlight, aumenta el Ataque en un <color=#2899ff>30%</color> y el daño en un <color=#2899ff>25%</color>."
+  - o: "Purity & Debauch"
+    t: "Pureza y Corrupción"
+  - o: "When using a different skill from the previous skill, gain 1 Adoration stack.\nAdoration: Increase Attack by <color=#2899ff>10%</color>. Stacks up to 3 times. At 3 stacks, increase critical damage by <color=#2899ff>12%</color>. Adoration's turn duration is calculated independently."
+    t: "Al usar una habilidad distinta a la anterior, gana 1 acumulación de Adoración.\nAdoración: Aumenta el Ataque en un <color=#2899ff>10%</color>. Se acumula hasta 3 veces. Con 3 acumulaciones, aumenta el daño crítico en un <color=#2899ff>12%</color>. La duración en turnos de Adoración se calcula de forma independiente."
+
+  - o: "Power"
+    t: "Poder"
 
   - o: "Debauch Revelation - Orange"
     t: "Revelación de Corrupción - Naranja"
@@ -123128,6 +123137,31 @@ entradas:
     t: "2 Piezas: Aumenta el daño de Arma a Distancia en un <color=#2899ff>10%</color>."
   - o: "4 Set Effect：Increase Attack by <color=#2899ff>25%</color> for 2 turns. After dealing a critical hit, gain the same effect again."
     t: "4 Piezas: Aumenta el Ataque en un <color=#2899ff>25%</color> durante 2 turnos. Tras asestar un golpe crítico, obtiene el mismo efecto de nuevo."
+
+  - o: "Gain Revelation - Orange"
+    t: "Revelación de Ganancia - Naranja"
+  - o: "Satiety Revelation - Orange"
+    t: "Revelación de Saciedad - Naranja"
+
+
+  - o: "Creation & Strength"
+    t: "Creación y Fuerza"
+  - o: "After activating a Theurgy, increase Attack by <color=#2899ff>30%</color> and damage by <color=#2899ff>25%</color>."
+    t: "Tras activar una Teúrgia, aumenta el Ataque en un <color=#2899ff>30%</color> y el daño en un <color=#2899ff>25%</color>."
+
+
+  - o: "Nativity & Disappointment"
+    t: "Natividad y Decepción"
+  - o: "For each damage dealt of a different attribute, permanently increase party's critical damage by <color=#2899ff>5%</color>. This effect can stack."
+    t: "Por cada tipo de daño de atributo distinto infligido, aumenta permanentemente el daño crítico del grupo en un <color=#2899ff>5%</color>. Este efecto puede acumularse."
+
+    #Ni idea de donde viene este efecto
+  - o: "During battle, increase ailment accuracy by <color=#2899ff>20%</color>. When ailment accuracy reaches 100%, increase all allies' damage dealt by <color=#2899ff>10%</color>."
+    t: "Durante el combate, aumenta la precisión de estados alterados en un <color=#2899ff>20%</color>. Cuando la precisión de estados alterados alcance el 100%, aumenta el daño infligido por todos los aliados en un <color=#2899ff>10%</color>."
+
+
+
+
 
   # =================================================
   #  Reino de la Represión
@@ -123152,4 +123186,89 @@ entradas:
   #Efecto
   - o: "Increase allies' Theurgy damage by 50%."
     t: "Aumenta el daño de Teúrgia de los aliados en un 50%."
+    
+  - o: "At the start of battle or at the start of an extra action, increase party's critical damage by <color=#2899ff>10%</color>. This effect is permanent and stacks up to 2 times."
+    t: "Al inicio de la batalla o al comienzo de una acción extra, aumenta el daño crítico del grupo en un <color=#2899ff>10%</color>. Este efecto es permanente y se acumula hasta 2 veces."
+  - o: "Increase allies' <color=#FFFC40>continuous damage</color> by 50%."
+    t: "Aumenta el <color=#FFFC40>daño continuo</color> de los aliados en un 50%."
 
+
+
+  # =================================================
+  # Despeje Rapido
+  # =================================================
+  - o: "Do you want to quick clear <color=#EADE10>Gear Forging VIII Lv. 80</color>?"
+    t: "¿Quieres completar rápidamente <color=#EADE10>Forja de Equipo VIII Nv. 80</color>?"
+
+  - o: "Do you want to quick clear <color=#EADE10>Words of Secrecy VI Lv. 80</color>?"
+    t: "¿Quieres completar rápidamente <color=#EADE10>Palabras de Secretos VI Nv. 80</color>?"
+
+  - o: "Do you want to quick clear <color=#EADE10>Pursuit of Starshot IV Lv. 80</color>?"
+    t: "¿Quieres completar rápidamente <color=#EADE10>Búsqueda del Disparo Estelar VI Nv. 80</color>?"
+
+  # =================================================
+  # Dialogos en Guarida
+  # =================================================
+  - o: "J<color=#ff0000ff>u</color>npei Iori & Motoha Arai"
+    t: "J<color=#ff0000ff>u</color>npei Iori y Motoha Arai"
+  - o: "What!? No way... I thought you were one of\nus, Junpei...!"
+    t: "¡¿Qué?! No puede ser... ¡Pensé que eras uno de los nuestros, Junpei...!"
+  - o: "I'm sorry, Motoha...! I'm just not the same\nguy I used to be back then...!"
+    t: "¡Lo siento, Motoha...! ¡Es que ya no soy el mismo tipo de antes...!"
+  - o: "Just kiddin'. Well, it ain't over 'til it's\nover, am I right?"
+    t: "Es broma. Bueno, esto no se acaba hasta que se acaba, ¿verdad?"
+  - o: "True, there's still some time for me... Got\nany tricks that'd help...?"
+    t: "Es cierto, todavía me queda algo de tiempo... ¿Tienes algún truco que me ayude...?"
+  - o: "Tricks? Hmmm... dunno about that. I'd say\nit's thanks to everyone's help..."
+    t: "¿Trucos? Mmm... no sabría decirte. Yo diría que es gracias a la ayuda de todos..."
+
+    #C1
+  - o: "I want to know too..."
+    t: "Yo también quiero saberlo..."
+
+    #C2
+  - o: "Tricks for what?"
+    t: "¿Trucos para qué?"
+
+  - o: "Junpei's been getting passing grades on his\nquizzes recently. He's really rising up in\nthe world."
+    t: "Junpei ha estado aprobando sus exámenes últimamente. De verdad que está logrando superarse en la vida."
+  - o: "Rising up? Well, I guess I can do it after\nall, when I finally put my mind to it."
+    t: "¿Superarse? Bueno, supongo que sí puedo lograrlo después de todo, cuando por fin me lo proponga."
+  - o: "But you were failing before, right? Please!\nTeach me how to raise my grades!"
+    t: "Pero antes reprobabas, ¿verdad? ¡Por favor! ¡Enséñame cómo subir mis calificaciones!"
+  - o: "Really, I'm not doing anything too crazy.\nI've just been studying in the dorm together\nwith everybody...."
+    t: "En serio, no hago nada del otro mundo. Solo he estado estudiando en la residencia junto con todos los demás..."
+  - o: "Like I said, it's not anything I did alone."
+    t: "Como dije, no es algo que haya logrado yo solo."
+  - o: "...That's it."
+    t: "...Eso es todo."
+  - o: "That's it, {{A}}! Let's do that too! Big\ngroup study sesh!"
+    t: "¡Eso es, {{A}}! ¡Hagamos eso también! ¡Una gran sesión de estudio en grupo!"
+
+    #C2
+  - o: "We'll rally the crew."
+    t: "Reuniremos al equipo."
+
+  - o: "Yippee!!! Thanks, {{A}}!"
+    t: "¡¡¡Yupiii!!! ¡Gracias, {{A}}!"
+  - o: "When I'm solo, I end up slacking off and\nreading manga or cleaning."
+    t: "Cuando estudio sola, termino distrayéndome y leyendo manga o limpiando."
+  - o: "Oh man, I get ya... I was the exact same way\nuntil we started studying together."
+    t: "Ay, te entiendo... Yo tamíen era así hasta que empezamos a estudiar juntos."
+  - o: "Oh, maybe a little late-night snack after\nstudying could feel like a nice reward\ntoo...?"
+    t: "Oh, ¿tal vez un pequeño tentempié nocturno después de estudiar también vendría bien como recompensa...?"
+  - o: "A late-night snack... I'm in! Maybe ramen or\nonigiri. Ooh, or something sweet..."
+    t: "Un tentempié nocturno... ¡Me apunto! Quizá ramen u onigiri. ¡Ooh, o algo dulce...!"
+
+    #C1
+  - o: "You're getting sidetracked..."
+    t: "Te estás desviando del tema..."
+
+    #C2
+  - o: "Focus on the studying."
+    t: "Concéntrate en estudiar."
+
+  - o: "Ahaha... C'mooon, {{A}}. I know thaaat.\nBut just a little bit wouldn't hurt... right?"
+    t: "Jaja... ¡Vamooos, {{A}}! Ya lo séeee. Pero un poquito no le hace daño a nadie... ¿verdad?"
+  - o: "We had fun discussing pre-exam\nlate-night snacks together..."
+    t: "Nos divertimos charlando juntos\nsobre los tentempiés nocturnos\nantes de los exámenes..."

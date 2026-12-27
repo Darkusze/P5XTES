@@ -1383,77 +1383,45 @@ entradas:
 
 
   # ==========================================
-  # Selección de Revelacion Espacio
+  # Selección de Revelacion Espacial
   # ==========================================
+  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Resolve x1</color>.\nDo you want to confirm?"
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Resolución x1</color>.\n¿Quieres confirmar?"
+  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Wisdom x1</color>.\nDo you want to confirm?"
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Sabiduría x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Nativity x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de fortuna naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Natividad de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Natividad x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Meditation x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Meditación de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Meditación x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Awareness x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial de Conciencia x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Conciencia x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Growth x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Crecimiento de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Crecimiento x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Trust x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Confianza x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Confianza x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Departure x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Partida x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Partida x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Faith x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Fe x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Fe x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Acceptance x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Aceptación x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Aceptación x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Harmony x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Armonía de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Armonía x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Integrity x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Integridad x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Integridad x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Freedom x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Revelación Espacial Libertad x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Libertad x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Creation x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Creación de Revelación Espacial x1</color>. ¿Quieres confirmarlo?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Creación x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Perseverance x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Perseverancia de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Perseverancia x1</color>.\n¿Quieres confirmar?"
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Hope x1</color>.\nDo you want to confirm?"
-    t: |-
-      Gastar: <color=#FFDE00>Revelación de la Fortuna Naranja x1</color>.
-      Intercambiar: <color=#FFDE00>Esperanza de Revelación Espacial x1</color>.
-      ¿Quieres confirmar?
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Esperanza x1</color>.\n¿Quieres confirmar?"
+  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Purity x1</color>.\nDo you want to confirm?"
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Pureza x1</color>.\n¿Quieres confirmar?"
+  - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Acuity x1</color>.\nDo you want to confirm?"
+    t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Agudeza x1</color>.\n¿Quieres confirmar?"
+
   - o: "This is currently equipped to Lufel. Do you want to change that?"
     t: |-
       Esto está equipado actualmente a Lufel.
@@ -1537,13 +1505,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.2
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.3
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.2
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.3
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -2659,6 +2627,10 @@ entradas:
 
   - o: "default"
     t: "por defecto"
+  - o: "Cannot use"
+    t: "No se puede usar"
+  - o: "A Guest"
+    t: "Un Invitado"
 
   - o: "Will be used in order of Gold Ticket、Meta Jewels、Cognition Crystals"
     t: "Se usarán en este orden: Boletos Dorado, Meta Gemas y Cristales de Cognición"
@@ -2669,6 +2641,23 @@ entradas:
   - r: '^Draw Targeted Arms Deals <color=#FFD145>(\d+)/(\d+)</color> times to obtain 5★ Weapon Chance <size=40><sprite=40></size> x(\d+)\. When used, you can <color=#FFD145>select</color> two weapons, and obtain one of them at <color=#FFD145>random</color>\.$'
     t: "Realiza <color=#FFD145>$1/$2</color> tiradas en Trato de Armas Dirigido para obtener Probabilidad de Arma de 5★ <size=40><sprite=40></size> x$3. Al usarlo, puedes <color=#FFD145>seleccionar</color> dos armas y obtener una de ellas al <color=#FFD145>azar</color>."
 
+  - o: "), get <color=#EADE10>%s</color> x1! Use it to randomly get one of these Thieves:"
+    t: "), ¡gana <color=#EADE10>%s</color> x1! Úsalo para conseguir al azar a uno de estos Ladrones:"
+  - o: "), get <color=#EADE10>5★ Phantom Thief Chance 06</color> x1! Use it to randomly get one of these Thieves:"
+    t: "), ¡gana <color=#EADE10>5★ Prob. Ladrón Fantasma 06</color> x1! Úsalo para conseguir al azar a uno de estos Ladrones:"
+
+  - o: "Repression Skip Ticket"
+    t: "Boleto de Salto de Represión"
+  - o: "Item required to quick clear Realm of Repression."
+    t: "Objeto necesario para completar rápidamente el Reino de la Represión."
+
+  - o: "Recollections Skip Ticket"
+    t: "Boleto de Salto de Recuerdos"
+  - o: "Item required to quick clear Recollections."
+    t: "Objeto necesario para completar rápidamente Recuerdos."
+
+  - o: "You cannot save a party formation that includes any <color=#FFF000>Trial</color> or <color=#FFF000>Assist</color> Phantom Thieves."
+    t: "No puedes guardar una formación de equipo que incluya Ladrones Fantasma <color=#FFF000>de Prueba</color> o <color=#FFF000>de Asistencia</color>."
 
   # ==========================================
   # Categoría
@@ -2700,6 +2689,8 @@ entradas:
   - o: "SEES"
     t: "SEES"
 
+
+
   # ==========================================
   # Ranking
   # ==========================================
@@ -2725,6 +2716,8 @@ entradas:
     t: "Fragmento de Hotshot"
   - o: "A special crystal used to forge Hotshot."
     t: "Un cristal especial que se usa para forjar Hotshot."
+  - o: "Do you want to use Ice Age Shard and forge?"
+    t: "¿Quieres usar un Fragmento de Edad de Hielo para forjar?"
 
 
   # ==========================================
@@ -2792,6 +2785,17 @@ entradas:
   - o: "The Revelation Card has been set as Unwanted."
     t: "La Carta de Revelación se ha marcado como No deseada."
     
+  - o: "Crit Rate Sub-Attributes"
+    t: "Subatributos de Prob. de Crítico"
+  - o: "Crit Mult. Sub-Attributes"
+    t: "Subatributos de Mult. de Crítico"
+  - o: "Attack Percentage Sub-Attributes"
+    t: "Subatributos de Porcentaje de Ataque"
+  - o: "Damage Mult. + Sub-Attributes"
+    t: "Subatributos de Mult. de Daño +"
+  - o: "Pierce Rate Sub-Attributes"
+    t: "Subatributos de Tasa de Perforación"
+
 
   # ==========================================
   # Stats Recomendados PJ
@@ -2813,6 +2817,10 @@ entradas:
   - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Sun\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
     t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Sol\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
 
+    #Motoha Valquiria (Shieldmaiden Motoha)
+  - o: "<color=#FFD145>Shieldmaiden Motoha</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>Attack Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: "<color=#FFD145>Motoha Valquiria</color> Marca: Cielo\nAtributo principal recomendado: <color=#FFD145>Porcentaje de Ataque</color>\nSubatributos recomendados: <color=#FFD145>Mult. Crít./Prob. Crít./Tasa de Perforación/Mult. de Daño +/Porcentaje de Ataque</color>"
+
   # ==========================================
   # UI Cartas de Revelacion (Revelation Cards) 
   # ==========================================
@@ -2828,6 +2836,8 @@ entradas:
     t: "Materiales Obtenidos"
   - o: "Disassemble"
     t: "Desmontar"
+  - o: "Inscription Materials"
+    t: "Materiales de Inscripción"
   - r: "^(\\s*)Enhance (\\d+) random effects(\\s*)$"
     t: "$1Mejorar $2 efectos aleatorios$3"
   - o: "Selected Materials<color=#FFC000>Rarity is too high.</color>\nDo you want to use the selected materials to level up?"
@@ -2848,6 +2858,18 @@ entradas:
     t: "Los subatributos seleccionados no han alcanzado sus valores máximos."
   - o: "Unwanted Revelation Cards can be <color=#FF423F>recycled</color> into enhancement and inscription materials."
     t: "Las Cartas de Revelación no deseadas pueden <color=#FF423F>reciclarse</color> en materiales de mejora e inscripción."
+  - r: '^The following (\d+) Revelation Cards will be converted\.$'
+    t: "Se convertirán las siguientes $1 Cartas de Revelación."
+  - o: "You don't have enough items."
+    t: "No tienes suficientes objetos."
+  - o: "<color=#FFDE00>Space card customization is not unlocked.</color>"
+    t: "<color=#FFDE00>La personalización de cartas Espaciales no está desbloqueada.</color>"
+  - o: "You have not unlocked Space card customization yet."
+    t: "Aún no has desbloqueado la personalización de cartas Espaciales."
+  - o: "This Revelation Card is locked."
+    t: "Esta Carta de Revelación está bloqueada."
+  - o: "The Revelation Card is set as Unwanted."
+    t: "La Carta de Revelación se marcó como No deseada."
 
   - o: "Sun card main attributes are fixed. You must select sub-attributes to customize."
     t: "Los atributos principales de la carta de Sol son fijos. Debes seleccionar subatributos para personalizarla."
@@ -3319,6 +3341,9 @@ entradas:
     t: "Ajusta el volumen de las voces del juego."
   - o: "Adjust the volume for environmental sounds in-game."
     t: "Ajusta el volumen de los sonidos ambientales del juego."
+
+  - o: "Classic"
+    t: "Clásico"
 
   # ==========================================
   # Mementos
@@ -4121,6 +4146,12 @@ entradas:
   - r: "^Three (<size=34><sprite=\\d+ tint=1></size>) or (<size=34><sprite=\\d+ tint=1></size>) Thieves$"
     t: "Tres $1 o $2 Ladrones Fantasma"
 
+  - o: "One <size=34><sprite=2 tint=1></size> Thief"
+    t: "Un <size=34><sprite=2 tint=1></size> Ladrón"
+  - o: "Two <size=34><sprite=1 tint=1></size> or <size=34><sprite=5 tint=1></size> Thieves"
+    t: "Dos <size=34><sprite=1 tint=1></size> o <size=34><sprite=5 tint=1></size> Ladrones"
+  - o: "Two <size=34><sprite=0 tint=1></size> Thieves"
+    t: "Dos <size=34><sprite=0 tint=1></size> Ladrones"
 
   # ==========================================
   # Club de Banda
@@ -4558,6 +4589,9 @@ entradas:
     t: "Completa el evento Encontrado por la Luz de la Luna: Golpea como un Rayo"
   - o: "Fourth Reading"
     t: "Cuarta Lectura"
+
+  - o: "Complete 10 City Life activities at Iwatodai Strip Mall. "
+    t: "Completa 10 actividades de la vida urbana en el centro comercial de Iwatodai."
 
   - o: "Begin the event Met by Moonlight: Ice-Cold Empress."
     t: "Comienza el evento Encontrado por la Luz de la Luna: Emperatriz de Hielo."
@@ -6697,9 +6731,9 @@ entradas:
   - o: "<color=#FF423F>Scorching Strike</color>: If foes are in the <color=#FF423F>Clean Hit</color> state,\ndeal Fire damage to all foes. Also, decrease all foes'\n<color=#FF423F>Defense</color>, and <color=#FF423F>increase the party's Fire damage</color>."
     t: "<color=#FF423F>Golpe Abrasador</color>: Si los enemigos están en el estado <color=#FF423F>Golpe Limpio</color>,\ninflige daño de Fuego a todos los enemigos. Además, disminuye la\n<color=#FF423F>Defensa</color> de todos los enemigos y <color=#FF423F>aumenta el daño de Fuego del grupo</color>."
 
-  - o: "Shieldmaiden {{A}}'s Skills"
+  - o: "Shieldmaiden Motoha's Skills"
     t: "Habilidades de Motoha Valquiria"
-  - o: "1. Shieldmaiden {{A}} has excellent offensive potential, and during battle she can gain Light and Shadow stacks. She can spend Light and Shadow to activate her special Highlight, Pierce the Dark, <color=#FF423F>which can be activated multiple times and can inflict critical hits.</color>\n 2. She can activate Spear of Light to deal strong Electric damage to foes, or Spear of Shadow, which can <color=#FF423F>replicate that damage</color>."
+  - o: "1. Shieldmaiden Motoha has excellent offensive potential, and during battle she can gain Light and Shadow stacks. She can spend Light and Shadow to activate her special Highlight, Pierce the Dark, <color=#FF423F>which can be activated multiple times and can inflict critical hits.</color>\n 2. She can activate Spear of Light to deal strong Electric damage to foes, or Spear of Shadow, which can <color=#FF423F>replicate that damage</color>."
     t: |-
       1. Motoha Valquiria tiene un excelente potencial ofensivo, y durante el combate ella puede obtener acumulaciones de Luz y Sombra. Ella puede consumir las acumulaciones de Luz y Sombra para activar su Highlight especial, Perforatinieblas, <color=#FF423F>que puede ser activado varias veces y asestar golpes críticos.</color>
       2. Ella puede activar Lanza de luz para infligir un fuerte daño eléctrico a los enemigos, o Lanza de sombra, el cual <color=#FF423F>replica ese daño.</color>
@@ -6735,6 +6769,54 @@ entradas:
   - o: "<color=#FF423F>Cursed Grimoire</color>\nDeal Curse damage to 1 foe, and <color=#FF423F>decrease Defense</color> of foes with Judgment."
     t: "<color=#FF423F>Grimorio Maldito</color>\nInflige daño de Maldición a 1 enemigo y\n<color=#FF423F>reduce la Defensa</color> de los enemigos con Juicio."
 
+  - o: Elizabeth's Skills
+    t: Habilidades de Elizabeth
+  - o: "1. Elizabeth has exceptional <color=#FF423F>support capabilities</color>. She has <color=#FF423F>6 types of Persona Cards in her deck</color> that grant a variety of corresponding buffs to allies.\n2. Elizabeth can grant <color=#FF423F>skill damage addition</color> effects to allies' skills, Highlights, Theurgies, and Resonances. She can also deal <color=#FF423F>heavy Almighty damage</color> based on her allies’ stats." 
+    t: |-
+      1. Elizabeth tiene una <color=#FF423F>capacidad de apoyo</color> excepcional. Cuenta con <color=#FF423F>6 tipos de «cartas de Persona» en su mazo</color>, que otorgan distintas mejoras a los aliados.
+      2. Elizabeth puede otorgar <color=#FF423F>Daño de Habilidad Adicional</color> a las habilidades, Highlights, Teúrgias y Resonancias de los aliados; además de infligir <color=#FF423F>un enorme daño todopoderoso</color> basado en las estadísticas de los aliados.
+  - o: "At the start of an action, Elizabeth draws <color=#FF423F>3 Persona Cards</color>\nfrom her deck <color=#FF423F>according to specific rules</color>. She can use the\ncards during her action to use skills."
+    t: |-
+      Al empezar su turno, Elizabeth saca <color=#FF423F>3 «cartas de Persona»</color>
+      de su mazo <color=#FF423F>según unas reglas específicas</color>. Durante su turno,
+      puede emplear las habilidades de esas cartas.
+  - o: "You cannot activate powerful skills with your current Elements."
+    t: "Aún no puedes activar estas habilidades\npoderosas con tus «Elementos» actuales."
+  - o: "Select <color=#FF423F>Shuffle</color>."
+    t: |-
+      Selecciona <color=#FF423F>«Barajar»</color>.
+  - o: "When using a Persona Card she has drawn, she gains an Element\nbased on its attribute, and grants a buff to allies."
+    t: |-
+      Al usar una de las «cartas de Persona» que ha sacado, obtiene un «Elemento»
+      según su atributo y otorga una mejora a los aliados.
+  - o: "After using a Voice of God or Tragic Death skill,\nshe can continue acting."
+    t: |-
+      Tras usar la habilidad «Voz de Dios» o «Muerte trágica»,
+      puede seguir actuando.
+  - o: "Select your <color=#FF423F>target</color>."
+    t: Selecciona al <color=#FF423F>objetivo</color>
+  - o: Use the <color=#FF423F>Snowball Card</color>.
+    t: Usa la <color=#FF423F>carta «Bola de nieve»</color>
+  - o: "<color=#FF423F>Heroic Finale</color>: Spend <color=#FF423F>Fire</color> and <color=#FF423F>Ice</color> Elements at the end of the action to activate,\ngranting buffs to all allies besides Elizabeth. When activating, if <color=#FF423F>Bless</color> or\n<color=#FF423F>Curse</color> Elements have been gained, spend any of them to increase all allies'\nSkill Damage Addition. The Fire Element has already been granted for this battle."
+    t: |-
+      <color=#FF423F>«Final heroico»</color>: consume los «Elementos» de <color=#FF423F>fuego</color> y de <color=#FF423F>hielo</color> al final del turno 
+      para activarlo y otorgar mejoras a los aliados, excepto a Elizabeth. 
+      Si al activarlo se tiene el «Elemento» de <color=#FF423F>bendición</color> o de <color=#FF423F>maldición</color>, 
+      se consume uno de ellos para otorgar Daño de Habilidad Adicional a todos los aliados. 
+      Para este combate, ya se ha otorgado el «Elemento» de fuego.
+  - o: Use the <color=#FF423F>Voice of God Card</color>.
+    t: Usa la <color=#FF423F>carta «Voz de Dios»</color>
+  - o: Use the <color=#FF423F>Mjolnir Card</color>.
+    t: Usa la <color=#FF423F>carta «Mjolnir»</color>
+  - o: "<color=#FF423F>Fae Finale</color>: Spend <color=#FF423F>Electric</color> and <color=#FF423F>Wind</color> Elements at the end of the action to activate,\ngranting a continuous healing effect to all allies for 3 turns. When activating,\nif <color=#FF423F>Bless</color> or <color=#FF423F>Curse</color> Elements have been gained, spend any of them to deal\nbonus damage, and make the continuous healing effect permanent.\nThe Wind Element has already been granted for this battle."
+    t: |-
+      <color=#FF423F>«Final feérico»</color>: consume los «Elementos» <color=#FF423F>eléctrico</color> y de <color=#FF423F>viento</color> al final del turno 
+      para activarlo y otorgar a todos los aliados un efecto de restauración continua 
+      durante 3 turnos. 
+      Si al activarlo se ha obtenido el «Elemento» <color=#FF423F>bendición</color> o <color=#FF423F>maldición</color>, 
+      se consumen para infligir daño adicional y hacer permanente 
+      el efecto de restauración continua.
+      Para este combate, ya se ha otorgado el «Elemento» de viento.
 
   # ==========================================
   # Tutoriales Eventos
@@ -8646,6 +8728,25 @@ entradas:
   # ==========================================
   # Pruebas del Mar de Almas
   # ==========================================
+
+  - o: "Rest also plays an important role."
+    t: "El descanso también juega un papel importante."
+
+  - o: "Trial Ranking"
+    t: "Clasificación de Prueba"
+
+  - o: "Trial Score"
+    t: "Puntuación de Prueba"
+
+  - o: "Trial Star Level"
+    t: "Nivel de Estrella de Prueba"
+
+  - r: '^Total Score \((.+)/(\d+)\)$'
+    t: "Puntuación Total ($1/$2)"
+
+  - o: "You can get rewards the first time you rank up."
+    t: "Puedes obtener recompensas la primera vez que subas de rango."
+
   - o: "Each time a Theurgy is activated, all allies gain 4 Celestial Fragment stacks. Also, each time an ally defeats a foe, the ally gains 2 Celestial Fragment stacks.\nCelestial Fragment: Increase final damage dealt by 2.5% per stack for 2 turns. Stacks up to 16 times."
     t: |-
       Cada vez que se activa una Teúrgia, todos los aliados obtienen 4 acumulaciones de Fragmento Celestial. Además, cada vez que un aliado derrota a un enemigo, dicho aliado obtiene 2 acumulaciones de Fragmento Celestial.
@@ -8748,6 +8849,9 @@ entradas:
 
   - o: "At the start of battle, allies gain Berserk Wave.\nBerserk Wave: When dealing skill, Highlight, Theurgy, or Resonance damage, for each selected target, increase final damage dealt by 20%."
     t: "Al inicio de la batalla, los aliados obtienen Onda Berserk.\nOnda Berserk: Al infligir daño de habilidad, Highlight, Teurgia o Resonancia, aumenta el daño final infligido en un 20% por cada objetivo seleccionado."
+
+  - o: "During battle, for each different type of attribute damage dealt by allies, all allies gain 1 Sparkling Prism. When allies deal Highlight or Theurgy damage, all allies gain 1 Sparkling Prism. Stacks up to 5 times (can gain up to 1 stack for each attribute).\nSparkling Prism: Increase final damage by 8% for 2 turns."
+    t: "Durante la batalla, por cada tipo distinto de daño de atributo que inflijan los aliados, todos los aliados ganan 1 Prisma Centelleante. Cuando los aliados infligen daño de Highlight o Teúrgia, todos los aliados ganan 1 Prisma Centelleante. Se acumula hasta 5 veces (se puede obtener hasta 1 acumulación por cada atributo).\nPrisma Centelleante: Aumenta el daño final un 8% durante 2 turnos."
 
 
 
@@ -8855,16 +8959,6 @@ entradas:
 
   - o: "View Extra Rewards"
     t: "Ver recompensas adicionales"
-
-
-
-  # ==========================================
-  # Cartas de relevación
-  # ==========================================
-  - o: "Gain Revelation - Orange"
-    t: "Revelación de Ganancia - Naranja"
-  - o: "Satiety Revelation - Orange"
-    t: "Revelación de Saciedad - Naranja"
 
 
   # ==========================================
@@ -9495,7 +9589,7 @@ entradas:
     t: "Aumenta la precisión de los estados alterados un 10.5%. Aumenta la precisión de Sueño un 45%."
 
   - o: "Let's get stickers!"
-    t: "¡Vamos por las calcomanías!"
+    t: "¡Vamos por los stickers!"
 
   - r: "^Do you want to use the following to perform All-Seeing Eye (\\d+) times\\?\\s*$"
     t: "¿Quieres usar lo siguiente para realizar Ojo Omnisciente $1 veces?"
@@ -9653,7 +9747,11 @@ entradas:
       Esperamos que sigas disfrutando de Persona5: The Phantom X.
 
   - o: "Thank you for playing Persona5: The Phantom X.\n\nDec 20 is Ayaka Sakai’s birthday!\nTo celebrate, we’re sending you the Recommended Set: Power Revelation - Orange.\n\nWe hope you continue to enjoy Persona5: The Phantom X."
-    t: "Gracias por jugar a Persona5: The Phantom X.\n\n¡El 20 de diciembre es el cumpleaños de Ayaka Sakai!\nPara celebrarlo, te enviamos un Conjunto de Cartas Revelación de Poder - Naranja.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+    t: "Gracias por jugar a Persona5: The Phantom X.\n\n¡El 20 de diciembre es el cumpleaños de Ayaka Sakai!\nPara celebrarlo, te enviamos el Conjunto Recomendado: Revelación de Poder - Naranja.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nDec 26 is Kiyoshi Kurotani’s birthday!\nTo celebrate, we’re sending you the Recommended Set: Control Revelation - Orange.\n\nWe hope you continue to enjoy Persona5: The Phantom X."
+    t: "Gracias por jugar Persona5: The Phantom X.\n\n¡El 26 de dic. es el cumpleaños de Kiyoshi Kurotani!\nPara celebrarlo, te enviamos el Conjunto Recomendado: Revelación de Control - Naranja.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
     
   - o: "Distribution of Crystal Cognigems"
     t: "Distribución de Cognigema de Cristal"
