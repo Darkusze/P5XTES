@@ -146,6 +146,9 @@ entradas:
       Mal de Ojo: Reduce la Defensa un <color=#2899FF>$7%<color=#FFD145>→$8%</color></color> y aumenta el daño recibido de ataques de Maldición un <color=#2899FF>$9%<color=#FFD145>→$10%</color></color> durante $11 turnos.
   - o: "Decrease Def, and increase Curse dmg taken."
     t: "Reduce la DEF y aumenta el daño de Maldición recibido."
+  - r: "^When attacking a foe with Evil Eye, increase Atk by ([\\d\\.]+)%\\.$"
+    t: "Al atacar a un enemigo con Mal de Ojo, el ATQ aumenta un $1%."
+
 
   - o: "Ice Age Shard"
     t: "Fragmento de Edad de Hielo"

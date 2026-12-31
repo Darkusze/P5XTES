@@ -60,6 +60,10 @@ entradas:
   - o: "Utility Harmony Emblem 5★"
     t: "Emblema Armonía de Utilidad 5★"
 
+  - o: "Elucidator Harmony Medal 5★"
+    t: "Emblema Armonía de Elucidador 5★"
+
+
   - o: "Heartfelt Medal 5★"
     t: "Medalla Sincera 5★"
   - o: "Heartfelt Alloy 5★"
@@ -399,6 +403,12 @@ entradas:
 
   - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132172><u>Maximizer</u></link> to Lv\\. (\\d+)$"
     t: "Mejora <link=thiefInnateSkill|1321|132172><u>Maximizador</u></link> a Nv. $1"
+
+  - r: "^\\s*Increase Electric Mult\\. \\+ by ([\\d\\.]+)%\\.\\nDecrease Electric Damage Taken([\\d\\.]+)%\\s*$"
+    t: |-
+      Aumento de mult. Eléctrico +$1%.
+      Disminución de daño Eléctrico recibido un $2%.
+
 
   # ==========================================
   # Tomoko Veraniega (Tomoko Seaside)

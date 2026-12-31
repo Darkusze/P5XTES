@@ -1,7 +1,7 @@
 entradas:
 
   # ==========================================
-  # Historia Evento
+  # Historia Evento P3R - Elizabeth
   # ==========================================
 
 #- Parte 1
@@ -1553,11 +1553,1804 @@ entradas:
     t: "¡Hora del pastel de Navidad!"
 
 
-  ## NPC 
+  ## NPC o Nombres
   - o: "Lottery Attendant"
     t: "Encargado de la Lotería"
   - o: "Composed Boy's Voice"
     t: "Voz de Chico Tranquilo"
+  - o: "Mole"
+    t: "Topo"
+  - o: "Taisui Xingjun?"
+    t: "¿Taisui Xingjun?"
+
+  - o: "E<color=#ff0000ff>l</color>izabeth"
+    t: "E<color=#ff0000ff>l</color>izabeth"
+  - o: "I<color=#ff0000ff>c</color>higo Shikano"
+    t: "I<color=#ff0000ff>c</color>higo Shikano"
+
+  - o: "Damn... The one I\nwanted is sold\nout now."
+    t: "Maldición... El que quería ya se agotó."
+    
+  # ==========================================
+  # Encuentro Evento - Elizabeth
+  # ==========================================
+  - o: "Completion Progress"
+    t: "Progreso"
+  - o: "Request Title"
+    t: "Título de la solicitud"
+  - o: "Check requests"
+    t: "Revisar solicitudes"
+
+
+  #- Intro
+
+  - o: "This might be\nthe cognitive world..."
+    t: "Este podría ser el mundo cognitivo..."
+  - o: "Oh my... It appears we have arrived at\nanother place that is familiar to you."
+    t: "Vaya... Parece que hemos llegado a otro lugar que te resulta familiar."
+  - o: "Then without further ado, please be my—"
+    t: "Entonces, sin más preámbulos, por favor, sé mi—"
+
+    #C1 - ¿Elizabeth?
+
+    #C2 - ¿Qué pasa?
+
+  - o: "I sensed something unusual just now. Would\nyou mind if we investigated it?"
+    t: "Percibí algo inusual hace un instante. ¿Te importaría que lo investigáramos?"
+
+    #C1 - Por supuesto
+
+    #C2
+  - o: "Let's go see what it is."
+    t: "Vamos a ver qué es."
+
+  - o: "This is... just like the Great Clock found in\nTartarus."
+    t: "Esto es... igual que el Gran Reloj que se encuentra en el Tártaro."
+
+    #C1
+  - o: "Great Clock?"
+    t: "¿Gran Reloj?"
+
+    #C2 ¿Qué es esto?
+
+  - o: "This is a clock that appears in Tartarus on\noccasion. Ordinarily, it is a great boon to\nMakoto and his companions..."
+    t: "Este es un reloj que aparece en el Tártaro en ocasiones. Por lo general, es una gran bendición para Makoto y sus compañeros..."
+  - o: "But somehow, it feels different this time."
+    t: "Pero, de algún modo, se siente diferente esta vez."
+  - o: "However, considering that its appearance is\nidentical, I surmise one could pass through\nit to reach new locations."
+    t: "Sin embargo, considerando que su aspecto es idéntico, supongo que se podría atravesar para alcanzar nuevos lugares."
+  - o: "Elizabeth touched the Great\nClock..."
+    t: "Elizabeth tocó el Gran Reloj..."
+  - o: "...It does not appear to work."
+    t: "...No parece funcionar."
+  - o: "Perhaps the Great Clock is lacking some sort\nof energy that it requires to operate."
+    t: "Quizá al Gran Reloj le falte algún tipo de energía que requiere para operar."
+
+    #C1
+  - o: "Energy?"
+    t: "¿Energía?"
+
+    #C2 - ¿Podemos arreglarlo?
+
+  - o: "Yes. If we were to gather said energy, I\nbelieve it should be possible to get it\nworking."
+    t: "Sí. Si lográramos reunir dicha energía, creo que sería posible ponerlo en funcionamiento."
+  - o: "As for what that energy may be, I can sense\nsomething, although it is faint..."
+    t: "En cuanto a qué clase de energía pueda ser, percibo algo, aunque es muy tenue..."
+  - o: "If we gather it, we should be able to repair\nthe clock. Though I believe it will require a\nconsiderable amount."
+    t: "Si la reunimos, deberíamos poder reparar el reloj. Aunque creo que requerirá una cantidad considerable."
+
+    #C1 - Vamos a por ello
+
+
+    #C2 - ¡Demos nuestro mejor esfuerzo!
+
+  - o: "In the past, you may have found objects known\nas \"Twilight Fragments\" that exist within\nTartarus..."
+    t: "En el pasado, puede que hayas encontrado objetos conocidos como \"Fragmentos Crepusculares\" que existen en el Tártaro..."
+  - o: "Just as this Great Clock is similar, and yet\ndifferent, it seems its power source will be\nsomewhat different as well."
+    t: "Así como este Gran Reloj es similar y, a la vez, distinto, parece que su fuente de energía también será algo diferente."
+  - o: "However, if I pursue this reading further...\nit seems that, unlike within Tartarus, it is\nintermingled with \"something else.\""
+    t: "Sin embargo, si profundizo más en este rastro... parece que, a diferencia de lo que ocurre en el Tártaro, está mezclado con \"algo más\"."
+
+    #C1
+  - o: "Intermingled?"
+    t: "¿Mezclado?"
+
+    #C2 -¿Qué significa eso?
+
+  - o: "It has become intertwined and melded into\nsome other material existing within this\nworld."
+    t: "Se ha entrelazado y fundido con algún otro material existente en este mundo."
+  - o: "Discerning merely by appearances may be\ndifficult, so I shall have to conduct\nadditional readings."
+    t: "Discernirlos meramente por su apariencia puede resultar difícil, así que deberé realizar lecturas adicionales."
+  - o: "However, I can say that what I am sensing is\nnot confined to this district alone, but may\nextend to other parts of the city."
+    t: "Sin embargo, puedo afirmar que lo que percibo no se limita únicamente a este distrito, sino que podría extenderse a otras partes de la ciudad."
+  - o: "However, considering your great knowledge of\nthis land, finding them should be a simple\ntask for you."
+    t: "No obstante, considerando tu vasto conocimiento de esta región, encontrarlos debería ser una tarea sencilla para ti."
+  - o: "Allow me to take on the responsibility of\ndetecting them, and I shall leave their\ncollection to you."
+    t: "Permíteme asumir la responsabilidad de detectarlos y dejaré su recolección en tus manos."
+
+    #C1 - ¡Entendido!
+
+    #C2
+  - o: "I'll find them all!"
+    t: "¡Los encontraré todos!"
+
+  - o: "Hmhm, I expected as much. Then, let us be\noff..."
+    t: "Mmm, tal como imaginaba. Entonces, pongámonos en marcha..."
+  - o: "As soon as we walked away,\nthe Great Clock started\nto fade...!"
+    t: "¡En cuanto nos alejamos,\nel Gran Reloj empezó\n  a desvanecerse...!"
+
+  #C1 - ¿¡Eh!?
+
+  #C2 
+  - o: "It's disappearing...!?"
+    t: "¡¿Se está desvaneciendo...?!"
+
+  - o: "For some reason, it seems this pseudo-Great\nClock is greatly influenced by my cognition."
+    t: "Por alguna razón, parece que este falso Gran Reloj está muy influenciado por mi cognición."
+  - o: "From the start, it was something that only I\nhad awareness of, but you did not."
+    t: "Desde el principio, era algo de lo que solo yo era consciente, pero tú no."
+  - o: "Elizabeth seems calm..."
+    t: "Elizabeth parece tranquila..."
+  - o: "That is why, if I am to leave the vicinity,\nthe Great Clock's existence may begin to\nwaver."
+    t: "Por ello, si me alejo de los alrededores, la existencia del Gran Reloj podría empezar a flaquear."
+  - o: "This presents a conundrum..."
+    t: "Esto plantea un dilema..."
+  - o: "If we both go on the search,\nthe Great Clock may not be\nhere when we return..."
+    t: "Si ambos nos marchamos a buscar,\npuede que el Gran Reloj ya no esté\naquí cuando regresemos..."
+
+    #C1
+  - o: "I'll go by myself."
+    t: "Iré yo solo."
+
+    #C2
+  - o: "I'll find them on my own."
+    t: "Los encontraré por mi cuenta."
+
+  - o: "I see... So we must divide our efforts."
+    t: "Ya veo... Entonces debemos dividir nuestros esfuerzos."
+  - o: "Even from this position, I can detect the\nlocation of fragments in the nearby area..."
+    t: "Incluso desde esta posición, puedo detectar la ubicación de los fragmentos en las inmediaciones..."
+  - o: "So it falls upon you, {{A}}, to go out and\nretrieve them."
+    t: "Así que recae sobre ti, {{A}}, salir a recuperarlos."
+  - o: "I am unable to confirm whether this area is\ntruly safe, but this is the only option\navailable to us at present..."
+    t: "No puedo confirmar si esta zona es realmente segura, pero es la única opción de la que disponemos por el momento..."
+  - o: "I apologize for leaving this all in your\nhands, but please, let me know if I may\nassist in any way."
+    t: "Lamento dejar todo esto en tus manos, pero, por favor, házmelo saber si puedo asistirte de algún modo."
+
+    #C1 - ¡Ya lo tengo!
+
+    #C2
+  - o: "You can count on me!"
+    t: "¡Puedes contar conmigo!"
+
+  - o: "I am beyond pleased with your enthusiastic\nresponse."
+    t: "Me complace sobremanera tu entusiasta respuesta."
+  - o: "Then let us begin without delay on the first\nreading..."
+    t: "Entonces, comencemos sin demora con la primera lectura..."
+  - o: "It seems to be intermingled with a certain\n\"fragrant treat\" that can be found in this\nneighborhood."
+    t: "Parece estar mezclado con cierto \"manjar fragante\" que puede encontrarse en este barrio."
+  - o: "Could you please ascertain the source of that\npresence and bring it to me?"
+    t: "¿Podrías, por favor, averiguar el origen de esa presencia y traérmelo?"
+
+    #C1 - Entendido
+
+    #C2
+  - o: "Be right back!"
+    t: "¡Ya vuelvo!"
+
+  - o: "May fortune smile upon you. Be on your way,\nnow."
+    t: "Que la fortuna te sonría. Ponte en marcha ahora."
+
+    # Encargo 1
+  - o: "I'd like to try a fragrant treat"
+    t: "Me gustaría probar un manjar fragante"
+  - o: "Go to Kichijoji, and find a \"fragrant treat\" for Elizabeth."
+    t: "Ve a Kichijoji y busca un \"manjar fragante\" para Elizabeth."
+
+  - o: "Fulfill the request"
+    t: "Cumplir el encargo"
+  - o: "Elizabeth told me to find a\n\"fragrant treat\"..."
+    t: "Elizabeth me dijo que buscara\nun \"manjar fragante\"..."
+  - o: "I should take a look around\ntown..."
+    t: "Debería dar una vuelta por\nla ciudad..."
+  - o: "It's Manaka..."
+    t: "Es Manaka..."
+  - o: "She's probably a cognitive\nbeing, but maybe she knows\nsomething..."
+    t: "Probablemente sea un ser\ncognitivo, pero tal vez\nsepa algo..."
+  - o: "I should try talking to her..."
+    t: "Debería intentar hablar con ella..."
+  
+  - o: "Talk to Manaka"
+    t: "Hablar con Manaka"
+
+  - o: "Oh, {{A}}-san...!"
+    t: "¡Oh, {{A}}-san...!"
+  - o: "Hello. Did you come here for some shopping\ntoo?"
+    t: "Hola. ¿Tú también viniste de compras?"
+
+    #C1
+  - o: "Something like that."
+    t: "Algo así."
+
+    #C2
+  - o: "Sure, how about you?"
+    t: "Claro, ¿y tú?"
+
+  - o: "I knew it. Then let's go together!"
+    t: "Lo sabía. ¡Entonces vamos juntos!"
+  - o: "I saw a post online about some delicious\nbread they sell in Kichijoji."
+    t: "Vi una publicación en internet sobre un pan delicioso que venden en Kichijoji."
+  - o: "They use a lot of butter, and they say it\nsmells so good!"
+    t: "Le ponen mucha mantequilla, ¡y dicen que huele riquísimo!"
+
+    #C1
+  - o: "Smells good, huh?"
+    t: "Huele bien, ¿no?"
+
+    #C2 - Hablando de eso...
+
+  - o: "Could it be that you came to get that bread\ntoo?"
+    t: "¿Será que tú también viniste a buscar ese pan?"
+  - o: "In that case, then... would you like to go\nbuy some together?"
+    t: "En ese caso, entonces... ¿te gustaría que fuéramos a comprar un poco juntos?"
+
+    #C1 - Sí, por favor.
+
+    #C@
+  - o: "Could you take me there?"
+    t: "¿Podrías llevarme hasta allí?"
+
+  - o: "Yes! Um, I think the shop is just down this\nway!"
+    t: "¡Sí! Mmm... ¡creo que la tienda queda justo por aquí!"
+
+  - o: "Buy bread"
+    t: "Comprar pan"
+  - o: "Manaka showed me where to find\nthe fragrant bread..."
+    t: "Manaka me mostró dónde encontrar\nel pan fragante..."
+
+  - o: "It really does smell good...!"
+    t: "¡De verdad huele muy bien...!"
+  - o: "Here we are. Um, the croissants are the ones\npeople are talking about..."
+    t: "Aquí estamos. Mmm... los croissants son de los que la gente habla..."
+  - o: "Manaka and I bought the\nfragrant bread..."
+    t: "Manaka y yo compramos el\bpan fragante..."
+
+  - o: "That was so delicious!"
+    t: "¡Estuvo riquísimo!"
+
+    #C1 - Gracias por la ayuda.
+
+    #C2
+  - o: "I owe you one."
+    t: "Te debo una."
+
+  - o: "Oh, no! I'm just glad I could be useful."
+    t: "¡Oh, no! Solo me alegra haber sido de ayuda."
+  - o: "I should get back to\nElizabeth..."
+    t: "Debería volver con\nElizabeth..."
+
+  - o: "Talk to Elizabeth"
+    t: "Hablar con Elizabeth"
+
+  - o: "Welcome back, {{A}}."
+    t: "Bienvenido de nuevo, {{A}}."
+  - o: "I gave the fragrant bread I\nfound to Elizabeth..."
+    t: "Le di el pan fragante que\nencontré a Elizabeth..."
+  - o: "This aura... I shall take this right away."
+    t: "Esta aura... Me la llevaré de inmediato."
+  - o: "One of the hands has moved. It seems my\nintuition was correct."
+    t: "Una de las manecillas se ha movido. Parece que mi intuición era acertada."
+  - o: "Let us proceed apace and gather the items\nfrom other areas as well."
+    t: "Avancemos sin demora y recolectemos también los objetos de las demás zonas."
+
+    #C1 - Entendido.
+
+    #C2
+  - o: "I'll collect them all!"
+    t: "¡Los recolectaré todos!"
+
+  - o: "I shall be cheering you on from here. Hooray!\nHooray! {{A}}!"
+    t: "Estaré animándote desde aquí. ¡Hurra! ¡Hurra! ¡{{A}}!"
+
+
+  # Encargo 2
+  - o: "Show me a big dog"
+    t: "Muéstrame un perro grande"
+  - o: "Go to Shibuya, and find a \"big dog\" for Elizabeth."
+    t: "Ve a Shibuya y busca un \"perro grande\" para Elizabeth."
+
+  - o: "This reading seems to be mixed up with some\nsort of large dog."
+    t: "Esta lectura parece estar mezclada con algún tipo de perro grande."
+  - o: "I fear it may prove difficult to bring that\nto me. Yes, indeed..."
+    t: "Me temo que podría resultar difícil traerme algo así. Sí, en efecto..."
+  - o: "Simply showing it to me should suffice,\nthrough whatever methods you find necessary."
+    t: "Con que me lo muestres debería bastar, por cualquier método que consideres necesario."
+  - o: "I've accepted a request from Elizabeth..."
+    t: "He aceptado un encargo de Elizabeth..."
+  - o: "I have a hunch as to what the\n\"large dog\" Elizabeth asked me\nto find might be..."
+    t: "Tengo una corazonada sobre qué\npodría ser el \"perro grande\"\nque Elizabeth me pidió encontrar..."
+  - o: "I should head there now..."
+    t: "Debería dirigirme allí ahora..."
+    
+  - o: "Talk to Kira"
+    t: "Hablar con Kira"
+
+  - o: "Kira?"
+    t: "¿Kira?"
+
+  - o: "What a coincidence. Were you on the way to\nthe arcade?"
+    t: "Qué coincidencia. ¿Ibas de camino al salón recreativo?"
+  - o: "I told Kira I'm here to take a\npicture of {{A}}..."
+    t: "Le dije a Kira que vine a hacerle\nuna foto a {{A}}..."
+  - o: "I see, understood. Then I can take one for\nyou."
+    t: "Ya veo, entendido. Entonces puedo hacerte una yo."
+  - o: "Woof! Woof! Hooray! Welcome to Shibuya! Want\nto take a picture with me?"
+    t: "¡Guau! ¡Guau! ¡Hurra! ¡Bienvenido a Shibuya! ¿Quieres hacerte una foto conmigo?"
+  - o: "It's no problem at all! C'mon, right here\nwith me!"
+    t: "¡No hay ningún problema! ¡Vamos, ponte justo aquí conmigo!"
+  - o: "Ah, no, it's not for me. {{A}}, go stand\nwith the dog."
+    t: "Ah, no, no es para mí. {{A}}, ve a ponerte junto al perro."
+  - o: "Dog...!?"
+    t: "¡¿Perro...?!"
+
+    #C1
+  - o: "He's not just a dog."
+    t: "No es solo un perro."
+
+    #C2
+  - o: "He's {{A}}."
+    t: "Él es {{A}}."
+
+  - o: "I know. Shibuya's unofficial mascot, right?"
+    t: "Lo sé. La mascota no oficial de Shibuya, ¿verdad?"
+  - o: "...Sorry if my phrasing offended you."
+    t: "...Perdón si mis palabras te ofendieron."
+  - o: "But I only meant it as a general identifier.\nYou could call me a \"man,\" just as I called\nyou a \"dog.\""
+    t: "Pero solo lo dije como un término general. Podrías llamarme \"hombre\", igual que yo te llamé \"perro\"."
+  - o: "You're a funny fellow... I don't think you're\ntrying to be mean, but I'd be happy if you\nremembered my name!"
+    t: "Eres un tipo gracioso... No creo que intentes ser malo, ¡pero me alegraría que recordaras mi nombre!"
+  - o: "My mistake. Now then, let's take the photo."
+    t: "Error mío. Y bien, hagamos la foto."
+  - o: "Say cheese..."
+    t: "Sonrían..."
+  - o: "Kira took a picture of me with\n{{A}}..."
+    t: "Kira me hizo una foto con {{A}}..."
+  - o: "All right, I got a photo with\n{{A}}...!"
+    t: "¡Genial, conseguí una foto con\n{{A}}...!"
+  - o: "You look quite happy."
+    t: "Se te ve muy contento."
+
+    #C1
+  - o: "All thanks to you!"
+    t: "¡Todo gracias a ti!"
+
+    #C2 - ¡Te lo agradezco!
+
+  - o: "No need for thanks."
+    t: "No hace falta agradecer."
+  - o: "Well... Guess I'll get a picture with\n{{A}} as well."
+    t: "Bueno... Supongo que yo también me haré una foto con {{A}}."
+  - o: "Sure, no problem!"
+    t: "¡Claro, no hay problema!"
+  - o: "Just kidding."
+    t: "Es broma."
+  - o: "Heh, that was a joke as well. I actually do\nwant a photo."
+    t: "Je, eso también era broma. La verdad es que sí quiero una foto."
+
+    #C1
+  - o: "Look over this way, you two!"
+    t: "¡Miren hacia aquí, los dos!"
+
+    #C2
+  - o: "I'll snap it for you."
+    t: "Yo les hago la foto."
+
+  - o: "I took a picture of Kira with\n{{A}}, and sent it to\nhim..."
+    t: "Le hice una foto a Kira con\n{{A}}, y se la envié..."
+
+  - o: "I gave the photo I took with\n{{A}} to Elizabeth..."
+    t: "Le di la foto que me hice con\n{{A}} a Elizabeth..."
+  - o: "Request fulfilled. Everything appears to be\nin order."
+    t: "Encargo cumplido. Todo parece estar en orden."
+  - o: "So this is the large dog... I mean,\n{{A}}. It seems dogs in this city are\nunusually big..."
+    t: "Así que este es el perro grande... Quiero decir, {{A}}. Parece que los perros en esta ciudad son inusualmente grandes..."
+
+    #C1
+  - o: "It's just a costume..."
+    t: "Es solo un disfraz..."
+
+    #C2
+  - o: "He's not a real dog..."
+    t: "No es un perro de verdad..."
+
+  - o: "I see, I see... Not a strange breed of\nanimal, but rather a human playing as one."
+    t: "Ya veo, ya veo... No se trata de una extraña raza animal, sino de un humano fingiendo ser uno."
+  - o: "Now then, let us set the Great Clock in\nmotion."
+    t: "Ahora bien, pongamos en marcha el Gran Reloj."
+  - o: "The hand moved... Time to head\nto the next location..."
+    t: "La manecilla se movió... Es hora\nde ir a la siguiente\nubicación..."
+
+  # Encargo 3
+
+  - o: "Great Clock's Guidance #1"
+    t: "Guía del Gran Reloj #1"
+  - o: "The power of the Great Clock has brought you both to Paulownia Mall. Take a look around."
+    t: "El poder del Gran Reloj los ha traído a ambos al Centro Comercial Paulownia. Echen un vistazo."
+
+  - o: "We have gathered a considerable number of\nshards. I expected no less from you."
+    t: "Hemos reunido una cantidad considerable de fragmentos. No esperaba menos de ti."
+    
+    #C1
+  - o: "Thanks to your support."
+    t: "Gracias por tu apoyo."
+
+    #C2
+  - o: "You showed me where to go."
+    t: "Me mostraste hacia dónde ir."
+
+  - o: "Thank you very kindly. Now, let us continue\nto the next shar—"
+    t: "Te lo agradezco sinceramente. Ahora, continuemos hacia el siguiente fragmen—"
+
+    #C1 - ¿¡Qué!?
+
+    #C2
+  - o: "It's glowing...!"
+    t: "¡Está brillando...!"
+
+  - o: "The Great Clock is responding...!?"
+    t: "¡¿El Gran Reloj está respondiendo...?!"
+  - o: "This is... Paulownia Mall, it would seem."
+    t: "Esto es... el Centro Comercial Paulownia, según parece."
+  - o: "Perhaps we were transported here by the power\nof the Great Clock. However..."
+    t: "Tal vez el poder del Gran Reloj nos transportó hasta aquí. Sin embargo..."
+  - o: "This does not seem to be the Paulownia\nMall I first stumbled into, nor is it the\nPaulownia Mall of reality."
+    t: "Este no parece ser el Centro Comercial Paulownia al que fui a parar por primera vez, ni tampoco el Centro Comercial Paulownia de la realidad."
+  - o: "I detect no enemies here, but... I would\nadvise caution, regardless."
+    t: "No detecto enemigos aquí, pero... aconsejaría cautela de todos modos."
+
+    #C1
+  - o: "Is anyone I know here?"
+    t: "<size=27>¿Habrá alguien que conozca por aquí?</size>"
+
+    #C2
+  - o: "Will this be like before?"
+    t: "¿Será igual que antes?"
+
+  - o: "Of course, up until now, you have received\nguidance from your friends."
+    t: "Por supuesto, hasta ahora has recibido orientación de tus amigos."
+  - o: "It stands to reason, then, that there may\nalso be someone nearby here."
+    t: "Por lo tanto, es lógico suponer que aquí también haya alguien cerca."
+
+    #C1 - Mirar alrededor.
+
+    #C2
+  - o: "Let's find them."
+    t: "Busquémoslos."
+   
+  - o: "Yes, let's—"
+    t: "Sí, vamos—"
+  - o: "*sob* *sniffle*"
+    t: "*sollozo* *snif*"
+
+  - o: "I feel as if I heard the voice of someone\ncrying just now..."
+    t: "Me pareció oír la voz de alguien llorando hace un instante..."
+  - o: "Let us go investigate."
+    t: "Vayamos a investigar."
+  - o: "Waah... What should I do...?"
+    t: "Buaaa... ¿Qué debería hacer...?"
+
+    #C1
+  - o: "Runa?"
+    t: "¿Runa?"
+
+    #C2
+  - o: "Why are you here...?"
+    t: "¿Por qué estás aquí...?"
+
+  - o: "Oh my, so it was someone you know."
+    t: "Vaya, así que era alguien a quien conoces."
+  - o: "Although there is a high probability that she\nis another \"cognitive being\" like the ones\nwe encountered before."
+    t: "Aunque existe una alta probabilidad de que sea otro \"ser cognitivo\" como los que encontramos anteriormente."
+  - o: "That is troubling... but let us listen to\nwhat she has to say."
+    t: "Eso resulta inquietante... pero escuchemos lo que tiene que decir."
+  - o: "Greetings, young lady."
+    t: "Saludos, jovencita."
+  - o: "Haaaah!"
+    t: "¡Aaaah!"
+  - o: "Huh? U-Uh... Who is this incredibly beautiful\nwoman...!?"
+    t: "¡¿Eh?! E-Eh... ¡¿Quién es esta mujer tan increíblemente hermosa...?!"
+  - o: "Ah, maybe I was bothering you by sitting here\nbeing a nuisance...!?"
+    t: "¡¿Ah, acaso les estaba molestando al sentarme aquí y ser una carga...?!"
+  - o: "I'm sorry! I'm sorry for being a nuisance!"
+    t: "¡Lo siento! ¡Perdón por ser una carga!"
+  - o: "Huh? Oh... {{A}}-kun!?"
+    t: "¡¿Eh?! Oh... ¡¿{{A}}-kun?!"
+  - o: "If you're with her... then I guess she must\nbe..."
+    t: "Si estás con ella... entonces supongo que debe de ser..."
+  - o: "Correct. I am {{A}}'s..."
+    t: "En efecto. Soy la acompañante de {{A}}..."
+  - o: "...What exactly should I call myself?"
+    t: "...¿O cómo debería llamarme?"
+  - o: "Now that I think about it, we have a rather\nunusual relationship... It is difficult to\nexplain precisely."
+    t: "Ahora que lo pienso, tenemos una relación bastante inusual... Es difícil de explicar con precisión."
+  - o: "In any case... it is suffice to say that we\nare confidants who possess a shared goal of\nescape."
+    t: "En cualquier caso... basta con decir que somos confidentes que comparten el objetivo de escapar."
+  - o: "Whoa... I don't know what that means, but it\nsounds pretty cool!"
+    t: "¡Guau...! No sé qué significa eso, ¡pero suena genial!"
+  - o: "Oh, I'm {{A}}! {{B}}!"
+    t: "¡Oh, yo soy {{A}}! ¡{{B}}!"
+  - o: "You may call me Elizabeth. I am pleased to\nmake your acquaintance, Lady {{A}}."
+    t: "Puedes llamarme Elizabeth. Es un placer conocerte, señorita {{A}}."
+  - o: "Oh, I guess I'd be one of {{A}}-kun's\n\"confidants\" as well!"
+    t: "¡Oh! ¡Supongo que yo también soy una de las \"confidentes\" de {{A}}-kun!"
+  - o: "Oh, that is most intriguing... Would you mind\nelaborating?"
+    t: "Oh, qué sumamente intrigante... ¿Te importaría explicármelo con más detalle?"
+  - o: "I've been working to try and make Shibuya the\nbest place it can be, and he's been helping\nme with my research!"
+    t: "He estado esforzándome para hacer de Shibuya el mejor lugar posible, ¡y él me ha estado ayudando con mi investigación!"
+  - o: "And as thanks, I tell him all kinds of useful\nstuff!"
+    t: "¡Y como agradecimiento, le cuento todo tipo de cosas útiles!"
+
+    #C1
+  - o: "She's very helpful."
+    t: "Es de gran ayuda."
+
+    #C2
+  - o: "Thanks for all of that."
+    t: "Gracias por todo eso."
+
+  - o: "Hehe, no problem!"
+    t: "Jeje, ¡no hay problema!"
+  - o: "And so, you came to Paulownia Mall as part of\nthis \"research\"?"
+    t: "¿Y por ello viniste al Centro Comercial Paulownia como parte de esta \"investigación\"?"
+  - o: "Or, I did, but..."
+    t: "O sea, sí vine a eso, pero..."
+  - o: "Look, here!"
+    t: "¡Mira, aquí!"
+  - o: "This is Club Escapade. Since it is currently\nthe evening, they are open for business."
+    t: "Este es el Club Escapade. Dado que ya es de noche, se encuentra abierto."
+  - o: "There are lots of clubs in Shibuya too. Tons\nof people go there at night."
+    t: "En Shibuya también hay un montón de clubes. Va muchísima gente allí por la noche."
+  - o: "So to find out how to make them even more\nexciting, I wanted to come study clubs in\nother towns, too, but..."
+    t: "Así que, para descubrir cómo hacerlos aún más emocionantes, quería venir a estudiar también los clubes de otras ciudades, pero..."
+  - o: "I... I'm too scared to go inside!"
+    t: "Yo... ¡tengo demasiado miedo de entrar!"
+  - o: "Indeed, this door presents an imposing\ngateway for beginners..."
+    t: "En efecto, esta puerta representa un umbral imponente para los principiantes..."
+  - o: "This gate requires not only mere physical\nstrength, but also strength of spirit in\norder to be opened."
+    t: "Esta puerta no solo requiere mera fuerza física, sino también fortaleza de espíritu para poder abrirse."
+  - o: "Yes! That's right! Elizabeth-san, you know\nexactly what I mean!"
+    t: "¡Sí! ¡Exacto! ¡Elizabeth-san, sabe perfectamente a lo que me refiero!"
+  - o: "But I didn't come all this way just to not go\ninside... so I'm just hanging around..."
+    t: "Pero no vine hasta aquí solo para no entrar... así que me quedé dando vueltas por aquí..."
+  - o: "I think it's been about two hours now..."
+    t: "Creo que ya han pasado unas dos horas..."
+
+    #C1
+  - o: "Two hours!?"
+    t: "¡¿Dos horas?!"
+
+    #C2
+  - o: "You'll be here until morning."
+    t: "Te quedarás aquí hasta por la mañana."
+
+  - o: "Y-Yeah, but...! The club's just too high of a hurdle\nfor someone as shy as me!"
+    t: "¡S-Sí, pero...! ¡El club es un obstáculo demasiado grande para alguien tan tímida como yo!"
+  - o: "Everyone would know I don't belong there and\nthey'd all stare at me... I'm on pins and\nneedles!"
+    t: "Todos notarían que no encajo ahí y se me quedarían mirando... ¡Estoy hecha un manojo de nervios!"
+  - o: "In that case, shall we try some visualization\nexercises together?"
+    t: "En ese caso, ¿probamos a realizar juntos algunos ejercicios de visualización?"
+  - o: "Visualization...?"
+    t: "¿Visualización...?"
+  - o: "Yes. First, like this."
+    t: "Sí. Primero, así."
+  - o: "Elizabeth suddenly started\ndoing some sort of disco dance\nmove...!"
+    t: "¡De repente, Elizabeth empezó a hacer una especie de paso de baile disco...!"
+  - o: "Y-Yeah, but...! The club's just too high of a hurdle\nfor someone as shy as me!"
+    t: "¡S-Sí, pero...! ¡El club es un obstáculo demasiado grande para alguien tan tímida como yo!"
+  - o: "Everyone would know I don't belong there and\nthey'd all stare at me... I'm on pins and\nneedles!"
+    t: "Todos notarían que no encajo ahí y se me quedarían mirando... ¡Estoy hecha un manojo de nervios!"
+  - o: "In that case, shall we try some visualization\nexercises together?"
+    t: "En ese caso, ¿probamos a realizar juntos algunos ejercicios de visualización?"
+  - o: "Visualization...?"
+    t: "¿Visualización...?"
+  - o: "Yes. First, like this."
+    t: "Sí. Primero, así."
+  - o: "Elizabeth suddenly started\ndoing some sort of disco dance\nmove...!"
+    t: "¡De repente, Elizabeth empezó\na hacer una especie de paso\nde baile disco...!"
+  - o: "Whaaa—!? Ahhh!"
+    t: "¡¿Quééé—?! ¡Ahhh!"
+
+    #C1
+  - o: "Elizabeth!?"
+    t: "¡¿Elizabeth?!"
+
+    #C2
+  - o: "She's dancing furiously...!"
+    t: "¡Está bailando como loca...!"
+
+  - o: "Come, Lady {{A}}! Join me!"
+    t: "¡Vamos, señorita {{A}}! ¡Acompáñame!"
+  - o: "Whaaaaaa—!? Y-You mean me!?"
+    t: "¡¿Quééééé—?! ¡¿Q-Que yo?!"
+  - o: "You must gain confidence in your dancing if\nyou wish to enter the establishment."
+    t: "Deberás ganar confianza en tu baile si deseas adentrarte en el establecimiento."
+  - o: "Now, cast away your inhibitions, think\npleasant thoughts, and pass through the\ngateway of this club!"
+    t: "¡Ahora, desecha tus inhibiciones, piensa en cosas agradables y cruza el umbral de este club!"
+  - o: "You're right... I came here for the sake of\nShibuya. I have to give this everything I've\ngot...!"
+    t: "Tienes razón... Vine aquí por el bien de Shibuya. ¡Tengo que darlo todo...!"
+  - o: "Y-Yay!"
+    t: "¡Y-Yei!"
+  - o: "Just like that! Now, let's go...!"
+    t: "¡Justo así! ¡Ahora, en marcha...!"
+  - o: "Yay!!!"
+    t: "¡¡¡Yei!!!"
+  - o: "Come on, you too, {{A}}-kun!"
+    t: "¡Vamos, tú también, {{A}}-kun!"
+  - o: "{{A}}, this is your chance to deepen your\nknowledge."
+    t: "{{A}}, esta es tu oportunidad para profundizar en tus conocimientos."
+
+    #C1
+  - o: "If I have to..."
+    t: "<size=27>Si no queda más remedio...</size>"
+
+    #C2 - ¡Hurra!
+
+  - o: "Splendid moves. Now, for the big finish!"
+    t: "Espléndidos movimientos. ¡Ahora, el gran final!"
+  - o: "YAY!!!"
+    t: "¡¡¡YEI!!!"
+  - o: "With {{A}}'s newfound\nconfidence, we all studied\nClub Escapade together..."
+    t: "Con la recién adquirida\nconfianza de {{A}}, estudiamos juntos\nel Club Escapade..."
+  - o: "Afterwards, we did some more\nexploring around Paulownia\nMall..."
+    t: "Después, seguimos explorando un\npoco más el Centro Comercial\nPaulownia..."
+  - o: "For some reason, {{A}} and\nElizabeth seem to really get\nalong..."
+    t: "Por alguna razón, {{A}} y\nElizabeth parecen llevarse de\nmaravilla..."
+  - o: "If we gather more shards,\nmaybe we'll meet someone\nelse..."
+    t: "Si reunimos más fragmentos,\ntal vez conozcamos a\nalguien más..."
+
+    # Encargo 4 
+  - o: "Bring me a keepsake from the beach"
+    t: "Tráeme un recuerdo de la playa"
+  - o: "Go to Shirosato Beach, and find a \"keepsake from the beach\" for Elizabeth."
+    t: "Ve a la playa de Shirosato y busca un \"recuerdo de la playa\" para Elizabeth."
+
+  - o: "Our next target seems to be intertwined with\na keepsake from the beach."
+    t: "Nuestro próximo objetivo parece estar entrelazado con un recuerdo de la playa."
+  - o: "It is a \"thing\" you get while laughing or\ngiggling by the seaside."
+    t: "Es una \"cosa\" que se obtiene mientras ríes o sueltas risitas junto al mar."
+  - o: "If you manage to find this rare thing, you\nwill naturally also end up with\n\"you-know-what.\""
+    t: "Si logras hallar este peculiar objeto, por añadidura acabarás obteniendo también \"ya sabes qué\"."
+
+  - o: "Go to Shirosato Beach"
+    t: "Ve a la playa de Shirosato"
+
+  - o: "Ah! {{A}}-san."
+    t: "¡Ah! {{A}}-san."
+  - o: "Hey, did you come to fish too? Or maybe\nyou're here for some other errand."
+    t: "Oye, ¿tú también viniste a pescar? O tal vez viniste por algún otro recado."
+
+    #C1
+  - o: "I need to find a \"rare thing.\""
+    t: "Necesito encontrar una \"cosa rara\"."
+
+    #C2
+  - o: "I'm beachcombing."
+    t: "<size=28>Estoy buscando cosas por la playa.</size>"
+
+  - o: "I briefly summarized the\nsituation for them..."
+    t: "Les resumí brevemente la situación..."
+  - o: "You're searching for something rare on the\nbeach?"
+    t: "¿Estás buscando algo raro en la playa?"
+  - o: "I really don't have any idea what that could\nbe..."
+    t: "La verdad es que no tengo ni idea de qué podría ser..."
+  - o: "Kids are always looking around for seashells\nthough."
+    t: "Aunque los niños siempre andan buscando conchas marinas."
+  - o: "Oh, good point!"
+    t: "¡Ah, buen punto!"
+  - o: "I know just the place to find rare seashells,\ntoo."
+    t: "También sé exactamente dónde encontrar conchas marinas raras."
+  - o: "Trust a local kid to know."
+    t: "Claro que un niño de por aquí lo sabría."
+  - o: "But Sumi-san and I are about to go fishing...\nso I'll just tell you where to look!"
+    t: "Pero Sumi-san y yo ya casi nos vamos a pescar... ¡así que solo te diré dónde buscar!"
+  - o: "Sorry we couldn't help. Well, back to\nfishing, then."
+    t: "Perdón por no poder ayudar. Bueno, volvemos a la pesca, entonces."
+
+  #C1 - ¡Gracias!
+
+  #C2 - Lo estoy deseando.
+
+  - o: "I left the two of them to\ngo fishing..."
+    t: "Los dejé a los dos pescando..."
+  - o: "I should go find a rare\nseashell..."
+    t: "Debería ir a buscar una concha marina rara..."
+  - o: "Nice, I managed to find\na rare seashell..."
+    t: "Qué bien, logré encontrar\nuna concha marina rara..."
+
+  - o: "I gave the rare seashell I\nfound to Elizabeth..."
+    t: "Le di la concha marina rara\nque encontré a Elizabeth..."
+
+  - o: "I see, so this is a memory from the beach...\nPerhaps a memory of laughing, or even\ngiggling."
+    t: "Ya veo, así que este es un recuerdo de la playa... Tal vez un recuerdo de risas, o incluso de risitas."
+
+    #C1
+  - o: "Laughing for sure."
+    t: "Sin duda, risas."
+
+    #C2
+  - o: "Maybe giggling?"
+    t: "¿Tal vez risitas?"
+
+  - o: "I shall accept this wonderful symbol of\nmemories. If I go to the beach, I, too, will\nsearch for a seashell."
+    t: "Aceptaré este maravilloso símbolo de los recuerdos. Si voy a la playa, yo también buscaré una concha marina."
+
+#Encargo 5
+  - o: "I'd like to try food of an uncertain shape"
+    t: "Me gustaría probar comida de forma incierta"
+    
+  - o: "Go to Tsukishima, and find a \"food of an uncertain shape\" for Elizabeth."
+    t: "Ve a Tsukishima y busca una \"comida de forma incierta\" para Elizabeth."
+
+  - o: "What we seek appears to be intertwined with a\nfood of an uncertain shape."
+    t: "Lo que buscamos parece estar entrelazado con una comida de forma incierta."
+  - o: "I understand it is something that many people\ngather around and poke at with small, silver\npieces of metal."
+    t: "Tengo entendido que es algo alrededor de lo cual se reúne mucha gente para ir picando con pequeñas piezas de metal plateado."
+  - o: "Please, bring that to me."
+    t: "Por favor, tráemelo."
+
+  - o: "Go to the Monjayaki Shop"
+    t: "Ve al restaurante de monjayaki"
+
+  - o: "Huh? Oh, hey {{A}}-kun!"
+    t: "¿Eh? ¡Ah, hola, {{A}}-kun!"
+
+    #C1
+  - o: "I was in a monja takeaway mood."
+    t: "Tenía antojo de un monjayaki para llevar."
+    
+    #C2
+  - o: "One order, to-go."
+    t: "Una orden para llevar."
+
+  - o: "Takeout, huh?"
+    t: "¿Para llevar, eh?"
+  - o: "We don't usually do that for monja... but we\ndo have the precooked ingredients."
+    t: "No solemos hacer eso con el monjayaki... pero tenemos los ingredientes precocidos."
+  - o: "Let me see what we can do!"
+    t: "¡Déjame ver qué podemos hacer!"
+  - o: "I waited for Tomoko to\nreturn..."
+    t: "Esperé a que Tomoko\nregresara..."
+  - o: "Sorry for the wait! I spoke with the owner,\nand we came up with a solution!"
+    t: "¡Perdón por la demora! Hablé con el dueño, ¡y encontramos una solución!"
+
+  - o: "Taking some inspiration from takoyaki\nsenbei... it's monja senbei!"
+    t: "Inspirándome un poco en el takoyaki senbei... ¡es monja senbei!"
+  - o: "We put some monja in between shrimp senbei\ncrackers. I had the idea, and the owner made\nit."
+    t: "Pusimos un poco de monja entre dos galletas senbei de camarón. A mí se me ocurrió la idea y el dueño lo preparó."
+
+    #C1
+  - o: "Seems easy to eat."
+    t: "Parece fácil de comer."
+
+    #C2
+  - o: "It looks delicious."
+    t: "Tiene una pinta deliciosa."
+
+  - o: "Hehe, you think so?"
+    t: "Jeje, ¿tú crees?"
+  - o: "I tried some just before, and it's really\neasy to snack on, while still having that\nfreshly-made flavor!"
+    t: "Probé un poco hace un momento, ¡y es muy fácil de comer para picar sin perder ese sabor a recién hecho!"
+  - o: "We were actually saying it's good enough to\nadd to the regular menu..."
+    t: "De hecho, decíamos que está lo bastante bueno como para añadirlo al menú fijo..."
+  - o: "For now, this is just for you, so keep it a\nsecret, okay?"
+    t: "Por ahora, esto es solo para ti, así que mantenlo en secreto, ¿de acuerdo?"
+  - o: "If it made you happy, I'm happy too! Hope\nyou'll stop by again!"
+    t: "¡Si te alegró, a mí también! ¡Espero que vuelvas a pasarte por aquí!"
+  - o: "Oh, welcome! How many in your party?"
+    t: "¡Oh, bienvenido! ¿Mesa para cuántos?"
+  - o: "I silently wished Tomoko good\nluck with her part-time job..."
+    t: "Le deseé en silencio a Tomoko\nmucha suerte con su trabajo\nde medio tiempo..."
+  - o: "All right, I better give this\nmonja senbei to Elizabeth..."
+    t: "Muy bien, será mejor que le\ndé este monja senbei\na Elizabeth..."
+  - o: "I gave the monja senbei to\nElizabeth..."
+    t: "Le di el monja senbei a\nElizabeth..."
+  - o: "Containing this amorphous food between\nsomething with a more solid shape... Simply\ngenius."
+    t: "Contener este alimento amorfo entre algo de forma más sólida... Es sencillamente genial."
+
+    #C1
+  - o: "My friend thought of it."
+    t: "Se le ocurrió a una amiga mía."
+
+    #C2
+  - o: "It was the shop's courtesy."
+    t: "Fue cortesía del restaurante."
+
+  - o: "I understand this is a service they do not\nusually provide. I must visit this\nestablishment in person next time."
+    t: "Tengo entendido que este es un servicio que no suelen ofrecer. La próxima vez habré de visitar este establecimiento en persona."
+
+  # Encargo 6
+  - o: "Great Clock's Guidance #2"
+    t: "Guía del Gran Reloj #2"
+    
+  - o: "The power of the Great Clock has brought you both to Kokatsu Academy. Take a look around."
+    t: "El poder del Gran Reloj los ha traído a ambos a la Academia Kokatsu. Echen un vistazo."
+
+  - o: "Show Elizabeth around Kokatsu Academy"
+    t: "Enséñale la Academia Kokatsu a Elizabeth"
+
+  - o: "Oh? It seems we have been taken to another\nlocation."
+    t: "¿Oh? Parece que nos han llevado a otro lugar."
+  - o: "This is... a place of learning, I believe?"
+    t: "Esto es... un lugar de enseñanza, si no me equivoco."
+
+    #C1
+  - o: "This is my school."
+    t: "Esta es mi escuela."
+
+    #C2
+  - o: "It's Kokatsu Academy."
+    t: "Es la Academia Kokatsu."
+
+  - o: "I see, so this is the \"Kokatsu Academy\" that\nyou attend as a pupil."
+    t: "Ya veo, así que esta es la \"Academia Kokatsu\" a la que asistes como estudiante."
+  - o: "It may be an educational establishment, but\nit has a rather distinct air from the one I\nvisited previously."
+    t: "Puede que sea un centro educativo, pero tiene un aire bastante distinto del que visité anteriormente."
+  - o: "Could I trouble you to give me a tour?"
+    t: "¿Podría molestarte para que me des un recorrido?"
+  - o: "Thank you very much. Then please, be my\nescort."
+    t: "Muchas gracias. Entonces, por favor, sé mi guía."
+  - o: "So this is the school store... A place where\nstudents can purchase bread and other\nnecessities at their leisure."
+    t: "Así que esta es la tienda de la escuela... Un lugar donde los estudiantes pueden adquirir pan y otras necesidades a su gusto."
+  - o: "However, it would seem that the attendant\nis not here at the moment... A shame, as I\nwished to shop here as well."
+    t: "Sin embargo, parece que el encargado no se encuentra aquí en este momento... Una pena, pues yo también deseaba comprar aquí."
+
+    #C1
+  - o: "Were you able to shop last time?"
+    t: "¿Pudiste comprar la última vez?"
+
+    #C2
+  - o: "What did you want to buy?"
+    t: "¿Qué querías comprar?"
+
+  - o: "When I visited Makoto's school before, I was\nunable to taste it..."
+    t: "Cuando visité la escuela de Makoto anteriormente, no pude probarlo..."
+  - o: "...but I wished to sample what is known as a\n\"school lunch.\""
+    t: "...pero deseaba catar lo que se conoce como \"comida escolar\"."
+  - o: "Most regrettable, but I shall come back\nagain. Next... Yes, I believe I would like to\nsee your classroom."
+    t: "Sumamente lamentable, pero volveré en otra ocasión. A continuación... Sí, creo que me gustaría ver tu aula."
+
+  - o: "So this is where you conduct your studies..."
+    t: "Así que aquí es donde realizas tus estudios..."
+  - o: "I am not terribly familiar with the concept\nof \"school,\" as I have not attended one\nmyself..."
+    t: "No estoy muy familiarizada con el concepto de \"escuela\", ya que yo misma nunca he asistido a una..."
+  - o: "Yet strangely, a sense of joy rises within me\nhere. Perhaps to you, this classroom..."
+    t: "Sin embargo, extrañamente, una sensación de alegría brota en mi interior aquí. Tal vez para ti, esta aula..."
+  - o: "...is a place of fun, and that is reflected\nin your cognition."
+    t: "...sea un lugar divertido, y eso se refleja en tu cognición."
+  - o: "Now then... this must be your seat, yes? If\nyou'll excuse me..."
+    t: "Ahora bien... este debe de ser tu asiento, ¿verdad? Si me disculpas..."
+  - o: "Elizabeth sat in the seat next\nto mine..."
+    t: "Elizabeth se sentó en el pupitre\nde al lado..."
+  - o: "I have heard that students, in an effort to\ncommunicate with one another without the\nteacher's knowledge..."
+    t: "He oído que los estudiantes, en un esfuerzo por comunicarse entre sí sin que el profesor lo sepa..."
+  - o: "...have honed a skill known as \"passing\nnotes.\""
+    t: "...han perfeccionado una habilidad conocida como \"pasarse notas\"."
+  - o: "Please, allow me to attempt it for myself."
+    t: "Por favor, permíteme intentarlo por mí misma."
+  - o: "Now, {{A}}! Pass! Hey, pass!"
+    t: "¡Ahora, {{A}}! ¡Pásala! ¡Oye, pásala!"
+
+    #C1
+  - o: "That's not quite how it's done..."
+    t: "Así no es exactamente como se hace..."
+
+    #C2
+  - o: "The teacher would hear you."
+    t: "El profesor te oiría."
+
+  - o: "Certainly, if one speaks too loudly, then\none's cover is blown, and one's underground\ncommunication network will collapse..."
+    t: "Ciertamente, si uno habla demasiado alto, queda al descubierto y su red de comunicación clandestina colapsará..."
+  - o: "Then, softly..."
+    t: "Entonces, en voz baja..."
+  - o: "I passed a note on a small\nscrap of paper to Elizabeth..."
+    t: "Le pasé una nota en un pequeño trozo\nde papel a Elizabeth..."
+  - o: "I see that in addition to the schoolyard,\nthere is also a courtyard."
+    t: "Veo que, además del patio de la escuela, también hay un patio interior."
+  - o: "If the rumors are true, then right around\nhere..."
+    t: "Si los rumores son ciertos, entonces justo por aquí..."
+
+    #C1
+  - o: "Kurotani?"
+    t: "¿Kurotani?"
+
+    #C2 - ¿Qué te traes entrre manos?
+
+  - o: "HYAAAAAAAH!"
+    t: "¡HYAAAAAAAH!"
+
+  - o: "Oh, is that...?"
+    t: "Oh, ¿eso será...?"
+  - o: "It is an honor to make your acquaintance. I\nam—"
+    t: "Es un honor conocerte. Yo soy—"
+  - o: "Ahh, no need! I see your aura... and\nI understand completely."
+    t: "¡Ah, no hace falta! Veo tu aura... y lo comprendo todo."
+  - o: "You are one much like me and {{A}}... You,\ntoo, are guided by fate."
+    t: "Eres alguien muy similar a mí y a {{A}}... Tú también estás guiada por el destino."
+  - o: "...Am I correct?"
+    t: "...¿Me equivoco?"
+  - o: "Wh-What...?"
+    t: "¿Q-Qué...?"
+  - o: "Elizabeth is stunned... That's\na rare sight..."
+    t: "Elizabeth está atónita... Eso\nsí que es raro de ver..."
+  - o: "However, I too am a sinner cast out of this\nworld..."
+    t: "Sin embargo, yo también soy una pecador desterrado de este mundo..."
+  - o: "Indeed, I understand! I understand very well!\nA singularity is one who is not comprehended\nby others..."
+    t: "¡En efecto, lo entiendo! ¡Lo entiendo perfectamente! Una singularidad es alguien a quien los demás no logran comprender..."
+  - o: "But {{A}}-san and I are the ones who do\ncomprehend. Put your heart at ease!"
+    t: "Pero {{A}}-san y yo somos quienes sí comprendemos. ¡Que tu corazón descanse tranquilo!"
+
+    #C1 - ¿Estás bien?
+
+    #C2
+  - o: "Don't take it too seriously..."
+    t: "No te lo tomes muy en serio..."
+
+  - o: "Very intriguing!"
+    t: "¡Sumamente intrigante!"
+  - o: "I have heard tell of this phenomenon. In the\nhuman world, around the time of one's second\nyear of middle school..."
+    t: "He oído hablar de este fenómeno. En el mundo humano, allá por el segundo año de secundaria..."
+  - o: "...one's left arm begins to burn, they gain\nmastery over powerful ice magic, and they can\nsense the existence of \"aura\"!"
+    t: "...el brazo izquierdo empieza a arder, adquieren el dominio de una poderosa magia de hielo ¡y pueden percibir la existencia del \"aura\"!"
+  - o: "Such a fascinating phenomenon is not common,\nyet it does occur. It aligns perfectly with\nhis words and deeds just now."
+    t: "Un fenómeno tan fascinante no es habitual, mas ocurre. Concuerda a la perfección con sus palabras y actos de hace un instante."
+  - o: "To think, I would have the opportunity to\nwitness it for myself firsthand..."
+    t: "Pensar que tendría la oportunidad de presenciarlo por mí misma de primera mano..."
+  - o: "I am moved beyond words. Hmhmhm..."
+    t: "Estoy conmovida más allá de las palabras. Je, je, je..."
+  - o: "It seems that Elizabeth is\nquite interested in Kurotani\nfor some reason..."
+    t: "Parece que Elizabeth está bastante\ninteresada en Kurotani por\nalguna razón..."
+  - o: "Oh! I suppose I forgot to introduce myself."
+    t: "¡Oh! Supongo que olvidé presentarme."
+  - o: "In this world, I am known as Kiyoshi\nKurotani. Please, call me Kiyoshi."
+    t: "En este mundo se me conoce como Kiyoshi Kurotani. Por favor, llámame Kiyoshi."
+  - o: "Lord Kurotani, it is. I am Elizabeth. It is a\npleasure to meet you."
+    t: "Señor Kurotani, pues. Soy Elizabeth. Es un placer conocerte."
+  - o: "Er, what? Uh... sure."
+    t: "¿E-Eh, qué? Eh... claro."
+  - o: "So then, may I ask what you were doing, Lord\nKurotani?"
+    t: "Así pues, ¿puedo preguntarte qué estabas haciendo, Señor Kurotani?"
+
+    #C1
+  - o: "The Seven Mysteries again?"
+    t: "¿Los Siete Misterios otra vez?"
+
+    #C2
+  - o: "Same as usual?"
+    t: "¿Lo de siempre?"
+
+  - o: "No, not this time, {{A}}-san. Today, I am\npursuing..."
+    t: "No, esta vez no, {{A}}-san. Hoy voy tras..."
+  - o: "...The True Seven Mysteries!"
+    t: "...¡Los Verdaderos Siete Misterios!"
+  - o: "The True Seven Mysteries...!?"
+    t: "¡¿Los Verdaderos Siete Misterios...?!"
+  - o: "Yes! Seven mysteries even more mysterious\nthan the Seven Mysteries... The True Seven\nMysteries!"
+    t: "¡Sí! Siete misterios aún más misteriosos que los Siete Misterios... ¡Los Verdaderos Siete Misterios!"
+
+    #C1
+  - o: "Impossible..."
+    t: "Imposible..."
+
+    #C2
+  - o: "How could this be?"
+    t: "¿Cómo puede ser esto?"
+
+  - o: "Through my independent research, I have\nuncovered this. The first on the list..."
+    t: "Gracias a mis propias investigaciones, he descubierto esto. El primero de la lista..."
+  - o: "The Expanding Soil of the Courtyard."
+    t: "El Suelo que se Expande del Patio."
+  - o: "Ah... Of course, the courtyard I refer to is\na different location than the other day."
+    t: "Ah... Por supuesto, el patio al que me refiero es un lugar distinto al del otro día."
+  - o: "Look, right here."
+    t: "Mira, justo aquí."
+  - o: "Oh... Just as Lord Kurotani said, part of\nthis soil is bulging upward in a most\nunnatural fashion."
+    t: "Oh... Tal como dijo el señor Kurotani, parte de esta tierra se abulta hacia arriba de una forma sumamente antinatural."
+  - o: "According to my research... this is, without\na doubt, the place where Taisui Xingjun was\nsealed!"
+    t: "Según mis investigaciones... ¡sin duda alguna, este es el lugar donde fue sellado Taisui Xingjun!"
+
+    #C1
+  - o: "Taisui Xingjun...!"
+    t: "¡Taisui Xingjun...!"
+
+    #C2 - ¿Quíen es?
+
+  - o: "Hmph, as I would expect from you. You\nunderstand quite well."
+    t: "Jum, como esperaba de ti. Lo comprendes bastante bien."
+  - o: "To put it simply, it's a vengeful deity, sort\nof this lump of flesh that moves underground,\nresonating with Jupiter..."
+    t: "Para decirlo de forma sencilla, es una deidad vengativa, una especie de masa de carne que se desplaza bajo tierra resonando con Júpiter..."
+  - o: "It's sealed away underground right here,\nwhich explains the unnatural disturbance in\nthe soil!"
+    t: "Está sellado bajo tierra justo aquí, ¡lo que explica la alteración antinatural en la tierra!"
+  - o: "The soil seems to be gathered here, right\naround this area... Hm?"
+    t: "Parece que la tierra se acumula aquí, justo alrededor de esta zona... ¿Mmm?"
+  - o: "I have cross-referenced it with the celestial\nmovements of Jupiter, and the number of holes\nhas increased accordingly."
+    t: "Lo he cotejado con los movimientos celestiales de Júpiter, y el número de agujeros ha aumentado en consecuencia."
+  - o: "If Taisui Xingjun were to awaken, it would\nspell disaster for the entire school..."
+    t: "Si Taisui Xingjun llegara a despertar, supondría el desastre para toda la escuela..."
+  - o: "That is why we must use our power to put a\nstop to it!"
+    t: "¡Por eso debemos usar nuestro poder para detenerlo!"
+  - o: "...May I interject?"
+    t: "...¿Me permites interrumpir?"
+  - o: "I have sensed something... Could I ask for\nyour assistance, both of you?"
+    t: "He percibido algo... ¿Podría pedirles ayuda a ambos?"
+  - o: "This shall allow us to capture Taisui\nXingjun, as Kurotani mentioned."
+    t: "Esto nos permitirá capturar a Taisui Xingjun, tal como mencionó Kurotani."
+  - o: "Following Elizabeth's\ninstructions, we dug a hole\nand set a trap..."
+    t: "Siguiendo las instrucciones\nde Elizabeth, cavamos un hoyo y\ncolocamos una trampa..."
+  - o: "B-But if we disturb the soil like this, won't\nwe awaken Taisui Xingjun...?"
+    t: "¿P-Pero si removemos la tierra de esta forma, no despertaremos a Taisui Xingjun...?"
+  - o: "Not to worry."
+    t: "No hay de qué preocuparse."
+  - o: "...Oho, the presence I detected is drawing\nnearer."
+    t: "...Oh, la presencia que percibí se está acercando."
+  - o: "Now, {{A}}!"
+    t: "¡Ahora, {{A}}!"
+
+    #C1
+  - o: "Aaaaaaahhhh!"
+    t: "¡Aaaaaaahhhh!"
+
+    #C2
+  - o: "Hiyaaaaaaaaah!"
+    t: "¡Hiyaaaaaaaaah!"
+
+  - o: "The trap was sprung! It's...!"
+    t: "¡La trampa se activó! ¡Es...!"
+  - o: "Squeak!"
+    t: "¡Chii!"
+  - o: "Aaaaaaaghh! T-Taisui Xingjun! We're doomed!"
+    t: "¡Aaaaaaaghh! ¡T-Taisui Xingjun! ¡Estamos perdidos!"
+  - o: "No. This is simply a mammal of the order of\nEulipotyphla..."
+    t: "No. Se trata simplemente de un mamífero del orden de los Eulipotyphla..."
+  - o: "In common parlance, it is a mole."
+    t: "En lenguaje común, es un topo."
+  - o: "A m-mole...!? Then the holes I found were..."
+    t: "¡¿U-Un topo...?! Entonces los agujeros que encontré eran..."
+
+    #C1
+  - o: "Mole holes?"
+    t: "¿Madrigueras de topo?"
+
+    #C2
+  - o: "You made a mountain out of this..."
+    t: "Hiciste una montaña de un grano de arena..."
+
+  - o: "Squeak! Squeeeeak!"
+    t: "¡Chii! ¡Chiiii!"
+  - o: "The mole scurried off..."
+    t: "El topo salió escabulléndose..."
+  - o: "Moles can dig up dirt or disturb the roots of\nplants, presenting a nuisance."
+    t: "Los topos pueden remover la tierra o dañar las raíces de las plantas, lo que supone una molestia."
+  - o: "Therefore, your evaluation that the situation\nwould \"spell disaster\" was not mistaken."
+    t: "Por lo tanto, tu valoración de que la situación \"supondría el desastre\" no era errónea."
+  - o: "Oh, I-I see..."
+    t: "Ah, y-ya veo..."
+  - o: "Then in that case, maybe I should bring this\nup with the school, just to be safe..."
+    t: "Entonces, en ese caso, tal vez debería comentarlo en la escuela, por si acaso..."
+  - o: "Ashiya-senpai works hard on these flower\nbeds, after all."
+    t: "Después de todo, Ashiya-senpai se esfuerza mucho con estos parterres."
+  - o: "In any case, I am glad that the matter was\nsettled without incident."
+    t: "En cualquier caso, me alegra que el asunto se haya resuelto sin incidentes."
+  - o: "But, these True Seven Mysteries..."
+    t: "Pero estos Verdaderos Siete Misterios..."
+  - o: "If there were seven, it stands to reason that\nsix more mysteries yet remain in the school."
+    t: "Si son siete, es lógico suponer que aún quedan seis misterios más en la escuela."
+  - o: "{{A}}, shall we delve deeper into the\nunknown together with Lord Kurotani?"
+    t: "{{A}}, ¿nos adentramos más en lo desconocido junto al señor Kurotani?"
+
+    #C1
+  - o: "I thought you'd say that."
+    t: "Sabía que dirías eso."
+
+    #C2 - Eh...
+
+    #C3
+  - o: "Let's solve some mysteries!"
+    t: "¡Resolvamos algunos misterios!"
+
+  - o: "Oh, such stupendous enthusiasm! Bravo!"
+    t: "¡Oh, qué entusiasmo tan estupendo! ¡Que admirable!"
+  - o: "Then I swear, the True Seven Mysteries shall\nbe unraveled by our hands!"
+    t: "¡Entonces lo juro, los Verdaderos Siete Misterios serán desentrañados por nuestras manos!"
+  - o: "This battle to protect the school is one that\nnone other than we Chosen Ones can fight!"
+    t: "¡Esta batalla para proteger la escuela solo podemos librarla nosotros, los Elegidos!"
+  - o: "Yes, I shall fight alongside you as well, and\ndo everything in my power to assist you."
+    t: "Sí, yo también lucharé a tu lado y haré cuanto esté en mi poder para asistirte."
+  - o: "We patrolled the school to\nsolve the rest of the True\nSeven Mysteries..."
+    t: "Patrullamos la escuela para\nresolver el resto de los Verdaderos\nSiete Misterios..."
+  - o: "Elizabeth seemed to greatly\nenjoy every moment..."
+    t: "Elizabeth parecía disfrutar\nenormemente de cada momento..."
+
+  # Encargo 7
+  - o: "I'd like to try a classic post-bath beverage"
+    t: "Me gustaría probar una bebida clásica para después del baño"
+
+  - o: "Go to Yongen-Jaya, and find a \"classic post-bath beverage\" for Elizabeth."
+    t: "Ve a Yongen-Jaya y busca una \"bebida clásica para después del baño\" para Elizabeth."
+
+  - o: "What we seek appears to be intertwined with a\nclassic post-bath beverage."
+    t: "Lo que buscamos parece estar entrelazado con una bebida clásica para después del baño."
+  - o: "After soaking in a hot bath, you down the\ndrink in a single gulp... I'm certain you\nknow what it is that I refer to."
+    t: "Después de sumergirte en un baño caliente, te bebes la bebida de un solo trago... Estoy segura de que sabes a qué me refiero."
+  - o: "Please bring that to me."
+    t: "Por favor, tráemela."
+
+  - o: "I have an idea what the\n\"classic post-bath beverage\"\nElizabeth asked for may be..."
+    t: "Tengo una idea de qué podría\nser la \"bebida clásica para\ndespués del baño\" que\npidió Elizabeth..."
+  - o: "I should go buy it..."
+    t: "Debería ir a comprarla..."
+
+  - o: "Hey, fancy meeting you here. You headed to\nthe bathhouse too?"
+    t: "Vaya, qué sorpresa encontrarte por aquí. ¿Tú también vas a los baños públicos?"
+  - o: "I actually just came out... You can't beat a\nnice soak in a huge bath!"
+    t: "De hecho, acabo de salir... ¡No hay nada como un buen remojo en una bañera enorme!"
+
+    #C1
+  - o: "What do you have after?"
+    t: "¿Qué sueles tomar después?"
+
+    #C2
+  - o: "Any drinks come to mind?"
+    t: "¿Se te ocurre alguna bebida?"
+
+  - o: "Well, it's gotta be... cold milk!"
+    t: "Bueno, tiene que ser... ¡leche fría!"
+  - o: "There's nothing like the taste of an ice-cold\nbottle of milk after a hot bath."
+    t: "No hay nada como el sabor de una botella de leche bien fría tras un baño caliente."
+  - o: "I often drink milk, but if I'm going to the\nbathhouse, I'll usually hold off until then."
+    t: "Suelo beber leche, pero si voy a ir a los baños públicos, normalmente me aguanto hasta entonces."
+  - o: "That way, it tastes even better..."
+    t: "Así sabe todavía mejor..."
+  - o: "Whoops, didn't mean to get carried away\nthere."
+    t: "Ups, no pretendía dejarme llevar así."
+  - o: "Anyways, if you're going to the bathhouse, you\ngotta have milk! And if you're gonna have\nmilk, it's gotta be at the bathhouse!"
+    t: "En fin, si vas a los baños públicos, ¡tienes que beber leche! ¡Y si vas a beber leche, tiene que ser en los baños públicos!"
+  - o: "Kamiyama seems to really love\ndrinking milk at the\nbathhouse..."
+    t: "Parece que a Kamiyama de verdad\nle encanta beber leche en\nlos baños públicos..."
+  - o: "Got it? Milk at the bathhouse... Enjoy!"
+    t: "¿Entendido? Leche en los baños públicos... ¡Que la disfrutes!"
+  - o: "I bought chilled milk at the\nattendant's stand..."
+    t: "Compré leche fría en el\nmostrador de la encargada..."
+  - o: "Okay, now I need to take\nthis chilled milk back to\nElizabeth..."
+    t: "Bien, ahora tengo que llevarle\nesta leche fría a\nElizabeth..."
+
+  - o: "I gave the chilled milk I got\nto Elizabeth..."
+    t: "Le di la leche fría que conseguí a Elizabeth..."
+  - o: "When enjoying a post-bath beverage, I have heard one must strike the appropriate pose."
+    t: "Al disfrutar de una bebida para después del baño, he oído que uno debe adoptar la postura adecuada."
+
+    #C1
+  - o: "Hands on your hips..."
+    t: "Manos en la cintura..."
+
+    #C2
+  - o: "Chest puffed out..."
+    t: "Pecho erguido..."
+
+  - o: "Wonderful. I shall do just that when I visit a public bath myself."
+    t: "Maravilloso. Haré exactamente eso cuando yo misma visite unos baños públicos."
+
+  # Encargo 8
+  - o: "Bring me an eccentric plush toy"
+    t: "Tráeme un peluche excéntrico"
+
+  - o: "Go to Akihabara, and find an \"eccentric plush toy\" for Elizabeth."
+    t: "Ve a Akihabara y busca un \"peluche excéntrico\" para Elizabeth."
+
+  - o: "Our target here seems to be intertwined with\nan eccentric plush toy."
+    t: "Nuestro objetivo aquí parece estar entrelazado con un peluche excéntrico."
+  - o: "I sense there is a rather ironic plush toy\nat the arcade..."
+    t: "Percibo que hay un peluche bastante irónico en el salón recreativo..."
+  - o: "Please win one and bring it to me."
+    t: "Por favor, gana uno y tráemelo."
+  - o: "Elizabeth told me to find an\neccentric plush toy..."
+    t: "Elizabeth me dijo que buscara\nun peluche excéntrico..."
+  - o: "I should head to the arcade..."
+    t: "Debería ir al salón recreativo..."
+
+  - o: "Talk to Mayumi"
+    t: "Habla con Mayumi"
+
+  - o: "You didn't come here to challenge me to a\nmatch, did you?"
+    t: "No viniste aquí para desafiarme a una partida, ¿verdad?"
+
+    #C1
+  - o: "I'm looking for a plushie..."
+    t: "Estoy buscando un peluche..."
+
+    #C2
+  - o: "Seen any strange plushies?"
+    t: "¿Has visto algún peluche extraño?"
+
+  - o: "A plushie, huh...? Don't tell me you're after\nthat new one too!"
+    t: "Un peluche, ¿eh...? ¡No me digas que tú también vas tras ese nuevo!"
+  - o: "You're talking about the Early Bird that just\ncame out today, right?"
+    t: "Hablas del Pájaro Madrugador que acaba de salir hoy, ¿verdad?"
+  - o: "It's an owl, but it's up in the morning...\nIt's so cute! I love it!"
+    t: "Es un búho, pero se levanta por la mañana... ¡Es tan lindo! ¡Me encanta!"
+
+    #C1
+  - o: "That's ironic..."
+    t: "Qué irónico..."
+
+    #C2
+  - o: "Very eccentric..."
+    t: "Muy excéntrico..."
+
+  - o: "Yeah, it's got this offbeat charm."
+    t: "Sí, tiene un encanto algo peculiar."
+  - o: "It's ironic and highly\neccentric. It must be the one\nElizabeth was talking about."
+    t: "Es irónico y muy excéntrico.\nDebe de ser el que\nmencionaba Elizabeth."
+  - o: "Heh, time to show off my skills. I got this!"
+    t: "Je, es hora de lucir mis habilidades. ¡Yo me encargo!"
+  - o: "Mayumi expertly operated the\ncrane game controls and won\nthe plushie in no time..."
+    t: "Mayumi manejó con maestría los\ncontroles de la máquina de gancho\ny ganó el peluche en un abrir y\ncerrar de ojos..."
+  - o: "So this is the Early Bird..."
+    t: "Así que este es el\nPájaro Madrugador..."
+  - o: "Since you're always helping me out, you can\nhave it."
+    t: "Como siempre me estás ayudando, te lo puedes quedar."
+  - o: "I'm gonna go win one for myself now."
+    t: "Ahora voy a ganar uno para mí."
+  - o: "I got the Early Bird from\nMayumi..."
+    t: "Mayumi me dio el\nPájaro Madrugador..."
+  - o: "Time to give this Early Bird\nto Elizabeth..."
+    t: "Es hora de darle este\nPájaro Madrugador a\nElizabeth..."
+  - o: "I gave the Early Bird to\nElizabeth..."
+    t: "Le di el Pájaro Madrugador\na Elizabeth..."
+  - o: "Could you, perhaps... explain to me what\nmakes this eccentric?"
+    t: "¿Podrías, acaso... explicarme qué hace que esto sea excéntrico?"
+
+    #C1
+  - o: "Owls are usually up at night."
+    t: "<size=29>Los búhos suelen estar despiertos por la noche.</size>"
+
+    #C2
+  - o: "They don't wake up early."
+    t: "No suelen madrugar."
+
+  - o: "So perhaps it is a contradiction rooted in\nhuman perception, rather than scientific\nfact... I understand now."
+    t: "Así pues, tal vez se trate de una contradicción arraigada en la percepción humana, más que en un hecho científico... Ahora lo comprendo."
+
+  # Encargo 9
+  - o: "Great Clock's Guidance #3"
+    t: "Guía del Gran Reloj #3"
+
+  - o: "The power of the Great Clock has brought you both to Shibuya. Take a look around."
+    t: "El poder del Gran Reloj los ha traído a ambos a Shibuya. Echen un vistazo."
+
+  - o: "Investigate Shibuya"
+    t: "Investiga Shibuya"
+
+  - o: "Oh? This town looks familiar..."
+    t: "¿Oh? Esta ciudad me resulta familiar..."
+  - o: "I believe this is a place that you showed me\naround earlier."
+    t: "Creo que este es un lugar que ya me mostraste anteriormente."
+  - o: "In that case... do you suppose we should\nsample this town's various facilities once\nmore?"
+    t: "En ese caso... ¿te parece si probamos los distintos establecimientos de esta ciudad una vez más?"
+
+    #C1
+  - o: "Let's check out new places."
+    t: "Echemos un vistazo a lugares nuevos."
+
+    #C2
+  - o: "What haven't we tried yet?"
+    t: "¿Qué aún no hemos probado?"
+
+  - o: "Good thinking. And perhaps we may cross paths\nwith someone else that you know."
+    t: "Buena idea. Y tal vez nos crucemos con alguien más a quien conozcas."
+  - o: "Are there any shops at which we may find one\nof your acquaintances?"
+    t: "¿Existe alguna tienda en la que podamos hallar a alguno de tus conocidos?"
+
+    #C1
+  - o: "It's gotta be..."
+    t: "Tiene que ser..."
+
+    #C2
+  - o: "I think I know a place..."
+    t: "Creo que conozco un lugar..."
+
+  - o: "Go to the bar"
+    t: "Ve al bar"
+
+  - o: "We came to Yumi's bar..."
+    t: "Vinimos al bar de Yumi..."
+  - o: "A quiet establishment, tucked away beneath\nthe streets of a bustling city... A hidden\noasis of sorts."
+    t: "Un establecimiento tranquilo, escondido bajo las calles de una bulliciosa ciudad... Una especie de oasis oculto."
+  - o: "What manner of business is this?"
+    t: "¿De qué clase de negocio se trata?"
+
+    #C1
+  - o: "It's a bar."
+    t: "Es un bar."
+
+    #C2
+  - o: "They serve alcohol."
+    t: "Sirven alcohol."
+
+  - o: "Oh? But {{A}}, to my knowledge, you are\nyet underage..."
+    t: "¿Oh? Pero, {{A}}, que yo sepa, aún eres menor de edad..."
+  - o: "Are you not too young to legally consume\nalcoholic beverages?"
+    t: "¿No eres demasiado joven para consumir bebidas alcohólicas legalmente?"
+
+  - o: "They have non-alcoholic options."
+    t: "Tienen opciones sin alcohol."
+  - o: "One word: Mocktails."
+    t: "<size=26>Solo diré una cosa: cócteles sin alcohol.</size>"
+
+  - o: "I see... So there are also drinks here that\ndo not contain alcohol."
+    t: "Ya veo... Así que aquí también hay bebidas que no contienen alcohol."
+  - o: "In that case, I would like to have some as\nwell. My order shall be..."
+    t: "En ese caso, yo también desearía tomar alguna. Mi pedido será..."
+  - o: "On second inspection, it appears there is no\none tending the bar..."
+    t: "Observándolo mejor, parece que no hay nadie atendiendo la barra..."
+  - o: "If you're looking for Yumi-chan, she went out\nshopping. She should be back soon..."
+    t: "Si buscas a Yumi-chan, salió de compras. Debería regresar pronto..."
+
+    #C1
+  - o: "Chizuko-san!"
+    t: "¡Chizuko-san!"
+
+    #C2
+  - o: "You were back there?"
+    t: "¿Estabas ahí atrás?"
+
+  - o: "What's this? {{A}}-kun, is it? And you\nare...?"
+    t: "¿Qué tenemos aquí? {{A}}-kun, ¿verdad? Y tú... ¿quién eres?"
+  - o: "You may call me Elizabeth."
+    t: "Puedes llamarme Elizabeth."
+  - o: "Today, {{A}} is taking me on a tour around\nthis town..."
+    t: "Hoy, {{A}} me está dando un recorrido por esta ciudad..."
+  - o: "Elizabeth-chan, then. Well, there's a name\nyou don't hear often!"
+    t: "Elizabeth-chan, entonces. ¡Vaya, es un nombre que no se oye a menudo!"
+  - o: "I'm {{A}}. It's nice to meet you."
+    t: "Soy {{A}}. Encantada de conocerte."
+  - o: "It is a pleasure to make your acquaintance."
+    t: "Es un placer conocerte."
+  - o: "From what I gather, it seems that {{A}} is\na regular customer here... Do you come here\ntogether, Ms. {{B}}o?"
+    t: "Por lo que deduzco, parece que {{A}} es un cliente habitual aquí... ¿Vienen juntos, Srta. {{B}}o?"
+  - o: "We do come here together sometimes, but I've\nbeen a regular for a long, long time."
+    t: "A veces venimos juntos, pero yo soy clienta habitual desde hace muchísimo tiempo."
+  - o: "The owner here is a friend from way back. Ah,\nbut they don't actually come to the bar\nvery often."
+    t: "El dueño de aquí es un amigo de hace muchos años. Ah, pero en realidad no viene muy a menudo al bar."
+  - o: "Usually Yumi-chan... the young lady working\nthe bar, she takes care of the place."
+    t: "Normalmente Yumi-chan... la joven que trabaja en el bar, es quien se encarga del local."
+
+    #C1
+  - o: "You said she went shopping?"
+    t: "¿Dijiste que salió de compras?"
+  
+    #C2
+  - o: "Is she out to get supplies?"
+    t: "¿Salió a comprar suministros?"
+
+  - o: "That's right. I guess the delivery was late,\nso she ran out to the supermarket to buy some\nthings."
+    t: "Así es. Supongo que el reparto se retrasó, así que salió corriendo al supermercado a comprar algunas cosas."
+  - o: "There're no other customers besides me right\nnow, so I'm playing bartender for a little\nbit."
+    t: "Ahora mismo no hay más clientes aparte de mí, así que voy a hacer de barman un rato."
+  - o: "But she should be back before long, so we can\njust wait until then."
+    t: "Pero no tardará en volver, así que podemos quedarnos esperando hasta entonces."
+  - o: "Sorry I can't whip up any of Yumi-chan's\nfamous mocktails for you, but I can get you a\nwater or something."
+    t: "Siento no poder prepararte ninguno de los famosos cócteles sin alcohol de Yumi-chan, pero puedo servirte un vaso de agua o algo así."
+  - o: "Thank you very much, Ms. {{A}}o."
+    t: "Muchas gracias, Srta. {{A}}o."
+    
+    #C1 - ¿Qué pasa?
+
+    #C2
+  - o: "Another idea...?"
+    t: "¿Otra idea...?"
+
+  - o: "In the course of my research on this world, I\nhave accumulated some knowledge concerning\n\"bars.\""
+    t: "En el transcurso de mi investigación sobre este mundo, he acumulado ciertos conocimientos acerca de los \"bares\"."
+  - o: "And... there is a certain tradition in which\na customer sitting next to another at a bar\nmay treat them to a drink!"
+    t: "Y... ¡existe cierta tradición en la que un cliente sentado junto a otro en un bar puede invitarle a una bebida!"
+  - o: "It is known as... \"This Round Is On Me\"!"
+    t: "Se la conoce como... ¡\"Esta ronda va por mi cuenta\"!"
+  
+    #C1
+  - o: "Does that count as a tradition?"
+    t: "¿Eso cuenta como una tradición?"
+  
+    #C2
+  - o: "I've heard of that, but..."
+    t: "He oído hablar de eso, pero..."
+
+  - o: "Ahahaha! You're a real funny lady, aren't ya?"
+    t: "¡Ja, ja, ja! Eres una chica muy graciosa, ¿no?"
+  - o: "In that case, allow me to make your dream\ncome true."
+    t: "En ese caso, permíteme hacer realidad tu sueño."
+  - o: "Chizuko poured a glass of\nwater..."
+    t: "Chizuko sirvió un vaso de agua..."
+  - o: "Now then, Elizabeth-chan, have a seat right\nthere. And {{A}}-kun, sit here."
+    t: "Ahora bien, Elizabeth-chan, siéntate justo ahí. Y, {{A}}-kun, tú siéntate aquí."
+  - o: "I sat away from Elizabeth, as\ninstructed..."
+    t: "Me senté apartado de Elizabeth,\ntal como me indicó..."
+  - o: "Young lady, this one's for you..."
+    t: "Señorita, esto es para ti..."
+  - o: "...Oh, what is this?"
+    t: "...Oh, ¿qué es esto?"
+  - o: "It's our finest mineral water from the\ngentleman over there."
+    t: "Es nuestra mejor agua mineral, cortesía del caballero de allí."
+
+    #C1
+  - o: "That's just tap water!"
+    t: "¡Pero si es solo agua del grifo!"
+  
+    #C2
+  - o: "I didn't even pay for it!"
+    t: "¡Ni siquiera la he pagado!"
+
+  - o: "Don't sweat the small stuff, kid. It's all\nabout the intention."
+    t: "No te agobies por pequeñeces, chico. Lo que importa es la intención."
+  - o: "Well, you certainly did fulfill a dream for\nme. Thank you very much, Ms. {{A}}o."
+    t: "Bueno, sin duda has hecho realidad un sueño para mí. Muchas gracias, Srta. {{A}}o."
+  - o: "Haha, if I could help out such a cute young\nlady, that's more than enough for this old\nbat!"
+    t: "Ja, ja, si pude ayudar a una jovencita tan linda, ¡a esta vieja le basta y le sobra!"
+  - o: "...Well, if Yumi-chan makes it back, then\nI'll have to treat you two properly."
+    t: "...Bueno, si Yumi-chan vuelve, tendré que invitarlos a los dos como es debido."
+  - o: "Knowing her, I'm sure she'll put everything\nshe's got into making a mocktail like you've\nnever had before!"
+    t: "Conociéndola, ¡estoy segura de que pondrá todo su empeño en preparar un cóctel sin alcohol como nunca antes hayas probado!"
+  - o: "Hmhm, I look forward to it."
+    t: "Je, je, lo aguardo con ilusión."
+  - o: "By the way, Ms. {{A}}o..."
+    t: "Por cierto, Srta. {{A}}o..."
+  - o: "I surmise that you possess a bountiful wealth\nof life experience."
+    t: "Deduzco que posees una vasta experiencia vital."
+  - o: "If it's not too much to ask, could you tell\nme more about yourself?"
+    t: "Si no es mucho pedir, ¿podrías hablarme más sobre ti?"
+  - o: "You really want to hear about an old lady\nlike me? I'm afraid it might not be as\ninteresting as you hope."
+    t: "¿De verdad quieres oír hablar de una anciana como yo? Me temo que no será tan interesante como esperas."
+  - o: "Our meeting here was nothing less than fate.\nPlease, I would like to hear whatever you\nhave to tell."
+    t: "Nuestro encuentro aquí ha sido obra del destino. Por favor, me gustaría escuchar cuanto tengas que contarme."
+  - o: "While I know a great many things, I have very\nlittle in the way of real-life experience."
+    t: "Aunque sé muchísimas cosas, tengo muy poca experiencia en la vida real."
+  - o: "There is much I would like to learn from one\nwith a long life and a wealth of experience\nsuch as yourself..."
+    t: "Hay mucho que me gustaría aprender de alguien con una vida tan larga y tanta experiencia como la tuya..."
+  - o: "Even if you are a cognitive being..."
+    t: "Aunque seas un ser cognitivo..."
+  - o: "If I can better my understanding of humans,\nperhaps I will be able to discern what lies\nahead..."
+    t: "Si logro comprender mejor a los humanos, tal vez pueda discernir lo que aguarda más adelante..."
+  - o: "Kid, some things are better left unsaid."
+    t: "Niños, hay cosas que es mejor no decir."
+  - o: "My life story isn't anything all that\ninteresting... but it was exciting enough for\nme, at least."
+    t: "La historia de mi vida tampoco es gran cosa... pero para mí, al menos, fue bastante emocionante."
+  - o: "If Elizabeth-chan here thinks it's worth\nlistening to, then I'm more than happy to\noblige."
+    t: "Si Elizabeth-chan cree que vale la pena escucharla, estaré encantada de complacerla."
+  - o: "I truly appreciate it, Ms. {{A}}o..."
+    t: "De verdad te lo agradezco, Srta. {{A}}o..."
+  - o: "Well, for starters... I have to tell you\nabout my granddaughter. Her name's Manaka,\nand she's the sweetest girl..."
+    t: "Bueno, para empezar... tengo que hablarte de mi nieta. Se llama Manaka y es la chica más dulce..."
+  - o: "Chizuko talked to us until\nYumi came back..."
+    t: "Chizuko estuvo charlando con\nnosotros hasta que\nregresó Yumi..."
+  - o: "Elizabeth listened intently,\nnodding along to everything\nthat she said..."
+    t: "Elizabeth escuchaba con atención,\nasintiendo a todo\nlo que decía..."
+
+  # Encargo 10
+
+  - o: "Bring me a rare fish"
+    t: "Tráeme un pez raro"
+
+  - o: "Go to Ichigaya, and find a \"rare fish\" for Elizabeth."
+    t: "Ve a Ichigaya y busca un \"pez raro\" para Elizabeth."
+
+  - o: "...I sense something."
+    t: "...Percibo algo."
+  - o: "It seems to be intermingled with a certain\n\"rare fish\" that can be found in this city."
+    t: "Parece estar entrelazado con cierto \"pez raro\" que puede hallarse en esta ciudad."
+
+  - o: "Go to the Fishing Pond"
+    t: "Ve al Estanque de Pesca"
+
+  - o: "Elizabeth asked me to find a\nrare fish..."
+    t: "Elizabeth me pidió que encontrara\nun pez raro..."
+  - o: "Maybe I'll be able to\ncatch it here..."
+    t: "Tal vez pueda pescarlo aquí..."
+  - o: "Oh, is that you, {{A}}-chan?"
+    t: "Oh, ¿eres tú, {{A}}-chan?"
+  - o: "Tomiyama-san!?"
+    t: "¡¿Tomiyama-san?!"
+  - o: "Well, I caught a TV special about this place yesterday,\nand it made me wanna swing by\nfor old time's sake."
+    t: "Bueno, ayer vi un especial de televisión sobre este lugar y me entraron ganas de pasarme por los viejos tiempos."
+  - o: "I used to come to this fishing pond back in\nmy school days..."
+    t: "Solía venir a este estanque de pesca en mis tiempos de estudiante..."
+  - o: "I even went on a date here with my hubby!\nHehe, I still remember it even now..."
+    t: "¡Incluso tuve una cita aquí con mi esposo! Je, je, todavía me acuerdo..."
+  - o: "Now, my hubby can be a little, uh... clumsy\nand unreliable at times..."
+    t: "A ver, mi esposo a veces puede ser un poco, eh... torpe y poco confiable..."
+  - o: "But let me tell you, when he hooked that\nbig fish and reeled it in with all his might,\nhe made it look so easy!"
+    t: "Pero déjame decirte que, cuando enganchó aquel pez enorme y lo sacó del agua con todas sus fuerzas, ¡lo hizo parecer tan fácil!"
+  - o: "I was totally surprised! That's when I knew\nhe was a real man after all!"
+    t: "¡Me quedé totalmente sorprendida! ¡Ahí fue cuando supe que, después de todo, era todo un hombre!"
+  - o: "And then I'll never forget what happened\nnext..."
+    t: "Y jamás olvidaré lo que ocurrió después..."
+  - o: "Oh, look at me blabbing away! You came here\nto fish, didn't you?"
+    t: "¡Ay, mírame, hablando por los codos! Tú viniste aquí a pescar, ¿verdad?"
+  - o: "What were you hoping to catch?"
+    t: "¿Qué esperabas pescar?"
+
+    #C1
+  - o: "Something rare..."
+    t: "Algo raro..."
+
+    #C2
+  - o: "There's some rare fish..."
+    t: "Hay cierto pez raro..."
+
+  - o: "Oh, yeah! They do occasionally have rare fish\nswimming in the ponds. I should ask my hubby\nto catch me one too!"
+    t: "¡Ah, sí! De vez en cuando hay peces raros nadando en los estanques. ¡Debería pedirle a mi esposo que me pesque uno a mí también!"
+  - o: "I went fishing with Tomiyama,\nand caught a rare fish..."
+    t: "Fui a pescar con Tomiyama y\natrapé un pez raro..."
+  - o: "Oh, yeah! You reeled in a good one!"
+    t: "¡Vaya, sí! ¡Sacaste uno buenísimo!"
+  - o: "Let's take a picture... Yeah, hold it up like\na real fisherman! Okay, say cheese!"
+    t: "Tomemos una foto... ¡Eso, sostenlo como un pescador de verdad! ¡Listo, di whisky!"
+  - o: "Rock on!"
+    t: "¡Genial!"
+  - o: "I should take it back to\nElizabeth..."
+    t: "Debería llevárselo a Elizabeth..."
+  - o: "I gave the rare fish I caught\nto Elizabeth..."
+    t: "Le di el pez raro que pesqué\na Elizabeth..."
+  - o: "Once again, you have completed the request.\nAnd yet..."
+    t: "Una vez más, has cumplido con el encargo. Y aun así..."
+  - o: "The fishing pond... A fascinating location.\nIf I could leave this spot, I would have\nliked to join you."
+    t: "El estanque de pesca... Un lugar fascinante. Si pudiera abandonar este sitio, me habría gustado acompañarte."
+
+    #C1
+  - o: "Next time for sure."
+    t: "La próxima vez sin falta."
+
+    #C2
+  - o: "Let's go after we escape."
+    t: "<size=28>Vayamos después de que escapemos.</size>"
+
+  - o: "Hmhm, yes, you are quite right. This is not\nnecessarily the only opportunity..."
+    t: "Je, je, sí, tienes toda la razón. Esta no es necesariamente la única oportunidad..."
+
+    #C1
+  - o: "Should we invite Makoto?"
+    t: "¿Deberíamos invitar a Makoto?"
+    
+    #C2
+  - o: "The three of us should all go!"
+    t: "¡Deberíamos ir los tres juntos!"
+
+  - o: "Yes... indeed. We should certainly... all go\ntogether."
+    t: "Sí... en efecto. Sin duda deberíamos... ir todos juntos."
+  - o: "When that day comes, I would very much like\nto catch such a rare fish myself."
+    t: "Cuando llegue ese día, me encantaría pescar un pez tan raro yo misma."
+  - o: "I made a promise to go fishing\nwith Elizabeth..."
+    t: "Le hice a Elizabeth la promesa\nde ir a pescar..."
+
+  # Encargo 11
+
+  - o: "Bring me something to build one's body"
+    t: "Tráeme algo para fortalecer el cuerpo"
+
+  - o: "Go to Yongen-Jaya, and find \"something to build one's body\" for Elizabeth."
+    t: "Ve a Yongen-Jaya y busca \"algo para fortalecer el cuerpo\" para Elizabeth."
+
+  - o: "What we seek appears to be intertwined with\nsomething to build one's body."
+    t: "Lo que buscamos parece estar entrelazado con algo para fortalecer el cuerpo."
+  
+  - o: "I sense that someone might have brought such\nan item to the recycle shop..."
+    t: "Percibo que alguien podría haber llevado un objeto así a la tienda de reciclaje..."
+  - o: "Please retrieve it, and bring it to me."
+    t: "Por favor, recupéralo y tráemelo."
+
+  - o: "The current mission target is in\n<color=#FF423F>Yongen-Jaya</color>.\nDo you want to head there now?"
+    t: |-
+      El objetivo de la misión actual está en
+      <color=#FF423F>Yongen-Jaya</color>.
+      ¿Quieres dirigirte allí ahora?
+
+  - o: "Elizabeth told me to find\nsomething to build one's\nbody..."
+    t: "Elizabeth me dijo que buscara\nalgo para fortalecer\nel cuerpo..."
+
+  - o: "Talk to Natsukawa"
+    t: "Habla con Natsukawa"
+
+  - o: "Did you come to buy something?"
+    t: "¿Viniste a comprar algo?"
+
+    #C1
+  - o: "Body-building equipment..."
+    t: "Equipo de musculación..."
+
+    #C2
+  - o: "I'm looking for exercise gear..."
+    t: "Estoy buscando artículos de ejercicio..."
+
+  - o: "Oh, really? Well, perfect timing..."
+    t: "¿Ah, sí? Bueno, llegas en el momento justo..."
+  - o: "I came here to sell something I\nimpulse-bought online, and it just so happens\nto be fitness equipment."
+    t: "Vine a vender algo que compré por impulso en internet, y da la casualidad de que es equipo de entrenamiento."
+  - o: "It's an extremely heavy-duty binder. The\nclamps are so tight that it takes a great\ndeal of force to put paper into it."
+    t: "Es una carpeta sumamente resistente. Las pinzas aprietan tanto que hace falta mucha fuerza para poder meter hojas en ella."
+  - o: "Using this binder doubles as muscle\ntraining... That's how it was advertised, at\nleast."
+    t: "Usar esta carpeta sirve a la vez como entrenamiento muscular... Al menos así era como la anunciaban."
+  - o: "But I don't actually have any need for a\nbinder. You're a student, so maybe you'd get\nmore use out of it."
+    t: "Pero la verdad es que yo no necesito una carpeta. Tú eres estudiante, así que tal vez le saques más provecho."
+
+    #C1
+  - o: "Really? I can have it?"
+    t: "¿En serio? ¿Me la puedo quedar?"
+  
+    #C2
+  - o: "What do I owe you?"
+    t: "¿Cuánto te debo?"
+
+  - o: "No need to pay me. You can just take it. I\nwas about to get rid of it, anyway."
+    t: "No hace falta que me pagues. Quédatela sin más. De todos modos, ya iba a deshacerme de ella."
+  - o: "In fact, I'd be happy if you took it."
+    t: "De hecho, me alegraría que te la llevaras."
+  - o: "Natsukawa gave me the\nbodybuilding binder...!"
+    t: "¡Natsukawa me dio la carpeta\nde musculación...!"
+  - o: "It's heavy enough to count as\nan arm workout..."
+    t: "Es lo bastante pesada como\npara contar como un\nentrenamiento de brazos..."
+  - o: "You're always helping me out. It's the least\nI can do."
+    t: "Siempre me estás ayudando. Es lo menos que puedo hacer."
+  - o: "It's really heavy, so be careful on your way\nhome. I wouldn't want to drop it on my\nfoot..."
+    t: "Es pesadísima, así que ten cuidado de camino a casa. No querría que se me cayera en un pie..."
+  - o: "Well, I think I'm gonna jog home. That'll\ncount as my exercise for the day."
+    t: "Bueno, creo que me iré trotando a casa. Eso contará como mi ejercicio del día."
+  - o: "I should give the bodybuilding\nbinder from Natsukawa to\nElizabeth..."
+    t: "Debería darle a Elizabeth la\ncarpeta de musculación que me\ndio Natsukawa..."
+  - o: "I gave the bodybuilding binder\nI got to Elizabeth..."
+    t: "Le di a Elizabeth la carpeta\nde musculación que\nconseguí..."
+  - o: "This binder... It feels quite convenient. I'm\ncertain I will get plenty of use out of this."
+    t: "Esta carpeta... Resulta bastante práctica. Estoy segura de que le sacaré mucho provecho."
+
+    #C1
+  - o: "Isn't it heavy...?"
+    t: "¿No es pesada...?"
+
+    #C2
+  - o: "How are you holding it like that?"
+    t: "¿Cómo puedes sostenerla así?"
+
+  - o: "You are concerned about the weight? It is\nquite durable and sturdy. Clearly a useful\nproduct."
+    t: "¿Te preocupa el peso? Es bastante duradera y robusta. Sin duda, es un producto muy útil."
+
+  # Encargo 12
+  - o: "I'd like to try something crispy and juicy"
+    t: "Me gustaría probar algo crujiente y jugoso"
+
+  - o: "Go to Shinjuku, and find something \"crispy and juicy\" for Elizabeth."
+    t: "Ve a Shinjuku y busca algo \"crujiente y jugoso\" para Elizabeth."
+
+  - o: "What we seek appears to be intertwined with\nsomething crispy and juicy."
+    t: "Lo que buscamos parece estar entrelazado con algo crujiente y jugoso."
+  - o: "It would appear to be made with ground meat."
+    t: "Al parecer, está elaborado con carne picada."
+  - o: "Please acquire this item and bring it to me."
+    t: "Por favor, consíguelo y tráemelo."
+
+  - o: "The current mission target is in\n<color=#FF423F>Shinjuku</color>.\nDo you want to head there now?"
+    t: |-
+      El objetivo de la misión actual está en
+      <color=#FF423F>Shinjuku</color>.
+      ¿Quieres dirigirte allí ahora?
+
+  - o: "Elizabeth told me to find\nsomething crispy and juicy..."
+    t: "Elizabeth me dijo que buscara\nalgo crujiente y jugoso..."
+
+  - o: "Talk to Ichigo"
+    t: "Habla con Ichigo"
+  - o: "Huh? Huwawawawa...! Is that my prince I see!?"
+    t: "¿Eh? ¡Huwawawawa...! ¡¿Es a mi príncipe a quien veo?!"
+  - o: "To find each other in the sprawling streets\nof Tokyo with no plan or promise... We are\ntruly bound by fate!"
+    t: "Encontrarnos en las vastas calles de Tokio sin ningún plan ni promesa... ¡Estamos verdaderamente unidos por el destino!"
+
+    #C1
+  - o: "Perfect timing..."
+    t: "Llegas en el momento justo..."
+
+    #C2
+  - o: "Could I ask you something...?"
+    t: "¿Podría preguntarte algo...?"
+
+  - o: "Huh? Oh, uh... sure... Ichigo can help\nwith... whatever you need..."
+    t: "¿Eh? Ah, eh... claro... Ichigo puede ayudarte con... lo que necesites..."
+  - o: "I asked Ichigo where to find\nsomething crispy and juicy..."
+    t: "Le pregunté a Ichigo dónde\nencontrar algo crujiente\ny jugoso..."
+  - o: "Oh... That's got to be the Beef Cutlet from\nMidnight Moo!"
+    t: "Oh... ¡Eso tiene que ser el filete de ternera empanado de Midnight Moo!"
+  - o: "The ultimate in both crispiness and\njuiciness... In fact, Ichigo was just on her\nway to get some too!"
+    t: "Lo máximo tanto en lo crujiente como en lo jugoso... ¡De hecho, Ichigo justo iba de camino a comprar un poco también!"
+
+    #C1
+  - o: "Where's the shop?"
+    t: "¿Dónde está la tienda?"
+
+    #C2
+  - o: "Let's go buy some!"
+    t: "¡Vamos a comprar un poco!"
+
+  - o: "Hehehe... Allow me to be your Ichi-guide.\nI'll lead the way!"
+    t: "Je, je, je... Permíteme ser tu Ichi-guía. ¡Yo te muestro el camino!"
+
+  - o: "Today, I shall be my prince's magical pumpkin\ncarriage!"
+    t: "¡Hoy seré el carruaje mágico de calabaza de mi príncipe!"
+  - o: "Ichigo showed me the way to\nMidnight Moo..."
+    t: "Ichigo me mostró el camino\nhacia Midnight Moo..."
+  - o: "I got a beef cutlet...!"
+    t: "¡Conseguí un filete de ternera empanado...!"
+  - o: "I wish I could stay to enjoy this magical\nmeat cutlet moment with my prince, but I have\na lesson today..."
+    t: "Desearía poder quedarme a disfrutar este momento mágico del filete empanado junto a mi príncipe, pero hoy tengo clase..."
+  - o: "But with this cutlet, Ichigo's ready to do\nher best! ♪"
+    t: "¡Pero con este filete empanado, Ichigo está lista para darlo todo! ♪"
+  - o: "Bye-bye, kyun!"
+    t: "¡Adiósito, Adiósito, kyun!"
+  - o: "I should give this beef cutlet\nto Elizabeth..."
+    t: "Debería darle este filete\nde ternera empanado\na Elizabeth..."
+  - o: "I gave the beef cutlet I got\nto Elizabeth..."
+    t: "Le di el filete de ternera empanado que conseguí a Elizabeth..."
+  - o: "Such a savory, enticing aroma... My stomach\nmay start to rumble at any moment."
+    t: "Qué aroma tan sabroso y tentador... Puede que me empiece a rugir el estómago en cualquier momento."
+
+    #C1
+  - o: "It's from the meat."
+    t: "Es por la carne."
+
+    #C2
+  - o: "It's from the oil."
+    t: "Es por el aceite."
+
+  - o: "I see, it is the scent that whets one's\nappetite... I understand now."
+    t: "Ya veo, se trata del aroma que abre el apetito... Ahora lo comprendo."
+
+    # Final
+  - o: "The clock's hands are now\npointing at 12..."
+    t: "Las manecillas del reloj\nmarcan ahora las 12..."
+  - o: "Have we finally finished...?"
+    t: "¿Por fin hemos terminado...?"
+
+  - o: "Thanks to your efforts, it appears we have\ngathered enough energy to operate the Great\nClock."
+    t: "Gracias a tus esfuerzos, parece que hemos reunido suficiente energía para hacer funcionar el Gran Reloj."
+
+    #C1 - ¡Sí!
+
+    #C2
+  - o: "It was a long road..."
+    t: "Ha sido un largo camino..."
+
+  - o: "Hmhm. With this, we should be able to escape\nfrom this place."
+    t: "Hmhm. Con esto, deberíamos poder escapar de este lugar."
+  - o: "Not to mention, with the great number of\nitems you brought me..."
+    t: "Por no mencionar que, con la gran cantidad de objetos que me has traído..."
+  - o: "...I have managed to deepen my understanding\nof the world you live in, at least somewhat."
+    t: "...he logrado profundizar, al menos un poco, en mi comprensión del mundo en el que vives."
+  - o: "It is truly a pity that I was not able to\naccompany you and see these places with my\nown eyes..."
+    t: "Es una verdadera lástima que no haya podido acompañarte y ver estos lugares con mis propios ojos..."
+  - o: "...but I look forward to more opportunities\nto do so in the future."
+    t: "...pero aguardo con ilusión nuevas oportunidades para hacerlo en el futuro."
+  - o: "And when that time comes, I would greatly\nappreciate it if you could be my escort once\nmore."
+    t: "Y cuando llegue ese momento, te agradecería enormemente que fueras mi guía una vez más."
+
+    #C1 - Por supuesto.
+
+    #C2
+  - o: "I'll take you everywhere!"
+    t: "¡Te llevaré a todas partes!"
+
+  - o: "Now, once more... I shall activate the Great\nClock."
+    t: "Ahora, una vez más... activaré el Gran Reloj."
+  - o: "Elizabeth extended her hand\ntowards the Great Clock...!"
+    t: "¡Elizabeth extendió su mano\nhacia el Gran Reloj...!"
+
+  - o: "Explore Iwatodai Strip Mall"
+    t: "Explora el Centro Comercial de Iwatodai"
+
+
 
   # ==========================================
   # Eventos
@@ -1611,6 +3404,11 @@ entradas:
   - o: "Final damage increased!"
     t: "¡El daño final aumentó!"
 
+  - o: "Wyrmscale"
+    t: "Escama de Wyrm"
+  - o: "While this effect is active, greatly decrease final damage taken."
+    t: "Mientras este efecto esté activo, disminuye considerablemente el daño final recibido."
+
   - o: "<color=#FF0000>Fafnir</color> lost all Wyrmscale stacks, and fell asleep..."
     t: "<color=#FF0000>Fafnir</color> perdió todas las acumulaciones de Escama de Wyrm y se quedó dormido..."
   - o: "W<color=#000000>y</color>rmscale"
@@ -1621,6 +3419,24 @@ entradas:
     t: "R<color=#000000>u</color>gido del Wyrm"
   - o: "<color=#FF0000>Right Hand of Hindrance</color> is about to flee..."
     t: "<color=#FF0000>Mano Derecha del Estorbo</color> está a punto de huir..."
+
+  - o: "Right Hand of Hindrance"
+    t: "Mano Derecha del Obstáculo"
+  - o: "W<color=#000000>y</color>rm's Treasure"
+    t: "T<color=#000000>e</color>soro de Wyrm"
+  - o: "Gained Wyrm's Treasure Hoard!"
+    t: "¡Obtuviste el Botín del Tesoro de Wyrm!"
+
+  - o: "Wyrm's Asterism"
+    t: "Asterismo de Wyrm"
+
+  - o: "Otherworldly Shadow: Half Moon"
+    t: "Sombra de Otro Mundo: Media Luna"
+  - o: "Otherworldly Shadow: Crescent Moon"
+    t: "Sombra de Otro Mundo: Luna Creciente"
+  - o: "Otherworldly Shadow: New Moon"
+    t: "Sombra de Otro Mundo: Luna Nueva"
+
 
 
   #- Objetos de Evento
@@ -1644,6 +3460,16 @@ entradas:
   - o: "Christmas Elizabeth Avatar"
     t: "Avatar de Elizabeth Navideña"
 
+  - o: "Shimmering Miracle"
+    t: "Milagro Resplandeciente"
+  - o: "Collect 100 Celebratory Poppers from Half-Year Anniversary event."
+    t: "Reúne 100 Lanzaconfetis de celebración del evento del Aniversario de Medio Año."
+
+  - o: "Wishing Tree"
+    t: "Árbol de los Deseos"
+  - o: "Used to decorate your room."
+    t: "Se usa para decorar tu habitación."
+
   #- Tutorial
   - o: "Visions in Velvet"
     t: "Visiones en Terciopelo"
@@ -1661,13 +3487,19 @@ entradas:
   - r: '^Clear chapter (\d+) of Crushing Blade \((\d+)/(\d+)\)$'
     t: "Completa el capítulo $1 de Hoja Aplastante ($2/$3)"
 
-  ## Wonder-ful Chrismatime 
+  ## Wonder-llosa Navidad 
   - o: "Select 1."
     t: "Selecciona 1."
   - r: '^Rewards will be sent when Total reaches (\d+)\.$'
     t: "Las recompensas se enviarán cuando el Total llegue a $1."
   - o: "Collect ornaments and decorate your Christmas tree!"
     t: "¡Reúne adornos y decora tu árbol de Navidad!"
+
+  - o: "Receive Christmas Tree"
+    t: "Recibir Árbol de Navidad"
+  - o: "The Wishing Tree will be created using the current design.\nAfter creating your tree, it can be placed in your home.\nPlease note, you can only create one tree during the event."
+    t: "El Árbol de los Deseos se creará con el diseño actual.\nTras crear tu árbol, podrás colocarlo en tu hogar.\nTen en cuenta que solo puedes crear un árbol durante el evento."
+
     # --- Objeto de Evento ---
   - o: "Christmas Snow Globe"
     t: "Esfera de Nieve Navideña"
@@ -1787,6 +3619,9 @@ entradas:
     t: "Boleto de Intercambio Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
   - o: "Special Invitation Ticket 2\nObtainable from 1.5 Year Anniversary Present. Can be exchanged for various items at the Exchange Shop."
     t: "Boleto de Invitación Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
+  - o: "Celebratory Popper\nParticipate in an event."
+    t: "Lanzaconfetis de celebración\nParticipa en un evento."
+
   - o: "Special Exchange Ticket 2"
     t: "Boleto de Canje Especial 2"
   - o: "Special Invitation Ticket 2"
@@ -1891,10 +3726,10 @@ entradas:
   - o: "1.5 Year Anniversary"
     t: "1.5 Aniversario"
   - o: "<color=#0F69CA><size=36>Half-Year Anniversary</size></color>\n\nClear event missions and collect the event item, Celebratory Poppers, in order to earn various rewards.\nRewards include Meta Jewels, Fortune Revelations, Sticker Packs, and the Shimmering Miracle badge.\n\nYou can share the Sticker Packs you’ve obtained via the Stickers feature.\nYou may send up to 5 packs per day in the chat, and when claiming a Sticker Pack, you will receive one sticker from a variety of available designs!\nYou can claim a maximum of 5 packs per day.\nCollecting stickers earns you rewards, and if you collect them all, you will receive an Anni 5★ Cognitite Case, which allows you to choose a Cognitite for a specific Phantom Thief.\n\nAdditionally, the Rewind feature is now available, allowing you to look back on your in-game feats. If you view your Rewind until the end and share it, you can earn Meta Jewels and a special Time Flies frame."
-    t: "<color=#0F69CA><size=36>Aniversario de Medio Año</size></color>\n\nCompleta las misiones del evento y recolecta el objeto del evento, Lanzaconfetis festivos, para ganar diversas recompensas.\nLas recompensas incluyen Meta Gemas, Revelaciones de Fortuna, Paquetes de stickers y la insignia Milagro Destellante.\n\nPuedes compartir los Paquetes de stickers que hayas obtenido mediante la función Stickers.\nPuedes enviar hasta 5 paquetes al día en el chat, ¡y al reclamar un Paquete de stickers, recibirás un sticker de entre una variedad de diseños disponibles!\nPuedes reclamar un máximo de 5 paquetes al día.\nColeccionar stickers te otorga recompensas, y si los reúnes todos, recibirás un Estuche de Cognición de 5★ de Aniversario, que te permite elegir una Cognición para un Ladrón Fantasma específico.\n\nAdemás, ya está disponible la función Rewind, que te permite repasar tus hazañas en el juego. Si ves tu Rewind hasta el final y lo compartes, podrás ganar Meta Gemas y un marco especial El Tiempo Vuela."
+    t: "<color=#0F69CA><size=36>Aniversario de Medio Año</size></color>\n\nCompleta las misiones del evento y recolecta el objeto del evento, Lanzaconfetis de celebración, para ganar diversas recompensas.\nLas recompensas incluyen Meta Gemas, Revelaciones de Fortuna, Paquetes de stickers y la insignia Milagro Destellante.\n\nPuedes compartir los Paquetes de stickers que hayas obtenido mediante la función Stickers.\nPuedes enviar hasta 5 paquetes al día en el chat, ¡y al reclamar un Paquete de stickers, recibirás un sticker de entre una variedad de diseños disponibles!\nPuedes reclamar un máximo de 5 paquetes al día.\nColeccionar stickers te otorga recompensas, y si los reúnes todos, recibirás un Estuche de Cognición de 5★ de Aniversario, que te permite elegir una Cognición para un Ladrón Fantasma específico.\n\nAdemás, ya está disponible la función Rewind, que te permite repasar tus hazañas en el juego. Si ves tu Rewind hasta el final y lo compartes, podrás ganar Meta Gemas y un marco especial El Tiempo Vuela."
 
   - o: "<color=#0F69CA><size=36>Most Wanted Idol Contract: Woman in Blue</size></color>\n\nThis is your chance to get the exclusive 5★ Elizabeth!\nYou can also get her exclusive 5★ weapon Ultramarine Path in Silent Pistol Arms Deals!\n\nElizabeth is a 5★ Almighty Virtuoso.\nAt the start of the turn, Elizabeth can draw Persona cards, and use them to deal damage of various attribute types to foes, and also gain Elements of the corresponding attribute.\nBy collecting a certain lineup of Elements, she can deal bonus Almighty damage, as well as grant skill amplification, healing, and a variety of other useful buffs to the party.\nAlso, just by obtaining Elizabeth, the protagonist's skill levels will increase.\n\nWhen equipped with her 5★ weapon Ultramarine Path, her critical rate increases, and her allies' critical damage is buffed as well.\nElizabeth knows several effective ways of inflicting pain, and is ready to assist all distinguished guests of the Velvet Room in any way she can.\n\nAlso, from the version 4.14.0 update, the Targeted draw system has been added to Silent Pistol Arms Deals.\nThe previous draw system has been renamed to Chance arms deals.\nFor more details on each draw system, press [Info] on the Arms Deals screen.\n*The Most Wanted weapons among the 3 weapons you select in Chance Arms Deals will be the same as in Targeted Arms Deals."
-    t: "<color=#0F69CA><size=36>Contrato de Idol Más Buscada: Dama de Azul</size></color>\n\n¡Esta es tu oportunidad de obtener a la exclusiva Elizabeth de 5★!\n¡También puedes conseguir su arma exclusiva de 5★, Senda Ultramar, en Trato de Armas de Pistola Silenciosa!\n\nElizabeth es una Virtuosa Todopoderoso de 5★.\nAl inicio del turno, Elizabeth puede robar cartas de Persona, usarlas para infligir daño de varios tipos de atributos a los enemigos y obtener Elementos del atributo correspondiente.\nAl reunir una combinación específica de Elementos, puede infligir daño Todopoderoso adicional, además de otorgar amplificación de habilidades, curación y otras mejoras útiles al equipo.\nAdemás, con solo obtener a Elizabeth, aumentarán los niveles de habilidad del protagonista.\n\nAl equipar su arma de 5★, Senda Ultramar, aumenta su probabilidad crítica y también se potencia el daño crítico de sus aliados.\nElizabeth conoce varias formas eficaces de infligir dolor y está lista para asistir de cualquier manera posible a todos los distinguidos invitados de la Habitación Terciopelo.\n\nAsimismo, a partir de la actualización 4.14.0, se ha añadido el sistema de obtención Dirigido a Trato de Armas de Pistola Silenciosa.\nEl sistema anterior ha pasado a llamarse Trato de Armas Aleatorio.\nPara más detalles sobre cada sistema, presiona [Info] en la pantalla de Trato de Armas.\n*Las armas Más Buscadas entre las 3 armas que selecciones en Trato de Armas Aleatorio serán las mismas que en Trato de Armas Dirigido."
+    t: "<color=#0F69CA><size=36>Contrato de Idol Más Buscada: Mujer de Azul</size></color>\n\n¡Esta es tu oportunidad de obtener a la exclusiva Elizabeth de 5★!\n¡También puedes conseguir su arma exclusiva de 5★, Senda Ultramar, en Trato de Armas de Pistola Silenciosa!\n\nElizabeth es una Virtuosa Todopoderoso de 5★.\nAl inicio del turno, Elizabeth puede robar cartas de Persona, usarlas para infligir daño de varios tipos de atributos a los enemigos y obtener Elementos del atributo correspondiente.\nAl reunir una combinación específica de Elementos, puede infligir daño Todopoderoso adicional, además de otorgar amplificación de habilidades, curación y otras mejoras útiles al equipo.\nAdemás, con solo obtener a Elizabeth, aumentarán los niveles de habilidad del protagonista.\n\nAl equipar su arma de 5★, Senda Ultramar, aumenta su probabilidad crítica y también se potencia el daño crítico de sus aliados.\nElizabeth conoce varias formas eficaces de infligir dolor y está lista para asistir de cualquier manera posible a todos los distinguidos invitados de la Habitación Terciopelo.\n\nAsimismo, a partir de la actualización 4.14.0, se ha añadido el sistema de obtención Dirigido a Trato de Armas de Pistola Silenciosa.\nEl sistema anterior ha pasado a llamarse Trato de Armas Aleatorio.\nPara más detalles sobre cada sistema, presiona [Info] en la pantalla de Trato de Armas.\n*Las armas Más Buscadas entre las 3 armas que selecciones en Trato de Armas Aleatorio serán las mismas que en Trato de Armas Dirigido."
 
     #Nuevos Articulos
   - o: "<color=#0F69CA><size=36>New Sets Added for the 1.5 Year Anniversary</size></color>\n\nTo commemorate the 1.5 Year Anniversary, new sets are now on sale!\nCheck out the Anni Ticket Set, which includes Platinum Tickets, and the Anni Milicoin Set, which includes Platinum Milicoins.\nPurchase Rewards are also available now. Various exclusive sets, such as the Anni Ticket Set, include Marthym's Stamps as a bonus.\n*For more details on these items, please check the Set Details screen for each set.\n\n<color=#FFD145>Purchase Rewards</color>\nCollect Marthym's Stamps and exchange them for fabulous rewards such as Reward 5★ Weapon Case 5, which allows you to select from a range of exclusive 5★ weapons, and Skill Card Select Box 2, which allows you to select from a range of skill cards, including the new skill card, Deconstruct."
@@ -1927,13 +3762,17 @@ entradas:
     t: "¡Elizabeth de 5★ está en la lista de los Más Buscados! Presiona [Info] para más detalles."
     
   - r: '^Do you want to use the following to perform Woman in Blue (\d+) times?\?$'
-    t: "¿Quieres usar lo siguiente para realizar Dama de Azul $1 veces?"
+    t: "¿Quieres usar lo siguiente para realizar Mujer de Azul $1 veces?"
 
   - r: '^<color=#f7d305>Guaranteed Elizabeth</color> within (\d+) contracts?!$'
     t: "¡<color=#f7d305>Elizabeth garantizada</color> en $1 contratos!"
 
   - o: "An exclusive 5★ weapon for <color=#FF423F>Elizabeth</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
     t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>Elizabeth</color>! Selecciona qué armas estarán en tu lista de armas de 5★. Presiona [Info] para más detalles."
+
+  - o: "<color=#f7d305>Guaranteed Ultramarine Path</color> within 95 contracts!"
+    t: "¡<color=#f7d305>Guía ultramar garantizada</color> en 95 contratos!"
+
 
   # ==========================================
   # Regalos por correo Navidad 2026

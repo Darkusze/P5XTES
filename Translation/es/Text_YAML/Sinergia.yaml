@@ -1419,6 +1419,16 @@ entradas:
 # Kotone Montagne
 
   # Habilidades de Rango-----------------------------
+
+  - o: "Love and Longing"
+    t: "Amor y anhelo"
+  - o: "Instantly complete tasks.\n(Up to 3 times per week.) "
+    t: |-
+      Completa tareas al instante.
+      (Hasta 3 veces por semana.)
+
+
+
   # Emotes y Marcos----------------------------------
 
   # Profile--------------------------------------------------
@@ -1557,6 +1567,139 @@ entradas:
   # Rank 11-------------------------------------------------------------------------------
 
   # Rank 13-------------------------------------------------------------------------------
+  - o: "Kotone seems to be\nfeeling down..."
+    t: "Parece que Kotone\nestá desanimada..."
+
+    #C1 - ¿Pasó algo...?
+
+    #C2
+  - o: "Maybe you should cancel practice..."
+    t: "Tal vez deberías cancelar el entrenamiento..."
+
+
+  - o: "I was planning to keep it to myself, but it\nseems like you saw right through me."
+    t: "Planeaba guardármelo para mí, pero parece que me leíste el pensamiento."
+  - o: "Coach is... She's retiring from skating\nentirely when the season ends."
+    t: "La entrenadora... Se va a retirar del patinaje por completo cuando termine la temporada."
+  - o: "My manager told me after that last practice."
+    t: "Mi mánager me lo dijo después de aquel último entrenamiento."
+  - o: "Still, my priorities haven't changed... Let's\nget going."
+    t: "Aun así, mis prioridades no han cambiado... Vámonos."
+  - o: "Kotone and I headed toward\nthe skating rink..."
+    t: "Kotone y yo nos dirigimos\nhacia la pista de\npatinaje..."
+  - o: "One more time!"
+    t: "¡Una vez más!"
+  - o: "Kotone is making a lot\nof mistakes today..."
+    t: "Kotone está cometiendo\nmuchos errores hoy..."
+  - o: "It looks like she's having\na hard time focusing."
+    t: "Parece que le está\ncostando concentrarse."
+  - o: "I suppose I don't need to ask how I did.\nI couldn't even land most of my jumps."
+    t: "Supongo que no hace falta que pregunte cómo lo hice. Ni siquiera pude completar la mayoría de mis saltos."
+  - o: "I'm sorry. It seems like today isn't going\nwell."
+    t: "Lo siento. Parece que hoy no está saliendo bien."
+
+    #C1
+  - o: "Penny for your thoughts?"
+    t: "¿En qué piensas?"
+
+    #C2
+  - o: "I don't want you to get hurt."
+    t: "No quiero que te lastimes."
+
+  - o: "I suppose I should have talked to you first."
+    t: "Supongo que debí haber hablado contigo primero."
+  - o: "I knew Coach's contract was ending but..."
+    t: "Sabía que el contrato de la entrenadora estaba por terminar, pero..."
+  - o: "I didn't think she was going to retire... I'm\nstill in shock."
+    t: "No pensé que fuera a retirarse... Aún sigo en shock."
+  - o: "Have I ever mentioned that Coach Kuroe is\nfamous for choreographing routines?"
+    t: "¿Alguna vez te mencioné que la entrenadora Kuroe es famosa por coreografiar rutinas?"
+  - o: "I can't believe my routine will be the last\nthing she's choreographed..."
+    t: "No puedo creer que mi rutina vaya a ser lo último que coreografíe..."
+  - o: "I'm a bit disappointed in myself since I\nstill haven't gotten the choreography right."
+    t: "Estoy un poco decepcionada conmigo misma porque todavía no logro que me salga bien la coreografía."
+  - o: "I might have pushed myself too hard without\nrealizing it."
+    t: "Puede que me haya exigido demasiado sin darme cuenta."
+  - o: "I can't stop worrying that I'm the reason why\nCoach is quitting."
+    t: "No puedo dejar de pensar con angustia que yo soy el motivo por el que la entrenadora lo deja."
+
+    #C1
+  - o: "Did you ask her?"
+    t: "¿Se lo has preguntado?"
+  - o: "No. I've just been thinking about it."
+    t: "No. Solo he estado dándole vueltas."
+
+    #C2 - Lo estás pensando demasiado.
+  - o: "Yes... I'm thinking too much about it. I've\nnever heard her say anything that would\nsuggest that."
+    t: "Sí... Le estoy dando demasiadas vueltas. Nunca la he oído decir nada que sugiera eso."
+
+  - o: "But... whenever I start thinking that might\nbe the case, I get more and more anxious."
+    t: "Pero... cada vez que empiezo a pensar que podría ser así, me pongo más y más ansiosa."
+  - o: "I really should stop before my thoughts\nspiral out of control again."
+    t: "De verdad debería parar antes de que mis pensamientos se descontrolen otra vez."
+  - o: "And here I thought I was doing better ever\nsince you started coming to practices."
+    t: "Y yo que pensaba que me estaba yendo mejor desde que empezaste a venir a los entrenamientos."
+
+    #C1
+  - o: "I'm always here to listen."
+    t: "Siempre estoy aquí para escucharte."
+  - o: "Thank you... It's a relief... to hear you say\nthat."
+    t: "Gracias... Es un alivio... oírte decir eso."
+
+    #C2
+  - o: "Go easy on yourself."
+    t: "No seas tan dura contigo misma."
+
+    #C3
+  - o: "At least you're aware."
+    t: "<size=29>Al menos eres consciente de ello.</size>"
+  - o: "That's true... The old me wouldn't have\nrealized I was overthinking things."
+    t: "Es verdad... Mi antiguo yo no se habría dado cuenta de que le estaba dando demasiadas vueltas a las cosas."
+
+  - o: "You see... when I started skating again, I\nmade a decision."
+    t: "Verás... cuando volví a patinar, tomé una decisión."
+  - o: "I decided I wouldn't be swayed by people's\ncomments. Their words only held me back."
+    t: "Decidí que no me dejaría influir por los comentarios de la gente. Sus palabras solo me frenaban."
+  - o: "But when I told Coach that... she told me\nthat I had it all wrong."
+    t: "Pero cuando le dije eso a la entrenadora... me dijo que estaba totalmente equivocada."
+  - o: "She said that I had come so far because their\ncomments made me feel something..."
+    t: "Dijo que había llegado tan lejos porque sus comentarios me hacían sentir algo..."
+  - o: "But I'd get lost in those words and feelings.\nSo much so that I'd forget who I was and who\nI could rely on."
+    t: "Pero me perdía en esas palabras y sentimientos. Tanto que me olvidaba de quién era y de en quién podía apoyarme."
+  - o: "I think I'm starting to understand what she\nmeant now."
+    t: "Creo que ahora estoy empezando a comprender a qué se refería."
+  - o: "It's always when I forget who I am and those\nimportant to me that I lose control over my\nthoughts and feelings."
+    t: "Siempre que me olvido de quién soy y de las personas importantes para mí, pierdo el control sobre mis pensamientos y sentimientos."
+  - o: "Your words have the power to make me feel\nhappy or sad, but I've never thought too much\nabout it."
+    t: "Tus palabras tienen el poder de hacerme sentir feliz o triste, pero nunca le había dado demasiadas vueltas."
+  - o: "Maybe it's because you always seem to know\nthe right things to say..."
+    t: "Tal vez sea porque siempre pareces saber las palabras adecuadas..."
+  - o: "It was really important to have you here\nwith me."
+    t: "Era muy importante tenerte aquí conmigo."
+  - o: "It wasn't the words you said that mattered...\nWhat mattered is that you said them..."
+    t: "No fueron las palabras que dijiste lo que importó... Lo que importó fue que las dijeras tú..."
+  - o: "I can feel the warmth\nemanating from\nKotone's palm..."
+    t: "Siento el calor que\nemana de la palma\nde Kotone..."
+  - o: "I've been thinking about what I'd want to\nhear from you, but..."
+    t: "He estado pensando en lo que me gustaría escuchar de ti, pero..."
+  - o: "I think I'm starting to understand it now.\nThough I can't say for certain..."
+    t: "Creo que ya estoy empezando a comprenderlo. Aunque no puedo asegurarlo..."
+  - o: "There are words that I want to hear... Not\njust from you, but also from Coach and the\npeople who come and support me..."
+    t: "Hay palabras que quiero oír... No solo de tu parte, sino también de la entrenadora y de la gente que viene a apoyarme..."
+  - o: "I'm bad at putting things into words... I've\nalways had trouble organizing my thoughts."
+    t: "Se me da mal expresar las cosas con palabras... Siempre me ha costado organizar mis pensamientos."
+  - o: "But I'm doing better now. I'm starting to see\nthings clearly."
+    t: "Pero ahora estoy mejor. Estoy empezando a ver las cosas con claridad."
+  - o: "Let's go back to the rink. I need to make\nsure Coach's routine is perfect."
+    t: "Regresemos a la pista. Tengo que asegurarme de que la rutina de la entrenadora salga perfecta."
+  - o: "I'll try to express the meaning behind her\nchoreography in my own way."
+    t: "Intentaré expresar a mi manera el significado que encierra su coreografía."
+  - o: "Kotone is certainly doing well today. Did\nsomething happen?"
+    t: "Kotone sin duda lo está haciendo muy bien hoy. ¿Ha pasado algo?"
+  - o: "Judging from your expression, I assume it was\nyour doing... Hehe."
+    t: "A juzgar por tu expresión, supongo que ha sido obra tuya... Je, je."
+  - o: "I watched Kotone skate until\nthe end of her practice..."
+    t: "Vi patinar a Kotone hasta\Nel final de su\Nentrenamiento..."
 
   # Rank 15-------------------------------------------------------------------------------
 
@@ -2012,6 +2155,10 @@ entradas:
     t: |-
       Manaka y yo fuimos al cine.
       Manaka se emocionó hasta las lágrimas al final.
+
+  - o: "Manaka and I went to the\nmovies. I think our eyes met\nseveral times in the dark..."
+    t: "Manaka y yo fuimos al cine.\nCreo que nuestras miradas se cruzaron\nvarias veces en la oscuridad..."
+
 
   # Akihabara   -------------------------------------------------------------------------------
   - o: "Wow, I just love the interior!"

@@ -243,6 +243,14 @@ entradas:
   - r: "^Expires:  (\\d+) m\\s*$"
     t: "Expira en: $1 m"
 
+  - r: '^Yesterday (\d{1,2}:\d{2})$'
+    t: "Ayer $1"
+
+  - r: "^Unlocks in  <sprite=(\\d+) tint=1> h <sprite=(\\d+) tint=1> m$"
+    t: "Se desbloquea en <sprite=$1 tint=1> h <sprite=$2 tint=1> m"
+
+
+
 
   # ==========================================
   # VA Character
@@ -477,8 +485,8 @@ entradas:
   - r: "^\\{\\{A\\}\\}'s\\s+Wind\\s+damage\\s+is\\s+increased\\s+by\\s+(\\d+)%\\.\\s*$"
     t: "El daño del viento del {{A}} aumenta en un $1%."
 
-  - r: "^\\{\\{A\\}\\}'s\\s+Nuclear\\s+damage\\s+is\\s+increased\\s+by\\s+(\\d+)%\\.\\s*$"
-    t: "El daño nuclear del {{A}} aumenta en un $1%."
+  - r: "^Party's\\s+Nuclear\\s+damage\\s+is\\s+increased\\s+by\\s+(\\d+)%\\.\\s*$"
+    t: "El daño nuclear del equipo aumenta en un $1%."
 
   - o: "When an ally is on an <color=#FFFC40>extra action</color>, increase damage by 50%."
     t: "Cuando un aliado está en una <color=#FFFC40>acción adicional</color>, aumenta el daño en un 50%."
@@ -498,6 +506,8 @@ entradas:
   - r: "([^\\n]+?)'s Almighty damage is increased by (\\d+)%\\."
     t: "El daño de Todopoderoso del equipo aumenta en un $2%."
 
+  - o: "Allies' <color=#FFFC40>continuous damage</color> is increased by 30%."
+    t: "El <color=#FFFC40>daño continuo</color> de los aliados aumenta en un 30%."
 
   # ==========================================
   # Mail
@@ -1485,6 +1495,8 @@ entradas:
     t: "Nv"
   - o: "S-Lv."
     t: "S-Nv."
+  - r: "^Lv<sprite=(\\d+) tint=1><sprite=(\\d+) tint=1><sprite=(\\d+) tint=1>$"
+    t: "Nv<sprite=$1 tint=1><sprite=$2 tint=1><sprite=$3 tint=1>"
   - r: "^\\s+Lv\\.(\\d+)\\s*$"
     t: " Nv.$1"
   - o: "Select content to input."
@@ -1505,13 +1517,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.3
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.4
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.3
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.4
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -2796,6 +2808,8 @@ entradas:
   - o: "Pierce Rate Sub-Attributes"
     t: "Subatributos de Tasa de Perforación"
 
+    
+
 
   # ==========================================
   # Stats Recomendados PJ
@@ -2820,6 +2834,32 @@ entradas:
     #Motoha Valquiria (Shieldmaiden Motoha)
   - o: "<color=#FFD145>Shieldmaiden Motoha</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>Attack Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
     t: "<color=#FFD145>Motoha Valquiria</color> Marca: Cielo\nAtributo principal recomendado: <color=#FFD145>Porcentaje de Ataque</color>\nSubatributos recomendados: <color=#FFD145>Mult. Crít./Prob. Crít./Tasa de Perforación/Mult. de Daño +/Porcentaje de Ataque</color>"
+
+    #Ichigo Shikano (Berry)
+  - o: "<color=#FFD145>Ichigo</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>Attack Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: |-
+      Marca de <color=#FFD145>Ichigo</color>: Cielo
+      Atributo principal recomendado: <color=#FFD145>Porcentaje de ATQ</color>
+      Subatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>
+  - o: "<color=#FFD145>Ichigo</color> Mark: Star\nRecommended Main Attribute: <color=#FFD145>Crit Mult./Crit Rate</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: |-
+      Marca de <color=#FFD145>Ichigo</color>: Estrella
+      Atributo principal recomendado: <color=#FFD145>Mult. de crítico/Prob. de crítico</color>
+      Subatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>
+  - o: "<color=#FFD145>Ichigo</color> Mark: Moon\nRecommended Main Attribute: <color=#FFD145>Damage Mult. +</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: |-
+      Marca de <color=#FFD145>Ichigo</color>: Luna
+      Atributo principal recomendado: <color=#FFD145>Mult. de daño +</color>
+      Subatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>
+  - o: "<color=#FFD145>Ichigo</color> Mark: Sun\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: |-
+      Marca de <color=#FFD145>Ichigo</color>: Sol
+      Subatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>
+  - o: "<color=#FFD145>Ichigo</color> Mark: Space\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
+    t: |-
+      Marca de <color=#FFD145>Ichigo</color>: Espacio
+      Subatributos recomendados: <color=#FFD145>Mult. de crítico/Prob. de crítico/Prob. de perforación/Mult. de daño +/Porcentaje de ATQ</color>
+
 
   # ==========================================
   # UI Cartas de Revelacion (Revelation Cards) 
@@ -2895,6 +2935,13 @@ entradas:
 
   - r: '^Add (\d+) new Sub-Attributes?$'
     t: "Se añadieron $1 Sub-Atributos nuevos"
+
+  - o: "Select from other cards:"
+    t: "Selecciona entre otras cartas:"
+  - o: "Select from unwanted cards:"
+    t: "Selecciona entre las cartas no deseadas:"
+  - o: "Unwanted Cards"
+    t: "Cartas no deseadas"
     
   - r: "^Do you want to spend the following items to randomly inscribe <color=#FFD145>Satiety x(\\d+)</color>\\?$"
     t: "¿Quieres gastar los siguientes objetos para inscribir aleatoriamente <color=#FFD145>Saciedad x$1</color>?"
@@ -3276,6 +3323,16 @@ entradas:
     t: "¡Necesitamos tus comentarios!"
   - o: "Thank you for playing Persona5: The Phantom X.\n\nWe are currently conducting a Customer Survey.\nWe will be offering the following gift to all players who complete this survey.\n■ Gifts:\nCrystal Cognigem x2\nPlatinum Milicoin x1\n\n■ Survey closes:\n8:59 AM on Jan 5, 2027\n\nPlease check the notice titled \"\"We need your feedback!\"\" for more information.\nWe hope you continue to enjoy Persona5: The Phantom X."
     t: "Gracias por jugar Persona5: The Phantom X.\n\nActualmente estamos realizando una encuesta de satisfacción.\nEntregaremos el siguiente regalo a todos los jugadores que completen esta encuesta.\n■ Regalos:\nCognigema de Cristal x2\nMilimoneda de Platino x1\n\n■ Cierre de la encuesta:\n5 de enero de 2027 a las 8:59 a. m.\n\nPor favor, revisa el aviso titulado \"\"¡Necesitamos tus comentarios!\"\" para más información.\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
+  - o: "{{A}}-ful Christmastime Rewards"
+    t: "Recompensas de una {{A}}-llosa Navidad"
+  - o: "Your wish from {{A}}-ful Christmastime was granted, and has been delivered to you via this message."
+    t: "Tu deseo de una {{A}}-llosa Navidad fue concedido y te ha sido entregado a través de este mensaje."
+
+  - o: "Wonder-ful Christmastime Reward"
+    t: "Recompensa de Wonder-llosa Navidad"
+  - o: "On Dec 30, 2026, you had some unclaimed rewards from Wonder-ful Christmastime. They have been delivered directly to you via this message."
+    t: "El 30 de diciembre de 2026, tenías algunas recompensas sin reclamar de la Wonder-llosa Navidad. Te las enviamos directamente con este mensaje."
 
 
   # ==========================================
@@ -3901,6 +3958,8 @@ entradas:
     t: "Solo para Motoha Valquiria"
   - o: "Aran Only"
     t: "Solo para Aran"
+  - o: "Elizabeth Only"
+    t: "Solo para Elizabeth"
 
 
   # ==========================================
@@ -4052,6 +4111,41 @@ entradas:
 
   - r: "^Trigger a Revolution or Counter Revolution (\\d+) time[s]?\\. \\((\\d+)/(\\d+)\\)\\s*$"
     t: "Provoca una Revolución o una Contrarrevolución $1 vez. ($2/$3)"
+
+  - r: '^Setting up game\.\.\. It will begin in (<color=#FF423F>\d+</color>) s\.$'
+    t: "Preparando la partida... Comenzará en $1 s."
+
+  - o: "Play an 8 Stop 3 times. "
+    t: "Juega un 8 Stop 3 veces."
+    
+  - o: "Trigger a Revolution or Counter Revolution 100 times. "
+    t: "Activa una Revolución o Contrarrevolución 100 veces."
+
+  - r: '^Changes the (ace|king|[2-9]|10) of clubs in Tycoon to a custom design\.$'
+    t: "Cambia el $1 de tréboles en Tycoon por un diseño personalizado."
+  - r: '^Changes the (ace|king|[2-9]|10) of spades in Tycoon to a custom design\.$'
+    t: "Cambia el $1 de picas en Tycoon por un diseño personalizado."
+  - r: '^Changes the (ace|king|[2-9]|10) of hearts in Tycoon to a custom design\.$'
+    t: "Cambia el $1 de corazones en Tycoon por un diseño personalizado."
+  - r: '^Changes the (ace|king|[2-9]|10) of diamonds in Tycoon to a custom design\.$'
+    t: "Cambia el $1 de diamantes en Tycoon por un diseño personalizado."
+  - r: '^Changes the (queen|jack) of clubs in Tycoon to a custom design\.$'
+    t: "Cambia la $1 de tréboles en Tycoon por un diseño personalizado."
+  - r: '^Changes the (queen|jack) of spades in Tycoon to a custom design\.$'
+    t: "Cambia la $1 de picas en Tycoon por un diseño personalizado."
+  - r: '^Changes the (queen|jack) of hearts in Tycoon to a custom design\.$'
+    t: "Cambia la $1 de corazones en Tycoon por un diseño personalizado."
+  - r: '^Changes the (queen|jack) of diamonds in Tycoon to a custom design\.$'
+    t: "Cambia la $1 de diamantes en Tycoon por un diseño personalizado."
+  - r: '^Changes the (red|black) joker in Tycoon to a custom design\.$'
+    t: "Cambia el comodín $1 en Tycoon por un diseño personalizado."
+  - s:
+      "el ace": "el as"
+      "el king": "el rey"
+      "la queen": "la reina"
+      "la jack": "la jota"
+      "comodín red": "comodín rojo"
+      "comodín black": "comodín negro"
 
 
   # ==========================================
@@ -7581,6 +7675,27 @@ entradas:
   - o: "Increase all allies' final damage <color=#FFFC40>based on how low current HP is</color>. The effect is maximized at 40% HP, increasing final damage by 80%."
     t: "Aumenta el daño final de todos los aliados <color=#FFFC40>según qué tan bajos estén sus PS actuales</color>. El efecto se maximiza al tener 40% de PS, aumentando el daño final en un 80%."
 
+  - r: "^In <color=#FF423F> (\\d+) d (\\d+) h</color>:$"
+    t: "En <color=#FF423F> $1 d $2 h</color>:"
+
+  - o: "<color=#FFFC40>Sweeper</color> allies' final damage is increased by 60%."
+    t: "El daño final de los aliados <color=#FFFC40>Barrendero</color> aumenta en un 60%."
+
+  - o: "Allies from the <color=#ff381d>Phantom Thieves of Hearts</color> (Ren, {{A}}, Ryuji, Ann, Yusuke, Makoto, Futaba, Haru) deal 60% increased final damage."
+    t: "Los aliados de los <color=#ff381d>Ladrones Fantasma de Corazones</color> (Ren, {{A}}, Ryuji, Ann, Yusuke, Makoto, Futaba, Haru) infligen un 60% más de daño final."
+
+  - o: "Clear <color=#ff0000>3 Stellae</color> to unlock"
+    t: "Completa <color=#ff0000>3 Estrellas</color> para desbloquear"
+
+  - o: "All foes' max HP is decreased by 50%. At the end of each turn, all foes' HP is restored by 10% of their max HP."
+    t: "Los PS máximos de todos los enemigos disminuyen un 50%. Al final de cada turno, los PS de todos los enemigos se restauran un 10% de sus PS máximos."
+
+  - o: "When an ally (other than {{A}}) activates a <color=#FFFC40>Resonance</color>, their final damage is increased by 100%."
+    t: "Cuando un aliado (que no sea {{A}}) activa una <color=#FFFC40>Resonancia</color>, su daño final aumenta en un 100%."
+
+  - o: "Clear <color=#ff0000>9 Stellae</color> to unlock"
+    t: "Completa <color=#ff0000>9 Estrellas</color> para desbloquear"
+
 
   # ==========================================
   # Combate
@@ -8652,6 +8767,12 @@ entradas:
   - o: "Multi-Attack"
     t: "Multiataque"
 
+  - r: "^When dealing continuous dmg, increase dmg by ([\\d\\.]+)%\\.$"
+    t: "Al infligir daño continuo, el daño aumenta un $1%."
+
+
+
+
   # ==========================================
   # Stats
   # ==========================================
@@ -8858,6 +8979,10 @@ entradas:
   # ==========================================
   # Portal del Cazapesadillas
   # ==========================================
+
+  - o: "Leader Lv."
+    t: "Nv. del Líder"
+
   - o: "When a foe is <color=#FFFC40>knocked down</color>, increase final damage by 80%."
     t: "Cuando un enemigo es <color=#FFFC40>derribado</color>, su daño final recibido aumenta un 80%."
 
@@ -8959,6 +9084,13 @@ entradas:
 
   - o: "View Extra Rewards"
     t: "Ver recompensas adicionales"
+
+  - o: "When {{A}} is defeated, Hachiman's damage taken increases. Stacks up to 4 times. Damage dealt to {{B}} is not added to your score."
+    t: "Cuando {{A}} sea derrotado, el daño que recibe Hachiman aumentará. Se acumula hasta 4 veces. El daño infligido a {{B}} no se sumará a tu puntuación."
+
+  - o: "<color=#FFFC40>Sweeper</color> allies' damage is increased by 20%."
+    t: "El daño de los aliados <color=#FFFC40>Barrendero</color> aumenta en un 20%."
+
 
 
   # ==========================================

@@ -648,6 +648,12 @@ entradas:
       Durante $1 acciones de aliados, aumenta el daño del grupo en un $2%.
       Mientras esté activo, llena el medidor de Highlight un $3% después de que un aliado actúe (hasta un $4%).
 
+  - o: "M<color=#000000>a</color>ximizer"
+    t: "M<color=#000000>a</color>ximizador"
+  - r: "^Increase Theurgy final dmg amp by ([\\d\\.]+)%\\.$"
+    t: "Aumenta la amplificación de daño final de Teúrgia en un $1%."
+
+
 
   # ==========================================
   # Riko
@@ -816,11 +822,14 @@ entradas:
       Se puede usar cuando se poseen Fachada de Travesura e Inocencia y Fachada de Servicio y Amonestación a la vez. Inflige daño de Todopoderoso a $1 enemigo ($2% del ATQ; aumenta este efecto en un $3% por cada $4 Nivel de Deseo).
       Consume todas las Fachadas para restaurar los PS del grupo ($5% del ATQ de Justine y Caroline + $6). También aumenta el daño del grupo en un $7% por cada $8 puntos de Nivel de Deseo ($9 turnos).
 
-  - r: "^Increase\\s+party's\\s+Atk\\s+([\\d.]+)%\\s+and\\s+dmg\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
+  - r: "^Increase\\s+party's\\s+Atk\\s+([\\d.]+)%\\s+and\\s+dmg\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns?\\)\\.\\s*$"
     t: "Aumenta el ATQ del grupo un $1% y el daño un $2% ($3 turnos)."
 
-  - r: "^Restore\\s+party's\\s+HP\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\\\nAlso\\s+increase\\s+party's\\s+max\\s+HP\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Restaura los PS del grupo ($1% ATQ + $2). También aumenta los PS máximos del grupo un $3% ($4 turnos)."
+  - r: "^Restore\\s+party's\\s+HP\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\nAlso\\s+increase\\s+party's\\s+max\\s+HP\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns?\\)\\.\\s*$"
+    t: |-
+      Restaura los PS del grupo ($1% ATQ + $2).
+      También aumenta los PS máximos del grupo un $3% ($4 turnos).
+
 
   - r: "^Psy\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\(([\\d.]+)%\\s+Atk\\),\\s+and\\s+Nuke\\s+dmg\\s+\\(([\\d.]+)%\\s+Atk\\),\\s+(\\d+)\\s+hit\\s+each,\\s+can\\s+crit\\.\\nIncrease\\s+Atk\\s+([\\d.]+)%\\s+for\\s+Justine\\s+&\\s+Caroline\\s+and\\s+ally\\s+with\\s+highest\\s+Atk\\s+\\(prioritizing\\s+Assassins\\s+and\\s+Sweepers,\\s+(\\d+)\\s+turns?\\)\\.\\s*$"
     t: "Daño Psíquico a $1 enemigo ($2% de ATQ) y daño Nuclear ($3% de ATQ), $4 golpe cada uno, puede ser crítico.\nAumenta el ATQ un $5% para Justine y Caroline y el aliado con mayor ATQ (priorizando Asesinos y Barrenderos, $6 turnos)."
@@ -1379,6 +1388,8 @@ entradas:
       Daño de Maldición a 1 enemigo ($1% del ATQ) y Mal de Amor puede asestar golpes críticos ($2 turnos).
       Además, activa todos los efectos de daño continuo en el objetivo $3 vez y activa Mal de Amor $4 veces más.
 
+  - o: "Lovesick can deal crit hits."
+    t: "Mal de Amor puede asestar golpes críticos."
 
   # ==========================================
   # Kumi Katayama
@@ -2377,3 +2388,6 @@ entradas:
 
   - r: "^(\\s*)Elec dmg to all foes \\(([\\d\\.]+)%% Atk\\) and increase dmg taken ([\\d\\.]+)% \\((\\d+) turns?\\)\\.(\\s*)$"
     t: "$1Daño Eléctrico a todos los enemigos ($2%% de ATQ) y aumenta el daño recibido en un $3% ($4 turnos).$5"
+
+  - r: "^Gun dmg to all foes \\(([\\d\\.]+)%% Atk\\) and increase dmg taken ([\\d\\.]+)% \\((\\d+) turns?\\)\\.$"
+    t: "Daño de Armas a Distancia a todos los enemigos ($1% ATQ) y aumenta el daño recibido un $2% ($3 turnos)."

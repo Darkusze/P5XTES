@@ -3097,3 +3097,29 @@ entradas:
 
   - o: "Grazie! I'll hang in just a\nbit longer!"
     t: "¡Grazie! ¡Aguantaré un poco más!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "When I found out Coach\nwas retiring..."
+    t: "Cuando me enteré de que la entrenadora se retiraba..."
+
+  - o: "You know, after finding out\nthat Coach was retiring..."
+    t: "Sabes, después de enterarme de que la entrenadora se retiraba..."
+  - o: "It might have taken the past\nme months to get back on my\nfeet..."
+    t: "A mi antiguo yo tal vez le habría llevado meses volver a ponerse en pie..."
+  - o: "...but I'm honestly a little\nsurprised at how well the\ncurrent me took the news."
+    t: "...pero la verdad es que estoy un poco sorprendida de lo bien que mi yo actual se ha tomado la noticia."
+  - o: "I'm glad I have you by my\nside..."
+    t: "Me alegra tenerte a mi lado..."
+  - o: "...Gosh, how many times have\nI said that to you now?"
+    t: "...Cielos, ¿cuántas veces te habré dicho eso ya?"
+
+    #C1
+  - o: "I'm always happy to help."
+    t: "Siempre es un placer ayudar."
+
+    #C2
+  - o: "I'll always be by your side."
+    t: "Siempre estaré a tu lado."
+
+  - o: "Thank you... When I think of\nyou, I feel like I can keep\npushing forward."
+    t: "Gracias... Cuando pienso en ti, siento que puedo seguir adelante."

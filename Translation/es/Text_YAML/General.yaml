@@ -3828,7 +3828,7 @@ entradas:
     t: "¡Te estaré esperando, amigo!"
   - o: "I became training buddies with Anderson."
     t: "Me convertí en compañero de entrenamiento de Anderson."
-  - o: "You are currently on a mission. Do you want to advance the time to <color=#FFC000>Evening</color> and engage in city life?"
+  - o: "You are currently on a mission. Do you want to advance the time to <color=#FFC000>Evening</color> and engage in City Life?"
     t: |-
       Actualmente estás en una misión.
       ¿Quieres avanzar el tiempo a <color=#FFC000>Noche</color> y participar en la vida urbana?
@@ -37029,6 +37029,8 @@ entradas:
     t: "<color=#EADE11>[Completado]</color>"
   - o: "HARD"
     t: "DÍFICIL"
+  - o: "NoRMaL"
+    t: "NoRMaL"
   - o: "Skill activation conditions have not been met."
     t: "No se han cumplido las condiciones de activación de la habilidad."
   - o: "The shield from {{A}}'s Blade of Sanctuary is increased by 25%, and {{A}}'s max HP is increased by 20%."
@@ -78835,7 +78837,7 @@ entradas:
   - o: "Let's be on our way, Caroline."
     t: "Sigamos nuestro camino, Caroline."
   - o: "You don't have enough Celebratory Poppers."
-    t: "No tienes suficientes Celebratory Poppers."
+    t: "No tienes suficientes Lanzaconfetis de celebración."
   - o: "Mother's Revelation"
     t: "Revelación de la madre"
   - o: "Clear Lv. 20<color=#ffffff>  </color>"
@@ -89759,7 +89761,7 @@ entradas:
   - o: "<color=#FFD145>Event Overview</color>\nDuring the event, you can obtain rewards for logging in a certain number of days.\nYou can also earn rewards by collecting Celebratory Poppers, which can be obtained by completing missions."
     t: |-
       <color=#FFD145>Resumen del evento</color>
-      Durante el evento, puedes obtener recompensas por iniciar sesión un número determinado de días. También puedes ganar recompensas recolectando Poppers Celebrativos, que se pueden obtener completando misiones.
+      Durante el evento, puedes obtener recompensas por iniciar sesión un número determinado de días. También puedes ganar recompensas recolectando Lanzaconfetis de celebración, que se pueden obtener completando misiones.
   - o: "Event Shop"
     t: "Tienda de Eventos"
   - o: "Shiina and I hung out\nin Shinjuku. We took a stroll\nas she nursed her hangover."
@@ -123206,6 +123208,10 @@ entradas:
   - o: "Do you want to quick clear <color=#EADE10>Pursuit of Starshot IV Lv. 80</color>?"
     t: "¿Quieres completar rápidamente <color=#EADE10>Búsqueda del Disparo Estelar VI Nv. 80</color>?"
 
+  - o: "Do you want to quick clear <color=#EADE10>Garden of Fragrance III Lv. 80</color>?"
+    t: "¿Quieres completar rápidamente <color=#EADE10>Jardín de Fragancias III Nv. 80</color>?"
+
+
   # =================================================
   # Dialogos en Guarida
   # =================================================
@@ -123272,3 +123278,18 @@ entradas:
     t: "Jaja... ¡Vamooos, {{A}}! Ya lo séeee. Pero un poquito no le hace daño a nadie... ¿verdad?"
   - o: "We had fun discussing pre-exam\nlate-night snacks together..."
     t: "Nos divertimos charlando juntos\nsobre los tentempiés nocturnos\nantes de los exámenes..."
+
+
+  # =================================================
+  # Compra Marthym
+  # =================================================
+  
+  - o: "Do you want to spend [$4.99] to get [Marthym's Rewards Card]?"
+    t: "¿Quieres gastar [$4.99] para obtener la [Tarjeta de Recompensas de Marthym]?"
+
+  # =================================================
+  # Adelantos de Tiempo
+  # =================================================
+
+  - o: "Do you want to advance time until it's Clear and Evening to start the mission?"
+    t: "¿Quieres adelantar el tiempo hasta que esté despejado y sea de noche para empezar la misión?"

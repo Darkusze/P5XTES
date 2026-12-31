@@ -190,6 +190,8 @@ entradas:
 
   - o: "Pandemic Pestilence"
     t: "Peste Pandémica"
+  - r: "^At the start of battle, Curse and Almighty allies and \\{\\{A\\}\\} are granted Final Damage Up\\. For every Curse ally present, increase final damage by ([\\d\\.]+)%, and for every Almighty ally present, increase final damage by ([\\d\\.]+)%\\.$"
+    t: "Al inicio de la batalla, los aliados de elemento Maldición y Todopoderoso y {{A}} reciben Aumento de Daño Final. Por cada aliado de elemento Maldición presente, el daño final aumenta un $1%, y por cada aliado de elemento Todopoderoso presente, el daño final aumenta un $2%."
 
   - o: "1. In Harmonious Gallery, Shadows will attack in <color=#FF423F>9</color> waves. After defeating each wave, new Shadows will appear.\n2. At the start of each Shadow's first turn, <color=#FF423F>Elemental Pulse</color> will activate 1 time, dealing damage equal to 20% of max HP to all allies. After wave 6, damage increases to 40% of max HP.\n3. Shadows gain 1 <color=#FF423F>Fauve</color> stack at the end of their turn. Based on the number of <color=#FF423F>Fauve</color> stacks, Shadows' damage greatly increases, and damage from Elemental Pulse also increases.\nWave 1-5: At 2 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 6-8: At 3 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\nWave 9: At 4 <color=#FF423F>Fauve</color> stacks, greatly increase damage.\n4. Harmonious Gallery Shadows are in the Soul Link state. At the start of wave 7 and 9, all allies recover 100 SP."
     t: |-
