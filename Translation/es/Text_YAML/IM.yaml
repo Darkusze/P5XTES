@@ -392,6 +392,11 @@ entradas:
     t: "Natsukawa quiere pasar el rato.\nDebería ir yendo..."
 
 
+  #Shun
+  - o: "Hey, you free right now?"
+    t: "Oye, ¿estás libre ahora mismo?"
+  - o: "Lemme get back to you."
+    t: "Ahora vuelvo contigo."
 
 
 
@@ -1851,6 +1856,9 @@ entradas:
   - o: "This is Katayama."
     t: "Soy Katayama."
 
+  - o: "This is your homeroom teacher, Katayama."
+    t: "Soy tu profesora tutora, Katayama."
+
   - o: "Thank you for your contact information."
     t: "Gracias por tu información de contacto."
 
@@ -3094,3 +3102,170 @@ entradas:
 
   - o: "Grazie! I'll hang in just a\nbit longer!"
     t: "¡Grazie! ¡Aguantaré un poco más!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "Favorite movies"
+    t: "Películas favoritas"
+  - o: "Do you prefer heartwarming\nfilms, or more bittersweet\nones?"
+    t: "¿Prefieres películas conmovedoras o más agridulces?"
+  
+  #C1
+  - o: "Heartwarming."
+    t: "Conmovedoras."
+
+  #C2
+  - o: "Bittersweet."
+    t: "Agridulces."
+
+  - o: "Si! I was just thinking of a\nmovie to show you."
+    t: "¡Si! Estaba pensando en una película para mostrarte."
+  - o: "We should get together and\nwatch something on streaming\nsometime."
+    t: "Deberíamos reunirnos y ver algo en streaming en algún momento."
+  
+  #C1
+  - o: "I'll get some snacks."
+    t: "Voy a buscar algunos bocadillos."
+
+  #C2
+  - o: "We can order a pizza."
+    t: "Podemos pedir una pizza."
+
+  - o: "As much as I enjoy watching\nlive theater,"
+    t: "Por mucho que disfrute viendo teatro en vivo,"
+  - o: "watching a movie with some\ngood snacks simply can't be\nbeat."
+    t: "Ver una película con unos buenos bocadillos es simplemente inmejorable."
+  - o: "I'll pick out a few that look\ninteresting."
+    t: "Seleccionaré algunas que parecen interesantes."
+  - o: "We can have an all-day movie\nmarathon!"
+    t: "¡Podemos tener un maratón de películas que dure todo el día!"
+
+  #--------------------------------------------------------------------------------------
+  - o: "help　　　　"
+    t: "ayuda　　　　"
+  - o: "help"
+    t: "ayuda"
+  - o: "what do i do"
+    t: "qué debo hacer"
+
+  #C2
+  - o: "Is it an emergency!?"
+    t: "¿¡Es una emergencia!?"
+
+  - o: "im in trouble"
+    t: "estoy en problemas"
+  - o: "glue got on my fingers"
+    t: "se me quedó pegamento en los dedos"
+  - o: "cant get off"
+    t: "no puedo quitarmelo"
+
+  #C2
+  - o: "Try hot water?"
+    t: "¿Prueba con agua caliente?"
+
+  - o: "need to get it off fast\nive got to go out soon"
+    t: "necesito quitármelo rápido\ntengo que salir pronto"
+
+
+  #--------------------------------------------------------------------------------------
+  - o: "(No subject)"
+    t: "(Sin asunto)"
+  - o: "Sorry I"
+    t: "Lo siento yo"
+  - o: "I was just"
+    t: "yo solo estaba"
+  
+  #C2
+  - o: "Just...?"
+    t: "¿Solo...?"
+
+  - o: "Sorry. I was just watching a\nhorror movie in my room..."
+    t: "Lo siento. Estaba viendo una película de terror en mi habitación..."
+  - o: "It really got under my skin..."
+    t: "Realmente se me metió en la piel..."
+  - o: "I thought I should talk to\nsomeone, so I messaged you."
+    t: "Pensé que debería hablar con alguien, así que te envié un mensaje."
+  - o: "I mistyped, so that message\nmust have looked strange."
+    t: "Escribí mal, por lo que el mensaje debe haber parecido extraño."
+  
+  #C1
+  - o: "Just glad you're okay."
+    t: "Me alegro que estés bien."
+
+  #C2
+  - o: "I thought something happened."
+    t: "Pensé que algo pasó."
+
+  - o: "Sorry for making you worry. I\nsuppose my text gave you a\nscare of your own too..."
+    t: "Perdón por preocuparte. Supongo que mi mensaje también te dio un susto..."
+  - o: "I think I've calmed down\nenough. Guess I can go to the\nbathroom now."
+    t: "Creo que me he calmado lo suficiente. Supongo que ahora puedo ir al baño."
+  - o: "Thank you. Ciao!"
+    t: "Gracias. ¡Chao!"
+
+
+  #--------------------------------------------------------------------------------------
+  - o: "Sorry about earlier."
+    t: "Perdón por lo de antes."
+  - o: "Sorry about earlier. The whole\nthing with the glue on my\nfingers."
+    t: "Perdón por lo de antes. Todo lo del pegamento en los dedos."
+  - o: "I couldn't think of what else\nto do, so I texted you."
+    t: "No se me ocurría qué más hacer, así que te envié un mensaje de texto."
+  - o: "But somehow I was able to get\nthe glue off, so thank you."
+    t: "Pero de alguna manera pude quitar el pegamento, así que gracias."
+  - o: "I was really panicking... I\nhad to go out for something\nand couldn't get it off."
+    t: "Realmente estaba en pánico... Tenía que salir a buscar algo y no podía quitármelo."
+  
+  #C1
+  - o: "How'd it get on your fingers?"
+    t: "¿Cómo llegó a tus dedos?"
+
+  #C2
+  - o: "What were you even doing?"
+    t: "¿Qué estabas haciendo?"
+  
+  - o: "Well, I bought it, so I wanted\nto find out just how strong it\nreally was."
+    t: "Bueno, lo compré y quería saber qué tan fuerte era realmente."
+  - o: "And it ended up getting on my\nfingers..."
+    t: "Y terminó manchándome los dedos..."
+  - o: "I really shouldn't buy things\nif I don't know what I'll use\nthem for."
+    t: "Realmente no debería comprar cosas si no sé para qué las usaré."
+  - o: "But when I see those\nlimited-time sales on that\nsite, I can't help myself."
+    t: "Pero cuando veo esas ofertas por tiempo limitado en esa página, no puedo evitarlo."
+  - o: "Before I know it, I've already\nclicked the button... I fell\nright into their trap, huh?"
+    t: "Antes de darme cuenta, ya hice clic en el botón... Caí directamente en su trampa, ¿eh?"
+
+
+  #--------------------------------------------------------------------------------------
+  - o: "When I found out Coach\nwas retiring..."
+    t: "Cuando me enteré de que la entrenadora se retiraba..."
+
+  - o: "You know, after finding out\nthat Coach was retiring..."
+    t: "Sabes, después de enterarme de que la entrenadora se retiraba..."
+  - o: "It might have taken the past\nme months to get back on my\nfeet..."
+    t: "A mi antiguo yo tal vez le habría llevado meses volver a ponerse en pie..."
+  - o: "...but I'm honestly a little\nsurprised at how well the\ncurrent me took the news."
+    t: "...pero la verdad es que estoy un poco sorprendida de lo bien que mi yo actual se ha tomado la noticia."
+  - o: "I'm glad I have you by my\nside..."
+    t: "Me alegra tenerte a mi lado..."
+  - o: "...Gosh, how many times have\nI said that to you now?"
+    t: "...Cielos, ¿cuántas veces te habré dicho eso ya?"
+
+    #C1
+  - o: "I'm always happy to help."
+    t: "Siempre es un placer ayudar."
+
+    #C2
+  - o: "I'll always be by your side."
+    t: "Siempre estaré a tu lado."
+
+  - o: "Thank you... When I think of\nyou, I feel like I can keep\npushing forward."
+    t: "Gracias... Cuando pienso en ti, siento que puedo seguir adelante."
+
+
+  #--------------------------------------------------------------------------------------
+
+
+
+
+
+  

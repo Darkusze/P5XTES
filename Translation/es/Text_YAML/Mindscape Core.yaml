@@ -1,9 +1,4 @@
-<<<<<<< Updated upstream
-entradas: 
-  
-=======
 entradas:
->>>>>>> Stashed changes
   - o: "Fire Harmony Medal 5★"
     t: "Medalla Armonía de Fuego 5★"
   - o: "Fire Harmony Emblem 5★"
@@ -71,8 +66,13 @@ entradas:
 
   - o: "Heartfelt Medal 5★"
     t: "Medalla Sincera 5★"
+  - o: "Can be used to select and obtain 1 5★ character Harmony Medal."
+    t: "Se puede utilizar para seleccionar y obtener 1 Medalla Armonía de personajes 5★."
+
   - o: "Heartfelt Alloy 5★"
     t: "Aleación Sincera 5★"
+  - o: "Can be used to select and obtain 1 5★ character Harmony Emblem."
+    t: "Se puede utilizar para seleccionar y obtener 1 Emblema Armonía de personajes 5★."
 
   - o: "Harmony Emblem"
     t: "Emblema Armonía"
@@ -97,6 +97,25 @@ entradas:
     t: "Fractal Armonía Vientogélido"
   - r: "^([A-Za-z]+) Harmony Fractal$"
     t: "Fractal Armonía de $1"
+
+  #Twins
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Twins Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Gemelo x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #Frostgale Kotone
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Frostgale Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Vientogélido x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #Seaside Tomoko
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Seaside Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Veraniego x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #General
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>(.*?) Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía de $1 x$2</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$3</color>\n¿Quieres desbloquearlo?"
+
+  - r: "^The following items will be spent to unlock Level Cap\\.\\n<color=#FFDE00>(.*?) Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes elementos se gastarán para desbloquear el límite de nivel.\n<color=#FFDE00>Ayaka Harmony Fractal x0</color> <color=#FFDE00>Thief Harmony Fractal 5★ x6</color> ¿Quieres desbloquearlo?"
 
   - o: "Thief Harmony Fractal 5★"
     t: "Fractal Armonía de Ladrón 5★"
@@ -182,30 +201,26 @@ entradas:
     t: "<size=55><sprite=17 tint=0></size>Personajes de Todopoderoso"
   - o: "<size=55><sprite=11 tint=0></size>Utility Characters"
     t: "<size=55><sprite=11 tint=0></size>Personajes de Utilidad"
+  - o: "<size=55><sprite=11 tint=0></size>Elucidator Characters"
+    t: "<size=55><sprite=11 tint=0></size>Personajes Elucidador"
 
-
-  - o: "Phantom Thief: Mindscape Core"
-    t: "Ladrón Fantasma: Mindscape Núcleo "
   - o: "Level Cap: Talent 8"
     t: "Nivel máx: Talento 8"
   - o: "Level Cap: Talent 9"
     t: "Nivel máx: Talento 9"
   - r: "^Increase Phantom Thief level cap to Lv\\. ([0-9]+)\\.\\s*$"
     t: "Aumentar el Nivel máx. de Ladrón Fantasma a Nv$1."
-  - r: "^Unlock after unlocking Level Cap: Talent (\\d+)$"
-    t: "Se desbloquea tras aumentar el límite de nivel: Talento $1"
+  - o: "Unlock after unlocking Strengthen Mindscape"
+    t: "Se desbloquea despuçes de Fortalecer Mindscape"
 
   - o: "Strengthen Mindscape"
     t: "Fortalecer Mindscape"
   - r: "^Notify when unlockable with <link=(.*?)><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>([0-9]+)</color>\\s*$"
-    t: |-
-      Notificarme cuando se pueda desbloquear con
-      <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>
-<<<<<<< Updated upstream
+    t: "Notificarme cuando se pueda desbloquear con <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>"
+  - r: "^Show if unlockable with <link=(.*?)><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>([0-9]+)</color>$"
+    t: "Mostrar si se puede desbloquear con\n<link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes: <color=#eade10>$2</color>"
 
-
-
-  # ==========================================
+# ==========================================
   # Justine & Caroline (J&C)
   # ==========================================
 
@@ -254,5 +269,185 @@ entradas:
       Escudo Base $13→<color=#FEDA00>$14</color>
       Aumento de Daño Recibido $15%→<color=#FEDA00>$16%</color>
       Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>
-=======
->>>>>>> Stashed changes
+      Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>
+
+  # ==========================================
+  # Yusuke Kitagawa (Fox)
+  # ==========================================
+  - o: "Yusuke Harmony Fractal"
+    t: "Fractal de Armonía de Yusuke"
+
+  - o: "Passionate Brushstroke"
+    t: "Pincelada Apasionada"
+  - r: '^Increase Defense by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> of Attack\. Increase the skill damage of the next Inspiration or Imagination by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.$'
+    t: "Aumenta la DEF en un <color=#FFFC40>$1%</color> del ATQ. Aumenta el daño de habilidad de la siguiente Inspiración o Imaginación en un <color=#FFFC40>$2%</color>."
+
+  - o: "Rokka Ryouran"
+    t: "Rokka Ryouran"
+  - r: '^When user or an ally deals Ice damage with a skill, Resonance, Highlight, or Theurgy, user gains 1 Snow Flower stack for 2 turns\. Stacks up to 20 times\.\nAt the start of the turn, activate the following effects based on the number of stacks, lasting until the start of user''s next turn\.\n10: Increase damage dealt by Ice allies by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ user''s Awareness Level x (\d+(?:\.\d+)?)%, and increase critical damage by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ user''s Awareness Level x (\d+(?:\.\d+)?)%\nIncrease Ice allies'' final damage amplification by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ user''s Awareness Level x (\d+(?:\.\d+)?)%$'
+    t: "Cuando el usuario o un aliado inflige daño de hielo con una habilidad, Resonancia, Highlight o Teúrgia, el usuario gana 1 acumulación de Flor de Nieve durante 2 turnos. Se acumula hasta 20 veces.\nAl inicio del turno, activa los siguientes efectos según el número de acumulaciones, con duración hasta el inicio del siguiente turno del usuario.\n10: Aumenta el daño infligido por los aliados de Hielo en un <color=#FFFC40>$1%</color> + Nivel de Conciencia del usuario × $2%, y aumenta el daño crítico en un <color=#FFFC40>$3%</color> + Nivel de Conciencia del usuario × $4%.\nAumenta la amplificación de daño final de los aliados de Hielo en un <color=#FFFC40>$5%</color> + Nivel de Conciencia del usuario × $6%."
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1161|116172><u>Rokka Ryouran</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1161|116172><u>Rokka Ryouran</u></link>"
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1161|116171><u>Passionate Brushstroke</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1161|116171><u>Pincelada Apasionada</u></link>"
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1161\\|116171><u>Passionate Brushstroke</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1161|116171><u>Pincelada Apasionada</u></link> a Nv. $1"
+  - r: "^Upgrade <link=thiefInnateSkill\\|1161\\|116172><u>Rokka Ryouran</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1161|116172><u>Rokka Ryouran</u></link> a Nv. $1"
+
+
+  - r: "^\\s*Def Conversion Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nSkill Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de Conversión de DEF $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño de Habilidad $3%→<color=#FEDA00>$4%</color>
+
+  - r: "^\\s*Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nCrit Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nFinal Dmg Amp Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de Daño $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño Crítico $3%→<color=#FEDA00>$4%</color>
+      Aumento de Amp. de Daño Final $5%→<color=#FEDA00>$6%</color>
+
+  # ==========================================
+  # Yumi Shiina (Phoebe)
+  # ==========================================
+  - o: "Yumi Harmony Fractal"
+    t: "Fractal de Armonía de Yumi"
+
+  - o: "Straight Up"
+    t: "Directo y Claro"
+  - o: "Bespoke"
+    t: "A Medida"
+
+  - o: "<color=#72C5FF>Tailor-Made</color>"
+    t: "<color=#72C5FF>Hecho a Medida</color>"
+  - o: "<color=#72C5FF>Cocktail</color>"
+    t: "<color=#72C5FF>Cóctel</color>"
+  - o: "<color=#72C5FF>Basic</color>"
+    t: "<color=#72C5FF>Básico</color>"
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1311|131171><u>Straight Up</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1311|131171><u>Puro</u></link>"
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1311|131172><u>Bespoke</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1311|131172><u>A Medida</u></link>"
+
+  - o: "When an ally deals dmg with a skill, Resonance, or Highlight, Yumi gains 1 Mixer of same attribute. With 3+ Mixers, change to Cocktail. When Yumi uses a skill, spend Cocktail stacks to grant various effects and restore all allies' SP."
+    t: "Cuando un aliado causa daño con una habilidad, Resonancia o Highlight, Yumi gana 1 Mezclador del mismo atributo. Con 3 o más Mezcladores, cambia a Cóctel. Cuando Yumi usa una habilidad, consume las acumulaciones de Cóctel para otorgar diversos efectos y restaurar los PE de todos los aliados."
+
+  - r: '^Increase the skill effect when <link="s\|182"><u>Tailor-Made</u></link> is spent by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ user''s Awareness Level x (\d+(?:\.\d+)?)%\.$'
+    t: "Aumenta el efecto de la habilidad al consumir <link=\"s|182\"><u>A Medida</u></link> en un <color=#FFFC40>$1%</color> + Nivel de Conciencia del usuario × $2%."
+
+  - r: '^At the start of battle, for each ally with the same attribute \(excluding \{\{A\}\}\), increase the Attack for allies with that attribute by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\. If there are 3 or 2 allies with the same attribute, increase the pierce rate for allies with that attribute by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> or <color=#FFFC40>(\d+(?:\.\d+)?)%</color> respectively\.\nWhen Yumi gains a <link="s\|180"><u>Cocktail</u></link>, grant all allies'' the corresponding buff effect based on the Cocktail gained for 2 turns\. Stacks up to 3 times\.\n<link="s\|182"><u>Tailor-Made</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.\n<link="s\|183"><u>Standard</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.\n<link="s\|184"><u>Basic</u></link>: Increase damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.$'
+    t: "Al inicio de la batalla, por cada aliado con el mismo atributo (excluyendo a {{A}}), aumenta el ATQ de los aliados con ese atributo en un <color=#FFFC40>$1%</color>. Si hay 3 o 2 aliados con el mismo atributo, aumenta la tasa de perforación de los aliados con ese atributo en un <color=#FFFC40>$2%</color> o <color=#FFFC40>$3%</color> respectivamente.\nCuando Yumi obtiene un <link=\"s|180\"><u>Cóctel</u></link>, otorga a todos los aliados el efecto de mejora correspondiente según el Cóctel obtenido durante 2 turnos. Se acumula hasta 3 veces.\n<link=\"s|182\"><u>Hecho a Medida</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$4%</color>.\n<link=\"s|183\"><u>Estándar</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$5%</color>.\n<link=\"s|184\"><u>Básico</u></link>: Aumenta el daño infligido en un <color=#FFFC40>$6%</color>."
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1311\\|131171><u>Straight Up</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1311|131171><u>Directo y Claro</u></link> a Nv. $1"
+  - r: "^Upgrade <link=thiefInnateSkill\\|1311\\|131172><u>Bespoke</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1311|131172><u>A Medida</u></link> a Nv. $1"
+  - r: "^\\s*Atk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nPierce Rate Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nTailor-Made Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nStandard Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nBasic Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de ATQ $1%→<color=#FEDA00>$2%</color>
+      Aumento de Tasa de Perforación $3%→<color=#FEDA00>$4%</color>
+      Aumento de Tasa de Perforación $5%→<color=#FEDA00>$6%</color>
+      Aumento de Daño a Medida $7%→<color=#FEDA00>$8%</color>
+      Aumento de Daño Estándar $9%→<color=#FEDA00>$10%</color>
+      Aumento de Daño Básico $11%→<color=#FEDA00>$12%</color>
+  - r: "^Skill Effect Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: "Aumento de Efecto de Habilidad $1%→<color=#FEDA00>$2%</color>"
+
+ # ==========================================
+  # Ayaka Sakai (Chord)
+  # ==========================================
+  - o: "Ayaka Harmony Fractal"
+    t: "Fractal de Armonía de Ayaka"
+
+  - o: "Maximizer"
+    t: "Maximizador"
+  - r: '^Increase Attack of Costar ally by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\. Also, if they are an Electric ally, increase their damage dealt by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> and critical damage by <color=#FFFC40>(\d+(?:\.\d+)?)%</color>\.$'
+    t: "Aumenta el Ataque del aliado Coprotagonista en un <color=#FFFC40>$1%</color>. Además, si es un aliado Eléctrico, aumenta su daño infligido en un <color=#FFFC40>$2%</color> y su daño crítico en un <color=#FFFC40>$3%</color>."
+
+  - o: "Overdrive"
+    t: "Sobrecarga"
+  - r: '^When activating Catchy Hook, increase target''s Highlight or Theurgy final damage amplification by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ their Awareness Level x (\d+(?:\.\d+)?)%, and Attack by <color=#FFFC40>(\d+(?:\.\d+)?)%</color> \+ their Awareness Level x (\d+(?:\.\d+)?)%\.$'
+    t: "Al activar Estribillo Pegadizo, aumenta la amplificación de daño final de Highlight o Teúrgia del objetivo en un <color=#FFFC40>$1%</color> + su Nivel de Conciencia × $2%, y el Ataque en un <color=#FFFC40>$3%</color> + su Nivel de Conciencia × $4%."
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1321|132172><u>Maximizer</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1321|132172><u>Maximizador</u></link>"
+
+  - o: "Unlock new Talent:\n<link=thiefInnateSkill|1321|132171><u>Overdrive</u></link>"
+    t: "Desbloquea un nuevo Talento:\n<link=thiefInnateSkill|1321|132171><u>Sobrecarga</u></link>"
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132171><u>Overdrive</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1321|132171><u>Sobrecarga</u></link> a Nv. $1"
+
+  - r: "^\\s*Atk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nDmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nCrit Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Aumento de ATQ $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño $3%→<color=#FEDA00>$4%</color>
+      Aumento de Daño Crítico $5%→<color=#FEDA00>$6%</color>
+
+  - r: "^\\s*Highlight/Theurgy Final Dmg Amp Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      Amp. Daño Final Highlight/Teúrgia $1%→<color=#FEDA00>$2%</color>
+      Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
+      
+  - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132172><u>Maximizer</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1321|132172><u>Maximizador</u></link> a Nv. $1"
+    
+  - r: "^\\s*Increase Electric Mult\\. \\+ by ([\\d\\.]+)%\\.\\nDecrease Electric Damage Taken([\\d\\.]+)%\\s*$"
+    t: |-
+      Aumento de mult. Eléctrico +$1%.
+      Disminución de daño Eléctrico recibido un $2%.
+
+
+  # ==========================================
+  # Tomoko Veraniega (Tomoko Seaside)
+  # ==========================================
+
+  - o: "Tomoko Harmony Fractal"
+    t: "Fractal de Armonía de Tomoko"
+
+  - o: "Summer Twilight"
+    t: "Crepúsculo de Verano"
+  - r: "^Sparkling Memories also increases foes' critical damage taken by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turns?\\.\\nHale Summer Days also increases all allies' Attack by <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turns?\\.\\nWhen Seaside Tomoko is present, increase all allies' Attack by (\\d+)% of their own ailment accuracy \\(up to <color=#FFFC40>([\\d\\.]+)%</color>\\)\\.\\s*$"
+    t: |-
+      Recuerdos Chispeantes también aumenta el daño crítico recibido por los enemigos en un <color=#FFFC40>$1%</color> durante $2 turnos.
+      Días Radiantes de Verano también aumenta el Ataque de todos los aliados en un <color=#FFFC40>$3%</color> durante $4 turnos.
+      Cuando Tomoko Veraniega está presente, aumenta el Ataque de todos los aliados un $5% de su propia precisión de dolencia (hasta un <color=#FFFC40>$6%</color>).
+
+  - o: "Dreamy Summer Days"
+    t: "Días de Verano Soñadores"
+  - r: "^Summer Reminiscence also increases foes' damage taken by <color=#FFFC40>([\\d\\.]+)%</color> \\+ user's Awareness Level x ([\\d\\.]+)% for (\\d+) turns?\\. Increase skill damage of Summer Reminiscence by <color=#FFFC40>([\\d\\.]+)%</color> \\+ user's Awareness Level x ([\\d\\.]+)%\\.\\s*$"
+    t: "Recuerdos del Verano también aumenta el daño recibido por los enemigos en un <color=#FFFC40>$1%</color> + Nivel de Conciencia del usuario × $2% durante $3 turnos. Aumenta el daño de habilidad de Recuerdos del Verano en un <color=#FFFC40>$4%</color> + Nivel de Conciencia del usuario × $5%."
+
+  - r: "^Unlock new Talent:\\n<link=thiefInnateSkill\\|1102\\|110271><u>Summer Twilight</u></link>$"
+    t: |-
+      Desbloquea un nuevo Talento:
+      <link=thiefInnateSkill|1102|110271><u>Crepúsculo de Verano</u></link>
+
+  - r: "^Unlock new Talent:\\n<link=thiefInnateSkill\\|1102\\|110272><u>Dreamy Summer Days</u></link>$"
+    t: |-
+      Desbloquea un nuevo Talento:
+      <link=thiefInnateSkill|1102|110272><u>Días de Verano Soñadores</u></link>
+
+  - r: "^Upgrade <link=thiefInnateSkill\\|1102\\|110271><u>Summer Twilight</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1102|110271><u>Crepúsculo de Verano</u></link> a Nv. $1"
+    
+  - r: "^Upgrade <link=thiefInnateSkill\\|1102\\|110272><u>Dreamy Summer Days</u></link> to Lv\\. (\\d+)$"
+    t: "Mejora <link=thiefInnateSkill|1102|110272><u>Días de Verano Soñadores</u></link> a Nv. $1"
+
+  - r: "^Crit Dmg Taken Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nAtk Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: |-
+      Aumento de Daño Crítico Recibido $1%→<color=#FEDA00>$2%</color>
+      Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
+      Aumento de ATQ $5%→<color=#FEDA00>$6%</color>
+
+  - r: "^Dmg Taken Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\nSkill Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
+    t: |-
+      Aumento de Daño Recibido $1%→<color=#FEDA00>$2%</color>
+      Aumento de Daño de Habilidad $3%→<color=#FEDA00>$4%</color>
+
+  - o: "Increase Psy Mult. + by 4%.\nDecrease Psychokinetic Damage Taken5%"
+    t: "Aumento de mult. Psíquico +4%.\nDisminución de daño de Psicoquinesis recibido un 5%."

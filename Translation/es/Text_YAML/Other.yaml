@@ -211,16 +211,11 @@ entradas:
   - o: "{{A}}! Hey, don't leave me\nbehind...!"
     t: "¡{{A}}! ¡Oye, no me dejes atrás...!"
 
-<<<<<<< Updated upstream
-=======
 
->>>>>>> Stashed changes
   - o: "A<color=#000000>t</color>tack Down"
     t: "A<color=#000000>t</color>aque Bajo"
   - o: "M<color=#ff0000ff>a</color>koto Yuki & Shun"
     t: "M<color=#ff0000ff>a</color>koto Yuki y Shun"
-  - o: "M<color=#000000>a</color>tarunda"
-    t: "M<color=#000000>a</color>tarunda"
   - o: "D<color=#000000>e</color>ep Wounds"
     t: "H<color=#000000>e</color>ridas Profunda"
   - o: "T<color=#000000>u</color>ndra's Eminence"
@@ -404,11 +399,9 @@ entradas:
   - o: "Yeah! This is our chance!"
     t: "¡Sí! ¡Esta es nuestra oportunidad!"
   - o: "Time to do this! Let's go, everyone!"
-    t: "¡Es hora de hacerlo! ¡Vamos, todos!"    
-<<<<<<< Updated upstream
-=======
-
->>>>>>> Stashed changes
+    t: "¡Es hora de hacerlo! ¡Vamos, todos!"
+  - o: "I don't see any enemies. We can relax for a bit."
+    t: "No veo ningún enemigo. Podemos relajarnos un poco."
   - o: "2303420(textId) error"
     t: "2303420(textId) error"
   - o: "2303067(textId) error"
@@ -3875,8 +3868,6 @@ entradas:
     t: "Carta de Amor"
   - o: "Silent Bloom"
     t: "Floración Silenciosa"
-  - o: "Cursed Incense"
-    t: "Incienso Maldito"
   - o: "My Destiny"
     t: "Mi Destino"
   - o: "[Scythe of Yearning]"
@@ -4493,6 +4484,10 @@ entradas:
     t: "C<color=#000000>o</color>nfinamiento de Escarcha"
   - o: "B<color=#000000>l</color>izzard Edge"
     t: "F<color=#000000>i</color>lo de Ventisca"
+  - o: "C<color=#000000>h</color>arged Mark"
+    t: "M<color=#000000>a</color>rca de Carga"
+  - o: "F<color=#000000>l</color>oriography: Freesia"
+    t: "F<color=#000000>l</color>oriografía: Fresia"
 
   - o: "I'll toss in a lil'\nsomethin' extra, no\nmatter what ya buy!"
     t: "¡Te daré algo extra, sin importar lo que compres!"
@@ -4829,11 +4824,6 @@ entradas:
   - o: "G<color=#000000>a</color>in"
     t: "G<color=#000000>a</color>nancia"
 
-  - o: "Hermes"
-    t: "Hermes"
-  - o: "Junpei"
-    t: "Junpei"
-
   - o: "Scorching Strike"
     t: "Golpe Abrasador"
   - o: "Razorwing Slash"
@@ -4929,10 +4919,6 @@ entradas:
   - o: "V<color=#000000>o</color>ltage Up"
     t: "S<color=#000000>u</color>bida de Voltaje"
 
-<<<<<<< Updated upstream
-
-=======
->>>>>>> Stashed changes
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================
@@ -5108,18 +5094,91 @@ entradas:
   - o: "M<color=#000000>o</color>rtal Sin"
     t: "P<color=#000000>e</color>cado Mortal"
 
-<<<<<<< Updated upstream
+ # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+   ### Traducción por Hachimitsu
+  - o: Elizabeth
+    t: Elizabeth
+  - o: Elizabeth's Selection
+    t: Selección de Elizabeth
 
+  ## Habilidades
+  - o: Persona Card
+    t: Carta de Persona
+  - o: Heroic Finale
+    t: Final heroico
+  - o: Fae Finale
+    t: Final feérico
+  - o: Intrepid Attendant
+    t: Asistente intrépida
+  - o: Chasing Fate
+    t: Destino de búsqueda
 
+  ## Conciencia (Awareness)
+  - o: Elevator Attendant
+    t: La asistente del ascensor
+  - o: The Waiting Stranger
+    t: La que aguarda al final del camino
+  - o: Wild Side
+    t: Faceta excéntrica
+  - o: Special Request
+    t: Solicitud especial
+  - o: Seeker of the Self
+    t: Buscadora del yo
+  - o: Witness to Growth
+    t: Testigo del crecimiento
+  - o: Grand Finale
+    t: Gran final
 
+  ## Armas
+  #5* 
+  - o: Ultramarine Path
+    t: Guía ultramar
+  - o: Butterfly Waltz
+    t: Vals de la mariposa
+  - o: "[Butterfly Waltz]"
+    t: "[Vals de la mariposa]"
 
+  #4*
+  - o: Pain Inflicters
+    t: Arte de la gresca
+  - o: Rite of the Duel
+    t: Etiqueta de duelo
+  - o: "[Rite of the Duel]"
+    t: "[Etiqueta de duelo]"
 
+  #3*
+  - o: Touch of Christmas
+    t: Un toque navideño
+  - o: Guiding Star
+    t: Estrella guía
+  - o: "[Guiding Star]"
+    t: "[Estrella guía]"
+  
 
+#Links
+  - o: <color=#72C5FF>Specific Rules</color>
+    t: <color=#72C5FF>Reglas específicas</color>
+  - o: When drawing a Persona Card, there is an equal chance to draw either a Laevateinn, Snowball, Mjolnir, or Gae Bolg card. The chance of drawing Voice of God or Tragic Death is low, but increases based on the number of draws without drawing them, and on the 6th time drawing one of these cards is guaranteed. Resets to the original rate after one of these cards is used. Voice of God and Tragic Death cannot be drawn at the same time.
+    t: Al sacar una «carta de Persona», las cartas «Laevateinn», «Bola de nieve», «Mjolnir» y «Gae Bolg» tienen la misma probabilidad de salir. La probabilidad de que salga «Voz de Dios» o «Muerte trágica» es baja, pero aumenta cada vez que no salen. A más tardar en el 6to intento, Elizabeth saca con certeza una de las dos. La probabilidad vuelve a su valor original al usar una de ellas, y ambas nunca pueden salir a la vez.
+  - o: <color=#72C5FF>Skill Damage Addition</color>
+    t: <color=#72C5FF>Daño de Habilidad Adicional</color>
+  - o: When calculating damage, add additional damage to the base damage value. Other modifiers (damage increase/decrease, Defense, critical damage, etc.) are applied afterward.
+    t: Efecto que, al calcular el daño, se suma al daño base. Los demás modificadores (aumento o reducción de Daño, Defensa, Daño Crítico, etc.) se aplican después de esta suma.
+  - o: <color=#72C5FF>Skill Amplification</color>
+    t: <color=#72C5FF>Amplificación de Habilidad</color>
+  - o: Increases the effects of skills/Thief Tactics/Combat Tactics that are increased when levelling up skills. This effect is calculated independently of other effects. For effects that influence the Phantom Thieves' stats, the stat increase cap will not be raised, but instead be applied directly as a skill effect.
+    t: |-
+      Aumenta los efectos de las habilidades, las «Tácticas de Ladrón» y las «Tácticas de combate» que crecen al subir el nivel de habilidad. Este efecto se calcula independientemente de otros efectos aditivos. 
+      En los efectos que dependen de las estadísticas de los Ladrones Fantasma, no se elevará el límite de estadística, sino que la amplificación se aplicará directamente al efecto de la habilidad.
 
-
-
-
-
-
-=======
->>>>>>> Stashed changes
+#Pop-ups
+  - o: P<color=#000000>e</color>rsona Card
+    t: C<color=#000000>a</color>rta de Persona
+  - o: B<color=#000000>u</color>tterfly Waltz
+    t: V<color=#000000>a</color>ls de la mariposa
+  - o: H<color=#000000>e</color>roic Finale
+    t: F<color=#000000>i</color>nal heroico
+  - o: F<color=#000000>a</color>e Ripples
+    t: O<color=#000000>n</color>das feéricas

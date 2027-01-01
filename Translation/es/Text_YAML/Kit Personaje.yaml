@@ -174,7 +174,7 @@ entradas:
 
 
   # ==========================================
-  # Yosuke
+  # Yusuke
   # ==========================================
 
   - r: "^Ice dmg to random foes \\(([0-9]+\\.[0-9]+)% Def, ([0-9]+) hits\\)\\. When Yusuke has shield, increase dmg ([0-9]+)%\\.\\\\nRepeated hits on same foe deal ([0-9]+)% decreased dmg per hit \\(min ([0-9]+)% of Def\\)\\.\\s*$"
@@ -183,6 +183,12 @@ entradas:
       Cuando Yusuke tiene escudo, aumenta el daño $3%.
       Los golpes repetidos en el mismo enemigo infligen un $4% menos de daño por golpe (mínimo $5% de DEF).
 
+    #S2 = Inspiración
+  - r: "^Ice dmg to foes \\(([\\d\\.]+)% Def, (\\d+) hits?\\)\\. When Yusuke has shield, increase dmg ([\\d\\.]+)%\\.\\nDecrease dmg by ([\\d\\.]+)% for each hit on same foe \\(max decrease to ([\\d\\.]+)% of Def\\)\\.\\s*$"
+    t: |-
+      Daño de Hielo a enemigos ($1% DEF, $2 golpes). Si Yusuke tiene escudo, aumenta el daño un $3%.
+      Reduce el daño un $4% por cada golpe al mismo enemigo (reducción máx. al $5% de la DEF).
+  
   - r: "^Ice dmg to all foes \\(([0-9]+\\.[0-9]+)% Def\\)\\. Inflict Freeze on main target \\(([0-9]+) turns\\)\\.\\s*$"
     t: |-
       Daño de Hielo a todos los enemigos ($1% DEF).
@@ -206,6 +212,16 @@ entradas:
 
   - r: "^Ice\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Def,\\s+(\\d+)\\s+hits\\)\\.\\s*When\\s+Yusuke\\s+has\\s+shield,\\s+increase\\s+dmg\\s+(\\d+)%\\.\\\\nDecrease\\s+dmg\\s+by\\s+(\\d+)%\\s+for\\s+each\\s+hit\\s+on\\s+same\\s+foe\\s+\\(max\\s+decrease\\s+to\\s+(\\d+)%\\s+of\\s+Def\\)\\.\\s*$"
     t: "Daño de Hielo a los enemigos ($1% DEF, $2 golpes). Cuando Yusuke tiene escudo, aumenta el daño un $3%. Disminuye los daños un $4% cada vez que golpeas al mismo enemigo (reducción máxima del $5% de la DEF)."
+
+  - o: "P<color=#000000>a</color>ssionate Brushstroke"
+    t: "P<color=#000000>i</color>ncelada Apasionada"
+  - o: "S<color=#000000>n</color>ow Flower"
+    t: "F<color=#000000>l</color>or de Nieve"
+  - o: "Snow Flower"
+    t: "Flor de Nieve"
+  - o: "At the start of the turn, apply buffs to party based on number of stacks."
+    t: "Al inicio del turno, aplica mejoras al grupo según el número de acumulaciones."
+
 
 
   # ==========================================
@@ -564,43 +580,25 @@ entradas:
   - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Increase\\s+target's\\s+dmg\\s+taken\\s+based\\s+on\\s+how\\s+many\\s+different\\s+elemental\\s+ailments\\s+target\\s+has\\s+\\((\\d+\\.?\\d*)%\\s+of\\s+([^\\s]+)'s\\s+ailment\\s+accuracy,\\s+up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+max\\s+(\\d+)\\s+ailments,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
     t: "Daño nuclear a $1 enemigo ($2% ATQ). Aumenta el daño recibido por el objetivo según cuántas dolencias elementales distintas tenga ($3% de la precisión de dolencias de $4, hasta $5%, máximo $6 dolencias, durante $7 turnos)."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nChance\\s+to\\s+inflict\\s+(\\d+)\\s+random\\s+elemental\\s+ailments\\s+on\\s+target\\.\\s*$"
-    t: |-
-      Daño nuclear a $1 enemigo ($2% ATQ).
-      Probabilidad de infligir $3 dolencias elementales aleatorias al objetivo.
+  - r: '^Nuke\s+dmg\s+to\s+(\d+)\s+foe\s+\((\d+\.?\d*)%\s+Atk\)\.\nChance\s+to\s+inflict\s+(\d+)\s+random\s+elemental\s+ailments\s+on\s+target\.\s*$'
+    t: "Daño nuclear a $1 enemigo ($2% ATQ). Probabilidad de infligir $3 dolencias elementales aleatorias al objetivo."
 
 
   # ==========================================
   # Makoto Nijima
   # ==========================================
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+(\\d+)\\s+hits\\)\\.\\s*Inflict\\s+random\\s+elemental\\s+ailments\\s+on\\s+foes\\s+per\\s+hit\\s+\\(prioritize\\s+ones\\s+target\\s+does\\s+not\\s+have\\)\\.\\s*Change\\s+dmg\\s+to\\s+(\\d+)%\\s+for\\s+hits\\s+on\\s+same\\s+target\\.\\\\nIf\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nInflict\\s+Radiation\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño Nuclear a los enemigos ($1 % del ATQ, $2 golpes). Inflige estados alterados elementales aleatorios por golpe (prioriza los que el objetivo no tenga). El daño se reduce a $3 % en golpes al mismo objetivo.
-      Si el objetivo tiene un estado elemental, se activa Técnico y se inflige daño Nuclear adicional ($4 % del ATQ).
-      Inflige Radiación al objetivo principal ($5 turnos).
+  - r: '^Nuke dmg to 1 foe \((\d+(?:\.\d+)?)% Atk\)\.\nIf target has elemental ailment, activate Technical for each different ailment and deal bonus Nuke dmg \((\d+(?:\.\d+)?)% Atk, up to 3 hits\)\.$'
+    t: "Daño Nuclear a 1 enemigo ($1% ATQ). Si el objetivo tiene un dolencia elemental, activa Técnico por cada estado diferente y causa daño Nuclear adicional ($2% ATQ, hasta 3 golpes)."
 
-  - r: "(?s)Restore (\\d+) ally's HP \\((\\d+[\\d.]*)% of (.+?)'s Atk \\+ (\\d+)\\)\\. Increase (.+?)'s Atk (\\d+[\\d.]*)% for (\\d+) turns\\.\\nAlso gain (\\d+) Tenacity, and gain more Tenacity per elemental ailment on foes\\."
-    t: |-
-      Restaura el PS de $1 aliado ($2% del ATQ de $3 + $4). Aumenta el ATQ de $5 un $6% durante $7 turnos.
-      También gana $8 de Tenacidad, y obtiene más Tenacidad por cada afección elemental en los enemigos.
+  - r: '^Restore 1 ally''s HP \((\d+(?:\.\d+)?)% of Makoto''s Atk \+ (\d+)\)\. Increase Makoto''s Atk (\d+(?:\.\d+)?)% for 2 turns\.\nAlso gain 3 Tenacity, and gain more Tenacity per elemental ailment on foes\.$'
+    t: "Restaura los PS de 1 aliado ($1% del ATQ de Makoto + $2). Aumenta el ATQ de Makoto un $3% durante 2 turnos. También obtiene 3 de Tenacidad y gana más Tenacidad por cada dolencia elemental en los enemigos."
 
-  - r: "^Nuke\\s+dmg\\s+to\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+(\\d+)\\s+hits\\)\\.\\s+Inflict\\s+random\\s+elemental\\s+ailment\\s+with\\s+each\\s+hit,\\s+prioritizing\\s+ones\\s+target\\s+doesn't\\s+have\\.\\s+Change\\s+damage\\s+to\\s+(\\d+)%\\s+for\\s+hits\\s+on\\s+same\\s+target\\.\\\\nWhen\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nInflict\\s+Radiation\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño nuclear a enemigos ($1% ATQ, $2 golpes). Cada golpe inflige una dolencia elemental aleatoria, priorizando las que el objetivo no tenga. El daño se reduce al $3% en golpes al mismo objetivo.
-      Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño nuclear adicional ($4% ATQ).
-      Inflige Radiación al objetivo principal ($5 turnos).
+  - r: '^Nuke dmg to foes \((\d+(?:\.\d+)?)% Atk, 5 hits\)\. Inflict random elemental ailments on foes per hit \(prioritize ones target does not have\)\. Change dmg to 20% for hits on same target\.\nIf target has elemental ailment, activate Technical and deal bonus Nuke dmg \((\d+(?:\.\d+)?)% Atk\)\.\nInflict Radiation on main target \(2 turns\)\.$'
+    t: "Daño Nuclear a los enemigos ($1% ATQ, 5 golpes). Inflige estados alterados elementales aleatorios a los enemigos por cada golpe (prioriza los que el objetivo no tenga). El daño cambia al 20% en los golpes contra el mismo objetivo. Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño Nuclear adicional ($2% ATQ). Inflige Radiación al objetivo principal (2 turnos)."
 
-  - r: "^Restore\\s+(\\d+)\\s+ally's\\s+HP\\s+\\((\\d+\\.?\\d*)%\\s+of\\s+Makoto's\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+Increase\\s+Makoto's\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+for\\s+(\\d+)\\s+turns\\.\\\\nGain\\s+(\\d+)\\s+Tenacity,\\s+and\\s+gain\\s+more\\s+Tenacity\\s+per\\s+elemental\\s+ailment\\s+on\\s+foes\\.\\s*$"
-    t: |-
-      Restaura los PS de $1 aliado ($2% del ATQ de Makoto + $3). Aumenta el ATQ de Makoto en $4% durante $5 turnos.
-      Obtiene $6 de Tenacidad y gana más Tenacidad por cada dolencia elemental en los enemigos.
-
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Gain\\s+(\\d+)\\s+Tenacity\\.\\\\nIf\\s+target\\s+has\\s+elemental\\s+ailment,\\s+activate\\s+Technical\\s+and\\s+deal\\s+bonus\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\\\nWith\\s+Crash\\s+Out,\\s+evolve\\s+to\\s+Thermonuclear\\s+Fury\\.\\s*$"
-    t: |-
-      Daño nuclear a $1 enemigo ($2% ATQ). Obtiene $3 de Tenacidad.
-      Si el objetivo tiene una dolencia elemental, activa Técnico y causa daño nuclear adicional ($4% ATQ).
-      Con Estallido, evoluciona a Furia Termonuclear.
+  - r: '^Nuke dmg to 1 foe \((\d+(?:\.\d+)?)% Atk\)\. Gain 2 Frenzied Voltage\.\nImmediately spend Frenzied Voltage to inflict up to 2 elemental ailments on foes\.\nSpend all remaining Frenzied Voltage to increase this skill''s damage 20% per stack\.$'
+    t: "Daño nuclear a 1 enemigo ($1% ATQ). Gana 2 de Voltaje Frenético. Consume inmediatamente Voltaje Frenético para infligir hasta 2 estados alterados elementales a los enemigos. Consume todo el Voltaje Frenético restante para aumentar el daño de esta habilidad un 20% por acumulación."
 
   - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Gain\\s+(\\d+)\\s+Frenzied\\s+Voltage\\.\\s+Immediately\\s+spend\\s+Frenzied\\s+Voltage\\s+to\\s+inflict\\s+up\\s+to\\s+(\\d+)\\s+elemental\\s+ailments\\s+on\\s+foes\\.\\s+Spend\\s+all\\s+remaining\\s+Frenzied\\s+Voltage\\s+to\\s+increase\\s+this\\s+skill's\\s+damage\\s+(\\d+)%\\s+per\\s+stack\\.\\s*$"
     t: "Daño nuclear a $1 enemigo ($2% ATQ). Obtiene $3 cargas de Voltaje Frenético. Gasta inmediatamente el Voltaje Frenético para infligir hasta $4 dolencias elementales a los enemigos. Gasta todas las cargas restantes para aumentar el daño de esta habilidad en un $5% por carga."
@@ -614,11 +612,11 @@ entradas:
   # ==========================================
   # Phoebe
   # ==========================================
-  - r: "^Increase\\s+party's\\s+Atk\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Yumi's\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\s+\\((\\d+)\\s+turns\\)\\.\\\\nWhen\\s+a\\s+skill\\s+is\\s+activated,\\s+spend\\s+(\\d+)\\s+Cocktail\\s+to\\s+strengthen\\s+skill's\\s+effects\\.\\s+Spend\\s+higher-quality\\s+Cocktail\\s+first\\.\\\\nTailor-Made,\\s+Standard,\\s+and\\s+Basic\\s+Cocktail\\s+increase\\s+skill\\s+effect\\s+(\\d+)%\\\\/(\\d+)%\\\\/(\\d+)%\\.\\s*$"
+  - r: "^Increase\\s+party's\\s+Atk\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Yumi's\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\s+\\((\\d+)\\s+turns?\\)\\.\\nWhen\\s+a\\s+skill\\s+is\\s+activated,\\s+spend\\s+(\\d+)\\s+Cocktail\\s+to\\s+strengthen\\s+skill's\\s+effects\\.\\s+Spend\\s+higher-quality\\s+Cocktail\\s+first\\.\\nTailor-Made,\\s+Standard,\\s+and\\s+Basic\\s+Cocktail\\s+increase\\s+skill\\s+effect\\s+(\\d+)%/(\\d+)%/(\\d+)%\\.\\s*$"
     t: |-
-      Aumenta el Ataque del grupo en un $1% del Ataque de Yumi, hasta un máximo de $2 puntos de Ataque (durante $3 turno).
+      Aumenta el Ataque del grupo en un $1% del Ataque de Yumi, hasta un máximo de $2 puntos de Ataque (durante $3 turnos).
       Al activar una habilidad, se consume $4 Cóctel para potenciar sus efectos. Se gasta primero el Cóctel de mayor calidad.
-      Los Cócteles Personalizado, Estándar y Básico aumentan el efecto de la habilidad en $5%/$6%/$7%, respectivamente.
+      Los Cócteles Hecho a Medida, Estándar y Básico aumentan el efecto de la habilidad en $5%/$6%/$7%, respectivamente.
 
   - r: "Increase\\s+1\\s+ally\\'s\\s+damage\\s+([\\d\\.]+)%\\s+per\\s+(\\d+)\\s+of\\s+Yumi\\'s\\s+Atk,\\s+up\\s+to\\s+(\\d+)\\s+of\\s+Atk,\\s+and\\s+their\\s+max\\s+HP\\s+([\\d\\.]+)%\\s+\\((\\d+)\\s+turns\\)\\.[\\s\\n\\r]+When\\s+target\\s+deals\\s+dmg\\s+to\\s+foe,\\s+restore\\s+target\\'s\\s+HP\\s+\\(([\\d\\.]+)%\\s+of\\s+dmg\\s+dealt,\\s+(\\d+)\\s+turn\\)\\.\\s+When\\s+activating\\s+skill,\\s+spend\\s+(\\d+)\\s+Basic\\s+or\\s+Standard\\s+Cocktail\\s+to\\s+gain\\s+(\\d+)\\s+Tailor-Made\\s+Cocktail\\."
     t: |-
@@ -638,10 +636,10 @@ entradas:
   # ==========================================
 
   - r: "^Elec\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+Shock\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s+If\\s+ally\\s+has\\s+Costar,\\s+deal\\s+bonus\\s+Elec\\s+dmg\\s+to\\s+main\\s+target\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Eléctrico a todos los enemigos ($1% Ataque). $2% de probabilidad de infligir Electrocución al objetivo principal ($3 turnos). Si el aliado tiene Costar, inflige daño Eléctrico adicional al objetivo principal ($4 de daño)."
+    t: "Daño Eléctrico a todos los enemigos ($1% Ataque). $2% de probabilidad de infligir Electrocución al objetivo principal ($3 turnos). Si el aliado tiene Coprotagonista, inflige daño Eléctrico adicional al objetivo principal ($4 de daño)."
 
   - r: "^Grant\\s+Costar\\s+to\\s+(\\d+)\\s+ally\\s+and\\s+increase\\s+target's\\s+Atk\\s+by\\s+(\\d+)%\\s+of\\s+Ayaka's\\s+Atk\\s+\\(up\\s+to\\s+(\\d+),\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Otorga Costar a $1 aliado y aumenta el ATQ del objetivo un $2% del ATQ de Ayaka (hasta $3, $4 turnos)."
+    t: "Otorga Coprotagonista a $1 aliado y aumenta el ATQ del objetivo un $2% del ATQ de Ayaka (hasta $3, $4 turnos)."
 
   - r: "^Immediately activate the selected ally's Highlight and increase its damage by ([\\d\\.]+)%\\.\\nIf the selected character has a Theurgy, the next time they activate a Theurgy, increase final damage amplification by ([\\d\\.]+)%\\.\\s*$"
     t: |-
@@ -652,6 +650,12 @@ entradas:
     t: |-
       Durante $1 acciones de aliados, aumenta el daño del grupo en un $2%.
       Mientras esté activo, llena el medidor de Highlight un $3% después de que un aliado actúe (hasta un $4%).
+
+  - o: "M<color=#000000>a</color>ximizer"
+    t: "M<color=#000000>a</color>ximizador"
+  - r: "^Increase Theurgy final dmg amp by ([\\d\\.]+)%\\.$"
+    t: "Aumenta la amplificación de daño final de Teúrgia en un $1%."
+
 
 
   # ==========================================
@@ -750,8 +754,8 @@ entradas:
       Cuando un aliado inflige daño a un enemigo afectado por este efecto con una habilidad, Resonancia, Highlight o Teúrgia, gana un $7% de Progreso de Análisis.
       Al alcanzar el $8% de Progreso de Análisis, también otorga Tormenta de Datos a todos los aliados ($9 turnos).
 
-  - r: "^Usable\\s+when\\s+allies\\s+have\\s+Data\\s+Storm\\.\\s+For\\s+(\\d+)\\s+turns,\\s+increase\\s+(\\d+)\\s+ally's\\s+Atk\\s+by\\s+(\\d+);\\s+increase\\s+Atk\\s+(\\d+\\.?\\d*)\\s+more\\s+per\\s+(\\d+)\\s+points\\s+of\\s+Futaba's\\s+Atk\\s+\\(up\\s+to\\s+(\\d+)\\s+of\\s+Atk\\)\\.\\s+Inflict\\s+Virus\\s+on\\s+all\\s+foes\\s+\\((\\d+)\\s+turn\\),\\s+based\\s+on\\s+targeted\\s+ally's\\s+attribute\\.\\s*$"
-    t: "Usable cuando los aliados tienen Tormenta de Datos. Durante $1 turnos, aumenta el ATQ de $2 aliado en $3; incrementa el ATQ en $4 adicionales por cada $5 puntos de ATQ de Futaba (hasta un máximo de $6 de ATQ). Inflige Virus a todos los enemigos ($7 turno), basado en el atributo del aliado objetivo."
+  - r: '^Usable\s+when\s+allies\s+have\s+Data\s+Storm\.\s+Increase\s+(\d+)\s+ally''s\s+Atk\s+by\s+(\d+);\s+increase\s+Atk\s+(\d+\.?\d*)\s+more\s+per\s+(\d+)\s+points\s+of\s+Futaba''s\s+Atk\s+\((\d+)\s+turns,\s+up\s+to\s+(\d+)\s+of\s+Atk\)\.\s+Inflict\s+Virus\s+on\s+all\s+foes\s+\((\d+)\s+turn\),\s+based\s+on\s+targeted\s+ally''s\s+attribute\.\s*$'
+    t: "Usable cuando los aliados tienen Tormenta de Datos. Aumenta el ATQ de $1 aliado en $2; incrementa el ATQ en $3 adicionales por cada $4 puntos de ATQ de Futaba ($5 turnos, hasta un máximo de $6 de ATQ). Inflige Virus a todos los enemigos ($7 turno), basado en el atributo del aliado objetivo."
 
 
   # ==========================================
@@ -821,11 +825,13 @@ entradas:
       Se puede usar cuando se poseen Fachada de Travesura e Inocencia y Fachada de Servicio y Amonestación a la vez. Inflige daño de Todopoderoso a $1 enemigo ($2% del ATQ; aumenta este efecto en un $3% por cada $4 Nivel de Deseo).
       Consume todas las Fachadas para restaurar los PS del grupo ($5% del ATQ de Justine y Caroline + $6). También aumenta el daño del grupo en un $7% por cada $8 puntos de Nivel de Deseo ($9 turnos).
 
-  - r: "^Increase\\s+party's\\s+Atk\\s+([\\d.]+)%\\s+and\\s+dmg\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
+  - r: "^Increase\\s+party's\\s+Atk\\s+([\\d.]+)%\\s+and\\s+dmg\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns?\\)\\.\\s*$"
     t: "Aumenta el ATQ del grupo un $1% y el daño un $2% ($3 turnos)."
 
-  - r: "^Restore\\s+party's\\s+HP\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\\\nAlso\\s+increase\\s+party's\\s+max\\s+HP\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Restaura los PS del grupo ($1% ATQ + $2). También aumenta los PS máximos del grupo un $3% ($4 turnos)."
+  - r: "^Restore\\s+party's\\s+HP\\s+\\(([\\d.]+)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\nAlso\\s+increase\\s+party's\\s+max\\s+HP\\s+([\\d.]+)%\\s+\\((\\d+)\\s+turns?\\)\\.\\s*$"
+    t: |-
+      Restaura los PS del grupo ($1% ATQ + $2).
+      También aumenta los PS máximos del grupo un $3% ($4 turnos).
 
   - r: "^Psy\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\),\\s+and\\s+Nuke\\s+dmg\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\),\\s+(\\d+)\\s+hit\\s+each,\\s+can\\s+crit\\.\\\\nIncrease\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+for\\s+Justine\\s+&\\s+Caroline\\s+and\\s+ally\\s+with\\s+highest\\s+Atk\\s+\\(prioritizing\\s+Assassins\\s+and\\s+Sweepers,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
     t: |-
@@ -1137,7 +1143,7 @@ entradas:
       Aumenta la DEF de $1 aliado (excepto Shoki) en un $2% por cada $3 de ATQ de Shoki (máx. $4%) y anula Mareo, Sueño, Confusión y Olvido ($5 turnos).
       Enfriamiento: $6 turnos.
 
-  - r: "Increase party's Atk \\((\\d+)% of Shoki's Atk, max (\\d+), (\\d+) turns\\)\\.\\nAlso, based on Improv, grant additional effect to main target\\.\\nBlazing Passion: Increase main target's continuous dmg ([\\d.]+)%, and increase ailment accuracy (\\d+)% \\((\\d+) turns\\)\\.\\nChilling Intensity: Increase main target's Technical Precision (\\d+)\\. Also, when activating technical, increase Atk (\\d+)% \\((\\d+) turns\\)\\.\\nElectrifying Performance: Increase main target's crit dmg ([\\d.]+)% \\((\\d+) turns\\)\\.\\nTempestuous Drama: Increase main target's pierce rate ([\\d.]+)% \\((\\d+) turns\\)\\."
+  - r: "Increase party's Atk \\((\\d+)% of Shoki's Atk, max (\\d+), (\\d+) turns\\)\\.\\nAlso, based on Improv, grant additional effect to main target\\.\\nBlazing Passion: Increase main target's continuous dmg ([\\d.]+)%, and increase ailment (?:accuracy|acc) (\\d+)% \\((\\d+) turns\\)\\.\\nChilling Intensity: Increase main target's Technical Precision (\\d+)\\. Also, when activating technical, increase Atk (\\d+)% \\((\\d+) turns\\)\\.\\nElectrifying Performance: Increase main target's crit dmg ([\\d.]+)% \\((\\d+) turns\\)\\.\\nTempestuous Drama: Increase main target's pierce rate ([\\d.]+)% \\((\\d+) turns\\)\\."
     t: |-
       Aumenta el ATQ del grupo ($1% del ATQ de Shoki, máx. $2, $3 turnos).
       Además, basado en Improvisación, otorga un efecto adicional al objetivo principal.
@@ -1388,7 +1394,10 @@ entradas:
       Daño de Maldición a 1 enemigo ($1% del ATQ) y Mal de Amor puede asestar golpes críticos ($2 turnos).
       Además, activa todos los efectos de daño continuo en el objetivo $3 vez y activa Mal de Amor $4 veces más.
 
+  - o: "Lovesick can deal crit hits."
+    t: "Mal de Amor puede asestar golpes críticos."
 
+    
   # ==========================================
   # Kumi Katayama
   # ==========================================
@@ -1497,12 +1506,9 @@ entradas:
       3: La amplificación de daño final aumenta un $12%.
       Con Fortuna, la duración del efecto se extiende $13 turnos más.
 
-  - r: "^Fire dmg to all foes equal to ([\\d\\.]+)% of Atk \\((\\d+) hits\\)\\. If enemy count is reduced below (\\d+), increase dmg (\\d+)% per reduced foe\\.\\nIf Arcana Link ally has (\\d+) ([^\\n]+?)ful Bond, based on Kotone Shiomi's Atk \\(max\\. (\\d+)\\), increase all foes' dmg taken up to ([\\d\\.]+)%\\.\\nWith Fortune, increase this skill's dmg ([\\d\\.]+)% more, extend duration by (\\d+) turns, and decrease Down Points of all targets that take dmg by (\\d+) regardless of affinities\\.\\s*$"
-    t: |-
-      Inflige daño de Fuego a todos los enemigos equivalente al $1% del Ataque ($2 golpes). Si el número de enemigos se reduce por debajo de $3, aumenta el daño un $4% por cada enemigo menos.
-      Si el aliado con Vínculo de Arcana tiene $5 Vínculos Poderosos, según el Ataque de Kotone Shiomi (máx. $7), aumenta el daño recibido por todos los enemigos hasta en un $8%.
-      Con Fortuna, aumenta el daño de esta habilidad en un $9% adicional, extiende su duración $10 turnos más y disminuye los puntos de derribo de todos los objetivos que reciban daño en $11, sin importar sus afinidades.
-
+  - r: "^Fire dmg to all foes equal to ([\\d\\.]+)% of Atk \\((\\d+) hits\\)\\. If enemy count is below (\\d+), increase dmg (\\d+)% per foe less than (\\d+)\\.\\nIf Arcana Link ally has (\\d+) ([^\\n]+?)ful Bond, based on Kotone Shiomi's Atk \\(max\\. (\\d+)\\), increase all foes' dmg taken up to ([\\d\\.]+)%\\.\\nWith Fortune, increase this skill's dmg ([\\d\\.]+)% more, extend duration by (\\d+) turns, and decrease Down Points of all targets that take dmg by (\\d+) regardless of affinities\\.\\s*$"
+    t: "Inflige daño de Fuego a todos los enemigos equivalente al $1% del ATQ ($2 golpes). Si el número de enemigos es menor que $3, aumenta el daño un $4% por cada enemigo menos de $5. Si el aliado con Vínculo de Arcana tiene $6 Vínculos Poderosos, según el ATQ de Kotone Shiomi (máx. $8), aumenta el daño recibido por todos los enemigos hasta en un $9%. Con Fortuna, aumenta el daño de esta habilidad en un $10% adicional, extiende su duración $11 turnos más y disminuye los puntos de derribo de todos los objetivos que reciban daño en $12, sin importar sus afinidades."
+  
   - r: "^Based on Kotone Shiomi's Atk \\(max (\\d+)\\), increase party's Atk up to ([\\d\\.]+)% \\((\\d+) turn\\)\\.\\nIf main target does not have Arcana Link \\(excluding Kotone Shiomi\\), copy certain buffs' effects granted by target to Arcana Link ally with ([\\d\\.]+)% copy multiplier of original effectiveness \\((\\d+) turn\\)\\. Certain effects cannot be copied\\.\\nWith Fortune, extend effect duration by (\\d+) turn\\.\\nCooldown Time: (\\d+) turns \\(does not count extra actions\\)\\.\\s*$"
     t: |-
       Según el Ataque de Kotone Shiomi (máx. $1), aumenta el Ataque del grupo hasta en un $2% ($3 turno).
@@ -1559,6 +1565,20 @@ entradas:
     t: |-
       Aumenta las estadísticas del grupo en un $1% de las de Elucidador ($2 turnos).
       Daño de Hielo a 1 enemigo ($3% de ATQ). Aumenta el daño de la habilidad en un $4% por cada Confinamiento de Escarcha. Además, si el objetivo tiene $5 o más Confinamiento de Escarcha, aumenta el daño de esta habilidad en un $6% y la probabilidad de crítico en un $7%.
+
+  - r: "^Inflict Charged Mark on (\\d+) foes? \\((\\d+) turns?\\)\\.\\nThe first time that each ally attacks foe with Charged Mark, increase Theurgy gauge by ([\\d\\.]+) if ally has Theurgy, or increase Highlight gauge by ([\\d\\.]+)% if ally has Highlight\\.\\s*$"
+    t: |-
+      Inflige Marca de Carga a $1 enemigo ($2 turnos).
+      La primera vez que cada aliado ataque a un enemigo con Marca de Carga, aumenta la barra de Teúrgia en $3 si el aliado tiene Teúrgia, o aumenta la barra de Highlight en un $4% si el aliado tiene Highlight.
+
+  - o: "Snowbound"
+    t: "Bloqueo de Nieve"
+  - o: "Can activate Frostbound effects from all skills and Iceblade."
+    t: "Puede activar los efectos de Confinamiento de Escarcha de todas las habilidades y Hoja de Hielo."
+  - o: "Charged Mark"
+    t: "Marca de Carga"
+  - o: "When a SEES ally or Phantom Thief attacks for the first time, recover Theurgy or Highlight Gauge."
+    t: "Cuando un aliado de SEES o un Ladrón Fantasma ataque por primera vez, recupera la barra de Teúrgia o Highlight."
 
   - o: "When transferring, all debuffs inflicted by Mitsuru will also transfer."
     t: "Al transferirse, todas las desventajas infligidas por Mitsuru también se transferirán."
@@ -1779,13 +1799,9 @@ entradas:
 
   #[Estados]
   - o: "Go-Getter"
-<<<<<<< Updated upstream
-    t: "Valquiria resuelta"
-=======
     t: "Valquiria Resuelta"
   - o: "G<color=#000000>o</color>-Getter"
     t: "V<color=#000000>a</color>lquiria Resuelta"
->>>>>>> Stashed changes
   - o: "When activating a Highlight, increase skill multiplier."
     t: "Al activar un Highlight, aumenta su multiplicador de daño."
 
@@ -1796,23 +1812,6 @@ entradas:
   - o: "Spend 3 Light or Shadow stacks to activate the Highlight Pierce the Dark."
     t: "Consume 3 acumulaciones de Luz o Sombra para activar el Highlight Perforatinieblas"
 
-<<<<<<< Updated upstream
-  #P1
-  - r: "^When Go-Getter is active, increase pierce rate by (\\d{1,2}(\\.\\d)?)%\\.$"
-    t: Mientras Valquiria resuelta esté activo, aumenta la Tasa de Perforación en $1%.
-  #S2
-  - o: "Gain 1 stack each time skill dmg is taken from foes. For each stack, increase Thunderstruck dmg on next turn by 5%."
-    t: Obtiene 1 acumulación cada que reciba daño de habilidad de enemigos. Cada acumulación aumenta en 5% el daño del Rayo fulminante del siguiente turno.
-  #S3
-  - o: "Flashbind"
-    t: Descarga envolvente
-  #Electrocución, no lo habían traducido manualmente
-  - o: "Increase rate of taking crit hits by 10%."
-    t: Aumenta la probabilidad de recibir golpes críticos en un 10%.
-  #A1 (Falta descripción, no encuentro borrow)
-  - o: "Penumbra"
-    t: Penumbra
-=======
   #Valquiria del rayo
   - o: "When in Go-Getter state, increase crit rate by 15%."
     t: "Cuando está en estado de Valquiria Resuelta, aumente la Probabilidad Cítica un 15%."
@@ -1834,7 +1833,6 @@ entradas:
     t: "Penumbra"
   - o: "When spending Penumbra, gain effects of spending Light and Shadow simultaneously."
     t: "Al gastar Penumbra, obtienes los efectos de gastar Luz y Sombra simultáneamente."
->>>>>>> Stashed changes
   #A6 (Falta descripción)
   - o: "Overhaul"
     t: Renacimiento
@@ -1842,12 +1840,9 @@ entradas:
   # ==========================================
   # ANRI (Aran Hirano)
   # ==========================================
-<<<<<<< Updated upstream
-=======
   - o: "Gentileschi"
     t: "Gentileschi"
 
->>>>>>> Stashed changes
   - r: "^Curse dmg to (\\d+) foe \\(([\\d.]+)%\\)\\.\\nIf target is in Judgment state, inflict (\\d+) Mortal Sin, and also replicate all Mortal Sin and inflict them on other foes in Judgment state\\.\\nWhen target is in Mortal Sin state, increase this attack's skill dmg (\\d+)%\\.\\nMortal Sin: Decrease Def ([\\d.]+)%\\. Decrease Def more based on Aran's ailment acc \\(up to ([\\d.]+)% of ailment acc, up to a maximum of ([\\d.]+)%, (\\d+) turns?, max (\\d+) stacks?\\)\\.$"
     t: "Daño de Maldición a $1 enemigo ($2%).\nSi el objetivo está en estado de Juicio, inflige $3 acumulaciones de Pecado Mortal y además replica todas las acumulaciones de Pecado Mortal y las inflige a otros enemigos en estado de Juicio.\nCuando el objetivo esté en estado de Pecado Mortal, aumenta el daño de habilidad de este ataque en un $4%.\nPecado Mortal: Reduce la DEF en un $5%. Reduce aún más la DEF según la precisión de dolencias de Aran (hasta un $6% de su precisión de dolencias, hasta un máximo del $7%, $8 turnos, máx. $9 acumulaciones)."
 
@@ -1872,424 +1867,122 @@ entradas:
   - r: "^Increase Judgment's dmg replication effect by ([\\d.]+)%\\.$"
     t: "Aumenta el efecto de replicación de daño de Juicio en un $1%."
 
-
-
+ # ==========================================
+  # Elizabeth (P3R)
   # ==========================================
-  # Persona for Protagonist
-  # ==========================================
-
-  - r: "Phys dmg to (\\d+) foe \\(([\\d\\.]+)% Atk\\)\\. ([\\d\\.]+)% chance to inflict Rage \\((\\d+) turns\\)\\."
-    t: "Daño físico a $1 enemigo ($2% ATQ). $3% de probabilidad de infligir Ira ($4 turnos)."
-
-  - r: "^Grant shield to party \\((\\d+\\.?\\d*)% Atk \\+ (\\d+), (\\d+) turns\\)\\. When shielded allies take dmg, (\\d+\\.?\\d*)% chance to inflict Windswept on attacker\\.\\s*$"
+#Fuego
+  - o: Laevateinn Card
+    t: Carta Laevateinn
+  - r: "^Deal Fire damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Fire Element\\.\\nIncrease party's Attack for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\.$"
     t: |-
-      Otorga escudo al grupo ($1 % del ATK + $2, durante $3 turnos).
-      Cuando los aliados protegidos reciben daño, hay un $4 % de probabilidad de infligir Viento Cortante al atacante.
-
-  - r: "^Wind dmg to (\\d+) foe \\((\\d+\\.?\\d*)% Atk\\)\\. (\\d+\\.?\\d*)% chance to inflict Windswept\\.\\s*$"
-    t: "Daño de viento a $1 enemigo ($2 % ATQ). $3 % de probabilidad de infligir Viento Cortante."
-
-  - r: "^Elec dmg to (\\d+) foe \\((\\d+\\.?\\d*)% Atk\\)\\. (\\d+\\.?\\d*)% chance to inflict Shock\\.\\s*$"
-    t: "Daño Eléctrico a $1 enemigo ($2 % ATQ). $3 % de probabilidad de infligir Electrocución."
-
-  - r: "^Grant shield to party \\((\\d+\\.\\d+)% Atk \\+ (\\d+), (\\d+) turns\\)\\.\\s*$"
-    t: "Otorga escudo al grupo ($1% ATQ + $2, $3 turnos)."
-
-  - r: "^Increase max HP (\\d+\\.\\d+)%\\. After healing, increase target's max HP (\\d+\\.\\d+)% \\((\\d+) turns\\)\\.\\s*$"
-    t: "Incrementa el PS máximo en un $1%. Después de la curación, incrementa el PS máximo del objetivo en un $2% (durante $3 turnos)."
-
-  - r: "^Restore (\\d+) ally's HP \\((\\d+\\.\\d+)% Atk \\+ (\\d+)\\)\\. Increase Def (\\d+\\.\\d+)% \\((\\d+) turns\\)\\.\\s*$"
-    t: "Restaura el PS de $1 aliado ($2% del ATQ + $3). Aumenta la DEF en $4% ($5 turnos)."
-
-  - r: "^Increase party's Def (\\d+\\.\\d+)% \\+ (\\d+\\.\\d+)% for every (\\d+) of user's Def \\(up to (\\d+\\.\\d+)%, (\\d+) turns\\)\\.\\s*$"
-    t: "Aumenta la DEF del equipo en $1% + $2% por cada $3 de DEF del usuario (hasta $4%, durante $5 turnos)."
-
-  - r: "^Increase (\\d+) ally's Atk (\\d+\\.\\d+)% \\+ (\\d+\\.\\d+)% for every (\\d+) of user's Atk \\(up to (\\d+\\.\\d+)%, (\\d+) turns\\)\\.\\s*$"
-    t: "Aumenta el ATQ de $1 aliado en $2% + $3% por cada $4 de ATQ del usuario (hasta $5%, durante $6 turnos)."
-
-  - r: "^Fire dmg to all foes \\((\\d+\\.\\d+)%% Atk\\)\\.\\s*$"
-    t: "Daño de Fuego a todos los enemigos ($1% ATQ)."
-
-  - o: "Fire dmg to 1 foe (96.9% Atk). 53.8% chance to inflict Burn."
+      Inflige daño de fuego equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de fuego:
+      Aumenta el Ataque del equipo durante 2 turnos (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth).
+  - r: "^Fire dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Fire Element\\.\\nIncrease party's Atk \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\)\\.$"
     t: |-
-      Daño de Fuego a 1 enemigo (96.9 % ATQ).
-      53.8 % de probabilidad de infligir Quemadura.
-
-  - o: "Fire dmg to all foes (48.4% Atk). 26.9% chance to inflict Burn."
+      Daño de fuego a 1 enemigo ($1% ATQ), y obtiene el Elemento de fuego:
+      Aumenta el ATQ del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+#Hielo
+  - o: Snowball Card
+    t: Carta Bola de nieve
+  - r: "^Deal Ice damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Ice Element\\.\\nGrant all allies a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.$"
     t: |-
-      Daño de Fuego a todos los enemigos (48.4 % ATQ).
-      26.9 % de probabilidad de infligir Quemadura.
-
-  - o: "Increase 1 ally's ailment accuracy and ailment resistance 7.9% + 1.4% for every 25% of user's ailment accuracy (up to 5.4%, 3 turns). Increase Speed by 5."
+      Inflige daño de hielo equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de hielo:
+      Otorga un escudo al equipo equivalente al <color=#FFFC40>$2%</color> del Ataque de Elizabeth + <color=#FFFC40>$3</color> durante 3 turnos.
+  - r: "^Ice dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Ice Element\\.\\nGrant all allies shield \\((\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3}), 3 turns\\)\\.$"
     t: |-
-      Aumenta la precisión y resistencia a dolencias de 1 aliado en 7.9 % + 1.4 % por cada 25 % de precisión del usuario (hasta 5.4 %, durante 3 turnos).
-      Aumenta la velocidad en 5.
-
-  - r: "^Wind dmg to all foes \\((\\d+\\.\\d+)% Atk\\)\\. (\\d+\\.\\d+)% chance to inflict Windswept\\.\\s*$"
+      Daño de hielo a 1 enemigo ($1% ATQ), y obtiene el Elemento de hielo:
+      Otorga un escudo al equipo ($2% ATQ de Elizabeth + $3, 3 turnos)
+#Viento
+  - o: Gae Bolg Card
+    t: Carta Gae Bolg
+  - r: "^Deal Wind damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Wind Element\\.\\nRestore party's HP by <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.$"
     t: |-
-      Daño de viento a todos los enemigos ($1% ATQ).
-      $2% de probabilidad de infligir Azotado por el viento.
-
-  - r: "^Phys dmg to (\\d+) foe \\((\\d+\\.\\d+)% Atk\\)\\.\\s*$"
-    t: "Daño físico a $1 enemigo ($2% ATQ)."
-
-  - r: "^Bless\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Chance\\s+to\\s+insta-kill\\s+foes\\s+with\\s+low\\s+HP\\.\\s*$"
+      Inflige daño de viento equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de viento:
+      Restaura los PS del equipo equivalente al <color=#FFFC40>$2%</color> del Ataque de Elizabeth + <color=#FFFC40>$3</color>
+  - r: "^Wind dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Wind Element\\.\\nRestore party's HP by (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3})\\.$"
     t: |-
-      Daño Bendición a $1 enemigo ($2% ATQ).
-      Probabilidad de matar instantáneamente enemigos con poca PS.
-
-  - r: "^Bless\\s+dmg\\s+to\\s+all\\s+foes\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Chance\\s+to\\s+gain\\s+(\\d+)\\s+Blessing\\.\\s*$"
+      Daño de viento a 1 enemigo ($1% ATQ), y obtiene el Elemento de viento:
+      Restaura los PS del equipo ($2% ATQ de Elizabeth + $3).
+#Eléctrico
+  - o: Mjolnir Card
+    t: Carta Mjolnir
+  - r: "^Deal Electric damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Electric Element\\.\\nIncrease party's damage dealt for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\."
     t: |-
-      Daño Bendición a todos los enemigos ($1% ATQ).
-      Probabilidad de obtener $2 Bendición.
-
-  - r: "^(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Dizzy\\s+on\\s+(\\d+)\\s+foe\\s*\\((\\d+)\\s+turn\\)\\.\\s*Increase\\s+accuracy\\s+(\\d+\\.?\\d*)%\\s+per\\s+Blessing\\s+on\\s+user\\.\\s*$"
+      Inflige daño eléctrico equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» eléctrico:
+      Aumenta el daño infligido durante 2 turnos (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth).
+  - r: "^Elec dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Electric Element\\.\\nIncrease party's dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\)\\.$"
     t: |-
-      $1% de probabilidad de infligir mareo a $2 enemigo ($3 turno).
-      Aumenta la precisión en $4% por cada Bendición en el usuario.
-
-  - r: "^Bless\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Bendición a $1 enemigo ($2% ATQ)."
-
-  - r: "^Bless\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Bendición a $1 enemigo ($2%% ATQ)."
-
-  - r: "^Increase\\s+ailment\\s+accuracy\\s+(\\d+)%\\.\\s+At\\s+start\\s+of\\s+battle,\\s+increase\\s+party's\\s+ailment\\s+accuracy\\s+(\\d+)%,\\s+plus\\s+(\\d+)%\\s+to\\s+ally\\s+with\\s+highest\\s+ailment\\s+accuracy\\s*\\((\\d+)\\s+turns\\)\\.\\s*$"
+      Daño eléctrico a 1 enemigo ($1% ATQ), y obtiene el Elemento eléctrico:
+      Aumenta el daño infligido del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+#Bendición
+  - o: Voice of God Card
+    t: Carta Voz de Dios
+  - r: "^Deal Bless damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Bless Element\\.\\nIncrease party's critical damage for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\), and also restore HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nCritical damage increase does not stack with the same effect gained from Curse\\.$"
     t: |-
-      Aumenta la precisión de dolencias en un $1%.
-      Al comienzo de la batalla, aumenta la precisión de dolencias del grupo en un $2%, más un $3% adicional para el aliado con mayor precisión de dolencias (durante $4 turnos).
-
-  - r: "^Increase\\s+(\\d+)\\s+ally's\\s+dmg\\s+(\\d+\\.?\\d*)%\\s+\\+\\s+(\\d+\\.?\\d*)%\\s+per\\s+(\\d+)%\\s+of\\s+target\\s+ally's\\s+ailment\\s+accuracy\\s*\\(up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta el daño de $1 aliado en $2% + $3% por cada $4% de la precisión de dolencias del aliado objetivo (hasta $5%, durante $6 turnos)."
-
-  - r: "^Psy\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Increase\\s+Technical\\s+dmg\\s+(\\d+)%\\s+on\\s+foes\\s+with\\s+spiritual\\s+ailments\\.\\s*$"
-    t: "Daño Psíquico a $1 enemigo ($2% ATQ). Aumenta el daño técnico en $3% contra enemigos con dolencias espirituales."
-
-  - r: "^Drain\\s+(\\d+)\\s+SP\\s+from\\s+(\\d+)\\s+foe\\.\\s*$"
-    t: "Drena $1 PE de $2 enemigo."
-
-  - r: "^Bless\\s+dmg\\s+to\\s+all\\s+foes\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Restore\\s+(\\d+\\.?\\d*)%\\s+HP\\s+of\\s+ally\\s+with\\s+lowest\\s+HP\\.\\s*$"
+      Inflige daño de bendición equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de bendición:
+      Aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth) y restaura los PS del equipo equivalente al <color=#FFFC40>$4%</color> del Ataque de Elizabeth + <color=#FFFC40>$5</color>.
+      El aumento de Daño Crítico no se acumula con el otorgado por el «Elemento» de maldición.
+  - r: "^Bless dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Bless Element\\.\\nIncrease party's crit dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\), and also restore HP equal to (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3})\\.\\nCrit dmg increase doesn't stack with same effect from Curse\\.$"
+    t:  |-
+      Daño de bendición a 1 enemigo ($1% ATQ), y obtiene el Elemento de bendición:
+      Aumenta el Daño Crítico del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+      Además, restaura los PS del equipo ($4% ATQ de Elizabeth + $5).
+      El aumento de Daño Crítico no se acumula con el otorgado por el Elemento de maldición.
+#Maldición
+  - o: Tragic Death Card
+    t: Carta Muerte trágica
+  - r: "^Deal Curse damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack, and gain Curse Element\\.\\nIncrease party's critical damage for 2 turns \\(counts up to <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\), and also grant a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nCritical damage increase does not stack with the same effect gained from Bless\\.$"
     t: |-
-      Daño de Bendición a todos los enemigos ($1% ATQ).
-      Restaura $2% de PS al aliado con menos PS.
-
-  - r: "^Elec\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%+\\s+Atk\\)\\.\\s*$"
-    t: "Daño Eléctrico a $1 enemigo ($2% ATQ)."
-
-  - r: "^Elec\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\.\\s+Increase\\s+party's\\s+Elec\\s+dmg\\s*\\((\\d+)\\s+turns\\)\\.\\s*$"
+      Inflige daño de maldición equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo, y obtiene el «Elemento» de maldición:
+      Aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$3%</color> con <color=#FFFC40>$2</color> de Ataque de Elizabeth) y otorga un escudo al equipo equivalente al <color=#FFFC40>$4%</color> del Ataque de Elizabeth + <color=#FFFC40>$5</color> durante 3 turnos.
+      El aumento de Daño Crítico no se acumula con el otorgado por el «Elemento» de bendición.
+  - r: "^Curse dmg to 1 foe \\((\\d{2,3}\\.\\d)% Atk\\), and gain Curse Element\\.\\nIncrease party's crit dmg \\(up to (\\d{4}) of Elizabeth's Atk, up to (\\d{2}\\.\\d)%, 2 turns\\), and also grant shield equal to (\\d{1,2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{2,3}) \\(3 turns\\)\\.\\nCrit dmg increase doesn't stack with same effect from Bless\\.$"
     t: |-
-      Daño Eléctrico a $1 enemigo.
-      Aumenta el daño Eléctrico del grupo ($2 turnos).
-
-  - r: "^Phys\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+)\\s+hits\\)\\.\\s+Without\\s+Rebound,\\s+spend\\s+HP\\s+to\\s+increase\\s+dmg\\s+and\\s+crit\\s+rate\\.\\s*$"
+      Daño de maldición a 1 enemigo ($1% ATQ), y obtiene el Elemento de maldición:
+      Aumenta el Daño Crítico del equipo (hasta un $3% con $2 de ATQ de Elizabeth, 2 turnos).
+      Además, otorga un escudo al equipo ($4% ATQ de Elizabeth + $5, 3 turnos).
+      El aumento de Daño Crítico no se acumula con el otorgado por el Elemento de bendición.
+#Final heroico
+  - r: "^When Fire and Ice Elements are gained, can spend at end of action to activate\\.\\nAlmighty dmg to all foes \\((\\d{3}\\.\\d)% Atk\\)\\. If target count is below 5, increase dmg 25% per target less than 5\\. Also, grant all allies besides Elizabeth (\\d{2}\\.\\d)% Skill Amp \\(2 turns\\)\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any to enhance: Extend this skill's effect duration to 4 turns, and grant Ultramarine Ripples to all allies \\(4 turns\\)\\. When allies in this state deal skill, Highlight, Theurgy, or Resonance dmg, increase skill dmg addition once per activation \\(counts up to (\\d{4}) of Elizabeth's Atk, equal to (\\d{2,3}\\.\\d)% of Atk\\)\\. Increase this 25% per target of this attack less than 5\\.$"
     t: |-
-      Daño físico a $1 enemigo ($2 golpes).
-      Sin Rebote, gasta PS para aumentar el daño y la probabilidad crítica.
-
-  - r: "^Restore\\s+party's\\s+HP\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s*$"
-    t: "Restaura los PS del grupo ($1% ATQ + $2)."
-  - r: "^Ice\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s*\\((\\d+\\.?\\d*)%+\\s+Atk\\)\\.\\s*$"
-    t: "Daño de Hielo a $1 enemigo ($2% ATQ)."
-  - r: "^Grant\\s+shield\\s+to\\s+(\\d+)\\s+ally\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Freeze\\s+on\\s+foes\\s+that\\s+deal\\s+shield\\s+damage\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
+      Al obtener los Elementos de fuego y hielo, se pueden consumir al final del turno para activar esta habilidad:
+      Daño todopoderoso a todos los enemigos ($1% ATQ). Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos. 
+      Además, otorga a todos los aliados, a excepción de Elizabeth, $2% de Amplificación de Habilidad (2 turnos).
+      Si al activar esta habilidad se tiene el Elemento de bendición o de maldición, se consume uno de ellos para potenciarla: Extiende los efectos de esta habilidad a 4 turnos y otorga Ondas ultramar a todos los aliados (4 turnos).
+      Cada vez que un aliado con Ondas ultramar inflige daño con una habilidad, Highlight, Teúrgia o Resonancia, se añade un Daño de Habilidad Adicional, una vez por activación. El valor añadido equivale al $4% del Ataque de Elizabeth (se considera hasta $3 de Ataque), y si hay menos de 5 enemigos, se incrementa este efecto un 25% por cada enemigo menos.
+#Final feérico
+  - r: "^When Electric and Wind Elements are gained, can spend at end of action to activate\\.\\nAlmighty dmg to all foes \\((\\d{3}\\.\\d)% Atk\\)\\. If target count is below 5, increase dmg 25% per target less than 5\\. Also, grant all allies Fae Ripples \\(3 turns\\)\\. Allies in this state restore HP \\((\\d{2}\\.\\d)% of Elizabeth's Atk \\+ (\\d{3,4})\\) at end of each action\\. Effect activates 1 more time if remaining HP is below 50%\\.\\nWhen activated, if Elizabeth has gained Bless or Curse Elements, spend any to enhance: When this skill deals dmg, bonus Almighty dmg \\((\\d{2,3}\\.\\d)% Atk\\)\\. This effect scales based on highest Atk, Dmg Mult\\. \\+, crit rate, and crit mult among allies\\. Also, Fae Ripples becomes permanent\\.$"
     t: |-
-      Otorga escudo a $1 aliado ($2% ATQ + $3).
-      $4% de probabilidad de infligir Congelación a los enemigos que causan daño al escudo (durante $5 turnos).
-  - r: "^Increase\\s+party's\\s+dmg\\s+by\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta el daño del grupo en un $1% ($2 turnos)."
-  - r: "^Increase\\s+ailment\\s+accuracy\\s+(\\d+)%\\.\\s+After\\s+using\\s+skill\\s+on\\s+self,\\s+increase\\s+Atk\\s+(\\d+)%\\s+\\((\\d+)\\s+turn\\)\\.\\s*$"
-    t: "Aumenta la precisión de estados alterados en un $1%. Tras usar una habilidad en uno mismo, aumenta el ATQ en un $2% ($3 turno)."
-  - r: "^Increase\\s+user's\\s+next\\s+magic\\s+dmg\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turn\\)\\.\\s*$"
-    t: "Aumenta el próximo daño mágico del usuario en un $1% ($2 turno)."
-  - r: "^Decrease\\s+Defense\\s+by\\s+(\\d+)%\\.\\s+Stacks\\s+up\\s+to\\s+(\\d+)\\s+times\\.\\s*$"
-    t: "Reduce la defensa en un $1%. Se acumula hasta $2 veces."
-  - r: "^Restore\\s+HP\\s+to\\s+party\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+Cure\\s+(\\d+)\\s+elemental\\s+ailment\\.\\s*$"
+      Al obtener los Elementos eléctrico y de viento, se pueden consumir al final del turno para activar esta habilidad:
+      Daño todopoderoso a todos los enemigos ($1% ATQ). Si hay menos de 5 enemigos, este daño aumenta un 25% por cada enemigo menos. 
+      Además, otorga Ondas feéricas a todos los aliados (3 turnos).
+      Al finalizar su turno, cada aliado con Ondas feéricas restaura sus propios PS ($2% ATQ de Elizabeth + $3). Si le queda menos del 50% de PS, este efecto de restauración se activa 1 vez más.
+      Si al activar esta habilidad se tiene el Elemento de bendición o de maldición, se consume uno de ellos para potenciarla: Inflige daño todopoderoso adicional ($4% ATQ). Este daño se calcula a partir de los valores más altos de ATQ, Bonificación de Daño, Probabilidad de Crítico y Daño Crítico entre los aliados. 
+      Además, Ondas feéricas se vuelve permanente.
+#HL
+  - r: "^Increase party's Atk (\\d{1,2}\\.\\d)%, Def (\\d{1,2}\\.\\d)%, dmg dealt (\\d{1,2}\\.\\d)%, crit rate (\\d\\.\\d)%, crit dmg (\\d{1,2}\\.\\d)% , and pierce rate (\\d{1,2}\\.\\d)% \\(3 turns\\)\\.\\nRestore (\\d{4}) HP to party, and restore 5 SP\\.$"
     t: |-
-      Restaura PS al grupo ($1% ATQ + $2).
-      Cura $3 dolencia elemental.
-  - r: "^Restore\\s+party's\\s+HP\\s*\\((\\d+\\.?\\d*)\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+Decrease\\s+party's\\s+dmg\\s+taken\\s+(\\d+\\.?\\d*)%\\s*\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Restaura los PS del grupo ($1% ATK + $2). Reduce el daño recibido por el grupo en un $3% ($4 turnos)."
-  - r: "^Bless\\s+dmg\\s+to\\s+all\\s+foes\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+If\\s+main\\s+target's\\s+HP\\s+is\\s+below\\s+(\\d+)%,\\s+chance\\s+to\\s+insta-kill\\.\\s*$"
-    t: "Daño de Bendición a todos los enemigos ($1% ATQ). Si el PS del objetivo principal está por debajo del $2%, hay posibilidad de muerte instantánea."
-  - r: "^Elec\\s+dmg\\s+to\\s+all\\s+foes\\s*\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Shock\\.\\s*$"
-    t: "Daño Eléctrico a todos los enemigos ($1% ATQ). $2% de probabilidad de infligir Electrocución."
-  - r: "^Restore\\s+party's\\s+HP\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+If\\s+ally's\\s+HP\\s+is\\s+below\\s+(\\d+)%,\\s+increase\\s+healing\\s+(\\d+)%\\.\\s+Restore\\s+(\\d+)\\s+SP\\s+to\\s+party\\.\\s*$"
-    t: "Restaura los PS del grupo ($1% ATQ + $2). Si el PS de un aliado está por debajo del $3%, aumenta la curación en un $4%. Restaura $5 PE al grupo."
-  - r: "^Phys\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Forget\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
+      Aumenta el ATQ del equipo un $1%, la DEF un $2%, la Bonificación de Daño un $3%, la Probabilidad de Crítico un $4%, el Daño Crítico $5%, y la Tasa de Perforación un $6% (3 turnos).
+      Además, restaura $7 PS y 5 PE al equipo.
+  - o: Draw
+    t: Barajar
+  - o: Shuffle
+    t: Barajar
+#Finales, guía
+  - o: "Activating skills of each attribute grants resources with the corresponding <color=#FF423F>Element</color>.\nIf Elizabeth has <color=#FF423F>Fire</color> + <color=#FF423F>Ice</color> Elements at the end of her action, she can use them to activate <color=#FF423F>Hero's Last Act</color>.\nIf she has <color=#FF423F>Electric</color> + <color=#FF423F>Wind</color> Elements, she can use them to activate <color=#FF423F>Fairy's Last Act</color>."
     t: |-
-      Daño físico a $1 enemigo ($2% ATQ).\
-      $3% de probabilidad de aplicar Olvido ($4 turnos).
-  - r: "^Fire\\s+dmg\\s+to\\s+1\\s+foe\\.\\s*When\\s+target\\s+is\\s+([^\\n]+?)ing,\\s*increase\\s+dmg\\s+and\\s+reset\\s+duration\\s+of\\s+\\1\\.\\s*$"
-    t: "Daño de Fuego a 1 enemigo. Cuando el objetivo está en estado de $1, aumenta el daño y restablece la duración de $1."
-  - r: "^Bless\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño de Bendición a todos los enemigos ($1% ATQ)."
-  - r: "^Curse\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño de Maldición a todos los enemigos ($1% ATQ)."
-  - r: "^Almighty\\s+dmg\\s+to\\s+1\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Ignore\\s+Def\\.\\s*Restore\\s+HP\\s+based\\s+on\\s+user's\\s+Atk\\.\\s*$"
-    t: "Daño Todopoderoso a 1 enemigo ($1% Ataque). Ignora Def. Restaura PS en función del ATQ del usuario."
-  - r: "^Decrease\\s+1\\s+foe's\\s+Def\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Reduce la DEF de 1 enemigo un $1% ($2 turnos)."
-  - r: "^Curse\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Medium\\s+chance\\s+to\\s+inflict\\s+(\\d+)\\s+Curse\\.\\s*$"
-    t: "Daño de Maldición a todos los enemigos ($1% de daño). Probabilidad media de infligir $2 Maldición."
-  - r: "^Curse\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Inflict\\s+(\\d+)-(\\d+)\\s+Curse\\.\\s*$"
-    t: "Daño de Maldición a todos los enemigos ($1% de daño). Inflige $2-$3 Maldición."
-  - r: "^Increase\\s+Atk\\s+(\\d+\\.?\\d*)%\\.\\s*After\\s+dealing\\s+skill\\s+dmg\\s+to\\s+([^\\n]+?)ing\\s+foe,\\s*increase\\s+all\\s+foes'\\s+Fire\\s+dmg\\s+taken\\s+(\\d+)%\\s+\\((\\d+)\\s+turn\\)\\.\\s*$"
-    t: "Aumenta el ataque en un $1%. Después de infligir daño de habilidad a un enemigo $2, aumenta el daño de Fuego recibido por todos los enemigos un $3% ($4 turno)."
-  - r: "^Increase\\s+ailment\\s+accuracy\\s+(\\d+\\.?\\d*)%\\.\\s*When\\s+dealing\\s+([A-Za-z]+)\\s+dmg,\\s*decrease\\s+main\\s+target's\\s+Atk\\s+(\\d+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta la precisión de la Maldición un $1%. Al infligir daño de $2, disminuye la habilidad del objetivo principal $3% del ATQ ($4 turnos)."
-  - r: "^Psy\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Decrease\\s+Def\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: |-
-      Daño Psíquico a todos los enemigos ($1% de ATQ).
-      Reduce la defensa en $2% ($3 turnos).
-  - r: "^Ice\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Freeze\\s+on\\s+main\\s+target\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Daño de Hielo a todos los enemigos ($1% de daño). $2% Probabilidad de infligir Congelación al objetivo principal ($3 turnos)."
-  - r: "^Ice\\s+dmg\\s+to\\s+1\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Freeze\\.\\s*$"
-    t: "Daño de Hielo a 1 enemigo ($1% Ataque). $2% Probabilidad de infligir Congelación."
-  - r: "Fire dmg to all foes \\((.+?)% Atk\\)\\. Inflict Burn on main target\\."
-    t: "Daño de Fuego a todos los enemigos ($1% ATQ). Inflige Quemadura al objetivo principal."
-  - r: "^Increase\\s+party's\\s+crit\\s+rate\\s+(\\d+\\.?\\d*)%\\s+\\+\\s+(\\d+\\.?\\d*)%\\s+for\\s+every\\s+(\\d+)%\\s+of\\s+user's\\s+crit\\s+rate\\s+\\(up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta la probabilidad de crítico del grupo en $1% + $2% por cada $3% de probabilidad de crítico del usuario (hasta un máximo de $4 %, durante $5 turnos)."
-  - r: "^Decrease\\s+(\\d+)\\s+foe's\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Disminuye el ATQ de $1 enemigo un $2% ($3 turnos)."
-  - r: "^Decrease\\s+all\\s+foes'\\s+Def\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Reduce la DEF de todos los enemigos un $1% ($2 turnos)."
-  - r: "^Fire\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+([^\\n]+?)\\.\\s*$"
-    t: "Daño de Fuego a $1 enemigo ($2% ATQ). $3% Probabilidad de infligir $4."
-  - r: "^Elec\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Shock\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Daño Eléctrico a $1 enemigo ($2% Ataque). $3% Probabilidad de infligir Electrocución ($4 turnos)."
-  - r: "^Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*(\\d+\\.?\\d*)%\\s+chance\\s+to\\s+inflict\\s+Dizzy\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Daño físico a todos los enemigos ($1% de daño). $2% de probabilidad de infligir Mareo ($3 turnos)."
+      Al activar las habilidades de cada atributo, obtiene como recurso el <color=#FF423F>Elemento</color> correspondiente. Si al finalizar su turno Elizabeth tiene los Elementos de <color=#FF423F>fuego</color> + <color=#FF423F>hielo</color>, puede consumirlos para activar <color=#FF423F>Final heroico</color>. Y si tiene los Elementos <color=#FF423F>eléctrico</color> + <color=#FF423F>viento</color>, puede consumirlos para activar <color=#FF423F>Final feérico</color>.
+#Estados
+  - o: Ultramarine Ripples
+    t: Ondas ultramar
+  - r: "^Increase skill, Highlight, Theurgy, and Resonance skill dmg addition by (\\d{1,5})\\.$"
+    t: Otorga $1 de Daño de Habilidad Adicional a las habilidades, Highlight, Teúrgia y Resonancia.
+  - o: Fae Ripples
+    t: Ondas feéricas
+  - o: Recover HP at end of action.
+    t: Restaura PS al finalizar el turno.
+#A2
+  - o: Luminous
+    t: Luminosidad
 
-  - r: "^Increase\\s+all\\s+foes'\\s+Curse\\s+dmg\\s+taken\\s+(\\d+\\.?\\d*)%\\s+\\+\\s+(\\d+\\.?\\d*)%\\s+for\\s+every\\s+(\\d+)%\\s+of\\s+user's\\s+ailment\\s+accuracy\\s+\\(max\\s+(\\d+)%,\\s+(\\d+)\\s+turns\\)\\.\\s+When\\s+foe's\\s+HP\\s+is\\s+below\\s+(\\d+)%,\\s+chance\\s+to\\s+insta-kill\\.\\s*$"
-    t: "Aumenta un $1% + $2% el daño recibido por Maldición por cada $3% de precisión de la Maldición del usuario (máx. $4%, $5 turnos). Cuando los PS del enemigo son inferiores al $6%, probabilidad de muerte instantánea."
 
-  - r: "^Curse\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\s+and\\s+increase\\s+dmg\\s+taken\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Maldición de daño a todos los enemigos ($1% ATQ) y aumenta el daño recibido un $2% ($3 turnos)."
-
-  - r: "^Ice\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\s+and\\s+increase\\s+dmg\\s+taken\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Inflige daño de Hielo a todos los enemigos ($1% ATQ) y aumenta el daño recibido un $2% ($3 turnos)."
-
-  - r: "^Elec\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Eléctrico a todos los enemigos ($1%% ATQ)."
-
-  - r: "^Increase\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\.\\s+After\\s+an\\s+ally\\s+uses\\s+a\\s+skill,\\s+increase\\s+their\\s+critical\\s+rate\\s+by\\s+(\\d+\\.?\\d*)%\\s+for\\s+(\\d+)\\s+turn\\.\\s*$"
-    t: "Aumenta el ataque un $1%. Después de que un aliado use una habilidad, aumenta su probabilidad de críticos un $2% durante $3 turno."
-
-  - r: "^Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk,\\s+(\\d+)\\s+hits\\)\\.\\s+Increase\\s+dmg\\s+(\\d+)%\\s+for\\s+each\\s+foe\\s+\\(max\\s+(\\d+)%\\)\\.\\s*$"
-    t: "Daño físico a todos los enemigos ($1% daño, $2 impactos). Aumenta los daños un $3% por cada enemigo (máx. $4%)."
-
-  - r: "^Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño físico a todos los enemigos ($1%% Ataque)."
-
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+If\\s+foe\\s+has\\s+elemental\\s+ailment,\\s+increase\\s+this\\s+skill's\\s+dmg\\s+(\\d+)%\\.\\s+Increase\\s+Nuke\\s+allies'\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Inflige daño nuclear a $1 enemigo ($2% de ATQ). Si el enemigo tiene una dolencia elemental, aumenta el daño de esta habilidad un $3%. Aumenta el Ataque Nuclear de los aliados un $4% ($5 turnos)."
-
-  - r: "^Grant\\s+shield\\s+to\\s+party\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s+While\\s+shielded,\\s+increase\\s+Def\\s+(\\d+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Otorga escudo al grupo ($1% ATQ + $2). Mientras está protegido, aumenta la DEF un $3% ($4 turnos)."
-
-  - r: "^Nuke\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Increase\\s+Technical\\s+dmg\\s+(\\d+)%\\s+on\\s+foes\\s+with\\s+elemental\\s+ailments\\.\\s*$"
-    t: "Daño nuclear a todos los enemigos ($1% de ATQ). Aumenta el daño técnico un $2% en enemigos con enfermedades elementales."
-
-  - r: "^Nuke\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%%\\s+Atk\\)\\.\\s*$"
-    t: "Daño Nuclear a $1 enemigo ($2%% Ataque)."
-
-  - r: "^Psy\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s*Spend\\s+Wisdom\\s+to\\s+activate\\s+Karmic\\s+Alteration\\s+effects\\.\\s*$"
-    t: "Daño Psíquico a todos los enemigos ($1% de ATQ). Gasta Sabiduría para activar los efectos de Alteración Kármica."
-
-  - r: "^Increase\\s+Atk\\s+(\\d+[\\.,]\\d+)%\\.\\s+For\\s+each\\s+foe,\\s+increase\\s+Bless\\s+skill\\s+dmg\\s+(\\d+[\\.,]\\d+)%\\s+\\(max\\s+(\\d+)\\s+stacks\\)\\.\\s*$"
-    t: "Aumenta el ATQ un $1%. Por cada enemigo, aumenta el daño de habilidad de Bendición un $2% (máx. $3 acumulaciones)."
-
-  - r: "^Decrease\\s+Bless\\s+damage\\s+taken\\s+by\\s+(\\d+[\\.,]\\d+)%\\.\\s*$"
-    t: "Reduce el daño de Bendición recibido en un $1%."
-
-  - r: "^Bless\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+[\\.,]\\d+)%\\s+Atk\\)\\.\\s+Chance\\s+to\\s+gain\\s+(\\d+)-(\\d+)\\s+Blessings\\.\\s*$"
-    t: "Daño de Bendición a todos los enemigos ($1% ATQ). Probabilidad de obtener $2-$3 Bendiciones."
-
-  - r: "^Almighty\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+[\\.,]\\d+)%\\s+Atk\\)\\.\\s+Ignore\\s+Def\\.\\s*$"
-    t: "Daño Todopoderoso a todos los enemigos ($1% ATQ). Ignora la DEF."
-
-  - r: "^Curse\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+[\\.,]\\d+)%\\s+Atk\\)\\.\\s+Inflict\\s+(\\d+)\\s+Curse\\.\\s*$"
-    t: "Daño de Maldición a $1 enemigo ($2% ATQ). Inflige $3 de Maldición."
-
-  - r: "^Bless\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+[\\.,]\\d+)%\\s+Atk\\)\\.\\s+Chance\\s+to\\s+gain\\s+(\\d+)\\s+Blessings\\.\\s*$"
-    t: "Daño de Bendición a $1 enemigo ($2% ATQ). Probabilidad de obtener $3 Bendiciones."
-
-  - r: "^Psy\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((\\d+[\\.,]\\d+)%%\\s+Atk\\)\\s+and\\s+increase\\s+dmg\\s+taken\\s+(\\d+[\\.,]\\d+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Daño Psíquico a todos los enemigos ($1% ATQ) y aumenta el daño recibido un $2% ($3 turnos)."
-
-  - r: "^Increase\\s+party's\\s+Atk\\s+(\\d+[\\.,]\\d+)%\\s+\\+\\s+(\\d+[\\.,]\\d+)%\\s+for\\s+every\\s+(\\d+)\\s+of\\s+user's\\s+Atk\\s+\\((\\d+)\\s+turns\\)\\.\\s+Increase\\s+main\\s+target's\\s+dmg\\s+by\\s+(\\d+[\\.,]\\d+)%\\s+\\+\\s+(\\d+[\\.,]\\d+)%\\s+for\\s+every\\s+(\\d+)\\s+of\\s+user's\\s+Atk\\s+\\((\\d+)\\s+turn\\)\\.\\s*$"
-    t: "Aumenta el ATQ del grupo un $1% + $2% por cada $3 de ATQ del usuario ($4 turnos). Aumenta el daño del objetivo principal un $5% + $6% por cada $7 de ATQ del usuario ($8 turno)."
-
-  - r: "^Increase\\s+party's\\s+Atk\\s+(\\d+\\.?\\d*)%\\s+\\+\\s+(\\d+\\.?\\d*)%\\s+for\\s+every\\s+(\\d+)\\s+of\\s+user's\\s+Attack\\s+\\(up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+(\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta el ATQ del grupo un $1% + $2% por cada $3 de Ataque del usuario (hasta un $4%, $5 turnos)."
-
-  - r: "^Increase\\s+(\\d+)\\s+ally's\\s+ailment\\s+accuracy\\s+and\\s+ailment\\s+resistance\\s+(\\d+\\.?\\d*)%\\s+\\+\\s+(\\d+\\.?\\d*)%\\s+for\\s+every\\s+(\\d+)%\\s+of\\s+user's\\s+ailment\\s+accuracy\\s+\\(up\\s+to\\s+(\\d+\\.?\\d*)%,\\s+(\\d+)\\s+turns\\)\\.\\s+Increase\\s+Speed\\s+by\\s+(\\d+)\\.\\s*$"
-    t: "Aumenta la precisión y la resistencia a estados de $1 aliado un $2% + $3% por cada $4% de la precisión de estados del usuario (hasta un $5%, $6 turnos). Aumenta la Velocidad en $7."
-
-  - r: "^Curse\\s+dmg\\s+to\\s+(\\d+)\\s+foe\\s+\\((\\d+\\.?\\d*)%\\s+Atk\\)\\.\\s+Inflict\\s+Hell's\\s+Inferno\\.\\s+Increase\\s+dmg\\s+per\\s+Hell's\\s+Inferno\\s+stacks\\.\\s+Increase\\s+this\\s+dmg\\s+(\\d+)%\\.\\s*$"
-    t: "Daño de Maldición a $1 enemigo ($2% ATQ). Inflige Infierno Infernal. Aumenta el daño por cada acumulación de Infierno Infernal. Aumenta este daño en un $3%."
-
-  - r: "^Gun\\s+dmg\\s+to\\s+1\\s+foe\\s+\\(([\\d.]+)%\\s+Atk\\)\\.\\s+Inflict\\s+Marked\\s+on\\s+foe\\.\\s*$"
-    t: "Daño de Arma a Distancia a 1 enemigo ($1% ATQ). Inflige Marcado al enemigo."
-
-  - r: "^Increase\\s+this\\s+skill's\\s+critical\\s+rate\\s+by\\s+(\\d+)%,\\s+and\\s+deal\\s+Gun\\s+damage\\s+to\\s+(\\d+)\\s+foe\\s+equal\\s+to\\s+<color=#fffc40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s*$"
-    t: "Aumenta la probabilidad de crítico de esta habilidad en un $1% e inflige daño de Arma a Distancia a $2 enemigo equivalente al <color=#fffc40>$3%</color> del Ataque."
-
-  - r: "^Gun\\s+dmg\\s+to\\s+1\\s+foe\\s+\\(([\\d\\.]+%%)\\s+Atk\\)\\.\\s*$"
-    t: "Daño con Arma a Distancia a 1 enemigo ($1 ATQ)."
-
-  - r: "^Wind\\s+dmg\\s+to\\s+1\\s+foe\\s+\\(([\\d\\.]+%%)\\s+Atk\\)\\.\\s*$"
-    t: "Daño de viento a 1 enemigo ($1 ATQ)."
-
-  - r: "^Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\(([\\d\\.]+%)\\s+Atk,\\s+(\\d+-\\d+)\\s+hits\\)\\.\\s*$"
-    t: "Daño físico a todos los enemigos ($1 ATQ, $2 golpes)."
-
-  - r: "^Increase\\s+critical\\s+rate\\s+([\\d\\.]+)%\\.\\s+Increase\\s+chance\\s+to\\s+inflict\\s+Windswept\\s+(\\d+)%\\.\\s+Windswept\\s+foes\\s+take\\s+(\\d+)%\\s+more\\s+dmg\\.\\s+When\\s+inflicting\\s+or\\s+extending\\s+Windswept,\\s+decrease\\s+target's\\s+Def\\s+(\\d+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*$"
-    t: "Aumenta la probabilidad de golpe crítico un $1%. Aumenta la probabilidad de infligir Azotado por el viento un $2%. Los enemigos Azotado por el viento reciben un $3% más de daño. Al infligir o extender Azotado por el viento, disminuye la Defensa del objetivo un $4% ($5 turnos)."
-
-  - r: "^Restore\\s+(\\d+)\\s+ally's\\s+HP\\s+\\((.+?)%\\s+Atk\\s+\\+\\s+(\\d+)\\)\\.\\s*\\s*$"
-    t: "Restaura los PS de $1 aliado ($2% del ATQ + $3)."
-
-  - r: "^Fire\\s+dmg\\s+to\\s+all\\s+foes\\s+\\((.+?)%\\s+Atk\\)\\.\\s+(.+?)%\\s+chance\\s+to\\s+inflict\\s+Burn\\.\\s*\\s*$"
-    t: "Daño de Fuego a todos los enemigos ($1% ATQ). $2% de probabilidad de infligir Quemadura."
-
-  - r: "^Fire\\s+dmg\\s+to\\s+1\\s+foe\\s+\\((.+?)%\\s+Atk\\)\\.\\s+(.+?)%\\s+chance\\s+to\\s+inflict\\s+Burn\\s+\\((\\d+)\\s+turns\\)\\.\\s+If\\s+no\\s+foes\\s+are\\s+Burning,\\s+double\\s+accuracy\\.\\s*\\s*$"
-    t: "Daño de Fuego a 1 enemigo ($1% ATQ). $2% de probabilidad de infligir Quemadura ($3 turnos). Si no hay enemigos quemados, se duplica la precisión."
-
-  - o: "Fire dmg to 1 foe. When target is Burning, increase dmg and reset duration of Burn."
-    t: "Daño de Fuego a 1 enemigo. Cuando el objetivo está Quemado, aumenta el daño y reinicia la duración de la Quemadura."
-
-  - r: "^Increase\\s+party's\\s+ailment\\s+accuracy\\s+and\\s+ailment\\s+resistance\\s+(.+?)%\\s+\\+\\s+(.+?)%\\s+for\\s+every\\s+(\\d+)%\\s+of\\s+user's\\s+ailment\\s+accuracy\\s+\\(up\\s+to\\s+(.+?)%,\\s+(\\d+)\\s+turns\\)\\.\\s+Increase\\s+Speed\\s+by\\s+(\\d+)\\.\\s*\\s*$"
-    t: "Aumenta la precisión y resistencia a estados del grupo un $1% + $2% por cada $3% de precisión de estados del usuario (hasta un $4%, $5 turnos). Aumenta la Agilidad en $6."
-
-  - r: "^When\\s+taking\\s+Fire\\s+dmg,\\s+increase\\s+elemental\\s+ailment\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Al recibir daño de Fuego, aumenta el daño de estado elemental recibido en un $1%."
-
-  - r: "^Fire\\s+dmg\\s+to\\s+1\\s+foe\\s+\\((.+?)%\\s+Atk\\)\\.\\s+(.+?)%\\s+chance\\s+to\\s+inflict\\s+Burn\\.\\s*\\s*$"
-    t: "Daño de Fuego a 1 enemigo ($1% ATQ). $2% de probabilidad de infligir Quemadura."
-
-  - r: "^Wind\\s+dmg\\s+to\\s+1\\s+foe\\s+\\((.+?)%\\s+Atk\\)\\.\\s+(.+?)%\\s+chance\\s+to\\s+inflict\\s+Windswept\\s+\\((\\d+)\\s+turns\\)\\.\\s*\\s*$"
-    t: "Daño de Viento a 1 enemigo ($1% ATQ). $2% de probabilidad de infligir Barrido por el viento ($3 turnos)."
-
-  - r: "^(.+?)%\\s+chance\\s+to\\s+inflict\\s+Dizzy\\s+on\\s+1\\s+foe\\s+\\((\\d+)\\s+turns\\)\\.\\s*\\s*$"
-    t: "$1% de probabilidad de infligir Mareo a 1 enemigo ($2 turnos)."
-
-  - r: "^Increase\\s+ailment\\s+accuracy\\s+(.+?)%\\.\\s+After\\s+inflicting\\s+Windswept,\\s+increase\\s+main\\s+target's\\s+dmg\\s+taken\\s+(.+?)%,\\s+and\\s+increase\\s+own\\s+ailment\\s+accuracy\\s+(\\d+)%\\s+\\((\\d+)\\s+turns\\)\\.\\s*\\s*$"
-    t: "Aumenta la precisión de estados un $1%. Tras infligir Barrido por el viento, aumenta el daño recibido del objetivo principal un $2% y aumenta la propia precisión de estados un $3% ($4 turnos)."
-
-  - r: "Restore 1 ally's HP \\((.+?)% Atk \\+ (\\d+)\\)\\. Gain (\\d+) Lotus\\. When an ally's HP is below (\\d+)%, spend (\\d+) Lotus to restore HP \\((.+?)% Atk \\+ (\\d+), (\\d+) turn\\)\\."
-    t: "Restaura los PS de 1 aliado ($1% ATQ + $2). Obtén $3 Loto. Cuando los PS de un aliado son inferiores al $4%, gasta $5 Loto para restaurar PS ($6% ATQ + $7, $8 turno)."
-
-  - r: "Grant shield to party \\(([\\d.]+)% Atk \\+ (\\d+)\\)\\. While shielded, increase dmg ([\\d.]+)% \\((\\d+) turns\\)\\."
-    t: "Otorga escudo al equipo ($1% Atq + $2). Mientras tengan escudo, aumenta el daño $3% ($4 turnos)."
-
-  - r: "Almighty dmg \\(([\\d.]+)% Atk\\) and Curse dmg \\(([\\d.]+)% Atk\\) to all foes\\. After evolving, Almighty dmg \\(([\\d.]+)% Atk\\) and Ice, Wind, or Curse dmg \\(([\\d.]+)% Atk\\) to all foes\\."
-    t: "Daño Todopoderoso ($1% ATQ) y daño de Maldición ($2% ATQ) a todos los enemigos. Después de evolucionar, daño Todopoderoso ($3% ATQ) y daño de Hielo, Viento o Maldición ($4% ATQ) a todos los enemigos."
-
-  - r: "Ice dmg to all foes \\(([\\d.]+)% Atk\\)\\. ([\\d.]+)% chance to inflict Freeze\\."
-    t: "Daño de Hielo a todos los enemigos ($1% ATQ). $2% de probabilidad de infligir Congelación."
-
-  - r: "Increase healing ([\\d.]+)%\\. After healing with skill, increase target's ailment accuracy and ailment resistance ([\\d.]+)% \\((\\d+) turns\\)\\."
-    t: "Aumenta la curación en un $1%. Después de curar con una habilidad, aumenta la precisión de estados alterados y la resistencia a estados alterados del objetivo en un $2% ($3 turnos)."
-
-  - r: "Increase party's Atk ([\\d.]+)% \\+ ([\\d.]+)% per (\\d+) of user's Atk \\(max (\\d+)%, (\\d+) turns\\)\\.\\\\nGrant Purifying Flames to main target\\.\\\\nPurifying Flames: When dealing skill dmg, ([\\d.]+)% chance to inflict Burn on 1 random foe\\."
-    t: |-
-      Aumenta el ATQ del equipo en un $1% + $2% por cada $3 de ATQ del usuario (máx. $4%, $5 turnos).
-      Otorga Llamas Purificadoras al objetivo principal.
-      Llamas Purificadoras: Al infligir daño de habilidad, $6% de probabilidad de infligir Quemadura a 1 enemigo aleatorio.
-
-  - r: "^Phys dmg to all foes \\(([\\d\\.]+)% Atk\\)\\.\\s*$"
-    t: "Daño físico a todos los enemigos ($1% ATQ)."
-
-  - r: "Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\(([\\d\\.]+)%\\s+Atk\\)\\.\\s+Increase\\s+dmg\\s+(\\d+)%\\s+per\\s+debuff\\s+on\\s+foes\\s+\\(up\\s+to\\s+(\\d+)\\)\\.\\s+Sleep\\s+counts\\s+as\\s+(\\d+)\\s+debuffs\\."
-    t: "Daño físico a todos los enemigos ($1% de ATQ). Aumenta el daño un $2% por cada debuff en los enemigos (hasta $3). Sueño cuenta como $4 debuffs."
-
-  - r: "Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\(([\\d\\.]+)%\\s+Atk\\)\\.\\s+([\\d\\.]+)%\\s+chance\\s+to\\s+inflict\\s+Despair\\s+\\((\\d+)\\s+turns\\)\\."
-    t: "Daño físico a todos los enemigos ($1% de ATQ). $2% de probabilidad de infligir Desesperación ($3 turnos)."
-
-  - r: "Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\(([\\d\\.]+)%\\s+Atk\\)\\.\\s+([\\d\\.]+)%\\s+chance\\s+to\\s+inflict\\s+Forget\\s+\\((\\d+)\\s+turns\\)\\."
-    t: "Daño físico a todos los enemigos ($1% de ATQ). $2% de probabilidad de infligir Olvido ($3 turnos)."
-
-  - r: "Phys\\s+dmg\\s+to\\s+all\\s+foes\\s+\\(([\\d\\.]+)%\\s+Atk\\)\\.\\s+([\\d\\.]+)%\\s+chance\\s+to\\s+inflict\\s+Brainwash\\s+\\((\\d+)\\s+turns\\)\\."
-    t: "Daño físico a todos los enemigos ($1% de ATQ). $2% de probabilidad de infligir Lavado de cerebro ($3 turnos)."
-
-  - r: "Curse dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. Also, decrease Def ([\\d\\.]+)% and increase continous dmg taken ([\\d\\.]+)% \\((\\d+) turns\\)\\."
-    t: "Daño de Maldición a todos los enemigos ($1% ATQ). Además, reduce DEF $2% y aumenta el daño continuo recibido $3% ($4 turnos)."
-
-  - r: "Psy dmg to all foes \\(([\\d.]+)% Atk\\)\\."
-    t: "Daño Psíquico a todos los enemigos ($1% ATQ)."
-
-  - r: "Psy dmg to all foes \\(([\\d.]+)% Atk\\)\\. Increase Technical dmg (\\d+)% on foes with spiritual ailments\\."
-    t: |-
-      Daño Psíquico a todos los enemigos ($1% de ATQ).
-      Aumenta el daño técnico en un $2% contra enemigos con dolencias espirituales.
-
-  - r: "Psy dmg to all foes \\(([\\d.]+)%% Atk\\)\\."
-    t: "Daño Psíquico a todos los enemigos ($1%% ATQ)."
-
-  - r: "Bless dmg to 1 foe \\(([\\d.]+)% Atk\\)\\. Increase target's Highlight dmg taken ([\\d.]+)% \\(1 turn\\)\\."
-    t: "Daño de Bendición a 1 enemigo ($1% ATQ). Aumenta el daño de Highlight recibido por el objetivo en un $2% (1 turno)."
-
-  - r: "Bless dmg to 1 foe \\(([\\d.]+)% Atk\\)\\. Chance to gain ([\\d-]+) Blessings\\."
-    t: "Daño de Bendición a 1 enemigo ($1% ATQ). Probabilidad de obtener $2 Bendiciones."
-
-  - r: "Bless dmg to all foes \\(([\\d.]+)%% Atk\\) and increase dmg taken ([\\d.]+)% \\(([\\d.]+) turns\\)\\."
-    t: "Daño de Bendición a todos los enemigos ($1%% ATQ) y aumenta el daño recibido $2% ($3 turnos)."
-
-  - r: "Wind dmg to all foes \\(([\\d.]+)%% Atk\\)\\."
-    t: "Daño de Viento a todos los enemigos ($1%% ATQ)."
-
-  - r: "Gun dmg to (\\d+) foe \\(([\\d.]+)% Atk\\)\\. Increase this skill's crit rate (\\d+)%\\."
-    t: |-
-      Daño de Arma a Distancia a $1 enemigo ($2% ATQ).
-      Aumenta la probabilidad de crítico de esta habilidad en un $3%.
-
-  - r: "Gun dmg to all foes \\(([\\d.]+)% Atk, (\\d+) hits\\)\\. If foe is Marked, increase dmg ([\\d.]+)% and crit dmg ([\\d.]+)%\\."
-    t: |-
-      Daño de Arma a Distancia a todos los enemigos ($1% ATQ, $2 golpes).
-      Si el enemigo está marcado, aumenta el daño en un $3% y el daño crítico en un $4%.
-
-  - r: "^Increase max HP ([\\d\\.]+)%\\. After healing, restore HP to target \\(([\\d\\.]+)% Atk, (\\d+) turns\\)\\.\\s*$"
-    t: "Aumenta los PS máximos un $1%. Después de curar, restaura PS al objetivo ($2% ATQ, $3 turnos)."
-
-  - r: "^Fire dmg to 1 foe \\(([\\d\\.]+)%% Atk\\)\\.\\s*$"
-    t: "Daño de Fuego a 1 enemigo ($1% ATQ)."
-
-  - r: "^\\s*Fire dmg to (\\d+) foe \\(([\\d\\.]+)% Atk, (\\d+) hits?\\), and inflict Ascetic Ordeals \\((\\d+) turns?\\)\\.\\nAscetic Ordeals: Increase critl dmg taken ([\\d\\.]+)% per (\\d+) hit of Fire dmg taken \\((\\d+) turns?, max (\\d+) stacks?\\)\\.\\s*$"
-    t: |-
-      Daño de Fuego a $1 enemigo ($2% de ATQ, $3 golpes) e inflige Tribulaciones Ascéticas ($4 turnos).
-      Tribulaciones Ascéticas: Aumenta el daño crítico recibido en un $5% por cada $6 golpe de daño de Fuego recibido ($7 turnos, máx. $8 acumulaciones).    
-
-  - r: "^Elec dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. At (\\d+) Thunder Lord's Majesty, (\\d+)% chance to inflict Shock on all foes \\((\\d+) turns\\)\\.\\s*$"
-    t: "Daño Eléctrico a todos los enemigos ($1% del Ataque). Con $2 de Majestad del Señor del Trueno, tiene un $3% de probabilidad de infligir Electrocución a todos los enemigos ($4 turnos)."
-
-  - o: "Venomous Spiral"
-    t: "Espiral Venenosa"
-  - o: "Serpent's Venom"
-    t: "Veneno de Serpiente"
-  - r: "^Increase 1 foe's dmg taken ([\\d\\.]+)% and inflict (\\d+) Serpent's Venom \\((\\d+) turns\\)\\.\\nSerpent's Venom: Every turn, take Curse dmg \\(([\\d\\.]+)% Atk of ally with the highest Atk, up to (\\d+)% of ([^\\n]+?)'s Atk\\)\\. Stacks up to (\\d+) times\\.\\s*$"
-    t: |-
-      Aumenta el daño recibido de 1 enemigo un $1% e inflige $2 acumulación de Veneno de Serpiente ($3 turnos).
-      Veneno de Serpiente: Cada turno, recibe daño de Maldición ($4% del ATQ del aliado con el ATQ más alto, hasta un $5% del ATQ de $6). Se acumula hasta $7 veces.
-
-  - r: "^Gun dmg to all foes \\(([\\d\\.]+)% Atk, (\\d+) hits\\)\\. Decrease this skill's accuracy by (\\d+)%\\. Increase crit rate by (\\d+)%\\.\\s*$"
-    t: "Daño de Arma de fuego a todos los enemigos ($1% del ATQ, $2 golpes). Reduce la precisión de esta habilidad un $3%. Aumenta la probabilidad de crítico un $4%."
-
-  - r: "^Bless dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. Chance to insta-kill foes with low HP\\.\\s*$"
-    t: "Daño de Bendición a todos los enemigos ($1% del ATQ). Probabilidad de eliminar al instante a enemigos con pocos PS."
-
-  - r: "^Curse dmg to all foes \\(([\\d\\.]+)% Atk\\)\\.\\nIncrease all foes' dmg taken ([\\d\\.]+)%, and also, when taking attack from Sweeper ally, increase crit taken rate ([\\d\\.]+)% \\((\\d+) turns\\)\\.\\s*$"
-    t: |-
-      Daño de Maldición a todos los enemigos ($1% ATQ).
-      Aumenta el daño recibido por todos los enemigos en un $2% y, además, al recibir un ataque de un aliado Barredor, aumenta la probabilidad de crítico recibido en un $3% ($4 turnos).
-
-  - r: "^Phys dmg to (\\d+) foe \\(([\\d\\.]+)% Atk, (\\d+)-(\\d+) hits\\)\\.\\s*$"
-    t: "Daño Físico a $1 enemigo ($2% ATQ, $3-$4 golpes)."
-
-  - o: "Curse dmg to all foes. Chance to insta-kill foes with low HP."
-    t: "Daño de Maldición a todos los enemigos. Probabilidad de eliminar al instante a enemigos con pocos PS."
-
-  - r: "^Bless dmg to all foes \\(([\\d\\.]+)% Atk\\)\\. Grant all allies (\\d+) Blessing\\. Increase this skill's dmg ([\\d\\.]+)% per Blessing on self \\(max ([\\d\\.]+)%\\)\\.\\s*$"
-    t: "Inflige daño de Bendición a todos los enemigos ($1% ATQ). Otorga $2 acumulaciones de Bendición a todos los aliados. Aumenta el daño de esta habilidad en un $3% por cada acumulación de Bendición propia (máx. $4%)."
-
-  - r: "^(\\s*)Elec dmg to all foes \\(([\\d\\.]+)%% Atk\\) and increase dmg taken ([\\d\\.]+)% \\((\\d+) turns?\\)\\.(\\s*)$"
-    t: "$1Daño Eléctrico a todos los enemigos ($2%% de ATQ) y aumenta el daño recibido en un $3% ($4 turnos).$5"

@@ -262,20 +262,20 @@ entradas:
 
   - o: "When using Catchy Hook, increase Ayaka's Attack by 20% (up to 40%) for that battle.\nCatchy Hook has a cooldown time of 1 turn before it can be used. Increase the cooldown time each time Catchy Hook is used (up to 3 turns)."
     t: |-
-      Al usar Gancho Pegadizo, aumenta el Ataque de Ayaka en un 20% (hasta un 40%) durante esa batalla.
-      Gancho Pegadizo tiene un tiempo de enfriamiento de 1 turno antes de poder usarse. Aumenta el tiempo de enfriamiento cada vez que se use Gancho Pegadizo (hasta 3 turnos).
+      Al usar Estribillo Pegadizo, aumenta el Ataque de Ayaka en un 20% (hasta un 40%) durante esa batalla.
+      Estribillo Pegadizo tiene un tiempo de enfriamiento de 1 turno antes de poder usarse. Aumenta el tiempo de enfriamiento cada vez que se use Estribillo Pegadizo (hasta 3 turnos).
 
   - o: "At the start of battle, grant <link=\"s|190\"><u>Costar</u></link> to the ally with the highest Attack for 3 turns (prioritizing Assassins and Sweepers).\nIncrease that ally's critical rate by 15%."
-    t: "Al comienzo de la batalla, otorga <link=\"s|190\">Costar</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%."
+    t: "Al comienzo de la batalla, otorga <link=\"s|190\">Coprotagonista</u></link> al aliado con el Ataque más alto durante 3 turnos (priorizando Asesinos y Barrendero). Aumenta la probabilidad de crítico de ese aliado en un 15%."
 
   - o: "When using Catchy Hook, increase targeted ally's damage by 30% for 2 turns."
-    t: "Al usar Gancho Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos."
+    t: "Al usar Estribillo Pegadizo aumenta el daño del aliado objetivo en un 30% durante 2 turnos."
 
   - o: "When using Catchy Hook, increase targeted ally's damage by 30% for 1 turn."
-    t: "Al usar Gancho Pegadizo, aumenta el daño del aliado objetivo un 30% durante 1 turno."
+    t: "Al usar Estribillo Pegadizo, aumenta el daño del aliado objetivo un 30% durante 1 turno."
 
   - o: "Increase the skill levels of Distortion and Catchy Hook by 3."
-    t: "Aumenta el nivel de habilidad de Distorsión y Gancho Pegadizo en 3."
+    t: "Aumenta el nivel de habilidad de Distorsión y Estribillo Pegadizo en 3."
 
   - o: "Highlight Enhanced: Increase effect duration to 6 ally actions.\nFill the Highlight gauge to 60%, and decrease Highlight activation cooldown for all other allies by 1 turn."
     t: "Highlight Mejorado: aumenta la duración del efecto a 6 acciones de aliado. Llena el indicador de Highlight al 60% y reduce el tiempo de enfriamiento de activación de Highlight de todos los demás aliados en 1 turno."
@@ -285,8 +285,8 @@ entradas:
 
   - o: "At the start of battle, Catchy Hook can be used immediately. Cooldown time is permanently decreased to 1 turn and won't increase.\nEvery time Catchy Hook is used, increase the party's damage by 20% (up to 2 stacks)."
     t: |-
-      Al inicio de la batalla, se puede usar Gancho Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
-      Cada vez que se use Gancho Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
+      Al inicio de la batalla, se puede usar Estribillo Pegadizo inmediatamente. El tiempo de enfriamiento se reduce permanentemente a 1 turno y no aumentará.
+      Cada vez que se use Estribillo Pegadizo, el daño del equipo aumenta en un 20% (hasta 2 acumulaciones).
 
 
   # ==========================================
@@ -481,25 +481,25 @@ entradas:
 
 
   # ==========================================
-  # Tomoko Veraniega
+  # Tomoko Veraniega (Tomoko Seaside)
   # ==========================================
 
-  - o: "Seaside Tomoko can inflict <link=\"s|193\"><u>Sparks</u></link> on foes. After an ally acts, if foes have 3 Sparks stacks, activate Seaside Tomoko's <link=\"s|100\"><u>Resonance</u></link>: For every 3 Sparks stacks on all foes, deal Psy damage to all foes equal to 19% of Attack, and decrease the target's damage by 30% for 1 turn. Restore the party's HP by 9% of Seaside Tomoko's Attack + 300/600/900 (based on if she is at {{A}}. 1/50/70+, respectively). This can activate up to 5 damage and healing effects, based on how many Sparks stacks are spent within the same Resonance (this Resonance damage does not inflict more Sparks effects).\nChange Resonance damage based on the number of foes present, equal to 150%/120%/100% of the original damage if there are 1/2/3+ foes present, respectively.\nDamage from this Resonance cannot deal Down Point damage. When a foe is defeated, pass its Sparks stacks onto other random foes."
+  - o: "Seaside Tomoko can inflict <link=\"s|193\"><u>Sparks</u></link> on foes.\nAfter an ally acts, if foes have 3 Sparks stacks, activate Seaside Tomoko's <link=\"s|100\"><u>Resonance</u></link>: For every 3 Sparks stacks on all foes, deal Psy damage to all foes equal to 19% of Attack, and decrease the target's damage by 30% for 1 turn. Restore the party's HP by 9% of Seaside Tomoko's Attack + 300/600/900 (based on if she is at Lv. 1/50/70+, respectively). This can activate up to 5 damage and healing effects, based on how many Sparks stacks are spent within the same Resonance (this Resonance damage does not inflict more Sparks effects).\nChange Resonance damage based on the number of foes present, equal to 150%/120%/100% of the original damage if there are 1/2/3+ foes present, respectively. Damage from this Resonance cannot deal Down Point damage. When a foe is defeated, pass its Sparks stacks onto other random foes."
     t: |-
-      Tomoko Veraniega puede infligir <link="s|193"><u>Chispas</u></link> a los enemigos. Después de que un aliado actúe, si los enemigos tienen 3 acumulaciones de Chispas, activa la <link="s|100"><u>Resonancia</u></link> de Tomoko Veraniega: por cada 3 acumulaciones de Chispas en todos los enemigos, inflige daño Psíquico a todos los enemigos equivalente al 19% del Ataque y reduce el daño del objetivo en un 30% durante 1 turno. Restaura los PS del equipo en un 9% del Ataque de Tomoko Veraniega + 300/600/900 (según si está en el Lv. 1/50/70+, respectivamente). Esto puede activar hasta 5 efectos de daño y curación, según cuántas acumulaciones de Chispas se consuman dentro de la misma Resonancia (este daño de Resonancia no inflige más efectos de Chispas).
-      El daño de Resonancia cambia según el número de enemigos presentes, siendo igual al 150%/120%/100% del daño original si hay 1/2/3+ enemigos presentes, respectivamente.
-      El daño de esta Resonancia no puede infligir daño de Derribo. Cuando un enemigo es derrotado, transfiere sus acumulaciones de Chispas a otros enemigos al azar.
+      Tomoko Veraniega puede infligir <link="s|193"><u>Chispas</u></link> a los enemigos.
+      Después de que un aliado actúe, si los enemigos tienen 3 acumulaciones de Chispas, activa la <link="s|100"><u>Resonancia</u></link> de Tomoko Veraniega: por cada 3 acumulaciones de Chispas en todos los enemigos, inflige daño Psíquico a todos los enemigos equivalente al 19% del Ataque y reduce el daño del objetivo en un 30% durante 1 turno. Restaura los PS del equipo en un 9% del Ataque de Tomoko Veraniega + 300/600/900 (según si está en el Nv. 1/50/70+, respectivamente). Esto puede activar hasta 5 efectos de daño y curación, según cuántas acumulaciones de Chispas se consuman dentro de la misma Resonancia (este daño de Resonancia no inflige más efectos de Chispas).
+      El daño de Resonancia cambia según el número de enemigos presentes, siendo igual al 150%/120%/100% del daño original si hay 1/2/3+ enemigos presentes, respectivamente. El daño de esta Resonancia no puede infligir daño de Derribo. Cuando un enemigo es derrotado, transfiere sus acumulaciones de Chispas a otros enemigos al azar.
 
   - o: "Each time a foe receives a <link=\"s|194\"><u>Summer Reminiscence</u></link> effect, decrease the foe's Defense by 15% for 3 turns. Stacks up to 3 times.\nHale Summer Days healing effects apply to all allies."
     t: |-
       Cada vez que un enemigo recibe un efecto de <link="s|194"><u>Recuerdos del Verano</u></link>, reduce la Defensa del enemigo en un 15% durante 3 turnos. Se acumula hasta 3 veces.
-      Los efectos de curación de Días de Verano en Hale se aplican a todos los aliados.
+      Los efectos de curación de Días Radiantes de Verano se aplican a todos los aliados.
 
   - o: "Every 2 times a <link=\"s|194\"><u>Summer Reminiscence</u></link> effect is activated, inflict 1 <link=\"s|193\"><u>Sparks</u></link> stack on 1 random foe.\nEach time Sparks is inflicted on a foe, permanently increase party's Attack by 2%. Stacks up to 15 times."
     t: "Cada 2 veces que se activa un efecto de <link=\"s|194\"><u>Recuerdos del Verano</u></link>, inflige 1 acumulación de <link=\"s|193\"><u>Chispas</u></link>  a 1 enemigo al azar. Cada vez que se inflige Chispas a un enemigo, aumenta permanentemente el Ataque del equipo en un 2%. Se acumula hasta 15 veces."
 
   - o: "Increase the skill levels of Have a Cold Drink and Hale Summer Days by 3."
-    t: "Aumenta los niveles de habilidad de Tome una Bebida Fría y Días de Verano en Hale en 3."
+    t: "Aumenta los niveles de habilidad de Tome una Bebida Fría y Días Radiantes de Verano en 3."
 
   - o: "Highlight Enhanced: Deal bonus damage (2 hits) and inflict 1 <link=\"s|193\"><u>Sparks</u></link> stack per hit."
     t: "Highlight Mejorado: Inflige daño adicional (2 golpes) e inflige 1 acumulación de <link=\"s|193\"><u>Chispas</u></link> por cada golpe."
@@ -1903,10 +1903,6 @@ entradas:
   - o: "For every 15 Vigor stacks gained, melee attacks evolve to Batter Up, and can be used without spending a turn. This Batter Up can inflict Clean Hit on all foes, and if the target already has Clean Hit, evolve to Perfect Hit for 2 turns. When attacking foes with Perfect Hit with Scorching Strike or Razorwing Slash, spend all Perfect Hit and Clean Hit on the field and increase foes' damage taken while downed by 20% and Fire damage taken by 80% for 1 turn. Also, increase Fire Sweeper or Assassin allies' damage dealt to downed foes by 20% for 1 turn.\nAlso, even if there are no Fire Sweeper or Assassin allies in the party at the start of battle, double Junpei's Theurgy gauge increase rate."
     t: "Por cada 15 acumulaciones de Vigor obtenidas, los ataques cuerpo a cuerpo evolucionan a ¡A Batear! y se pueden usar sin perder un turno. Este ¡A Batear! puede infligir Golpe Limpio a todos los enemigos y, si el objetivo ya tiene Golpe Limpio, evoluciona a Golpe Perfecto durante 2 turnos. Al atacar a enemigos con Golpe Perfecto usando Golpe Abrasador o Corte de Ala Afilada, gasta todas las acumulaciones de Golpe Perfecto y Golpe Limpio en el campo y aumenta el daño recibido por los enemigos mientras están derribados en un 20% y el daño de Fuego recibido en un 80% durante 1 turno. Además, aumenta el daño que los aliados Barrenderos o Asesinos de Fuego infligen a los enemigos derribados en un 20% durante 1 turno.\nAdemás, incluso si no hay aliados Barrenderos o Asesinos de Fuego en el equipo al comienzo de la batalla, la tasa de aumento del indicador de Teurgia de Junpei se duplica."
   
-<<<<<<< Updated upstream
-  
-=======
->>>>>>> Stashed changes
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================
@@ -1964,3 +1960,52 @@ entradas:
 
   - o: "When different foes in the Judgment state are simultaneously selected as damage targets, increase the damage replication effect by 150% more. Also, when a foe in the Judgment state takes Down Point damage, spiritual ailments, or elemental ailments, those states can be replicated on other foes in the Judgment state."
     t: "Cuando se seleccione simultáneamente a distintos enemigos en estado de Juicio como objetivos de daño, aumenta el efecto de replicación de daño en un 150% adicional. Además, cuando un enemigo en estado de Juicio reciba daño de Puntos de Derribo o estados alterados espirituales o elementales, esos estados pueden replicarse en otros enemigos en estado de Juicio."
+
+
+  # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+  ### Traducción por Hachimitsu
+
+  #A0
+  - o: "After obtaining Elizabeth, during battle, increase {{A}}'s skill and Thief Tactics levels by 1 (takes effect even when Elizabeth is not in battle).\nElizabeth has 6 kinds of Persona Cards in her Deck, including Laevateinn, Snowball, Mjolnir, Gae Bolg, Voice of God, and Tragic Death. At the start of the action, draw 3 Persona Cards according to <link=\"s|316\"><u>specific rules</u></link> to determine the skills that can be used during that action. After selecting a Voice of God or Tragic Death skill, Elizabeth can continue to select other skills, activating their effects consecutively.\nUsing a Persona Card allows Elizabeth to gain the corresponding Element out of the 6 types. At the end of Elizabeth's action, if the Elements gained meet certain conditions, she can activate Heroic Finale or Fae Finale.\nAlso, she can use Shuffle to return the current Persona Cards to the deck and draw again. Prioritize Laevateinn, Snowball, Mjolnir, and Gae Bolg Persona Cards that were not drawn the previous time. At the start of the battle, Elizabeth has 1 use of Shuffle, and gains 1 more use every 2 turns."
+    t: |-
+      Tras obtener a Elizabeth, sube 1 nivel las habilidades y las «Tácticas de Ladrón» de Wonder durante el combate (se aplica incluso cuando Elizabeth no esté presente).
+      Elizabeth tiene 6 tipos de «carta de Persona» en su mazo: «Laevateinn», «Bola de nieve», «Mjolnir», «Gae Bolg», «Voz de Dios» y «Muerte trágica». 
+      Al iniciar su turno, Elizabeth saca 3 «cartas de Persona» según unas <link="s|316"><u>reglas específicas</u></link>, las cuales determinan las habilidades que puede usar durante ese turno. Tras seleccionar la habilidad «Voz de Dios» o «Muerte trágica», Elizabeth puede seguir seleccionando otras habilidades y activar sus efectos de forma consecutiva.
+      Al usar una «carta de Persona», Elizabeth obtiene el «Elemento» correspondiente de entre los 6 tipos, y al finalizar su turno, si los «Elementos» obtenidos cumplen ciertas condiciones, se puede activar «Final heroico» o «Final feérico».
+      Además, Elizabeth puede «Barajar» y devolver las «cartas de Persona» actuales al mazo y volver a sacarlas de nuevo. Al hacerlo, se da prioridad las cartas «Laevateinn», «Bola de nieve», «Mjolnir» y «Gae Bolg» que no salieron la vez anterior.
+      Elizabeth obtiene 1 uso de «Barajar» al comienzo del combate y cada 2 turnos.
+
+  #A1
+  - o: "At the start of battle, gain 4 more uses of Shuffle.\nWhen activating Heroic Finale or Fae Finale, increase party's critical damage by 30% for 2 turns.\nCan use Voice of God or Tragic Death Cards without spending SP. Also, when drawing cards, guaranteed to draw 1 of these Persona Cards."
+    t: |-
+      Al comienzo del combate, Elizabeth obtiene 4 usos adicionales de «Barajar».
+      Al activar «Final heroico» o «Final feérico», aumenta el Daño Crítico del equipo un 30% durante 2 turnos.
+      Usar «Voz de Dios» y «Muerte trágica» no consume PE. Además, siempre sale una de estas dos «cartas de Persona» al sacar cartas.
+
+  #A2
+  - o: "Persona Cards gain Luminous, granting 12% <link=\"s|272\"><u>Skill Amplification</u></link> when used.\nWhen using Voice of God or Tragic Death Persona Cards, increase party's damage by 30% for 2 turns."
+    t: |-
+      Las «cartas de Persona» obtienen «Luminosidad», que otorgan un 12% de <link="s|272"><u>Amplificación de Habilidad</u></link> a Elizabeth al usarlas. 
+      Al usar «Voz de Dios» o «Muerte trágica», aumenta el daño infligido por el equipo un 30% durante 2 turnos.
+
+  #A3
+  - o: Increase the skill levels of Persona Card and Heroic Finale by 3.
+    t: Sube en 3 niveles las habilidades «Carta de Persona» y «Final heroico».
+  
+  #A4
+  - o: "Highlight Enhanced: Increase party's damage by 25% more for 3 turns."
+    t: "Highlight potenciado: Aumenta adicionalmente el daño infligido por el equipo un 25% durante 3 turnos."
+
+  #A5
+  - o: Increase the skill levels of Fae Finale and Combat Tactics by 3.
+    t: Sube en 3 niveles las habilidades «Final feérico» y «Tácticas de combate».
+
+  #A6
+  - o: "When this Awareness is unlocked, during battle, increase {{A}}'s skill and Thief Tactics levels by 1 more (takes effect even when Elizabeth is not in battle).\nWhen activating Heroic Finale or Fae Finale, also activate the other skill. Only the Elements required for the selected skill are spent, and Heroic Finale always activates first.\nWhen granting buff effects from Heroic Finale, if the effect has already been granted, increase party's <link=\"s|236\"><u>final damage amplification</u></link> by 20% for 2 turns.\nIncrease Fae Finale's skill damage by 30%."
+    t: |-
+      Al desbloquear esta «Conciencia», sube adicionalmente 1 nivel las habilidades y las «Tácticas de Ladrón» de Wonder durante el combate (se aplica incluso cuando Elizabeth no esté presente).
+      Al activar «Final heroico» o «Final feérico», también se activa la otra habilidad. Solo se consumen los «Elementos» necesarios para la habilidad elegida, y «Final heroico» siempre se activa primero.
+      Al otorgar los efectos de mejoras de «Final heroico», si los efectos ya están activos, aumenta la <link="s|236"><u>Amplificación de Daño Final</u></link> del equipo un 20% durante 2 turnos.
+      El daño de habilidad de «Final feérico» aumenta un 30%.

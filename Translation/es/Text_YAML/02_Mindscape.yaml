@@ -57,17 +57,17 @@ entradas:
 
   - r: "^Deal\\s+Electric\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+<link=\"s\\|(\\d+)\"><u>Shock</u></link>\\s+on\\s+the\\s+main\\s+target\\s+for\\s+(\\d+)\\s+turns\\.\\\\nIf\\s+an\\s+ally\\s+has\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>,\\s+deal\\s+bonus\\s+Electric\\s+damage\\s+to\\s+the\\s+main\\s+target\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+that\\s+ally's\\s+Attack\\s+\\((\\d+)\\s+hit\\)\\.\\\\n<b><size=28><color=#024068>An\\s+explosive\\s+chord\\s+sends\\s+sound\\s+waves\\s+rippling\\s+through\\s+the\\s+air,\\s+dealing\\s+Electric\\s+damage\\s+to\\s+an\\s+enemy\\.</color></size></b>\\s*$"
     t: |-
-      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Costar</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
+      Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link="s|$3"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link="s|$5"><u>Coprotagonista</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe).
       <b><size=28><color=#024068>Un acorde explosivo envía ondas sonoras que ondulan por el aire e infligen daño Eléctrico a un enemigo.</color></size></b>
   - r: "^Deal\\s+Electric\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+Attack\\.\\s+(\\d+)%\\s+chance\\s+to\\s+inflict\\s+<link=\"s\\|(\\d+)\"><u>Shock</u></link>\\s+on\\s+the\\s+main\\s+target\\s+for\\s+(\\d+)\\s+turns\\.\\\\nIf\\s+an\\s+ally\\s+has\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>,\\s+deal\\s+bonus\\s+Electric\\s+damage\\s+to\\s+the\\s+main\\s+target\\s+equal\\s+to\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\s+of\\s+that\\s+ally's\\s+Attack\\s+\\((\\d+)\\s+hit\\)\\.\\s*$"
-    t: "Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link=\"s|$3\"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link=\"s|$5\"><u>Costar</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe)."
+    t: "Inflige daño Eléctrico a todos los enemigos igual al <color=#FFFC40>$1%</color> de ataque. $2% de probabilidad de infligir <link=\"s|$3\"><u>Electrocución</u></link> sobre el objetivo principal durante $4 turnos. Si un aliado tiene <link=\"s|$5\"><u>Coprotagonista</u></link>, inflige daño Eléctrico adicional al objetivo principal igual a <color=#FFFC40>$6%</color> del Ataque de ese aliado ($7 golpe)."
 
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\\\n<b><size=28><color=#024068>Two\\s+stars\\s+take\\s+the\\s+stage\\s+and\\s+perform\\s+in\\s+perfect\\s+unison,\\s+increasing\\s+allies'\\s+Attack\\.</color></size></b>\\s*$"
     t: |-
-      Subvención <link="s|$1"><u>Costar</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
+      Otorga <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
       <b><size=28><color=#024068>Dos estrellas suben al escenario y actúan al unísono perfecto, aumentando el Ataque de los aliados.</color></size></b>
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\s*$"
-    t: "Subvención <link=\"s|$1\"><u>Costar</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez."
+    t: "Otorga <link=\"s|$1\"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez."
 
   - r: "^For\\s+(\\d+)\\s+ally\\s+actions,\\s+increase\\s+the\\s+party's\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\s*While\\s+active,\\s+fill\\s+the\\s+Highlight\\s+gauge\\s+by\\s+(\\d+)%\\s+after\\s+an\\s+ally\\s+acts\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*$"
     t: |-
@@ -1274,6 +1274,19 @@ entradas:
       Aumenta estos efectos para el aliado objetivo 1.2 veces. Si se consumen 2 o más Cócteles Estándar o mejores, también aumenta el daño crítico del aliado objetivo en un <color=#FFFC40>$8%</color>.
       Tiempo de enfriamiento: $9 acciones de aliados. (Esta habilidad requiere Cócteles).
 
+  - r: "^\\s*<link=thiefInnateSkill\\|1311\\|131113><u>「Invigorating Blend」</u></link>\\nAtk Increase Cap (\\d+)→<color=#FEDA00>(\\d+)</color>\\nCrit Dmg Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>\\s*$"
+    t: |-
+      <link=thiefInnateSkill|1311|131113><u>「Mezcla Vigorizante」</u></link>
+      Límite de aumento de ATQ $1→<color=#FEDA00>$2</color>
+      Aumento de Daño Crítico $3%→<color=#FEDA00>$4%</color>
+      
+  - r: "^\\s*<link=thiefInnateSkill\\|1311\\|131111><u>「Tempting Build」</u></link>\\nAtk Increase Cap (\\d+)→<color=#FEDA00>(\\d+)</color>\\n\\n<link=thiefInnateSkill\\|1311\\|131112><u>「Enchanting Stir」</u></link>\\nAtk Increase Cap (\\d+)→<color=#FEDA00>(\\d+)</color>\\s*$"
+    t: |-
+      <link=thiefInnateSkill|1311|131111><u>「Combinación Tentadora」</u></link>
+      Límite de aumento de ATQ $1→<color=#FEDA00>$2</color>
+
+      <link=thiefInnateSkill|1311|131112><u>「Mezcla Encantadora」</u></link>
+      Límite de aumento de ATQ $3→<color=#FEDA00>$4</color>
 
   # ==========================================
   # Kira kizato
@@ -2333,17 +2346,11 @@ entradas:
       3: La <link="s|236"><u>Amplificación de Daño Final</u></link> aumenta un <color=#FFFC40>$12%</color>.
       Cuando esté en el estado de <link="s|308"><u>Fortuna</u></link>, la duración del efecto de esta habilidad se extiende $13 turnos más.
 
-  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is reduced below (\\d+), increase damage by (\\d+)% per reduced foe\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) ([^\\n]+?)ful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.\\n<b><size=28><color=#024068><color=#F16A8E>Pluck the strings of the lyre to unleash the flames of the soul, dealing Fire damage to all enemies\\.</color></color></size></b>\\s*$"
-    t: |-
-      Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos se reduce por debajo de $3, aumenta el daño un $4% por cada enemigo menos.
-      Si el aliado en el estado de <link="s|307"><u>Vínculo de Arcana</u></link> tiene $5 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta un máximo de <color=#FFFC40>$7</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$8%</color> durante $9 turno.
-      Cuando esté en el estado de <link="s|308"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$10%</color> adicional y extiende su duración $11 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$12</color> sin importar sus afinidades.
-      <b><size=28><color=#024068><color=#F16A8E>Toca las cuerdas de la lira para desatar las llamas del alma, lo que inflige daño de Fuego a todos los enemigos.</color></color></size></b>
-  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is reduced below (\\d+), increase damage by (\\d+)% per reduced foe\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) ([^\\n]+?)ful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.\\s*$"
-    t: |-
-      Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos se reduce por debajo de $3, aumenta el daño un $4% por cada enemigo menos.
-      Si el aliado en el estado de <link="s|307"><u>Vínculo de Arcana</u></link> tiene $5 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta un máximo de <color=#FFFC40>$7</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$8%</color> durante $9 turno.
-      Cuando esté en el estado de <link="s|308"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$10%</color> adicional y extiende su duración $11 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$12</color> sin importar sus afinidades.
+  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is below (\\d+), increase damage by (\\d+)% for each foe subtracted from (\\d+)\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) Powerful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.\\n<b><size=28><color=#024068><color=#F16A8E>Pluck the strings of the lyre to unleash the flames of the soul, dealing Fire damage to all enemies\\.</color></color></size></b>$"
+    t: "Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos es menor que $3, aumenta el daño un $4% por cada enemigo restado de $5. Si el aliado en el estado de <link=\"s|307\"><u>Vínculo de Arcana</u></link> tiene $6 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta <color=#FFFC40>$7</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$8%</color> durante $9 turno. Cuando esté en el estado de <link=\"s|308\"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$10%</color> adicional y extiende su duración $11 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$12</color> sin importar sus afinidades.\n<b><size=28><color=#024068><color=#F16A8E>Toca las cuerdas de la lira para desatar las llamas del alma, infligiendo daño de Fuego a todos los enemigos.</color></color></size></b>"
+
+  - r: "^Deal Fire damage to all foes equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack \\((\\d+) hits\\)\\. If the enemy count is below (\\d+), increase damage by (\\d+)% for each foe subtracted from (\\d+)\\.\\nIf the ally in the <link=\"s\\|307\"><u>Arcana Link</u></link> state has (\\d+) Powerful Bonds, based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase all foes' damage taken by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nWhen in the <link=\"s\\|308\"><u>Fortune</u></link> state, increase this skill's damage by <color=#FFFC40>([\\d\\.]+)%</color> more and extend duration by (\\d+) turns\\. Also, decrease Down Points of all targets that take damage by <color=#FFFC40>(\\d+)</color> regardless of affinities\\.$"
+    t: "Inflige daño de Fuego a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque ($2 golpes). Si el número de enemigos es menor que $3, aumenta el daño un $4% por cada enemigo restado de $5. Si el aliado en el estado de <link=\"s|307\"><u>Vínculo de Arcana</u></link> tiene $6 Vínculos Poderosos, según el Ataque de Kotone Shiomi (hasta <color=#FFFC40>$7</color>), aumenta el daño recibido por todos los enemigos hasta en un <color=#FFFC40>$8%</color> durante $9 turno. Cuando esté en el estado de <link=\"s|308\"><u>Fortuna</u></link>, aumenta el daño de esta habilidad en un <color=#FFFC40>$10%</color> adicional y extiende su duración $11 turnos más. Además, disminuye los puntos de derribo de todos los objetivos que reciban daño en <color=#FFFC40>$12</color> sin importar sus afinidades."
 
   - r: "^Based on Kotone Shiomi's Attack \\(up to <color=#FFFC40>(\\d+)</color>\\), increase party's Attack by up to <color=#FFFC40>([\\d\\.]+)%</color> for (\\d+) turn\\.\\nIf the main target is an ally without the Arcana Link state \\(excluding Kotone Shiomi\\), copy <link=\"s\\|310\"><u>certain buffs' effects</u></link> granted by the target to the Arcana Link ally with a <color=#FFFC40>([\\d\\.]+)%</color> <link=\"s\\|311\"><u>copy multiplier</u></link> of their original effectiveness\\. These effects last for (\\d+) turn, and certain effects cannot be copied\\.\\nWhen in the Fortune state, extend this skill's effect duration by (\\d+) turn\\.\\nCooldown Time: (\\d+) turns \\(does not count extra actions\\)\\.\\n<b><size=28><color=#024068><color=#F16A8E>Evoking the radiance of passing days, share the buffs granted to your Arcana Link companion with another ally\\.</color></color></size></b>\\s*$"
     t: |-
@@ -2812,7 +2819,7 @@ entradas:
       <link=thiefInnateSkill|$1|$2><u>Notas al unísono</u></link>
       Límite de aumento de ATQ $3→<color=#FEDA00>$4</color>
       
-      <link=thiefInnateSkill|$5|$6><u>Gancho pegadizo</u></link>
+      <link=thiefInnateSkill|$5|$6><u>Estribillo Pegadizo</u></link>
       Aumento de daño $7%→<color=#FEDA00>$8%</color>
       
       
@@ -2939,7 +2946,7 @@ entradas:
       Multiplicador de habilidad $9%→<color=#FEDA00>$10%</color>
       Multiplicador de bonificación de daño $11%→<color=#FEDA00>$12%</color>
       
-      <link=thiefInnateSkill|$13|$14><u>Me llamo La Ladrona de Belleza</u></link>
+      <link=thiefInnateSkill|$13|$14><u>Me llamo La Bella Ladrona</u></link>
       Aumenta el daño de ataque a distancia en un $15%→<color=#FEDA00>$16%</color> del ATQ.
 
   - r: "<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>Midnight Magic</u></link>\\nSkill Multiplier ([\\d\\.]+)%\\n\\n<link=thiefInnateSkill\\|(\\d+)\\|(\\d+)><u>Highlight</u></link>\\nHighlight Skill Multiplier ([\\d\\.]+)%"

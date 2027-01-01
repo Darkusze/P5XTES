@@ -146,6 +146,8 @@ entradas:
       Mal de Ojo: Reduce la Defensa un <color=#2899FF>$7%<color=#FFD145>→$8%</color></color> y aumenta el daño recibido de ataques de Maldición un <color=#2899FF>$9%<color=#FFD145>→$10%</color></color> durante $11 turnos.
   - o: "Decrease Def, and increase Curse dmg taken."
     t: "Reduce la DEF y aumenta el daño de Maldición recibido."
+  - r: "^When attacking a foe with Evil Eye, increase Atk by ([\\d\\.]+)%\\.$"
+    t: "Al atacar a un enemigo con Mal de Ojo, el ATQ aumenta un $1%."
 
   - o: "Ice Age Shard"
     t: "Fragmento de Edad de Hielo"
@@ -159,18 +161,12 @@ entradas:
     t: "Escarcha Ancestral"
   - o: "A<color=#000000>n</color>cient Frost"
     t: "E<color=#000000>s</color>carcha Ancestral"
-  - r: "^Increase Attack by <color=#2899FF>([\\d\\.]+)%</color>\\.\\nAt the start of battle, grant Ancient Frost to (\\d+) ally\\. Also, when ([^\\n]+?) uses skills on allies, grant Ancient Frost to the main target \\((\\d+) time each\\)\\.\\nWhen allies have Ancient Frost, increase \\3's damage by <color=#2899FF>([\\d\\.]+)%</color>\\.\\nAncient Frost: Increase damage by <color=#2899FF>([\\d\\.]+)%</color>, and increase Ice damage by <color=#2899FF>([\\d\\.]+)%</color> for (\\d+) turns\\.\\s*$"
+  - r: "^Increase Attack by (<color=#2899FF>[^<]+(?:<color=#FFD145>[^<]+</color>)?</color>)\\.\\nAt the start of battle, grant Ancient Frost to (\\d+) (?:ally|allies)\\. Also, when ([^\\n]+?) uses skills on allies, grant Ancient Frost to the main target \\((\\d+) times? each\\)\\.\\nWhen allies have Ancient Frost, increase \\3's damage by (<color=#2899FF>[^<]+(?:<color=#FFD145>[^<]+</color>)?</color>)\\.\\nAncient Frost: Increase damage by (<color=#2899FF>[^<]+(?:<color=#FFD145>[^<]+</color>)?</color>), and increase Ice damage by (<color=#2899FF>[^<]+(?:<color=#FFD145>[^<]+</color>)?</color>) for (\\d+) turns?\\.\\s*$"
     t: |-
-      Aumenta el Ataque un <color=#2899FF>$1%</color>.
+      Aumenta el Ataque un $1.
       Al comienzo de la batalla, otorga Escarcha Ancestral a $2 aliado. Además, cuando $3 usa habilidades en aliados, otorga Escarcha Ancestral al objetivo principal ($4 vez cada uno).
-      Cuando los aliados tienen Escarcha Ancestral, aumenta el daño de $3 un <color=#2899FF>$6%</color>.
-      Escarcha Ancestral: Aumenta el daño un <color=#2899FF>$7%</color> y aumenta el daño de Hielo un <color=#2899FF>$8%</color> durante $9 turnos.
-  - r: "^Increase Attack by <color=#2899FF>([\\d\\.]+)%<color=#FFD145>→([\\d\\.]+)%</color></color>\\.\\nAt the start of battle, grant Ancient Frost to (\\d+) ally\\. Also, when ([^\\n]+?) uses skills on allies, grant Ancient Frost to the main target \\((\\d+) time each\\)\\.\\nWhen allies have Ancient Frost, increase \\4's damage by <color=#2899FF>([\\d\\.]+)%<color=#FFD145>→([\\d\\.]+)%</color></color>\\.\\nAncient Frost: Increase damage by <color=#2899FF>([\\d\\.]+)%<color=#FFD145>→([\\d\\.]+)%</color></color>, and increase Ice damage by <color=#2899FF>([\\d\\.]+)%<color=#FFD145>→([\\d\\.]+)%</color></color> for (\\d+) turns\\.\\s*$"
-    t: |-
-      Aumenta el Ataque un <color=#2899FF>$1%<color=#FFD145>→$2%</color></color>.
-      Al comienzo de la batalla, otorga Escarcha Ancestral a $3 aliado. Además, cuando $4 usa habilidades en aliados, otorga Escarcha Ancestral al objetivo principal ($5 vez cada uno).
-      Cuando los aliados tienen Escarcha Ancestral, aumenta el daño de $4 un <color=#2899FF>$7%<color=#FFD145>→$8%</color></color>.
-      Escarcha Ancestral: Aumenta el daño un <color=#2899FF>$9%<color=#FFD145>→$10%</color></color> y aumenta el daño de Hielo un <color=#2899FF>$11%<color=#FFD145>→$12%</color></color> durante $13 turnos.
+      Cuando los aliados tienen Escarcha Ancestral, aumenta el daño de $3 un $5.
+      Escarcha Ancestral: Aumenta el daño un $6 y aumenta el daño de Hielo un $7 durante $8 turnos.
 
   - o: "Bitter Stagnation"
     t: "Estancamiento Amargo"
@@ -299,13 +295,13 @@ entradas:
   - r: "^(\\s*)Increase Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. At the start of battle, fill Highlight [Gg]auge by <color=#2899FF>([\\d\\.]+)%</color>\\.\\nIncrease <link=(.+?)><u>Costar</u></link>'s Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. Each time an ally uses a Highlight(?: or Theurgy)?, increase Costar's Attack by <color=#2899FF>([\\d\\.]+)%</color>\\. Stacks up to (\\d+) times\\.(\\s*)$"
     t: |-
       $1Aumenta el Ataque en <color=#2899FF>$2%</color>. Al comienzo de la batalla, llena el medidor de Highlight en un <color=#2899FF>$3%</color>.
-      Aumenta el Ataque de <link=$4><u>Costar</u></link> en <color=#2899FF>$5%</color>. Cada vez que un aliado usa un Highlight o Teúrgia, aumenta el Ataque de Costar en <color=#2899FF>$6%</color>. Se acumula hasta $7 veces.$8
+      Aumenta el Ataque de <link=$4><u>Coprotagonista</u></link> en <color=#2899FF>$5%</color>. Cada vez que un aliado usa un Highlight o Teúrgia, aumenta el Ataque de Coprotagonista en <color=#2899FF>$6%</color>. Se acumula hasta $7 veces.$8
 
 
   - r: "Increase Attack by <color=#2899FF>([\\d.]+)%</color>\\.\\nAfter using Catchy Hook, increase Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\."
     t: |-
       Aumenta el Ataque en <color=#2899FF>$1%</color>.
-      Después de usar Gancho Pegadizo, aumenta el Ataque en <color=#2899FF>$2%</color> durante $3 turnos.
+      Después de usar Estribillo Pegadizo, aumenta el Ataque en <color=#2899FF>$2%</color> durante $3 turnos.
 
   - r: "After an ally uses a skill, increase own Attack by <color=#2899FF>([\\d.]+)%</color> for (\\d+) turns\\."
     t: "Después de que un aliado use una habilidad, aumenta el Ataque propio en <color=#2899FF>$1%</color> durante $2 turnos."
@@ -780,7 +776,11 @@ entradas:
 
   - r: "Decrease damage taken from <link=(.+?)><u>Frozen</u></link> foes by <color=#2899FF>([\\d.]+)%</color>\\."
     t: "Reduce el daño recibido de enemigos <link=$1><u>Congelados</u></link> en un <color=#2899FF>$2%</color>."
-
+  
+  - o: "[Arm of the Soul]"
+    t: "[Brazo del Alma]"
+  - o: "Arm of the Soul"
+    t: "Brazo del Alma"
 
   # ==========================================
   # Firecracker Yaoling
@@ -1471,3 +1471,23 @@ entradas:
     #5*
   - r: "^Increase ailment accuracy by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nIncrease Judgment's damage replication effect by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.\\nIncrease the party's critical damage to foes in the Judgment state by <color=#2899FF>([\\d.]+%(?:<color=#FFD145>→[\\d.]+%</color>)?)</color>\\.$"
     t: "Aumenta la precisión de dolencias en un <color=#2899FF>$1</color>.\nAumenta el efecto de replicación de daño de Juicio en un <color=#2899FF>$2</color>.\nAumenta el daño crítico del grupo contra enemigos en estado de Juicio en un <color=#2899FF>$3</color>."
+
+  # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+  #5*
+  - r: "^Increase critical rate by <color=#2899FF>(\\d{2}\\.\\d%(?:<color=#FFD145>→\\d{2}\\.\\d%</color>)?)</color>\\.\\nFor each type of Persona Card used each turn, after activation, increase party's critical damage by <color=#2899FF>(\\d{1,2}\\.\\d%(?:<color=#FFD145>→\\d{1,2}\\.\\d%</color>)?)</color> for 3 turns\\. Stacks up to 3 times\\.\\nAfter Persona Cards have been used a total of 3 times, permanently increase Elizabeth's <link=\"s\\|236\"><u>final damage amplification</u></link> by <color=#2899FF>(\\d{2}\\.\\d%(?:<color=#FFD145>→\\d{2}\\.\\d%</color>)?)</color>\\.$"
+    t: |-
+      Aumenta la Probabilidad de Crítico un <color=#2899FF>$1</color>. 
+      En cada turno, por cada tipo de «carta de Persona» usado, aumenta el Daño Crítico del equipo un <color=#2899FF>$2</color> durante 3 turnos. Se acumula hasta 3 veces. 
+      Tras usar 3 «cartas de Persona» en total, aumenta permanentemente la <link="s|236"><u>Amplificación de Daño Final</u></link> de Elizabeth un <color=#2899FF>$3</color>.
+
+    #4*
+  - r: "^Increase Attack by <color=#2899FF>(\\d{2}\\.\\d%(?:<color=#FFD145>→\\d{2}\\.\\d%</color>)?)</color>\\.\\nFor each damage dealt of a different attribute, increase Elizabeth's damage by <color=#2899FF>(\\d{1,2}\\.\\d%(?:<color=#FFD145>→\\d{1,2}\\.\\d%</color>)?)</color> for 2 turns\\. Stacks up to 2 times\\."
+    t: |-
+      Aumenta el Ataque un <color=#2899FF>$1</color>.
+      Al infligir daño de distintos atributos, aumenta el daño de Elizabeth un <color=#2899FF>$2</color> durante 2 turnos. Se acumula hasta 2 veces.
+  
+  #3*
+  - r: "^When a total of 3 types of Elements are gained, permanently increase Elizabeth's damage by <color=#2899FF>(\\d{2}\\.\\d%(?:<color=#FFD145>→\\d{2}\\.\\d%</color>)?)</color>\\.$"
+    t: "Tras obtener un total de 3 tipos de «Elementos», el daño de Elizabeth aumenta permanentemente un <color=#2899FF>$1</color>."
