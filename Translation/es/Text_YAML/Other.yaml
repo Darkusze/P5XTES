@@ -219,12 +219,11 @@ entradas:
   - o: "Are you okay?\nKeep it together!"
     t: "¿Estás bien?\n¡Resiste!"
 
+
   - o: "A<color=#000000>t</color>tack Down"
     t: "A<color=#000000>t</color>aque Bajo"
   - o: "M<color=#ff0000ff>a</color>koto Yuki & Shun"
     t: "M<color=#ff0000ff>a</color>koto Yuki y Shun"
-  - o: "M<color=#000000>a</color>tarunda"
-    t: "M<color=#000000>a</color>tarunda"
   - o: "D<color=#000000>e</color>ep Wounds"
     t: "H<color=#000000>e</color>ridas Profunda"
   - o: "T<color=#000000>u</color>ndra's Eminence"
@@ -410,7 +409,7 @@ entradas:
   - o: "Time to do this! Let's go, everyone!"
     t: "¡Es hora de hacerlo! ¡Vamos, todos!"
   - o: "I don't see any enemies. We can relax for a bit."
-    t: "No veo ningún enemigo. Podemos relajarnos un poco."    
+    t: "No veo ningún enemigo. Podemos relajarnos un poco."
   - o: "2303420(textId) error"
     t: "2303420(textId) error"
   - o: "2303067(textId) error"
@@ -3877,8 +3876,6 @@ entradas:
     t: "Carta de Amor"
   - o: "Silent Bloom"
     t: "Floración Silenciosa"
-  - o: "Cursed Incense"
-    t: "Incienso Maldito"
   - o: "My Destiny"
     t: "Mi Destino"
   - o: "[Scythe of Yearning]"
@@ -4834,13 +4831,6 @@ entradas:
     t: "I<color=#000000>n</color>signia de Alguacil"
   - o: "G<color=#000000>a</color>in"
     t: "G<color=#000000>a</color>nancia"
-  - o: "S<color=#000000>u</color>ppressor"
-    t: "S<color=#000000>u</color>presor"
-    
-  - o: "Hermes"
-    t: "Hermes"
-  - o: "Junpei"
-    t: "Junpei"
 
   - o: "Scorching Strike"
     t: "Golpe Abrasador"
@@ -4936,7 +4926,6 @@ entradas:
     t: "G<color=#000000>o</color>lpe Limpio"
   - o: "V<color=#000000>o</color>ltage Up"
     t: "S<color=#000000>u</color>bida de Voltaje"
-
 
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
@@ -5113,7 +5102,7 @@ entradas:
   - o: "M<color=#000000>o</color>rtal Sin"
     t: "P<color=#000000>e</color>cado Mortal"
 
-  # ==========================================
+ # ==========================================
   # Elizabeth (P3R)
   # ==========================================
    ### Traducción por Hachimitsu
@@ -5201,9 +5190,3 @@ entradas:
     t: F<color=#000000>i</color>nal heroico
   - o: F<color=#000000>a</color>e Ripples
     t: O<color=#000000>n</color>das feéricas
-  
-
-
-
-
-

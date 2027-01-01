@@ -12538,10 +12538,20 @@ entradas:
     t: "SEXTO"
   - o: "SEVENTH"
     t: "SÉPTIMO"
-  - o: "EIGHTH"
+  - o: "EIGTH"
     t: "OCTAVO"
   - o: "NINTH"
     t: "NOVENO"
+  - o: "TENTH"
+    t: "DÉCIMO"
+  - o: "ELEVENTH"
+    t: "UNDÉCIMO"
+  - o: "TWELFTH"
+    t: "DUODÉCIMO"
+  - o: "THIRTEENTH"
+    t: "TRECEAVO"
+  - o: "FOURTEENTH"
+    t: "CATORCEAVO"
   - o: "Log in for 4 days to receive <size=66><sprite=19></size> x5 and <size=66><sprite=21></size> x5"
     t: "Inicia sesión durante 4 días para recibir <size=66><sprite=19></size> x5 y <size=66><sprite=21></size> x5"
   - o: "BOSS"
@@ -14840,15 +14850,10 @@ entradas:
     t: "Exploración:"
   - o: "Tower of Darkness"
     t: "Torre de la Oscuridad"
-  - o: "Diff<sprite=18 tint=1>: <sprite=0 tint=1>"
-    t: "Dific<sprite=18 tint=1>: <sprite=0 tint=1>"
-  - o: "Floor: <sprite=3 tint=1>F"
-    t: "Piso: <sprite=3 tint=1>F"
-    #Nuevo Por traductor
-  - o: "Floor: <sprite=1 tint=1><sprite=3 tint=1>F"
-    t: "Piso: <sprite=1 tint=1><sprite=3 tint=1>F"
-  - o: "Diff<sprite=18 tint=1>: <sprite=9 tint=1>"
-    t: "Dific<sprite=18 tint=1>: <sprite=9 tint=1>"
+  - r: "^Diff<sprite=([0-9+]) tint=1>: <sprite=([0-9+]) tint=1>$"
+    t: "Dific<sprite=$1 tint=1>: <sprite=$2 tint=1>"
+  - r: "^Floor: <sprite=([0-9+]) tint=1>F$"
+    t: "Piso: <sprite=$1 tint=1>F"
   - o: "Infiltrate Tartarus"
     t: "Infiltrarse al Tártaro"
 
@@ -15743,8 +15748,7 @@ entradas:
     t: |-
       Obtiene 2 acumulaciones de Concentración de Poder.
       Concentración de Poder: Cuando el Emperador del Deseo use su siguiente habilidad física, gasta todas las acumulaciones e incrementa el daño un 20%. Al recibir daño de debilidad de una habilidad, pierde 1 acumulación.
-  - o: "Increase next Phys dmg."
-    t: "Incrementa el daño del siguiente ataque Físico."
+
   - o: "1 Focus Power stack was removed!"
     t: "¡Se eliminó 1 acumulación de Concentración de Poder!"
   - o: "1 Focus Poder stack was removed!"
@@ -15969,8 +15973,6 @@ entradas:
   - o: "Hierophant of Desire"
     t: "Hierofante del Deseo"
 
-  - o: "Assault Dive"
-    t: "Zambullida Ofensiva"
 
   - o: "Doomsday Doctrine"
     t: "Doctrina del Fin del Mundo"
@@ -15990,15 +15992,6 @@ entradas:
     t: "¡Atrapado por una devoción ciega al Hierofante!"
   - o: "Turned zealot by Hierophant's doctrine."
     t: "Se volvió fanático por la doctrina del Hierofante."
-
-  - o: "Despair"
-    t: "Desesperación"
-  - o: "D<color=#000000>e</color>spair"
-    t: "D<color=#000000>e</color>sesperación"
-  - o: "Inflicted with despair!"
-    t: "¡Infligido con Desesperación!"
-  - o: "Unable to act. Lose small amount of SP every turn, and will be KO'd after a few turns."
-    t: "Incapaz de actuar. Pierde una pequeña cantidad de PE en cada turno y será derrotado después de algunos turnos."
 
   # Personas perdidas/eventos----------------------------------------------------------------------
 
@@ -19979,6 +19972,91 @@ entradas:
     t: |-
       ...Espera, ¿en serio?
       Vaya... Um, ¿te importaría contarme sobre ello...?
+
+
+  #Junpei
+  - o: "'Sup, {{A}}?"
+    t: "¿Qué pasa, {{A}}?"
+  - o: "So you came here too, huh? I get that, I\nfeel like I can chill while I'm here..."
+    t: "Entonces tú también viniste aquí, ¿eh? Lo entiendo, siento que puedo relajarme mientras estoy aquí..."
+  - o: "Since we're both bumming around, let's hang\nout! I got some jokes that'll make your sides\nhurt!"
+    t: "Ya que ambos estamos holgazaneando, ¡pasemos juntos el rato! ¡Tengo algunos chistes que te harán daño de tanto reir!"
+
+  - o: "Yo, {{A}}! Perfect timing."
+    t: "¡Hey, {{A}}! Que buen momento."
+  - o: "I just was thinkin' about going to karaoke.\nYou should come with me!"
+    t: "Estaba pensando en ir al karaoke.\n¡Deberías venir conmigo!"
+  
+  - o: "Oh yeah, do you play any games, {{A}}?"
+    t: "Ah, sí, ¿juegas algún juego, {{A}}?"
+  - o: "Arcade, console games, anything?"
+    t: "Arcade, juegos de consola, ¿algo?"
+
+  #C1
+  - o: "Not much..."
+    t: "Poco..."
+  - o: "Oh, really? Let's play together, then! Good\nol' Junpei can teach you a thing or two!"
+    t: "¿Ah, de verdad? ¡Entonces juguemos juntos!\n¡El bueno de Junpei puede enseñarte un par de cosas!"
+
+  #C2
+  - o: "I'm into this one online game..."
+    t: "Me gusta este juego en línea..."
+  - o: "Oooh, online! You like making friends with\nnameless strangers online, huh?"
+    t: "¡Oooh, en línea! Te gusta hacer amistad con desconocidos anónimos online, ¿eh?"
+
+
+  - o: "All right, let's get to it! Let's invite\nMakoto and the others while we're at it!"
+    t: "Muy bien, ¡vamos a ello! ¡Invitemos a Makoto y a los demás mientras estamos en ello!"
+
+
+  - o: "Chagall's got something called \"Pheromone\nCoffee\" on the menu..."
+    t: "Chagall tiene algo llamado \"Café de Feromonas\" en el menú..."
+  - o: "But where the heck do the pheromones come\nfrom? Is there something secret in the beans?"
+    t: "¿Pero de dónde diablos vienen las feromonas?\n¿Hay algún secreto en los granos?"
+  
+
+  - o: "Makoto and Yuka-tan were making something in\nthe kitchen earlier. I was floatin' by my\nnose, it smelled so good."
+    t: "Makoto y Yuka-tan estaban haciendo algo en la cocina antes. Se me hacía la boca agua, olía tan bien."
+  - o: "What kinda food do you usually have,\n{{A}}?"
+    t: "¿Qué tipo de comida sueles comer, {{A}}?"
+
+  #C1
+  - o: "Homemade tonkatsu."
+    t: "Tonkatsu casero."
+
+  #C2
+  - o: "Shun's ramen."
+    t: "El ramen de Shun."
+
+  - o: "Hoo man, that'd stoke the appetite of any\nhigh school boy...! I can taste it now!"
+    t: "¡Hoo hombre, eso abriría el apetito de cualquier chico de secundaria...! ¡Puedo saborearlo ahora!"
+
+  - o: "What's your house like, {{A}}? Must have\na big yard if you have a garden."
+    t: "¿Cómo es tu casa, {{A}}?\nDebe tener un patio grande si tiene jardín."
+  - o: "I'd be down to come over if we get the\nchance. Something fun about hanging out at a\nfriend's place!"
+    t: "Estaría dispuesto a ir si tenemos la oportunidad. ¡Hay algo divertido en pasar el rato en casa de un amigo!"
+  
+  - o: "I've seen some drinks in the vending\nmachines around here with some pretty\nweird names."
+    t: "He visto algunas bebidas en las máquinas expendedoras de por aquí con nombres bastante raros."
+  - o: "Well, despite the names, they actually taste\npretty good..."
+    t: "Bueno, a pesar de los nombres, en realidad saben bastante bien..."
+  - o: "See anything like that in your neck of the\nwoods? Holler if you come across any\ninteresting ones!"
+    t: "¿Ves algo así por tu barrio?\n¡Avisa si encuentras alguno interesante!"
+
+  - o: "I guess only me, you, and our crew are the only ones who can come here, huh?"
+    t: "Supongo que sólo tú, nuestra banda y yo somos los únicos que podemos venir aquí, ¿eh?"
+  - o: "...Huh!? Ah, nahhh, I was just thinking that\nif I could bring someone along, I'd\nintroduce them to you...!"
+    t: "...¿¡Eh!? ¡Ah, nahhh, estaba pensando que si pudiera traer a alguien, te los presentaría...!"
+
+  - o: "Get this, {{A}}! Any time I make a joke\nabout being an \"Ace Detective\"..."
+    t: "¡Escucha esto, {{A}}! Cada vez que hago una broma sobre ser un \"Super Detective\"..."
+  - o: "Everyone goes all quiet on me and it gets\nhella awkward! What's the deal!?"
+    t: "¡Todo el mundo se queda callado conmigo y se vuelve muy incómodo! ¿¡Cuál es su problema!?"
+  - o: "C'mon man, say it with me! \"Ace Detective,\non the case!\"... Strike a cool pose, too!"
+    t: "¡Vamos hombre, dilo conmigo! \"¡Super Detective, en el caso!\"... ¡Haz una pose genial también!"
+
+
+
 
 
   # ==========================================
@@ -25356,8 +25434,6 @@ entradas:
   - o: "After Magician of Desire activates Sword Dance of Desire, remove all debuffs, and recover HP by a set amount."
     t: "Después de que Mago del Deseo active Danza Espada del Deseo, elimina todos los debuff y recupera PS en una cantidad determinada."
 
-  - o: "C<color=#000000>h</color>arge"
-    t: "C<color=#000000>a</color>rgar"
   - o: "Greatly increase user's next Physical damage for 1 turn."
     t: "Aumenta considerablemente el próximo Daño Físico del usuario durante 1 turno."
 
@@ -25940,7 +26016,92 @@ entradas:
   - o: "Hearing about normal stuff like that from her\nis kinda nice... Don't tell her I said that."
     t: "Es agradable escucharla hablar de cosas normales como esas... No le digas que dije eso."
 
+  # Mitsuru--------------------------------------------------
+
+
+  - o: "It's nice to meet you. I am Mitsuru Kirijo.\nShiomi has told me plenty about you."
+    t: "Encantada de conocerte. Soy Mitsuru Kirijo.\nShiomi me ha contado mucho sobre ti."
+  - o: "As a fellow Persona user, I am honored to\nmake your acquaintance. I hope our time\ntogether will be valuable."
+    t: "Como compañero usuario de Persona, es un honor para mí conocerte. Espero que nuestro tiempo juntos sea valioso."
+  - o: "Mitsuru-senpai is our school's student\ncouncil president! Her speeches are so good,\nyou just can't look away!"
+    t: "¡Mitsuru-senpai es la presidenta del consejo estudiantil de nuestra escuela! ¡Sus discursos son tan buenos que no puedes apartar la mirada!"
+  - o: "Hmhm, as long as you're listening, that's all\nI can ask. I must continue to put forth my\nutmost effort."
+    t: "Hmhm, mientras estés escuchando, eso es todo lo que puedo pedir. Debo seguir esforzándome al máximo."
+  - o: "I am not sure how well I would be able to\nexplain it, but... If you would like me to\nteach you, simply ask."
+    t: "No estoy segura de qué tan bien podría explicarlo, pero... Si quieres que te enseñe, simplemente pídemelo."
   
+  - o: "{{A}}, good to see you."
+    t: "{{A}}, que bueno verte."
+  - o: "Come to think of it, our discussion on battle\ntactics the other day... Did you want to\ncontinue it now?"
+    t: "Ahora que lo pienso, nuestra discusión sobre tácticas de batalla del otro día... ¿Quieres continuarla ahora?"
+  
+
+
+
+
+
+  # Fuuka--------------------------------------------------
+  - o: "I'm Fuuka Yamagishi. I'm in a different class\nfrom Kotone-chan, but we're in the same\ngrade."
+    t: "Soy Fuuka Yamagishi. Estoy en una clase diferente a la de Kotone-chan, pero estamos en el mismo grado."
+  - o: "I provide support for the Specialized\nExtracurricular Execution Squad. I hope we\ncan get along!"
+    t: "Brindo apoyo a la Sociedad Extraescolar de Ejecución de Sombras. ¡Espero que podamos llevarnos bien!"
+  - o: "Fuuka is in the cooking club with me! The two\nof us just made some sweets earlier!"
+    t: "¡Fuuka está en el club de cocina conmigo!\n¡Acabamos de hacer algunos dulces!"
+  - o: "Hehehe, those ones turned out really\ndelicious."
+    t: "Jejeje, quedaron realmente deliciosos."
+  - o: "We should have brought some here too... Next\ntime, feel free to have some!"
+    t: "Deberíamos haber traído algunos aquí también...\n¡La próxima vez, te daremos algunos!"
+
+
+
+
+
+
+
+
+
+  # Junpei--------------------------------------------------
+  - o: "Oh, {{A}}. Hey, you free right now?"
+    t: "Ah, {{A}}. Oye, ¿estás libre ahora mismo?"
+  - o: "I'm feelin' just a liiittle bit hungry right\nnow... If you've got time, let's get some\nfood!"
+    t: "Me siento un poquito hambriento ahora mismo...\nSi tienes tiempo, ¡comamos algo!"
+
+
+
+
+
+
+
+
+# Evento por completar collab P3R
+
+  - o: "Unlocks"
+    t: "Se Desbloquea"
+
+  - r: "^Complete Tartarus: Tower of Darkness on Difficulty ([0-9]+) \\(([0-9]+)/([0-9]+)\\)\\s*$"
+    t: "Completa el Tártaro: Torre de la Oscuridad en dificultad $1. ($2/$3)"
+  - r: "^Complete Tartarus: Tower of Eternal Night on Difficulty ([0-9]+) \\(([0-9]+)/([0-9]+)\\)\\s*$"
+    t: "Completa el Tártaro: Torre de la Noche Eterna en dificultad $1. ($2/$3)"
+
+  - r: "^Clear Chapter ([0-9]+) of Strike like Lightning \\(([0-9]+)/([0-9]+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Golpea como un Rayo ($2/$3)"
+  - r: "^Clear Chapter ([0-9]+) of Pierce the Night Sky \\(([0-9]+)/([0-9]+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Perfora el Cielo Nocturno ($2/$3)"
+  - r: "^Clear Chapter ([0-9]+) of Luminous Island \\(([0-9]+)/([0-9]+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Isla Luminosa ($2/$3)"
+  - r: "^Clear chapter (\\d+) of Strike like Lightning \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Golpea como un Rayo ($2/$3)"
+  - r: "^Clear chapter (\\d+) of Ice-Cold Empress \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Emperatriz de Hielo ($2/$3)"
+  - r: "^Clear chapter (\\d+) of Guiding Light \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Luz Guía ($2/$3)"
+  - r: "^Clear chapter (\\d+) of Crushing Blade \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Hoja Aplastante ($2/$3)"
+
+  - r: "^Clear chapter (\\d+) of Luminous Island \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Isla Luminosa ($2/$3)"
+  - r: "^Clear chapter (\\d+) of Pierce the Night Sky \\((\\d+)/(\\d+)\\)\\s*$"
+    t: "Completa el capítulo $1 de Perfora el Cielo Nocturno ($2/$3)"
 
  
 

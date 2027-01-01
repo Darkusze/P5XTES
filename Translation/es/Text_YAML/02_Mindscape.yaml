@@ -64,10 +64,10 @@ entradas:
 
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\\\n<b><size=28><color=#024068>Two\\s+stars\\s+take\\s+the\\s+stage\\s+and\\s+perform\\s+in\\s+perfect\\s+unison,\\s+increasing\\s+allies'\\s+Attack\\.</color></size></b>\\s*$"
     t: |-
-      Subvención <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez.
+      Otorga <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
       <b><size=28><color=#024068>Dos estrellas suben al escenario y actúan al unísono perfecto, aumentando el Ataque de los aliados.</color></size></b>
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\s*$"
-    t: "Subvención <link=\"s|$1\"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez."
+    t: "Otorga <link=\"s|$1\"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez."
 
   - r: "^For\\s+(\\d+)\\s+ally\\s+actions,\\s+increase\\s+the\\s+party's\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\s*While\\s+active,\\s+fill\\s+the\\s+Highlight\\s+gauge\\s+by\\s+(\\d+)%\\s+after\\s+an\\s+ally\\s+acts\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*$"
     t: |-

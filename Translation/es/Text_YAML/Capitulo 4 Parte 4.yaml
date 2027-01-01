@@ -3180,14 +3180,13 @@ entradas:
     t: "Ojalá los Ladrones Fantasma pudieran firmarme esto..."
   - o: "Hmm, what should I\nhave to eat...?"
     t: "Hmm, ¿qué debería comer...?"
-
+  
   - o: "I don't get much allowance, but I don't want to have to work after school either..."
     t: "No recibo mucha mesada, pero tampoco quiero tener que trabajar después de clases..."
   - o: "Have you thought about being a content\ncreator? I hear you can make money even\nif you just post random stuff."
     t: "¿Has pensado en ser creador de contenido? He oído que puedes ganar dinero incluso si solo publicas cualquier tontería."
   - o: "That sounds like even more trouble than a regular part-time job..."
     t: "Eso suena todavía más complicado que un trabajo de medio tiempo normal..."
-
 
   # ==========================================
   # Nombres
@@ -3269,8 +3268,6 @@ entradas:
     t: "Nido de Veneno"
   - o: "Quickly defeat Takami \"Myrmecoleon\" Shimotsuna"
     t: "Derrota rápido a Takami \"Mirmecoleón\" Shimotsuna"
-  - o: "Treacherous Incense"
-    t: "Incienso Traicionero"
   - o: "Queen's Decree"
     t: "Decreto de la Reina"
   - o: "Q<color=#000000>u</color>een's Decree"
@@ -4045,9 +4042,6 @@ entradas:
       Las Debilidades y Resistencias son distintas de las normales.
       Cada 2 turnos, {{A}} usará <color=#ff3b37>Guardia Devota</color>, otorgando un escudo a todas las Sombras. Mientras que {{A}} tenga un escudo, su daño incrementa. También, antes de ser derrotado, derrotará a todas las Sombras, él incluido e invocará a Miguel. Miguel obtiene todos los efectos de <color=#ff3b37>Luz Persistente</color> de las Sombras derrotadas.
 
-  - r: "^Grant shield to party for 2 turns\\. While shielded, increase damage dealt by ([0-9]+)%\\.\\s*$"
-    t: "Otorga escudo al equipo durante 2 turnos. Mientras estás protegido, aumenta el daño infligido un $1%."
-
   - o: "P<color=#000000>o</color>wer's Lingering Light"
     t: "L<color=#000000>u</color>z Persistente de Poder"
   - o: "D<color=#000000>o</color>minion's Lingering Light"
@@ -4115,24 +4109,6 @@ entradas:
     t: "I<color=#ff0000ff>r</color> al Camino de $1"
 
   # Objetos--------------------------------------------------
-  - o: "Repression Skip Ticket"
-    t: "Ticket de Despeje de Represión"
-  - o: "Item required to quick clear Realm of Repression."
-    t: "Objeto necesario para despejar rápidamente el Reino de la Represión."
-  - o: "Repression Skip Ticket\nItem required to quick clear Realm of Repression."
-    t: |-
-      Ticket de Despeje de Represión
-      Objeto necesario para despejar rápidamente el Reino de la Represión.
-
-  - o: "Recollections Skip Ticket"
-    t: "Ticket de Despeje de Recuerdos"
-  - o: "Item required to quick clear Recollections."
-    t: "Objeto necesario para despejar rápidamente los Recuerdos."
-  - o: "Recollections Skip Ticket\nItem required to quick clear Recollections."
-    t: |-
-      Ticket de Despeje de Recuerdos
-      Objeto necesario para despejar rápidamente los Recuerdos.
-
   - o: "Engraving Material"
     t: "Material de Estampado"
 
@@ -4391,7 +4367,3 @@ entradas:
   - o: "Defeat strong enemies in the new area of the fourth Palace to earn first-time clear rewards!"
     t: "¡Derrota a enemigos fuertes en la nueva área del cuarto Palacio para ganar recompensas por completar por primera vez!"
 
-  - o: "Clear Amount: "
-    t: "Cantidad de Despejes: "
-  - o: "Items Spent: "
-    t: "Objetos Gastados: "

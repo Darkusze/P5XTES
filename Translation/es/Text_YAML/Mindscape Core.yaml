@@ -1,5 +1,4 @@
-entradas: 
-  
+entradas:
   - o: "Fire Harmony Medal 5★"
     t: "Medalla Armonía de Fuego 5★"
   - o: "Fire Harmony Emblem 5★"
@@ -66,8 +65,13 @@ entradas:
 
   - o: "Heartfelt Medal 5★"
     t: "Medalla Sincera 5★"
+  - o: "Can be used to select and obtain 1 5★ character Harmony Medal."
+    t: "Se puede utilizar para seleccionar y obtener 1 Medalla Armonía de personajes 5★."
+
   - o: "Heartfelt Alloy 5★"
     t: "Aleación Sincera 5★"
+  - o: "Can be used to select and obtain 1 5★ character Harmony Emblem."
+    t: "Se puede utilizar para seleccionar y obtener 1 Emblema Armonía de personajes 5★."
 
   - o: "Harmony Emblem"
     t: "Emblema Armonía"
@@ -92,6 +96,25 @@ entradas:
     t: "Fractal Armonía Vientogélido"
   - o: "{{A}} Harmony Fractal"
     t: "Fractal Armonía de {{A}}"
+
+  #Twins
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Twins Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Gemelo x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #Frostgale Kotone
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Frostgale Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Vientogélido x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #Seaside Tomoko
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>Seaside Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía Veraniego x$1</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$2</color>\n¿Quieres desbloquearlo?"
+
+  #General
+  - r: "^The following items will be spent to unlock Strengthen Mindscape\\.\\n<color=#FFDE00>(.*?) Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes objetos se gastarán para desbloquear la Mejora de Mindscape.\n<color=#FFDE00>Fractal Armonía de $1 x$2</color>\n<color=#FFDE00>Fractal Armonía de Ladrón 5★ x$3</color>\n¿Quieres desbloquearlo?"
+
+  - r: "^The following items will be spent to unlock Level Cap\\.\\n<color=#FFDE00>(.*?) Harmony Fractal x([0-9]+)</color>\\n<color=#FFDE00>Thief Harmony Fractal 5★ x([0-9]+)</color>\\nDo you want to unlock it\\?$"
+    t: "Los siguientes elementos se gastarán para desbloquear el límite de nivel.\n<color=#FFDE00>Ayaka Harmony Fractal x0</color> <color=#FFDE00>Thief Harmony Fractal 5★ x6</color> ¿Quieres desbloquearlo?"
 
   - o: "Thief Harmony Fractal 5★"
     t: "Fractal Armonía de Ladrón 5★"
@@ -181,8 +204,6 @@ entradas:
   - o: "<size=55><sprite=11 tint=0></size>Elucidator Characters"
     t: "<size=55><sprite=11 tint=0></size>Personajes Elucidador"
 
-  - o: "Phantom Thief: Mindscape Core"
-    t: "Ladrón Fantasma: Mindscape Núcleo "
   - o: "Level Cap: Talent 8"
     t: "Nivel máx: Talento 8"
   - o: "Level Cap: Talent 9"
@@ -191,44 +212,17 @@ entradas:
     t: "Desbloquea Fortalecer Mindscape antes"
   - r: "^Increase Phantom Thief level cap to Lv\\. ([0-9]+)\\.\\s*$"
     t: "Aumentar el Nivel máx. de Ladrón Fantasma a Nv$1."
-  - r: "^Unlock after unlocking Level Cap: Talent (\\d+)$"
-    t: "Se desbloquea tras aumentar el límite de nivel: Talento $1"
+  - o: "Unlock after unlocking Strengthen Mindscape"
+    t: "Se desbloquea despuçes de Fortalecer Mindscape"
 
   - o: "Strengthen Mindscape"
     t: "Fortalecer Mindscape"
   - r: "^Notify when unlockable with <link=(.*?)><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>([0-9]+)</color>\\s*$"
-    t: |-
-      Notificarme cuando se pueda desbloquear con
-      <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>
+    t: "Notificarme cuando se pueda desbloquear con <link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes:  <color=#eade10>$2</color>"
+  - r: "^Show if unlockable with <link=(.*?)><u><color=#29b6ff>Thief Harmony Fractal 5★</color></u></link> Have: <color=#eade10>([0-9]+)</color>$"
+    t: "Mostrar si se puede desbloquear con\n<link=$1><u><color=#29b6ff>Fractal Armonía de Ladrón 5★</color></u></link> Tienes: <color=#eade10>$2</color>"
 
-  - r: '^The following items will be spent to unlock Strengthen Mindscape\.\n<color=#FFDE00>(.+) Harmony Fractal x(\d+)</color>\n<color=#FFDE00>Thief Harmony Fractal (\d+)★ x(\d+)</color>\nDo you want to unlock it\?$'
-    t: "Se gastarán los siguientes objetos para desbloquear Fortalecer Mindscape.\n<color=#FFDE00>Fractal de Armonía de $1 x$2</color>\n<color=#FFDE00>Fractal de Armonía de Ladrón $3★ x$4</color>\n¿Quieres desbloquearlo?"
-
-  - r: '^The following items will be spent to unlock Level Cap\.\n<color=#FFDE00>(.+) Harmony Fractal x(\d+)</color>\n<color=#FFDE00>Thief Harmony Fractal (\d+)★ x(\d+)</color>\nDo you want to unlock it\?$'
-    t: "Se gastarán los siguientes objetos para desbloquear Límite de Nivel.\n<color=#FFDE00>Fractal de Armonía de $1 x$2</color>\n<color=#FFDE00>Fractal de Armonía de Ladrón $3★ x$4</color>\n¿Quieres desbloquearlo?"
-
-  - r: "^Increase Final Damage Amplification by ([\\d\\.]+)%\\.$"
-    t: "Aumenta la amplificación de daño final en un $1%."
-  - r: "^\\s*Increase Ice Mult\\. \\+ by ([\\d\\.]+)%\\.\\nDecrease Ice Damage Taken([\\d\\.]+)%\\s*$"
-    t: |-
-      Aumenta el Mult. de Hielo + en un $1%.
-      Reduce el daño de Hielo recibido en un $2%.
-
-  - o: "Select 3 Phantom Thieves and start exchanging Harmony Prisms!"
-    t: "¡Selecciona a 3 Ladrones Fantasma y empieza a intercambiar Prismas de Armonía!"
-
-  - o: "You can obtain random Mindscape Core materials for the selected Phantom Thieves."
-    t: "Puedes obtener materiales aleatorios de Núcleo de Mindscape para los Ladrones Fantasma seleccionados."
-
-  - o: "Select 3 Phantom Thieves."
-    t: "Selecciona a 3 Ladrones Fantasma."
-
-
-
-
-
-
-  # ==========================================
+# ==========================================
   # Justine & Caroline (J&C)
   # ==========================================
 
@@ -276,6 +270,7 @@ entradas:
       Aumento de Prob. de Perforación $11%→<color=#FEDA00>$12%</color>
       Escudo Base $13→<color=#FEDA00>$14</color>
       Aumento de Daño Recibido $15%→<color=#FEDA00>$16%</color>
+      Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>
       Aumento de Daño de Habilidad $17%→<color=#FEDA00>$18%</color>
 
   # ==========================================
@@ -364,8 +359,7 @@ entradas:
   - r: "^Skill Effect Increase ([\\d\\.]+)%→<color=#FEDA00>([\\d\\.]+)%</color>$"
     t: "Aumento de Efecto de Habilidad $1%→<color=#FEDA00>$2%</color>"
 
-
-  # ==========================================
+ # ==========================================
   # Ayaka Sakai (Chord)
   # ==========================================
   - o: "Ayaka Harmony Fractal"
@@ -400,10 +394,10 @@ entradas:
     t: |-
       Amp. Daño Final Highlight/Teúrgia $1%→<color=#FEDA00>$2%</color>
       Aumento de ATQ $3%→<color=#FEDA00>$4%</color>
-
+      
   - r: "^Upgrade <link=thiefInnateSkill\\|1321\\|132172><u>Maximizer</u></link> to Lv\\. (\\d+)$"
     t: "Mejora <link=thiefInnateSkill|1321|132172><u>Maximizador</u></link> a Nv. $1"
-
+    
   - r: "^\\s*Increase Electric Mult\\. \\+ by ([\\d\\.]+)%\\.\\nDecrease Electric Damage Taken([\\d\\.]+)%\\s*$"
     t: |-
       Aumento de mult. Eléctrico +$1%.
@@ -459,6 +453,3 @@ entradas:
 
   - o: "Increase Psy Mult. + by 4%.\nDecrease Psychokinetic Damage Taken5%"
     t: "Aumento de mult. Psíquico +4%.\nDisminución de daño de Psicoquinesis recibido un 5%."
-
-
-

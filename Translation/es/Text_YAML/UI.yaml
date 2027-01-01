@@ -249,9 +249,6 @@ entradas:
   - r: "^Unlocks in  <sprite=(\\d+) tint=1> h <sprite=(\\d+) tint=1> m$"
     t: "Se desbloquea en <sprite=$1 tint=1> h <sprite=$2 tint=1> m"
 
-
-
-
   # ==========================================
   # VA Character
   # ==========================================
@@ -547,31 +544,6 @@ entradas:
     t: "Fecha de recepción: $1 de noviembre de $2"
   - r: "^Date\\s+received:\\s+Dec\\s+(\\d+),\\s+(\\d+)\\s*$"
     t: "Fecha de recepción: $1 de diciembre de $2"
-
-  - r: "^Added to your collection on: Jan (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de enero de $2 $3"
-  - r: "^Added to your collection on: Feb (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de febrero de $2 $3"
-  - r: "^Added to your collection on: Mar (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de marzo de $2 $3"
-  - r: "^Added to your collection on: Apr (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de abril de $2 $3"
-  - r: "^Added to your collection on: May (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de mayo de $2 $3"
-  - r: "^Added to your collection on: Jun (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de junio de $2 $3"
-  - r: "^Added to your collection on: Jul (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de julio de $2 $3"
-  - r: "^Added to your collection on: Aug (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de agosto de $2 $3"
-  - r: "^Added to your collection on: Sep (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de septiembre de $2 $3"
-  - r: "^Added to your collection on: Oct (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de octubre de $2 $3"
-  - r: "^Added to your collection on: Nov (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de noviembre de $2 $3"
-  - r: "^Added to your collection on: Dec (\\d+), (\\d+) (\\d+:\\d+:\\d+ [AP]M)\\s*$"
-    t: "Añadido a tu colección el: $1 de diciembre de $2 $3"
 
   - r: "^Valid until: (Jan) (\\d+), (\\d+), (\\d{2}:\\d{2} [AP]M)\\s*$"
     t: "Válido hasta: $2 de enero de $3, $4"
@@ -1295,6 +1267,8 @@ entradas:
     t: "Si te transfieres, te convertirás en un miembro regular de este Companio. ¿Estás seguro de que quieres renunciar?"
   - o: "Permission changes have been completed."
     t: "Los cambios de permiso se han completado."
+  - r: '^Earn rewards when more Companio members participate! Current total: <color=#eade10>(\d+)</color>$'
+    t: "¡Obtén recompensas cuando participen más miembros de Companio! Total actual: <color=#eade10>$1</color>"
 
 
   - r: '^Earn rewards when more Companio members participate! Current total: <color=#eade10>(\d+)</color>$'
@@ -1432,10 +1406,8 @@ entradas:
   - o: "Spend: <color=#FFDE00>Orange Fortune Revelation x1</color>.\nTrade: <color=#FFDE00>Space Revelation Acuity x1</color>.\nDo you want to confirm?"
     t: "Gastar: <color=#FFDE00>Revelación de Fortuna Naranja x1</color>.\nObtener: <color=#FFDE00>Revelación Espacial: Agudeza x1</color>.\n¿Quieres confirmar?"
 
-  - o: "This is currently equipped to Lufel. Do you want to change that?"
-    t: |-
-      Esto está equipado actualmente a Lufel.
-      ¿Quieres confirmar?
+  - r: "^This is currently equipped to (.*?)\\. Do you want to change that\\?$"
+    t: "Equipado actualmente por $1. ¿Quieres cambiarlo?"
 
 
   # ==========================================
@@ -1532,7 +1504,7 @@ entradas:
       El límite de Nivel de Ladrones Fantasma ha aumentado a 
       <color=#FFF000>Lv. $1</color>.
   - o: "Meta Jewels will be spent."
-    t: "Se gastarán las Meta gemas."
+    t: "Se gastarán las Meta Joyas."
   - r: "^Lv\\. (\\d+) Set\\s*$"
     t: "Set de Nv. $1"
   - r: "^Lv\\. (\\d+) Present\\s*$"
@@ -1550,7 +1522,7 @@ entradas:
   - r: "^Log in for (\\d+) days \\((\\d+)/(\\d+)\\)\\s*$"
     t: "Inicie sesión durante $1 días ($2/$3)"
   - r: "^Seals held: ([0-9]+)\\s*$"
-    t: "Sellos en posesión: $1"
+    t: "Sellos Poseidos: $1"
   - r: "^Have: ([0-9]+)\\s*$"
     t: "Tienes: $1"
   - r: "^Visitor Level: (\\d+)\\s*$"
@@ -1593,8 +1565,6 @@ entradas:
     t: "Avatar de $1"
   - r: "^Change\\s+Avatar\\s*$"
     t: "Cambiar Avatar"
-  - r: "^Increases\\s+Revelation\\s+Card\\s+EXP\\s+by\\s+(\\d+)\\.\\s*$"
-    t: "Aumenta la EXP de la tarjeta de Revelación en $1."
   - r: "^It's my first time going with\\s*\\n<color=[^>]+>([^<]+)</color>\\.\\s*Maybe this\\s*\\nwill bring us closer\\.\\s*$"
     t: |-
       Es la primera vez que voy con
@@ -1710,8 +1680,6 @@ entradas:
     t: "Regalo de Nv. $1"
   - r: "^Available\\s+Until:\\s+(\\d{4}-\\d{2}-\\d{2})\\s+(\\d{2}:\\d{2}:\\d{2})\\s*$"
     t: "Disponible hasta: $1 $2"
-  - r: "^Rewards\\s+Left:\\s+<color=[^>]+>(\\d+)/(\\d+)<\\\\/color>\\s*$"
-    t: "Recompensas res.: <color=#0F69CA>$1/$2</color>"
   - r: "^Challenge\\s+difficulty:\\s+(\\d+)\\s*$"
     t: "Dificultad del desafío: $1"
   - r: "^Raise ([^\\s]+) to Lv\\. (\\d+) \\((\\d+)\\/(\\d+)\\)\\s*$"
@@ -1720,8 +1688,6 @@ entradas:
     t: "Siguiente talento: {{A}} {{B}}. $1"
   - r: "^Draw\\s+(\\d+)\\s+Contracts\\s+or\\s+Arms\\s+Deals\\s+\\((\\d+)\\\\/(\\d+)\\)\\s*$"
     t: "Realiza $1 contratos u ofertas de armas ($2/$3)"
-  - r: "^Raises\\s+an\\s+ally's\\s+Talent\\s+level\\s+\\(up\\s+to\\s+(\\d+)\\)\\.\\s*$"
-    t: "Aumenta el Nivel de talento de un aliado (hasta $1)."
   - r: "^Daily\\s+Pass\\s+rewards\\s+obtained\\s+this\\s+week\\s+\\((\\d+)\\\\/(\\d+)\\)\\s+with\\s+even\\s+more\\s+available\\s*$"
     t: "Recompensas del Pase Diario obtenidas esta semana ($1/$2), ¡y aún hay más disponibles!"
   - r: "^Daily\\s+Pass\\s+rewards\\s+obtained\\s+this\\s+week\\s+\\((\\d+)\\\\/(\\d+)\\)\\s+with\\s+more\\s+available\\s*$"
@@ -1894,28 +1860,8 @@ entradas:
     t: "Prueba $1"
   - r: "^Pt\\.\\s*(\\d+)\\s*\\s*$"
     t: "Pt. $1"
-  - r: "^(.+?)'s\\s+Cognitite\\s*\\s*$"
-    t: "Cognición de $1"
-  - r: "^(.+?)'s\\s+Cognitite\\s+Shard\\s*\\s*$"
-    t: "Fragmento de Cognición de $1"
-  - o: "Thief's Cognitite Shard"
-    t: "Fragmento de Cognición de Ladrones"
-  - r: "^Collect\\s+(\\d+)\\s+to\\s+obtain\\s+one\\s+(.+?)'s\\s+Cognitite\\.\\s*\\s*$"
-    t: "Reúne $1 para obtener un Cognición de $2."
-  - r: "^Spend:\\s+<color=#FFDE00>Thief's\\s+Cognitite\\s+Shard\\s+x(\\d+)</color>\\.\\nTrade:\\s+<color=#FFDE00>(.+?)'s\\s+Cognitite\\s+Shard\\s+x(\\d+)</color>\\.\\nConfirm\\s+trade\\?\\s*\\s*$"
-    t: |-
-      Gastar: <color=#FFDE00>Fragmento de Cognición de Ladrón x$1</color>.
-      Intercambiar: <color=#FFDE00>Fragmento de Cognición de $2 x$3</color>.
-      ¿Quieres confirmar la acción?
-  - r: "^Spend:\\s+<color=#FFDE00>(.+?)'s\\s+Cognitite\\s+Shard\\s+x(\\d+)</color>\\.\\nCraft:\\s+<color=#FFDE00>(.+?)'s\\s+Cognitite\\s+x(\\d+)</color>\\.\\nDo\\s+you\\s+want\\s+to\\s+confirm\\?\\s*\\s*$"
-    t: |-
-      Gastar: <color=#FFDE00>Fragmento de Cognición de Ladrones x$2</color>.
-      Crear: <color=#FFDE00>Cognición de $3 x$4</color>.
-      ¿Quieres confirmar la acción?
   - r: "^Can\\s+be\\s+used\\s+in\\s+certain\\s+areas\\s+to\\s+raise\\s+(.+?)'s\\s+Awareness\\s+Level\\.\\s*\\s*$"
     t: "Se puede usar en ciertas zonas para aumentar el Nivel de Conciencia de $1."
-  - r: "^Raises\\s+an\\s+ally's\\s+skill\\s+level\\s+\\(up\\s+to\\s+(\\d+)\\)\\.\\s*\\s*$"
-    t: "Aumenta el Nivel de habilidad de un aliado (hasta $1)."
   - r: "^On\\s+(.+?),\\s+you\\s+had\\s+some\\s+unclaimed\\s+rewards\\s+from\\s+Half-Year\\s+AnNversary\\.\\s+They\\s+have\\s+been\\s+delivered\\s+directly\\s+to\\s+you\\s+via\\s+this\\s+message\\.\\s*\\s*$"
     t: "El $1, tenías algunas recompensas sin reclamar del ANversario de Medio Año. Te han sido entregadas directamente a través de este mensaje."
   - r: "^Can\\s+overclock\\s+a\\s+Rank\\s+(.+?)\\s+Persona\\.\\s*\\s*$"
@@ -2189,10 +2135,6 @@ entradas:
     t: "Recolectado: $1/$2"
   - r: "^Reach Synergy Rank (\\d+) with ([^\\n]+?)\\.\\s*$"
     t: "Alcanza el Rango de Sinergia $1 con $2."
-  - o: "Gift 5★ Weapon Case"
-    t: "Regalo Estuche de Arma 5★"
-  - o: "Revelation Card"
-    t: "Carta de Revelación"
   - r: "^Reach Talent level (\\d+) to level up further\\.\\s*$"
     t: "Alcanza el Nivel de Talento $1 para seguir subiendo de Nivel."
   - o: "Obtain a Thief you already have"
@@ -2213,8 +2155,6 @@ entradas:
     t: "Supera una Estrella Roja en la Prueba del Astrolabio en 1 misma temporada."
   - o: "Equipo needs to be set with at least one Persona."
     t: "El equipo debe estar configurado con al menos una Persona."
-  - o: "Meta Jewels"
-    t: "Meta Gemas"
   - o: "Discarded."
     t: "Descartado."
   - r: "Insight raised to Lv\\. (\\d+)\\."
@@ -2269,9 +2209,9 @@ entradas:
   - o: "You have been logged out because your account was logged in from another device."
     t: "Se ha cerrado sesión porque se inició sesión en su cuenta desde otro dispositivo."
   - o: "Will be used in order of Platinum Milicoin、Meta Jewels、Cognition Crystals"
-    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta gemas y Cristales de Cognición."
+    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta Joyas y Cristales de Cognición."
   - o: "Will be used in order of Platinum Milicoin、Meta Jewels"
-    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta gemas"
+    t: "Se consumirán en el siguiente orden de Milimoneda de Platino, Meta Joyas"
   - r: "^New messages: (\\d+)\\s*$"
     t: "Nuevos mensajes: $1"
   - r: "^The necessary resources have not been downloaded\\. Do you want to download them now\\? \\(Resources: Chapter (\\d+)\\. This will take a few minutes to complete\\.\\)\\s*$"
@@ -2286,8 +2226,6 @@ entradas:
     t: "¿Quieres olvidar Aumento Eléctrico IV?<color=#FF423F>Esta acción no se puede deshacer.</color>"
   - o: "Forgot the skill Elec Boost IV."
     t: "Olvidó la habilidad Aumento Eléctrico IV."
-  - o: "Crystal Cognigem"
-    t: "Cognigema de Cristal"
   - o: "<color=#FFC000>Evening Clear</color> added to playlist."
     t: "<color=#FFC000>Atardecer Despejado</color> se agregó a la lista de reproducción."
   - o: "<color=#FFC000>Evening Clear</color> removed from playlist."
@@ -2461,9 +2399,7 @@ entradas:
   - o: "Items Spent: "
     t: "Objetos usados:"
   - o: "Clear Amount: "
-    t: "Cantidad eliminada:"
-  - o: "Do you want to quick clear <color=#EADE10>Enlightenment VIII Lv. 80</color>?"
-    t: "¿Quieres usar el auto-limpieza?<color=#EADE10>Iluminación VIII Nivel 80</color>?"
+    t: "Cantidad Completada:"
 
   - o: "Unmark"
     t: "Desmarcar"
@@ -2487,13 +2423,6 @@ entradas:
     t: "Oleada:"
   - o: "Next Attribute"
     t: "Siguiente Atributo"
-
-  - o: "TALENT LEVEL-UP MATERIALS"
-    t: "MATERIALES DE MEJORA DE TALENTO"
-  - o: "HIGH-QUALITY TRAINING MATERIALS"
-    t: "MATERIALES DE ENTRENAMIENTO DE ALTA CALIDAD"
-  - o: "Garden of Fragrance"
-    t: "Jardín de las Fragancias"
 
   - r: "^Guaranteed: <color=#0F69CA>(\\d+)/(\\d+)</color>\\s*$"
     t: "Garantizado: <color=#0F69CA>$1/$2</color>"
@@ -2594,13 +2523,11 @@ entradas:
   - o: "Sign the contract to randomly get one of these 5★ Phantom Thieves:"
     t: "Firma el contrato para obtener al azar a uno de estos Ladrones Fantasma de 5★:"
   - o: "In <color=#FFFC40>Galvanizing Light</color> contracts, you use Platinum Tickets to draw from a lineup of exclusive Most Wanted 5★ Phantom Thieves and three Most Wanted 4★ Phantom Thieves.\nAfter drawing Targeted Most Wanted Idol Contracts 165 times, you can obtain 5★ Phantom Thief Chance 06 as a bonus reward.\n5★ Phantom Thief Chance 06 is an item you can use to randomly obtain one of the 5★ Phantom Thieves that appear in Phantom Idol Draft X. The number of draws to obtain bonus rewards is shared between Targeted Most Wanted Idol Contracts, regardless of the event period.\nUnclaimed rewards will be sent to your in-game mailbox after the event ends.\n\n*Other opportunities to get exclusive 5★ Phantom Thieves may be available in the future."
-    t: "En los contratos de <color=#FFFC40>Luz Galvanizante</color>, usas Boletos de Platino para realizar tiradas de una selección de Ladrones Fantasma Más Buscados de 5★ exclusivos y tres Ladrones Fantasma Más Buscados de 4★.\nTras realizar 165 tiradas en Contratos de Ídolo Más Buscado Dirigidos, puedes obtener Probabilidad de Ladrón Fantasma de 5★ 06 como recompensa adicional.\nProbabilidad de Ladrón Fantasma de 5★ 06 es un objeto que puedes usar para obtener al azar a uno de los Ladrones Fantasma de 5★ que aparecen en Selección de Ídolo Fantasma X. La cantidad de tiradas para obtener recompensas adicionales se comparte entre los Contratos de Ídolo Más Buscado Dirigidos, sin importar el periodo del evento.\nLas recompensas sin reclamar se enviarán a tu buzón del juego cuando finalice el evento.\n\n*Es posible que en el futuro haya otras oportunidades para obtener Ladrones Fantasma de 5★ exclusivos."
+    t: "En los contratos de <color=#FFFC40>Luz Galvanizante</color>, usas Tickets de Platino para realizar tiradas de una selección de Ladrones Fantasma Más Buscados de 5★ exclusivos y tres Ladrones Fantasma Más Buscados de 4★.\nTras realizar 165 tiradas en Contratos de Ídolo Más Buscado Dirigidos, puedes obtener Probabilidad de Ladrón Fantasma de 5★ 06 como recompensa adicional.\nProbabilidad de Ladrón Fantasma de 5★ 06 es un objeto que puedes usar para obtener al azar a uno de los Ladrones Fantasma de 5★ que aparecen en Selección de Ídolo Fantasma X. La cantidad de tiradas para obtener recompensas adicionales se comparte entre los Contratos de Ídolo Más Buscado Dirigidos, sin importar el periodo del evento.\nLas recompensas sin reclamar se enviarán a tu buzón del juego cuando finalice el evento.\n\n*Es posible que en el futuro haya otras oportunidades para obtener Ladrones Fantasma de 5★ exclusivos."
   - o: "The 5★ (<color=#FFFC40>Shieldmaiden {{A}}</color>) and the 4★ Phantom Thieves (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color>, and <color=#FFFC40>{{D}}</color>) are the Most Wanted for these contracts.\n\nPlatinum Tickets are used to draw these contracts.\nIf you do not have enough Platinum Tickets, you can use Meta Jewels and/or Cognition Crystals to draw these contracts.\n*Platinum Tickets will be used first, followed by Meta Jewels, then Cognition Crystals."
-    t: "La de 5★ (<color=#FFFC40>{{A}} Valquiria</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color> y <color=#FFFC40>{{D}}</color>) son los Más Buscados de estos contratos.\n\nSe usan Boletos de Platino para realizar tiradas en estos contratos.\nSi no tienes suficientes Boletos de Platino, puedes usar Metagemas o Cristales de Cognición para realizar estas tiradas.\n*Se usarán primero los Boletos de Platino, seguidos de las Metagemas y luego los Cristales de Cognición."
+    t: "La de 5★ (<color=#FFFC40>{{A}} Valquiria</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>{{B}}</color>, <color=#FFFC40>{{C}}</color> y <color=#FFFC40>{{D}}</color>) son los Más Buscados de estos contratos.\n\nSe usan Tickets de Platino para realizar tiradas en estos contratos.\nSi no tienes suficientes Tickets de Platino, puedes usar Meta Joyas o Cristales de Cognición para realizar estas tiradas.\n*Se usarán primero los Tickets de Platino, seguidos de las Meta Joyas y luego los Cristales de Cognición."
   - o: "<color=#f7d305>Guaranteed 5★</color> within 80 draws!"
     t: "¡<color=#f7d305>5★ garantizado</color> en un máximo de 80 tiradas!"
-  - o: "Draw 50 Contracts or Arms Deals (50/50)"
-    t: "Realiza 50 contratos o Tratos de Armas (50/50)"
   - o: "An exclusive 5★ weapon for <color=#FF423F>Shieldmaiden {{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
     t: "¡Ya está disponible un arma exclusiva de 5★ para <color=#FF423F>{{A}} Valquiria</color>! Selecciona qué armas formarán parte de tu selección de armas de 5★. Pulsa [Info] para más detalles."
   - o: "An exclusive 5★ weapon for <color=#FF423F>{{A}}</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
@@ -2616,57 +2543,18 @@ entradas:
   - o: "Obtain <size=50><sprite=37 tint=1></size><size=30><color=#FFE500>x10</color></size> from the season total when you purchase a Premium+ Phantom Pass!"
     t: "¡Obtén <size=50><sprite=37 tint=1></size><size=30><color=#FFE500>x10</color></size> del total de la temporada al comprar un Pase Fantasma Premium+!"
   - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get <color=#FFE500>650</color> Meta Jewels!"
-    t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante <color=#FFE500>650</color> Meta gemas!"
+    t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante <color=#FFE500>650</color> Meta Joyas!"
   - o: "Unlock <color=#FFE500>premium rewards</color>\\nand instantly get the <color=#FFE500>extra rewards</color> below!"
     t: "Desbloquea <color=#FFE500>recompensas prémium</color>\\n¡y obtén al instante las <color=#FFE500>recompensas adicionales</color> de abajo!"
-
-    #No le se 
-  - o: "Abyss Zone Exploration Team"
-    t: "Equipo de Exploración de la Zona del Abismo"    
-  - o: "Remembering the Truth"
-    t: "Recordando la Verdad"
-  - o: "Ribbon of Arrogance"
-    t: "Cinta de la Arrogancia"
-  - o: "The fat from the roast pork is\nmelting in my mouth...!"
-    t: "¡La grasa del cerdo asado se me está derritiendo en la boca...!"
-    
-
-    #Efecto Manaka Vida Urbana
-  - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=5><color=#ffb400>Charm</color> from City Life."
-    t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=5><color=#ffb400>Encanto</color> adicional en Vida Urbana."
-  - o: "Due to the effects of Manaka Nagao's synergy, you will earn extra <sprite=4><color=#ffb400>Proficiency</color> from City Life."
-    t: "Debido a los efectos de la sinergia de Manaka Nagao, ganarás <sprite=4><color=#ffb400>Destreza</color> extra en la Vida Urbana."
-
-  - o: "default"
-    t: "por defecto"
-  - o: "Cannot use"
-    t: "No se puede usar"
-  - o: "A Guest"
-    t: "Un Invitado"
-
-  - o: "Will be used in order of Gold Ticket、Meta Jewels、Cognition Crystals"
-    t: "Se usarán en este orden: Boletos Dorado, Meta Gemas y Cristales de Cognición"
-
   - o: "Clear 5★ Thief Select Ticket"
     t: "Ticket de selección de Ladrones 5★"
-
   - r: '^Draw Targeted Arms Deals <color=#FFD145>(\d+)/(\d+)</color> times to obtain 5★ Weapon Chance <size=40><sprite=40></size> x(\d+)\. When used, you can <color=#FFD145>select</color> two weapons, and obtain one of them at <color=#FFD145>random</color>\.$'
     t: "Realiza <color=#FFD145>$1/$2</color> tiradas en Trato de Armas Dirigido para obtener Probabilidad de Arma de 5★ <size=40><sprite=40></size> x$3. Al usarlo, puedes <color=#FFD145>seleccionar</color> dos armas y obtener una de ellas al <color=#FFD145>azar</color>."
-
+  
   - o: "), get <color=#EADE10>%s</color> x1! Use it to randomly get one of these Thieves:"
     t: "), ¡gana <color=#EADE10>%s</color> x1! Úsalo para conseguir al azar a uno de estos Ladrones:"
   - o: "), get <color=#EADE10>5★ Phantom Thief Chance 06</color> x1! Use it to randomly get one of these Thieves:"
     t: "), ¡gana <color=#EADE10>5★ Prob. Ladrón Fantasma 06</color> x1! Úsalo para conseguir al azar a uno de estos Ladrones:"
-
-  - o: "Repression Skip Ticket"
-    t: "Boleto de Salto de Represión"
-  - o: "Item required to quick clear Realm of Repression."
-    t: "Objeto necesario para completar rápidamente el Reino de la Represión."
-
-  - o: "Recollections Skip Ticket"
-    t: "Boleto de Salto de Recuerdos"
-  - o: "Item required to quick clear Recollections."
-    t: "Objeto necesario para completar rápidamente Recuerdos."
 
   - o: "You cannot save a party formation that includes any <color=#FFF000>Trial</color> or <color=#FFF000>Assist</color> Phantom Thieves."
     t: "No puedes guardar una formación de equipo que incluya Ladrones Fantasma <color=#FFF000>de Prueba</color> o <color=#FFF000>de Asistencia</color>."
@@ -2728,9 +2616,9 @@ entradas:
     t: "Fragmento de Hotshot"
   - o: "A special crystal used to forge Hotshot."
     t: "Un cristal especial que se usa para forjar Hotshot."
+
   - o: "Do you want to use Ice Age Shard and forge?"
     t: "¿Quieres usar un Fragmento de Edad de Hielo para forjar?"
-
 
   # ==========================================
   # Metro
@@ -2808,9 +2696,6 @@ entradas:
   - o: "Pierce Rate Sub-Attributes"
     t: "Subatributos de Tasa de Perforación"
 
-    
-
-
   # ==========================================
   # Stats Recomendados PJ
   # ==========================================
@@ -2831,11 +2716,11 @@ entradas:
   - o: "<color=#FFD145>Gunslinger {{A}}</color> Mark: Sun\nRecommended Sub-Attributes: <color=#FFD145>HP Percentage/Speed/HP</color>"
     t: "<color=#FFD145>{{A}} Pistolero</color> Marca: Sol\nSubatributos recomendados: <color=#FFD145>Porcentaje de PS/Velocidad/PS</color>"
 
-    #Motoha Valquiria (Shieldmaiden Motoha)
+  #Motoha Valquiria (Shieldmaiden Motoha)
   - o: "<color=#FFD145>Shieldmaiden Motoha</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>Attack Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
     t: "<color=#FFD145>Motoha Valquiria</color> Marca: Cielo\nAtributo principal recomendado: <color=#FFD145>Porcentaje de Ataque</color>\nSubatributos recomendados: <color=#FFD145>Mult. Crít./Prob. Crít./Tasa de Perforación/Mult. de Daño +/Porcentaje de Ataque</color>"
 
-    #Ichigo Shikano (Berry)
+  #Ichigo Shikano (Berry)
   - o: "<color=#FFD145>Ichigo</color> Mark: Sky\nRecommended Main Attribute: <color=#FFD145>Attack Percentage</color>\nRecommended Sub-Attributes: <color=#FFD145>Crit Mult./Crit Rate/Pierce Rate/Damage Mult. +/Attack Percentage</color>"
     t: |-
       Marca de <color=#FFD145>Ichigo</color>: Cielo
@@ -3402,6 +3287,105 @@ entradas:
   - o: "Classic"
     t: "Clásico"
 
+  - o: "Harmonious Gallery End Notice"
+    t: "Aviso de fin de Galería Armoniosa"
+  - o: "This season of Harmonious Gallery will soon end.\nCheck in-game for more information."
+    t: "Esta temporada de Galería Armoniosa terminará pronto.\nConsulta el juego para más información."
+
+  - o: "All read mail has been deleted."
+    t: "Se ha eliminado todo el correo leído."
+  - o: "Palace Exploration Reward"
+    t: "Recompensa de exploración del Palacio"
+  - o: "White Christmas"
+    t: "Blanca Navidad"
+
+  - o: "Emergency maintenance on Dec 24 and 25"
+    t: "Mantenimiento de emergencia del 24 y 25 de diciembre"
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nWe will distribute the items listed below as compensation for the unscheduled maintenance on December 24 and 25. We sincerely apologize for the inconvenience.\n\n▽ Compensation for the Dec 24 Unscheduled Maintenance\nMeta Jewels x 100\nCoffee Aid x 1\n\n▽ Compensation for the Dec 25 Unscheduled Maintenance\nMeta Jewels x 300\nCoffee Aid x 3\n\nWe hope you continue to enjoy Persona5: The Phantom X. "
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nDistribuiremos los siguientes objetos como compensación por el mantenimiento no programado de los días 24 y 25 de diciembre. Lamentamos sinceramente las molestias causadas.\n\n- Compensación por el mantenimiento no programado del 24 de dic.\nMeta Joyas x 100\nCafé de Auxilio x 1\n\n- Compensación por el mantenimiento no programado del 25 de dic.\nMeta Joyas x 300\nCafé de Auxilio x 3\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
+  - o: "We need your feedback!"
+    t: "¡Necesitamos tus comentarios!"
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nWe are currently conducting a Customer Survey.\nWe will be offering the following gift to all players who complete this survey.\n■ Gifts:\nCrystal Cognigem x2\nPlatinum Milicoin x1\n\n■ Survey closes:\n8:59 AM on Jan 5, 2027\n\nPlease check the notice titled \"\"We need your feedback!\"\" for more information.\nWe hope you continue to enjoy Persona5: The Phantom X."
+    t: "Gracias por jugar Persona5: The Phantom X.\n\nActualmente estamos realizando una encuesta de satisfacción.\nEntregaremos el siguiente regalo a todos los jugadores que completen esta encuesta.\n■ Regalos:\nCognigema de Cristal x2\nMilimoneda de Platino x1\n\n■ Cierre de la encuesta:\n5 de enero de 2027 a las 8:59 a. m.\n\nPor favor, revisa el aviso titulado \"\"¡Necesitamos tus comentarios!\"\" para más información.\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
+
+  - o: "Wonder-ful Christmastime Rewards"
+    t: "Recompensas de una Wonder-llosa Navidad"
+  - o: "Your wish from Wonder-ful Christmastime was granted, and has been delivered to you via this message."
+    t: "Tu deseo de una Wonder-llosa Navidad fue concedido y te ha sido entregado a través de este mensaje."
+
+  - o: "Wonder-ful Christmastime Reward"
+    t: "Recompensa de Wonder-llosa Navidad"
+  - o: "On Dec 30, 2026, you had some unclaimed rewards from Wonder-ful Christmastime. They have been delivered directly to you via this message."
+    t: "El 30 de diciembre de 2026, tenías algunas recompensas sin reclamar de la Wonder-llosa Navidad. Te las enviamos directamente con este mensaje."
+
+  # ==========================================
+  # Configuraciones UI
+  # ==========================================
+
+  - o: "Enhances reflections in water and mirrors. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Realza los reflejos en el agua y los espejos. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances shading in the game. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora el sombreado en el juego. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Automatically optimizes the resolution for your system. This may cause your screen resolution to be lower than expected."
+    t: "Optimiza automáticamente la resolución para tu sistema. Esto puede hacer que la resolución de pantalla sea menor de lo esperado."
+  - o: "Allows you to make images smoother. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Te permite suavizar los bordes de las imágenes. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Changes the proportion of your resolution to display. Increasing render scale improves graphics settings. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Cambia la proporción de la resolución de pantalla. Aumentar la escala de renderizado mejora la calidad gráfica. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Automatically adjusts resolution and frame rate with FidelityFX Super Resolution (FSR) if supported by your system."
+    t: "Ajusta automáticamente la resolución y la tasa de fotogramas con FidelityFX Super Resolution (FSR) si tu sistema es compatible."
+  - o: "Improves graphic quality by enhancing color brightness and contrast if your system supports HDR."
+    t: "Mejora la calidad gráfica al realzar el brillo y el contraste de color si tu sistema es compatible con HDR."
+  - o: "Maintains graphics quality in fast-paced scenes by adjusting to display capabilities. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mantiene la calidad gráfica en escenas de ritmo rápido ajustándose a las capacidades de la pantalla. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances rays of light. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Realza los rayos de luz. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances depth by blurring distant objects. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora la sensación de profundidad al desenfocar los objetos distantes. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Enhances light diffusion. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Mejora la difusión de la luz. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Shows lens flares and enhances lighting. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Muestra destellos de lente y mejora la iluminación. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Shows party members following behind you when exploring the Metaverse. Depending on your system, this may cause your frame rate to be lower than expected."
+    t: "Muestra a los miembros del grupo siguiéndote mientras exploras el Metaverso. Según tu sistema, esto puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the quality of visual effects and overall graphics. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de los efectos visuales y los gráficos generales. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects graphic quality for distant objects. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad gráfica de los objetos distantes. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects texture quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de las texturas. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects effect quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de los efectos. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the shadow quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad de las sombras. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the overall render quality. Depending on your system, increasing the quality may cause your frame rate to be lower than expected."
+    t: "Selecciona la calidad general de renderizado. Según tu sistema, aumentar la calidad puede hacer que la tasa de fotogramas sea menor de lo esperado."
+  - o: "Selects the game's frame rate (FPS). The game will appear smoother at a higher FPS. Depending on your system and other settings, your frame rate may be lower than expected."
+    t: "Selecciona la tasa de fotogramas del juego (FPS). El juego se verá más fluido con una tasa de FPS más alta. Según tu sistema y otros ajustes, la tasa de fotogramas puede ser menor de lo esperado."
+  - o: "Increases resolution to improve overall graphic quality. Depending on your system, your frame rate may be lower than expected."
+    t: "Aumenta la resolución para mejorar la calidad gráfica general. Según tu sistema, la tasa de fotogramas puede ser menor de lo esperado."
+  - o: "Selects a display to use when multiple displays are available."
+    t: "Selecciona la pantalla que deseas usar cuando hay varias conectadas."
+  - o: "Window: Shows in a window.\nFullscreen: Uses the full display.\nBorderless: Similar to fullscreen but the cursor can move off-screen."
+    t: "Ventana: Muestra el juego en una ventana.\nPantalla completa: Usa toda la pantalla.\nSin bordes: Similar a pantalla completa, pero permite mover el cursor fuera de la pantalla."
+  - r: "^Turning on VSync will set the frame rate to (\\d+) FPS\\. Do you want to continue\\?$"
+    t: "Al activar VSync se establecerá la velocidad de fotogramas en $1 FPS. ¿Quieres continuar?"
+
+  - o: "Adjusts the volume for the overall game."
+    t: "Ajusta el volumen general del juego."
+  - o: "Adjusts the volume for background music in-game."
+    t: "Ajusta el volumen de la música de fondo del juego."
+  - o: "Adjusts the volume for sound effects in-game."
+    t: "Ajusta el volumen de los efectos de sonido del juego."
+  - o: "Adjusts the volume for voiced lines in-game."
+    t: "Ajusta el volumen de las voces del juego."
+  - o: "Adjust the volume for environmental sounds in-game."
+    t: "Ajusta el volumen de los sonidos ambientales del juego."
+
+  - o: "Classic"
+    t: "Clásico"
+
   # ==========================================
   # Mementos
   # ==========================================
@@ -3774,7 +3758,6 @@ entradas:
   - r: "^Thank you for playing Persona5: The Phantom X\\.\\n\\nHere is your lucky letter for the drawing for Marthym's Lucky 5\\.\\n\\nYour letter is 「([A-Za-z0-9]+)\\.?」\\n\\nA lucky letter will be drawn on the official Persona X-Stream broadcast\\.\\nIf your lucky letter matches the letter drawn, your winnings will be doubled\\.\\n\\nWe hope you continue to enjoy Persona5: The Phantom X\\.$"
     t: "Gracias por jugar Persona5: The Phantom X.\n\nAquí tienes tu letra de la suerte para el sorteo de Lucky 5 de Marthym.\n\nTu letra es 「$1」.\n\nSe sorteará una letra de la suerte en la transmisión oficial de Persona X-Stream.\nSi tu letra de la suerte coincide con la letra sorteada, tus premios se duplicarán.\n\nEsperamos que sigas disfrutando de Persona5: The Phantom X."
 
-
   # ==========================================
   # Quiere Hablar contigo Guarida de Ladrones
   # ==========================================
@@ -3961,7 +3944,6 @@ entradas:
   - o: "Elizabeth Only"
     t: "Solo para Elizabeth"
 
-
   # ==========================================
   # Modo Fotografía
   # ==========================================
@@ -4147,7 +4129,6 @@ entradas:
       "comodín red": "comodín rojo"
       "comodín black": "comodín negro"
 
-
   # ==========================================
   # UI Habitación Terciopelo
   # ==========================================
@@ -4322,14 +4303,7 @@ entradas:
       Pasando tiempo con $1,
       siento que la esperanza
       crece dentro de mí...
-  - r: "([^,]+) might like this present.\\nBase Synergy \\+([0-9]+), with an extra \\+([0-9]+) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts."
-    t: |-
-      A $1 le podría gustar este regalo.
-      Sinergia base +$2, con un +$3 adicional por regalos preferidos y +$4 extra si es el primer regalo preferido.
-  - r: "This present is liked by all of your accomplices.\\nBase Synergy \\+([0-9]+), with an extra \\+([0-9]+) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts."
-    t: |-
-      Este regalo le gusta a todos tus cómplices.
-      Sinergia base +$1, con un +$2 extra para regalos preferidos, y un +$3 adicional si es la primera vez que les das un regalo preferido.
+
 
   # ==========================================
   # Esquemas
@@ -5133,8 +5107,6 @@ entradas:
     t: "Recoge $1 monedas conmemorativas en el arco del puerto espacial ($2/$3)"
   - r: "^Get\\s+(\\d+)%\\s+progress\\s+in\\s+all\\s+Spaceport\\s+Arc\\s+stages\\s+\\((\\d+)/(\\d+)\\)\\s*$"
     t: "Consigue el $1% de progreso en todas las fases de Spaceport Arc ($2/$3)"
-  - r: "^Meta\\s+Jewel\\s+x(\\d+)\\s*$"
-    t: "Meta Gemas x$1"
   - r: "^Can\\s+be\\s+purchased\\s+at\\s+level\\s+(\\d+)\\.\\s*$"
     t: "Se puede comprar en el Nivel $1."
   - r: "^Use\\s+(\\d+)\\s+Willpower\\s+\\((\\d+)/(\\d+)\\)\\s*$"
@@ -5793,10 +5765,6 @@ entradas:
     t: "Héroes de Oficina($1/$2)"
   - r: "Winter Owls\\((\\d+)\\/(\\d+)\\)"
     t: "Búhos de Invierno($1/$2)"
-  - r: "Costume Equipo\\((\\d+)\\/(\\d+)\\)"
-    t: "Disfraz Equipo($1/$2)"
-  - r: "A Day with Shichi-kun\\((\\d+)\\/(\\d+)\\)"
-    t: "Un día con Shichi-kun($1/$2)"
   - r: "A Cool Day in Sushi Village\\((\\d+)\\/(\\d+)\\)"
     t: "Un día fresco en Sushi Village($1/$2)"
   - r: "Sarcophagus Superstars\\((\\d+)\\/(\\d+)\\)"
@@ -6912,6 +6880,56 @@ entradas:
       el efecto de restauración continua.
       Para este combate, ya se ha otorgado el «Elemento» de viento.
 
+
+  - o: Elizabeth's Skills
+    t: Habilidades de Elizabeth
+  - o: "1. Elizabeth has exceptional <color=#FF423F>support capabilities</color>. She has <color=#FF423F>6 types of Persona Cards in her deck</color> that grant a variety of corresponding buffs to allies.\n2. Elizabeth can grant <color=#FF423F>skill damage addition</color> effects to allies' skills, Highlights, Theurgies, and Resonances. She can also deal <color=#FF423F>heavy Almighty damage</color> based on her allies’ stats." 
+    t: |-
+      1. Elizabeth tiene una <color=#FF423F>capacidad de apoyo</color> excepcional. Cuenta con <color=#FF423F>6 tipos de «cartas de Persona» en su mazo</color>, que otorgan distintas mejoras a los aliados.
+      2. Elizabeth puede otorgar <color=#FF423F>Daño de Habilidad Adicional</color> a las habilidades, Highlights, Teúrgias y Resonancias de los aliados; además de infligir <color=#FF423F>un enorme daño todopoderoso</color> basado en las estadísticas de los aliados.
+  - o: "At the start of an action, Elizabeth draws <color=#FF423F>3 Persona Cards</color>\nfrom her deck <color=#FF423F>according to specific rules</color>. She can use the\ncards during her action to use skills."
+    t: |-
+      Al empezar su turno, Elizabeth saca <color=#FF423F>3 «cartas de Persona»</color>
+      de su mazo <color=#FF423F>según unas reglas específicas</color>. Durante su turno,
+      puede emplear las habilidades de esas cartas.
+  - o: "You cannot activate powerful skills with your current Elements."
+    t: "Aún no puedes activar estas habilidades\npoderosas con tus «Elementos» actuales."
+  - o: "Select <color=#FF423F>Shuffle</color>."
+    t: |-
+      Selecciona <color=#FF423F>«Barajar»</color>.
+  - o: "When using a Persona Card she has drawn, she gains an Element\nbased on its attribute, and grants a buff to allies."
+    t: |-
+      Al usar una de las «cartas de Persona» que ha sacado, obtiene un «Elemento»
+      según su atributo y otorga una mejora a los aliados.
+  - o: "After using a Voice of God or Tragic Death skill,\nshe can continue acting."
+    t: |-
+      Tras usar la habilidad «Voz de Dios» o «Muerte trágica»,
+      puede seguir actuando.
+  - o: "Select your <color=#FF423F>target</color>."
+    t: Selecciona al <color=#FF423F>objetivo</color>
+  - o: Use the <color=#FF423F>Snowball Card</color>.
+    t: Usa la <color=#FF423F>carta «Bola de nieve»</color>
+  - o: "<color=#FF423F>Heroic Finale</color>: Spend <color=#FF423F>Fire</color> and <color=#FF423F>Ice</color> Elements at the end of the action to activate,\ngranting buffs to all allies besides Elizabeth. When activating, if <color=#FF423F>Bless</color> or\n<color=#FF423F>Curse</color> Elements have been gained, spend any of them to increase all allies'\nSkill Damage Addition. The Fire Element has already been granted for this battle."
+    t: |-
+      <color=#FF423F>«Final heroico»</color>: consume los «Elementos» de <color=#FF423F>fuego</color> y de <color=#FF423F>hielo</color> al final del turno 
+      para activarlo y otorgar mejoras a los aliados, excepto a Elizabeth. 
+      Si al activarlo se tiene el «Elemento» de <color=#FF423F>bendición</color> o de <color=#FF423F>maldición</color>, 
+      se consume uno de ellos para otorgar Daño de Habilidad Adicional a todos los aliados. 
+      Para este combate, ya se ha otorgado el «Elemento» de fuego.
+  - o: Use the <color=#FF423F>Voice of God Card</color>.
+    t: Usa la <color=#FF423F>carta «Voz de Dios»</color>
+  - o: Use the <color=#FF423F>Mjolnir Card</color>.
+    t: Usa la <color=#FF423F>carta «Mjolnir»</color>
+  - o: "<color=#FF423F>Fae Finale</color>: Spend <color=#FF423F>Electric</color> and <color=#FF423F>Wind</color> Elements at the end of the action to activate,\ngranting a continuous healing effect to all allies for 3 turns. When activating,\nif <color=#FF423F>Bless</color> or <color=#FF423F>Curse</color> Elements have been gained, spend any of them to deal\nbonus damage, and make the continuous healing effect permanent.\nThe Wind Element has already been granted for this battle."
+    t: |-
+      <color=#FF423F>«Final feérico»</color>: consume los «Elementos» <color=#FF423F>eléctrico</color> y de <color=#FF423F>viento</color> al final del turno 
+      para activarlo y otorgar a todos los aliados un efecto de restauración continua 
+      durante 3 turnos. 
+      Si al activarlo se ha obtenido el «Elemento» <color=#FF423F>bendición</color> o <color=#FF423F>maldición</color>, 
+      se consumen para infligir daño adicional y hacer permanente 
+      el efecto de restauración continua.
+      Para este combate, ya se ha otorgado el «Elemento» de viento.
+
   # ==========================================
   # Tutoriales Eventos
   # ==========================================
@@ -7124,7 +7142,7 @@ entradas:
   - o: "<color=#FFD145>Event Rules</color>\nThis event's goals are separated into 4 parts: Main Story, Metaverse Exploration, Visions of Ruin, and City Adventure. As you complete each goal, you can obtain rewards like Meta Jewels, Gold Tickets, and more great rewards, as well as the event item Guard Dog's Collar.\nYou can check the amount of rewards you've obtained from the event screen.\nAfter the event ends, each Guard Dog's Collar will be converted to 100 Konpaku Gems.\n\n<color=#FFD145>Accumulated Rewards</color>\nWhen you collect Guard Dog's Collar, you can exchange them for the Rank VII Persona Trumpeter, its Seals, and Stardust Gems."
     t: |-
       <color=#FFD145>Reglas del evento</color>
-      Los objetivos de este evento se dividen en 4 partes: Historia Principal, Exploración del Metaverso, Visiones de la Ruina y Aventura Urbana. A medida que completes cada objetivo, podrás obtener recompensas como Meta Gemas, Boletos Dorado y más premios fabulosos, además del objeto del evento: Collar de Perro Guardián.
+      Los objetivos de este evento se dividen en 4 partes: Historia Principal, Exploración del Metaverso, Visiones de la Ruina y Aventura Urbana. A medida que completes cada objetivo, podrás obtener recompensas como Meta Joyas, Tickets Dorado y más premios fabulosos, además del objeto del evento: Collar de Perro Guardián.
       Puedes revisar la cantidad de recompensas obtenidas en la pantalla del evento.
       Cuando el evento termine, cada Collar de Perro Guardián se convertirá en 100 Gemas Konpaku.
       
@@ -7696,7 +7714,6 @@ entradas:
   - o: "Clear <color=#ff0000>9 Stellae</color> to unlock"
     t: "Completa <color=#ff0000>9 Estrellas</color> para desbloquear"
 
-
   # ==========================================
   # Combate
   # ==========================================
@@ -8013,9 +8030,6 @@ entradas:
   - r: "^Increase\\s+skill\\s+damage\\s+by\\s+(\\d+\\.?\\d*)%\\s+when\\s+using\\s+ranged\\s+attack\\s+with\\s+Target\\s+Audience\\.\\s*$"
     t: "Aumenta el daño de habilidad un $1% al usar ataque a distancia con Público objetivo."
 
-  - r: "^(.+)\\s+is\\s+brainwashed\\s+and\\s+can't\\s+move!\\s*$"
-    t: "$1 tiene el cerebro lavado y no puede moverse."
-
   - r: "^Increase\\s+Desire\\s+Level\\s+by\\s+(\\d+)%\\.\\s*$"
     t: "Aumenta el Nivel de Deseo un $1%."
 
@@ -8124,77 +8138,8 @@ entradas:
   - r: "^Decrease\\s+final\\s+damage\\s+by\\s+(\\d+)%\\.\\s+Lose\\s+(\\d+)\\s+stack\\s+when\\s+taking\\s+weakness\\s+damage\\.\\s*\\s*$"
     t: "Disminuye el daño final un $1%. Pierde $2 acumulación al recibir daño por debilidad."
 
-  - r: "^Increase\\s+Fire\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Fuego recibido un $1%."
-
-  - r: "^Increase\\s+Ice\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Hielo recibido un $1%."
-
-  - r: "^Increase\\s+Elec\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño Eléctrico recibido un $1%."
-
-  - r: "^Increase\\s+Electric\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño Eléctrico recibido un $1%."
-
-  - r: "^Increase\\s+Wind\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Viento recibido un $1%."
-
-  - r: "^Increase\\s+Psy\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño Psíquico recibido un $1%."
-
-  - r: "^Increase\\s+Nuclear\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño Nuclear recibido un $1%."
-
-  - r: "^Increase\\s+Bless\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Bendición recibido un $1%."
-
-  - r: "^Increase\\s+Curse\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Maldición recibido un $1%."
-
-  - r: "^Increase\\s+Almighty\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Todopoderoso recibido un $1%."
-
-  - r: "^Increase\\s+Physical\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño Físico recibido un $1%."
-
-  - r: "^Increase\\s+Gun\\s+dmg\\s+taken\\s+by\\s+(\\d+)%\\.\\s*\\s*$"
-    t: "Aumenta el daño de Arma a Distancia recibido un $1%."
-
   - r: "^Increase\\s+dmg\\s+taken\\s+by\\s+(.+?)%\\.\\s+After\\s+taking\\s+dmg,\\s+grant\\s+(.+?)\\s+(\\d+)%\\s+Analysis\\s+Progress\\.\\s*\\s*$"
     t: "Aumenta el daño recibido un $1%. Después de recibir daño, otorga a $2 un $3% de progreso de Análisis."
-
-  - o: "Physical Damage Taken Up"
-    t: "Daño Físico Recibido Aumentado"
-
-  - o: "Fire Damage Taken Up"
-    t: "Daño de Fuego Recibido Aumentado"
-
-  - o: "Wind Damage Taken Up"
-    t: "Daño de Viento Recibido Aumentado"
-
-  - o: "Ice Damage Taken Up"
-    t: "Daño de Hielo Recibido Aumentado"
-
-  - o: "Electric Damage Taken Up"
-    t: "Daño Eléctrico Recibido Aumentado"
-
-  - o: "Nuclear Damage Taken Up"
-    t: "Daño Nuclear Recibido Aumentado"
-
-  - o: "Psychokinesis Damage Taken Up"
-    t: "Daño Psicocinético Recibido Aumentado"
-
-  - o: "Bless Damage Taken Up"
-    t: "Daño de Bendición Recibido Aumentado"
-
-  - o: "Curse Damage Taken Up"
-    t: "Daño de Maldición Recibido Aumentado"
-
-  - o: "Almighty Damage Taken Up"
-    t: "Daño Todopoderoso Recibido Aumentado"
-
-  - o: "Gun Damage Taken Up"
-    t: "Daño Arma a Distancia Recibido Aumentado"
 
   - r: "^Increase Atk, Def, ailment accuracy, and ailment resistance by (\\d+[\\d.]*)%\\.\\s*$"
     t: "Aumenta el ATQ, DEF, precisión de estados adversos y resistencia a estados en un $1%."
@@ -8291,9 +8236,6 @@ entradas:
 
   - r: "Increase critical taken rate for Psychokinesis damage by (\\d+)%\\."
     t: "Aumenta la tasa de críticos recibidos por daño de Psicoquinesis en un $1%."
-
-  - r: "Increase <link=(.+?)><u>Burn</u></link> accuracy by ([\\d.]+)%\\."
-    t: "Aumenta la precisión de <link=$1><u>Quemadura</u></link> en un $2%."
 
   - r: "Some Ice skills have additional effects on foes with certain ailments\\.\\nOn Shocked foes, Short Circuit activates and increases damage dealt to the target by (\\d+)%\\.\\nOn Burning foes, (\\d+)% chance to activate Iceburn, increasing the target's Fire and Ice damage taken by (\\d+)% for (\\d+) turns\\.\\nOn Frozen foes, Deepfreeze activates, with a (\\d+)% chance to inflict Icebound for (\\d+) turn\\."
     t: |-
@@ -8395,18 +8337,6 @@ entradas:
   - r: "^Yanhua Slash: (\\d+)% chance to inflict (\\d+) Year-End Flames stack\\.\\s*$"
     t: "Tajo Yanhua: $1% de probabilidad de infligir $2 acumulación de Llamas de Fin de Año."
 
-  - r: "Increase Ice damage by ([\\d.,]+)%\\."
-    t: "Aumenta el daño de Hielo en un $1%."
-
-  - r: "^Increase critical damage by ([\\d\\.,]+)%\\.\\s*$"
-    t: "Aumenta el daño crítico un $1%."
-
-  - r: "Increase Curse damage by ([\\d.,]+)%\\."
-    t: "Aumenta el daño de Maldición en un $1%."
-
-  - r: "Increase Bless damage by ([\\d.,]+)%\\."
-    t: "Aumenta el daño de Bendición en un $1%."
-
   - r: "Increase critical damage by ([\\d.,]+)%\\. When attacking a foe with a debuff, increase Attack by ([\\d.,]+)%\\. If damage is dealt, increase party's Attack by ([\\d.,]+)% for (\\d+) turn\\."
     t: "Aumenta el daño crítico un $1%. Al atacar a un enemigo con un debilitador, aumenta el Ataque un $2%. Si se inflige daño, aumenta el Ataque del grupo un $3% durante $4 turno."
 
@@ -8440,14 +8370,6 @@ entradas:
   - r: "When on an extra action, increase damage by (\\d+)%\\."
     t: "Al realizar una acción extra, aumenta el daño en un $1%."
 
-  - r: "^Increase Speed by (\\d+)\\.\\s*$"
-    t: "Aumenta la Velocidad en $1."
-  - r: "^Increase Speed by (\\d+)\\. Decrease Defense by (\\d+)%\\.\\s*$"
-    t: "Aumenta la Velocidad en $1. Reduce la Defensa en un $2%."
-
-  - r: "^Decrease critical hit taken rate by ([\\d.]+)%\\.\\s*$"
-    t: "Reduce la probabilidad de críticos recibidos en un $1%."
-
   - r: "Decrease Defense by ([\\d.]+)% when taking Bless dmg\\."
     t: "Reduce la Defensa en un $1% al recibir daño de Bendición."
 
@@ -8456,9 +8378,6 @@ entradas:
 
   - r: "Increase dmg based on user's missing HP\\. \\(Current Increase: ([\\d.]+)%\\)"
     t: "Aumenta el daño según el HP perdido del usuario. (Aumento actual: $1%)"
-
-  - r: "At the start of battle, increase Attack by ([\\d.]+)% for (\\d+) turns\\."
-    t: "Al inicio de la batalla, aumenta el Ataque un $1% durante $2 turnos."
 
   - r: "Increase final damage by ([\\d.]+)%\\. On an extra action, increase damage by ([\\d.]+)% more\\."
     t: "Aumenta el daño final en un $1%. En una acción extra, aumenta el daño en un $2% más."
@@ -8471,12 +8390,6 @@ entradas:
 
   - r: "Decrease critical taken rate by ([\\d.]+)%\\."
     t: "Reduce la probabilidad de recibir críticos en un $1%."
-
-  - r: "Increase Psychokinesis damage by ([\\d.]+)%\\."
-    t: "Aumenta el daño de Psicoquinesis en un $1%."
-
-  - r: "Increase critical rate by ([\\d.]+)% when ambushing\\."
-    t: "Aumenta la probabilidad de críticos en un $1% al emboscar."
 
   - r: "Decrease Physical damage taken by ([\\d.]+)%\\."
     t: "Reduce el daño físico recibido en un $1%."
@@ -8651,12 +8564,6 @@ entradas:
   - r: "^Increase weakness damage by ([\\d.]+)%\\.\\s*$"
     t: "Aumenta el daño de debilidad en un $1%."
 
-  - r: "^Increase Electric damage by ([\\d.]+)%\\.\\s*$"
-    t: "Aumenta el daño Eléctrico un $1%."
-
-  - r: "^Decrease Curse damage taken by ([\\d.]+)%\\.\\s*$"
-    t: "Reduce el daño recibido por Maldición un $1%."
-
   - r: "^Finish battle in (\\d+) actions with no allies defeated\\.\\s*$"
     t: "Termina la batalla en $1 acciones sin derrotar a ningún aliado."
 
@@ -8706,9 +8613,6 @@ entradas:
   - r: "^Increase continuous damage by <color=#2899ff>([\\d\\.]+)%</color>\\.\\s*$"
     t: "Aumenta el daño continuo un <color=#2899ff>$1%</color>."
 
-  - o: "[Spiritual Ailment] Unable to act."
-    t: "[Dolencias Espirituales] No puede actuar."
-
   - r: "^When attacking a downed foe, increase Atk by (\\d+)%\\.\\s*$"
     t: "Al atacar a un enemigo derribado, aumenta el ATQ en un $1%."
 
@@ -8721,8 +8625,6 @@ entradas:
     t: "Reduce más la DEF al aplicar Golpes Fuertes."
   - r: "^Increase dmg taken when downed by ([\\d\\.]+)%\\.\\s*$"
     t: "Aumenta el daño recibido cuando te derriben un $1%."
-  - r: "^Increase crit dmg taken by ([\\d\\.]+)%\\.\\s*$"
-    t: "Aumenta el daño de crítico recibido un $1%."
 
   - o: "Wind Break"
     t: "Ruptura de Viento"
@@ -8739,33 +8641,14 @@ entradas:
   - r: "^When activating a Theurgy, increase dmg dealt by ([\\d\\.]+)%\\.\\s*$"
     t: "Al activar una Teúrgia, aumenta el daño infligido en un $1%."
 
-  - o: "Morbidity"
-    t: "Morbidez"
-  - o: "M<color=#000000>o</color>rbidity"
-    t: "M<color=#000000>o</color>rbidez"
-  - r: "^After using skill, spend (\\d+) stacks to activate additional effects\\.\\s*$"
-    t: "Tras usar una habilidad, gasta $1 acumulaciones para activar efectos adicionales."
-
-  - r: "^After taking attack from Sweeper ally, increase final dmg taken amplification by (\\d+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la amplificación de daño final recibido en un $1%."
-
-  - r: "^After taking attack from Sweeper ally, increase crit taken rate by (\\d+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la probabilidad de crítico recibido en un $1%."
-
-  - r: "^\\s*After taking attack from Sweeper ally, increase final dmg taken amp by ([\\d\\.]+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la amplificación de daño final recibido en un $1%."
-
-  - r: "^\\s*After taking attack from Sweeper ally, increase crit taken rate by ([\\d\\.]+)%\\.\\s*$"
-    t: "Después de recibir un ataque de un aliado Barrendero, aumenta la probabilidad de crítico recibido en un $1%."
-
   - r: "^\\s*At (\\d+) stacks?, greatly increase dmg\\.\\s*$"
     t: "Con $1 acumulaciones, aumenta mucho el daño."
 
   - r: "^Increase Highlight dmg taken by ([\\d.]+)%\\.$"
     t: "Aumenta el daño de Highlight recibido en un $1%."
 
-  - o: "Multi-Attack"
-    t: "Multiataque"
+  - r: "^When dealing continuous dmg, increase dmg by ([\\d\\.]+)%\\.$"
+    t: "Al infligir daño continuo, el daño aumenta un $1%."
 
   - r: "^When dealing continuous dmg, increase dmg by ([\\d\\.]+)%\\.$"
     t: "Al infligir daño continuo, el daño aumenta un $1%."
@@ -8849,7 +8732,6 @@ entradas:
   # ==========================================
   # Pruebas del Mar de Almas
   # ==========================================
-
   - o: "Rest also plays an important role."
     t: "El descanso también juega un papel importante."
 
@@ -8867,7 +8749,7 @@ entradas:
 
   - o: "You can get rewards the first time you rank up."
     t: "Puedes obtener recompensas la primera vez que subas de rango."
-
+  
   - o: "Each time a Theurgy is activated, all allies gain 4 Celestial Fragment stacks. Also, each time an ally defeats a foe, the ally gains 2 Celestial Fragment stacks.\nCelestial Fragment: Increase final damage dealt by 2.5% per stack for 2 turns. Stacks up to 16 times."
     t: |-
       Cada vez que se activa una Teúrgia, todos los aliados obtienen 4 acumulaciones de Fragmento Celestial. Además, cada vez que un aliado derrota a un enemigo, dicho aliado obtiene 2 acumulaciones de Fragmento Celestial.
@@ -8973,7 +8855,6 @@ entradas:
 
   - o: "During battle, for each different type of attribute damage dealt by allies, all allies gain 1 Sparkling Prism. When allies deal Highlight or Theurgy damage, all allies gain 1 Sparkling Prism. Stacks up to 5 times (can gain up to 1 stack for each attribute).\nSparkling Prism: Increase final damage by 8% for 2 turns."
     t: "Durante la batalla, por cada tipo distinto de daño de atributo que inflijan los aliados, todos los aliados ganan 1 Prisma Centelleante. Cuando los aliados infligen daño de Highlight o Teúrgia, todos los aliados ganan 1 Prisma Centelleante. Se acumula hasta 5 veces (se puede obtener hasta 1 acumulación por cada atributo).\nPrisma Centelleante: Aumenta el daño final un 8% durante 2 turnos."
-
 
 
   # ==========================================
@@ -9091,8 +8972,6 @@ entradas:
   - o: "<color=#FFFC40>Sweeper</color> allies' damage is increased by 20%."
     t: "El daño de los aliados <color=#FFFC40>Barrendero</color> aumenta en un 20%."
 
-
-
   # ==========================================
   # Prueba del Astrolabio
   # ==========================================
@@ -9173,8 +9052,6 @@ entradas:
   # Random
   # ==========================================
 
-  - o: "Shock Boost III Electric Reduction III Raindrop Barrier III Agility Master III"
-    t: "Impulso de Electrocución III Reducción Eléctrica III Barrera Gota de Lluvia III Maestro de Agilidad III"
   - o: "Ankh of Abundance I"
     t: "Ankh de Abundancia I"
   - o: "Dia Lv.7"
@@ -9256,7 +9133,7 @@ entradas:
   - o: "Tycoon Season 6"
     t: "Temporada 6 de Tycoon"
   - o: "Will be used in order of Platinum Ticket、Meta Jewels"
-    t: "Se usarán en orden de Boleto Platino, Meta Gemas."
+    t: "Se usarán en orden de Boleto Platino, Meta Joyas."
   - o: "Do you want to use the following to perform Fists of Thunder 10 times?"
     t: "¿Quieres usar esto para realizar Puños de Trueno 10 veces?"
   - o: "Do you want to use the following to perform Fists of Thunder 1 times?"
@@ -9371,14 +9248,6 @@ entradas:
     t: "Obtén a la Ídolo Fantasma Kotone Vientogélido."
   - o: "No Mystery is Unsolvable"
     t: "Ningún misterio es irresoluble."
-  - o: "Black & White Layers"
-    t: "Capas en Blanco y Negro"
-  - o: "Black Denim Pants"
-    t: "Pantalones de Mezclilla Negros"
-  - o: "Black Sneakers"
-    t: "Tenis Negros"
-  - o: "Red Leather Shoulder Bag"
-    t: "Bolso de Hombro de Cuero Rojo"
   - o: "Breezy Tea Time"
     t: "Hora del Té Relajante"
   - o: "Tango no Sekku"
@@ -9395,14 +9264,8 @@ entradas:
     t: "Completa la misión secundaria \"Endurece tu Corazón\" para desbloquear rápidamente la historia de sinergia."
   - o: "Get discounts when purchasing medicine at stores."
     t: "Obtén descuentos al comprar medicamentos en las tiendas."
-  - o: "Deluxe Air Fryer"
-    t: "Freidora de Aire de Lujo"
-  - o: "Doctor Play Set"
-    t: "Juego de Rol de doctor"
   - o: "Soaring Swordsman Saga"
     t: "Saga del espadachín errante"
-  - o: "Home Organization Guide"
-    t: "Guía de Organización del Hogar"
   - o: "The Kunoichi's Path"
     t: "El Sendero de la Kunoichi"
   - o: "The story of Chiyome Mochizuki, a female shinobi, who could slip through even the tightest security with ease.\nJust reading it might help this proficient ninjutsu practitioner's skills rub off on you."
@@ -9453,8 +9316,6 @@ entradas:
     t: "Palabras de Secretas VI"
   - o: "Increase allies' <color=#FFFC40>continuous damage effect</color> by 50%."
     t: "Aumenta el <color=#FFFC40>efecto de daño continuo</color> de los aliados en un 50%."
-  - o: "{{A}} Hat"
-    t: "Sombrero de Fiesta"
   - o: "You can put it on at the closet in your bedroom."
     t: "Puedes ponerlo en el armario de tu habitación."
   - o: "You can put decorations on a cake."
@@ -9470,7 +9331,7 @@ entradas:
   - o: "Can be used to obtain Venus Bottle x16 and Venus Gem x4."
     t: "Se puede utilizar para obtener Botella Venus x16 y Gema Venus x4."
   - o: "Will be used in order of Meta Jewels、Cognition Crystals"
-    t: "Se usará en orden de Meta Gemas, Cristales de Cognición"
+    t: "Se usará en orden de Meta Joyas, Cristales de Cognición"
   - o: "1st Anniversary Cake"
     t: "Pastel de 1.º Aniversario"
   - o: "Show Stealer"
@@ -9583,14 +9444,6 @@ entradas:
     t: "Canjear en la Tienda de Intercambio"
   - o: "Premium Pass Rewards"
     t: "Recompensas del Pase Premium"
-  - o: "Prophetic Ink"
-    t: "Tinta Profética"
-  - o: "Elysian Ink"
-    t: "Tinta Elísea"
-  - o: "Used to set sub-attributes for a Revelation Card."
-    t: "Usado para configurar sub-atributos de una Carta de Revelación."
-  - o: "Used to create sub-attributes for a Revelation Card."
-    t: "Usado para crear sub-atributos de una Carta de Revelación."
   - o: "Affixes a main attribute to a Moon, Star, or Sky Revelation Card."
     t: "Añade un atributo principal a una Carta de Revelación de Luna, Estrella o Cielo."
   - o: "An exclusive 5★ weapon for <color=#FF423F>Beachflower Minami</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
@@ -9617,7 +9470,7 @@ entradas:
       ¿Quieres ir a la <color=#FFC000>Farmacia</color> en <color=#FFC000>Zoshigaya</color> para adquirirlo de forma presencial?
       (Se desbloquea al alcanzar el rango de sinergia <color=#ff3b37>5</color> con <color=#ff3b37>Mio Natsukawa</color>)
   - o: "Total Meta Jewels Earned"
-    t: "Total de Meta Gemas del Metaverso Obtenidas"
+    t: "Total de Meta Joyas del Metaverso Obtenidas"
   - o: "Will be used in order of Platinum Ticket、Meta Jewels、Cognition Crystals"
     t: "Se usarán en orden: Ticket de Platino, Meta, Cristales de Cognición"
   - o: "You're Not Alone"
@@ -9641,7 +9494,7 @@ entradas:
   - o: "Do you want to use the following to perform Kyun Kyun Cutie 1 times?"
     t: "¿Quieres usar lo siguiente para usar Lindura Kyun Kyun 1 veces?"
   - o: "Will be used in order of Gold Ticket、Meta Jewels"
-    t: "Se usarán en este orden: Boleto de Dorado, Meta Gemas"
+    t: "Se usarán en este orden: Boleto de Dorado, Meta Joyas"
   - o: "An exclusive 5★ weapon for <color=#FF423F>Ichigo Shikano</color> is now available! Select which weapons are in your 5★ weapon lineup. Press [Info] for more details."
     t: "Un arma 5★ exclusiva para <color=#FF423F>Ichigo Shikano</color> ¡Ya está disponible! Selecciona qué armas formarán parte de tu alineación de armas 5★. Presiona [Info] para más detalles."
   - o: "Imprisoned Theme Set"
@@ -9664,10 +9517,6 @@ entradas:
     t: "Burbuja de chat"
   - o: "Obtain additional City Life effects."
     t: "Obtén efectos adicionales de la Vida Urbana."
-  - r: "^Repression Medal ([I|V|X]+) x(\\d+)\\s*$"
-    t: "Medalla de Represión $1 x$2"
-  - r: "^Thief's Cognitite Shard x(\\d+)\\s*$"
-    t: "Fragmento de Cognición de Ladrón x$1"
   - o: "Ideal Dog"
     t: "Perro Ideal"
   - o: "Awarded for clearing a specific mission in The Masks We Wear: Phase 2 in chapter 4 of the main story."
@@ -9945,7 +9794,7 @@ entradas:
       <color=#0F69CA><size=36>Encontrado por la Luz de la Luna: Golpea como un Rayo</size></color>
       
       <color=#FFD145>Historia original</color>
-      ¡Disfruta de una nueva historia con los personajes de P3R y P5X! Completa la historia para obtener recompensas como Joyas del Metaverso y Ruedas del tiempo: Luna gibosa creciente. Adéntrate en el laberíntico calabozo conocido como el Tártaro, consigue objetos que te ayudarán en tu exploración y gana premios como Joyas del Metaverso y Boletos dorados.
+      ¡Disfruta de una nueva historia con los personajes de P3R y P5X! Completa la historia para obtener recompensas como Joyas del Metaverso y Ruedas del tiempo: Luna gibosa creciente. Adéntrate en el laberíntico calabozo conocido como el Tártaro, consigue objetos que te ayudarán en tu exploración y gana premios como Joyas del Metaverso y Tickets Dorados.
       
       <color=#FFD145>Batallas de jefe</color>
       Derrota a los jefes en ciertos Niveles para obtener recompensas como Medallas de la alegría y Ruedas del tiempo: Luna gibosa creciente.
@@ -9985,19 +9834,19 @@ entradas:
       El evento incluye la historia especial Que Comience el Espectáculo, Batallas de Jefe, el minijuego de colaboración Reproduce Ese Sonido Del Futuro, las misiones Que El Sonido Resuene y el bono por inicio de sesión Armonía Perfecta.
       
       <color=#FFD145>Let the Show Begin</color>
-      Disfruta de la historia para recibir Meta Gemas y cambiar la música de fondo de la ciudad o de la Guarida de los Ladrones por canciones interpretadas por Miku.
+      Disfruta de la historia para recibir Meta Joyas y cambiar la música de fondo de la ciudad o de la Guarida de los Ladrones por canciones interpretadas por Miku.
       
       <color=#FFD145>Batallas de jefe</color>
       Completa cada etapa para obtener puntos Miku y Medallas de Alegría.
       
       <color=#FFD145>Reproduce Ese Sonido Del Futuro</color>
-      Gana Meta Gemas y puntos Miku según tu puntuación en el juego.
+      Gana Meta Joyas y puntos Miku según tu puntuación en el juego.
       
       <color=#FFD145>Que El Sonido Resuene</color>
       Recibe fondos de perfil exclusivos y objetos especiales de Hatsune Miku según su Nivel de concientización.
       
       <color=#FFD145>Armonía Perfecta</color>
-      Inicia sesión durante el evento hasta por 12 días para obtener boletos de platino y Milimonedas de Platino.
+      Inicia sesión durante el evento hasta por 12 días para obtener Tickets de Platino y Milimonedas de Platino.
       
       <color=#FFD145>Tienda de intercambio</color>
       Usa los puntos Miku obtenidos en Reproduce Ese Sonido Del Futuro y en las Batallas de jefe para canjearlos por Milimonedas de Platino, Tinta Vicisitud, materiales de mejora y otras recompensas increíbles.
@@ -10028,8 +9877,6 @@ entradas:
     t: "Regreso de Matoi"
   - o: "Violet Returns"
     t: "Regreso de Violet"
-  - o: "Summer Riko"
-    t: "Riko Veraniega"
   - o: "Summer Riko Set"
     t: "Conjunto de Riko Veraniega"
   - o: "Summer Riko Avatar"
@@ -10069,9 +9916,9 @@ entradas:
       <color=#0F69CA><size=36>La Cabaña Playera Embrujada: La Maldición de la Playa de Shirosato</size></color>
       
       ¡Todos se ponen sus trajes de baño para este emocionante evento costero! ¡Disfruta de un misterio electrizante y un minijuego exclusivo centrado en Minami y sus amigos mientras intentan salvar el negocio familiar en la costa!
-      ¡Participa en el minijuego para obtener caracoles marinos raros, meta gemas y mucho más!
+      ¡Participa en el minijuego para obtener caracoles marinos raros, Meta Joyas y mucho más!
       ¡Reúne caracoles marinos raros para canjearlos por un atuendo exclusivo de Shun, tinta de vicisitud y otras recompensas maravillosas!
-      ¡Completa las misiones del evento para recibir meta gemas, caracoles marinos raros y más premios!
+      ¡Completa las misiones del evento para recibir Meta Joyas, caracoles marinos raros y más premios!
 
   - o: "<color=#0F69CA><size=36>New Outfit for 5★ Tempest Riko</size></color>\n\nA new outfit set can be purchased in the Shop! It's also currently discounted for a limited time!\n*For more details on the discount period, head to Shop > Goods > Other.\n\nAfter the discount period ends, it will be available in the Shop at its regular price."
     t: |-
@@ -10087,7 +9934,7 @@ entradas:
       <color=#0F69CA><size=36>Secretos de Ladrones: Misiones especiales de Marian</size></color>
       
       Derrota al grupo enemigo para obtener grandes recompensas en este evento.
-      La primera vez que completes una fase, podrás conseguir Meta Gemas, Medallas de Alegría y otros premios.
+      La primera vez que completes una fase, podrás conseguir Meta Joyas, Medallas de Alegría y otros premios.
       Además, participa en las fases por tiempo limitado para conseguir el objeto especial del evento, los Boletos Secretos, que podrás canjear por Campanas de Polvo Estelar, Revelaciones de Fortuna y otros materiales de mejora.
       Consulta los detalles dentro del juego para conocer más sobre las recompensas de las fases de tiempo limitado.
 
@@ -10134,7 +9981,7 @@ entradas:
       
       ¡Ya está disponible la segunda entrega del Capítulo 4 de la historia principal!
       ¡Explora nuevas áreas del Palacio y Mementos, disfruta de nuevas actividades urbanas y completa misiones!
-      Las misiones del evento se dividen en cuatro categorías: Historia Principal, Exploración del Metaverso, Visiones de la Ruina y Aventura Urbana. Gracias a ellas, podrás ganar fantásticas recompensas como Meta Gemas, Collares de Perro Guardián, Medallas de Alegría y Campanas Kagura.
+      Las misiones del evento se dividen en cuatro categorías: Historia Principal, Exploración del Metaverso, Visiones de la Ruina y Aventura Urbana. Gracias a ellas, podrás ganar fantásticas recompensas como Meta Joyas, Collares de Perro Guardián, Medallas de Alegría y Campanas Kagura.
       
       Además, según la cantidad de Collares de Perro Guardián (el objeto de recompensa de este evento) que hayas reunido, ¡podrás obtener al Persona de rango VII Trompetista y Sellos de Trompetista!
       ¡No te pierdas estos valiosos objetos en juego, así como el nuevo contenido de la historia, las actividades urbanas y los combates contra enemigos poderosos que te esperan!
@@ -10143,7 +9990,7 @@ entradas:
     t: |-
       <color=#0F69CA><size=36>Nuevo cómplice potencial: Kumi Katayama</size></color>
       
-      Durante el evento Nuevos Vínculos, puedes obtener recompensas como Meta Gemas al desbloquear la sinergia con el cómplice del evento.
+      Durante el evento Nuevos Vínculos, puedes obtener recompensas como Meta Joyas al desbloquear la sinergia con el cómplice del evento.
       
       Además, ¡el Rango de Sinergia de Ichigo Shikano ahora se puede subir hasta el nivel 20!
       Esperamos que disfrutes del nuevo contenido de la historia de sinergia que se ha desbloqueado.
@@ -10172,7 +10019,7 @@ entradas:
       
       Completa el cuarto capítulo de la historia principal del evento, "Alcanza la Luna", para desbloquear la misión "Las Amistades Florecen". Al terminarla, desbloquearás una colección de historias secundarias en las que Kotone Shiomi interactúa con personajes de P5X y P3R.
       
-      Al completar "Alcanza la Luna" por completo, ganarás una ilustración especial para tu Guarida de los Ladrones, la colección musical de P3P y tendrás acceso a la estación de Iwatodai, donde podrás platicar con Kotone Shiomi y otros personajes una vez al día para conseguir Meta Gemas.
+      Al completar "Alcanza la Luna" por completo, ganarás una ilustración especial para tu Guarida de los Ladrones, la colección musical de P3P y tendrás acceso a la estación de Iwatodai, donde podrás platicar con Kotone Shiomi y otros personajes una vez al día para conseguir Meta Joyas.
 
   - o: "<color=#0F69CA><size=36>Cycle of Fate: Space Card Version</size></color>\n\nA special version of Cycle of Fate is available now, where you can create 1 Space Revelation Card!\nClear event missions to earn Oracle Ink and create your custom Space card!\n\nSpend Oracle Ink to select a Space card of your choice, then lock or reroll any of its sub-attributes, before finally pressing \"Create\" to obtain your customized Space Revelation Card.\n*You can spend additional Oracle Ink to change the card type or sub-attributes before creation."
     t: |-
@@ -10197,6 +10044,10 @@ entradas:
   - o: "Puppet Returns"
     t: "Vuelve Puppet"
 
+  - o: "Berry Returns"
+    t: "El regreso de Berry"
+  - o: "<color=#0F69CA><size=36>Most Wanted Phantom Idol Contract: Kyun Kyun Cutie</size></color>\n\nThe exclusive 5★ Ichigo Shikano has returned!\nThe Ichigo-only 5★ weapon My Destiny has also been made available again in Most Wanted Silent Pistol Arms Deals!"
+    t: "<color=#0F69CA><size=36>Contrato de los Phantom Idols más buscados: Kyun Kyun Cutie</size></color>\n\n¡La exclusiva Ladrón Fantasma de 5★ Ichigo Shikano ha regresado!\n¡El arma de 5★ exclusiva de Ichigo, Mi Destino, también vuelve a estar disponible en Armas de Pistola Silenciosa Más Buscadas!"
 
   - o: "Berry Returns"
     t: "El regreso de Berry"
@@ -10214,8 +10065,8 @@ entradas:
       Los Ladrones Fantasma de 5★ (<color=#FFFC40>$1</color>) y los Ladrones Fantasma de 4★ (<color=#FFFC40>$2</color>, <color=#FFFC40>$3</color> y <color=#FFFC40>$4</color>) son los Más Buscados para estos contratos.
       
       Los Tickets Platino se usan para pedir estos contratos.
-      Si no tienes suficientes Tickets Platino, puedes usar Meta Gemas y/o Cristales de Cognición para pedir estos contratos.
-      * Los Tickets Platino se usarán primero, seguidos de las Meta Gemas, y luego los Cristales de Cognición.
+      Si no tienes suficientes Tickets Platino, puedes usar Meta Joyas y/o Cristales de Cognición para pedir estos contratos.
+      * Los Tickets Platino se usarán primero, seguidos de las Meta Joyas, y luego los Cristales de Cognición.
 
   - o: "If you didn't obtain a 4★ from the previous 9 draws for these contracts, your next draw (the 10th draw) will have the Flat 1 rate, which guarantees a 4★ or higher.\nIf you didn't obtain a 5★ from the previous 109 draws, your next draw (the 110th draw) will have the Flat 2 rate, which guarantees a 5★.\n\nAfter you obtain a non-Most Wanted Phantom Thief, if a Phantom Thief of the same rarity appears in the next or subsequent draws, a Most Wanted Phantom Thief will appear.\nThis Special Most Wanted Draw will be valid until you obtain a Most Wanted Phantom Thief of the same rarity.\n\n<color=#FFFC40>The status for Contract Rates applies to all \"targeted\" contracts, regardless of the event period.</color>\n\nThe displayed contract rates have been rounded off at the fourth decimal place (to the nearest thousandth), and their combined total may not add up to each rarity-based contract rate or to 100%.\nFor contracts, the contract rates are based upon each individual draw. Therefore, an item with a contract rate of 1% is not guaranteed to appear within 100 draws. The same item may also appear more than once.\nPlease note that as the rates for Most Wanted Phantom Thieves are increased, the rates for other Phantom Thieves are also decreased.\nFor further details about contract rates, please press [Contract Rates] on this contract."
     t: |-

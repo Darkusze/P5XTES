@@ -55,7 +55,7 @@ entradas:
 
   - r: "^Grant\\s+<link=\"s\\|(\\d+)\"><u>Costar</u></link>\\s+to\\s+(\\d+)\\s+ally,\\s+and\\s+increase\\s+their\\s+Attack\\s+by\\s+(\\d+\\.?\\d*)%\\s+of\\s+Ayaka's\\s+Attack\\s+\\(up\\s+to\\s+<color=#FFFC40>(\\d+)</color>\\)\\s+for\\s+(\\d+)\\s+turns\\.\\nOnly\\s+(\\d+)\\s+ally\\s+can\\s+be\\s+a\\s+Costar\\s+at\\s+a\\s+time\\.\\n<b><size=28><color=#850101>Two\\s+stars\\s+take\\s+the\\s+stage\\s+and\\s+perform\\s+in\\s+perfect\\s+unison,\\s+increasing\\s+allies'\\s+Attack\\.</color></size></b>$"
     t: |-
-      Subvención <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Coprotagonista a la vez.
+      Otorga <link="s|$1"><u>Coprotagonista</u></link> a $2 aliado, y aumenta su Ataque en un $3% del Ataque de Ayaka (hasta <color=#FFFC40>$4</color>) durante $5 turnos. Sólo $6 aliado puede ser Costar a la vez.
       <b><size=28><color=#850101>Dos estrellas suben al escenario y actúan al unísono perfecto, aumentando el Ataque de los aliados.</color></size></b>
 
   - r: "^Highlight：For\\s+(\\d+)\\s+ally\\s+actions,\\s+increase\\s+the\\s+party's\\s+damage\\s+by\\s+<color=#FFFC40>(\\d+\\.?\\d*)%</color>\\.\\s*While\\s+active,\\s+fill\\s+the\\s+Highlight\\s+gauge\\s+by\\s+(\\d+)%\\s+after\\s+an\\s+ally\\s+acts\\s+\\(up\\s+to\\s+(\\d+)%\\)\\.\\s*1\\s+MORE：Deal\\s+Electric\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Melee\\s+Attack：Deal\\s+Physical\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Ranged\\s+Attack：Deal\\s+Gun\\s+damage\\s+to\\s+(\\d+)\\s+foe\\.\\s*Can\\s+fire\\s+until\\s+out\\s+of\\s+ammo\\.$"
@@ -2229,6 +2229,7 @@ entradas:
       $1Al final de la acción, restaura el HP de Junpei <color=#FFFC40>$2%</color>.
       Cuando el HP restante de cualquier aliado esté por debajo del $3%, restaura el HP de todos los aliados <color=#FFFC40>$4%</color> del HP máximo de Junpei. Este efecto se puede activar cada vez que se utiliza ¡Miradme a mí!$5
   
+  
   # ==========================================
   # Motoha Valquiria (Shieldmaiden Motoha)
   # ==========================================
@@ -2280,6 +2281,7 @@ entradas:
   - r: "^When dealing damage to foes in the <link=\"s\\|293\"><u>Flashbind</u></link> state, increase Attack by <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\.$" 
     t: Aumenta el Ataque en un <color=#FFFC40>$1%</color> al infligir daño a enemigos con el estado <link="s|293"><u>«Descarga envolvente»</u></link>.    
 
+
   # ==========================================
   # ANRI (Aran Hirano)
   # ==========================================
@@ -2310,7 +2312,7 @@ entradas:
     t: "Cuando Aran está en el campo, aumenta el daño infligido por el grupo a los enemigos en estado de Juicio en un <color=#FFFC40>$1%</color>."
   - r: "^When Aran is on the field, for each foe in the Judgment state, increase party's Attack by <color=#FFFC40>([\\d\\.]+)%</color>\\.$"
     t: "Cuando Aran está en el campo, por cada enemigo en estado de Juicio, aumenta el Ataque del grupo en un <color=#FFFC40>$1%</color>."
-
+  
   # ==========================================
   # Elizabeth (P3R)
   # ==========================================
@@ -2378,41 +2380,40 @@ entradas:
     t: |-
       Al infligir daño de distintos atributos, aumenta el daño infligido del equipo un <color=#FFFC40>$1%</color> durante 3 turnos. Se acumula hasta 6 veces.
 
+  # ==========================================
+  # Elizabeth (P3R)
+  # ==========================================
+  ### Traducción por Hachimitsu
+  #S1
+  - r: "^At the start of the action, draw 3 Persona Cards from the deck, which can be used for skills on this action\\.\\nLaevateinn Card: Deal Fire damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nSnowball Card: Deal Ice damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nMjolnir Card: Deal Electric damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nGae Bolg Card: Deal Wind damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nVoice of God Card: Deal Bless damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nTragic Death Card: Deal Curse damage to 1 foe equal to <color=#FFFC40>(\\d{2,3}\\.\\d)%</color> of Attack\\.\\nAlso, when Elizabeth uses each attribute skill, gain 1 corresponding Element, and activate the following effects\\.\\nFire: Increase party's Attack for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2,3}\\.\\d)%</color>\\)\\.\\nIce: Grant all allies a shield equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nElectric: Increase party's damage dealt for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\)\\.\\nWind: Restore party's HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nBless: Increase party's critical damage for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\. Does not stack with the same effect from Curse\\), and restore HP equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color>\\.\\nCurse: Increase party's critical damage for 2 turns \\(up to a maximum of <color=#FFFC40>(\\d{4})</color> of Elizabeth's Attack, up to a maximum of <color=#FFFC40>(\\d{2}\\.\\d)%</color>\\. Does not stack with the same effect from Bless\\), and grant a shield to all allies equal to <color=#FFFC40>(\\d{1,2}\\.\\d)%</color> of Elizabeth's Attack \\+ <color=#FFFC40>(\\d{2,3})</color> for 3 turns\\.\\nThe chance of drawing Voice of God or Tragic Death is low, but increases based on the number of draws without drawing them, and on the 6th time drawing one of these cards is guaranteed\\. Resets to the original rate after one of these card is used\\. Voice of God and Tragic Death cannot be drawn at the same time\\.\\n<b><size=28><color=#C0C0C0>Deal damage to 1 foe based on the attribute of the summoned Persona\\.</color></size></b>$"
+    t: |-
+      Al empezar su turno, Elizabeth saca 3 «cartas de Persona» del mazo, que determinan las habilidades que puede usar durante ese turno.
+      «Carta Laevateinn»: inflige daño de fuego equivalente al <color=#FFFC40>$1%</color> del Ataque a 1 enemigo.
+      «Carta Bola de nieve»: inflige daño de hielo equivalente al <color=#FFFC40>$2%</color> del Ataque a 1 enemigo.
+      «Carta Mjolnir»: inflige daño eléctrico equivalente al <color=#FFFC40>$3%</color> del Ataque a 1 enemigo.
+      «Carta Gae Bolg»: inflige daño de viento equivalente al <color=#FFFC40>$4%</color> del Ataque a 1 enemigo
+      «Carta Voz de Dios»: inflige daño de bendición equivalente al <color=#FFFC40>$5%</color> del Ataque a 1 enemigo.
+      «Carta Muerte trágica»: inflige daño de maldición equivalente al <color=#FFFC40>$6%</color> del Ataque a 1 enemigo.
+      Además, al usar cada habilidad, Elizabeth obtiene su «Elemento» correspondiente y activa los siguientes efectos:
+      Fuego: aumenta el Ataque del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$8%</color> con <color=#FFFC40>$7</color> de Ataque de Elizabeth).
+      Hielo: otorga un escudo al equipo equivalente al <color=#FFFC40>$9%</color> del Ataque de Elizabeth + <color=#FFFC40>$10</color> durante 3 turnos.
+      Eléctrico: aumenta el daño infligido por el equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$12%</color> con <color=#FFFC40>$11</color> de Ataque de Elizabeth).
+      Viento: restaura los PS del equipo equivalente al <color=#FFFC40>$13%</color> del Ataque de Elizabeth + <color=#FFFC40>$14</color>.
+      Bendición: aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$16%</color> con <color=#FFFC40>$15</color> de Ataque de Elizabeth; no se acumula con el otorgado por maldición) y restaura los PS del equipo equivalente al <color=#FFFC40>$17%</color> del Ataque de Elizabeth + <color=#FFFC40>$18</color>.
+      Maldición: aumenta el Daño Crítico del equipo durante 2 turnos según el Ataque de Elizabeth (hasta un <color=#FFFC40>$20%</color> con <color=#FFFC40>$19</color> de Ataque de Elizabeth; no se acumula con el otorgado por bendición) y otorga a todos los aliados un escudo equivalente al <color=#FFFC40>$21%</color> del Ataque de Elizabeth + <color=#FFFC40>$22</color> durante 3 turnos.
+      La probabilidad de que salga «Voz de Dios» o «Muerte trágica» es baja, pero aumenta cada vez que no salen. A más tardar en el 6to intento, Elizabeth saca con certeza una de las dos. La probabilidad vuelve a su valor original al usar una de ellas, y ambas nunca pueden salir a la vez.
+      <b><size=28><color=#C0C0C0>Inflige daño a 1 enemigo basado en el atributo de la Persona invocada.</color></size></b>
+
   
   # ==========================================
   # Wonder
   # ==========================================
-  - r: "^Deal\\s+Bless\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>([\\d\\.]+)%</color>\\s+of\\s+Attack\\.\\s+Grant\\s+all\\s+allies\\s+(\\d+)\\s+<link=\\\"s\\|111\\\"><u>Blessing</u></link>\\s+stacks\\.\\s+For\\s+each\\s+Blessing\\s+on\\s+user,\\s+increase\\s+skill\\s+damage\\s+by\\s+(\\d+)%,\\s+up\\s+to\\s+(\\d+)%\\.$"
-    t: "Inflige daño de Bendición a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque. Otorga a todos los aliados $2 acumulaciones de <link=\"s|111\"><u>Bendición</u></link>. Por cada Bendición que tenga el usuario, el daño de la habilidad aumenta en un $3%, hasta un máximo de $4%."
-
-  - r: "^Highlight：Deal\\s+Bless\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>([\\d\\.]+)%</color>\\s+of\\s+Attack\\.\\n1\\s+MORE：Deal\\s+Bless\\s+damage\\s+to\\s+1\\s+foe\\.$"
-    t: |-
-      Highlight：Inflige daño de Bendición a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque.
-      1 MÁS：Inflige daño de Bendición a 1 enemigo.
-
-  - r: "^Deal\\s+Bless\\s+damage\\s+to\\s+1\\s+foe\\s+equal\\s+to\\s+<color=#FFFC40>([\\d\\.]+)%</color>\\s+of\\s+Attack\\.\\s+Low\\s+chance\\s+to\\s+deal\\s+a\\s+Bless\\s+insta-kill\\s+effect\\s+to\\s+foes\\s+with\\s+(\\d+)%\\s+or\\s+less\\s+HP\\.\\s+Increase\\s+chance\\s+based\\s+on\\s+foe's\\s+missing\\s+HP\\.$"
-    t: |-
-      Inflige daño de Bendición a 1 enemigo equivalente al <color=#FFFC40>$1%</color> del Ataque.
-      Probabilidad baja de infligir un efecto de muerte instantánea de Bendición a enemigos con $2% o menos de PS.
-      La probabilidad aumenta según los PS que le falten al enemigo.
-
   - r: "^Increase\\s+the\\s+success\\s+rate\\s+of\\s+insta-kill\\s+skills\\s+by\\s+([\\d\\.]+)%\\.$"
     t: "Aumenta la probabilidad de éxito de las habilidades de muerte instantánea un $1%."
-
-  - r: "^Deal\\s+Physical\\s+damage\\s+to\\s+all\\s+foes\\s+equal\\s+to\\s+<color=#FFFC40>([\\d\\.]+)%</color>\\s+of\\s+Attack\\.$"
-    t: "Inflige daño físico a todos los enemigos equivalente al <color=#FFFC40>$1%</color> del Ataque."
-
-  - r: "^Deal\\s+Physical\\s+damage\\s+to\\s+1\\s+foe\\s+equal\\s+to\\s+<color=#FFFC40>([\\d\\.]+)%</color>\\s+of\\s+Attack\\.$"
-    t: "Inflige daño físico a 1 enemigo equivalente al <color=#FFFC40>$1%</color> del Ataque."
 
   - r: "Grant a shield to party equal to <color=#fffc40>([\\d.]+)%</color> of user's Attack \\+ <color=#fffc40>(\\d+)</color>\\. While shielded, increase damage by <color=#fffc40>([\\d.]+)%</color> for (\\d+) turns\\."
     t: "Otorga un escudo al grupo igual a <color=#fffc40>$1%</color> del ATQ del usuario + <color=#fffc40>$2</color>. Mientras estés protegido, aumenta el daño en <color=#fffc40>$3%</color> durante $4 turnos."
 
-  - r: "Bless dmg to 1 foe \\(<color=#fffc40>([\\d.]+)%</color> Atk\\)\\. Increase target's Highlight dmg taken <color=#fffc40>([\\d.]+)%</color> \\((\\d+) turn\\)\\."
-    t: "Daño de Bendición a 1 enemigo (<color=#fffc40>$1%</color> ATQ). Aumenta el daño de Highlight recibido por el objetivo en un <color=#fffc40>$2%</color> ($3 turno)."
-
-  - r: "Deal Bless damage to all foes equal to <color=#fffc40>([\\d.]+)%</color> of Attack\\. Low chance to deal a Bless insta-kill effect to foes with (\\d+)% or less HP\\. Increase chance based on foe's missing HP\\."
-    t: "Inflige daño de bendición a todos los enemigos igual al <color=#fffc40>$1%</color> del Ataque. Baja probabilidad de aplicar un efecto de muerte instantánea de Bendición a enemigos con el $2% o menos de PS. Aumenta la probabilidad según los PS faltantes del enemigo."
 
   - r: "Increase party's Attack by <color=#FFFC40>([\\d.]+)%</color>\\. For every (\\d+) of the user's Attack, increase allies' Attack by <color=#FFFC40>([\\d.]+)%</color> more \\(up to ([\\d.]+)%\\)\\. Lasts for (\\d+) turns\\.\\nAlso, grant Purifying Flames to the main target for (\\d+) turns\\.\\nPurifying Flames: When dealing skill damage to foes, ([\\d.]+)% chance to inflict Burn on (\\d+) random foe\\."
     t: |-
@@ -2425,11 +2426,6 @@ entradas:
       Highlight：Aumenta el daño del grupo en <color=#fffc40>$1%</color> durante $2 turnos.
       1 MÁS：Inflige daño de Fuego a $3 enemigo.
 
-  - r: "^Highlight：Deal Gun damage to (\\d+) foe equal to <color=#fffc40>([\\d\\.]+)%</color> of Attack\\.\\s*1 MORE：Deal Gun damage to (\\d+) foe\\.$"
-    t: |-
-      Highlight: Inflige daño de Arma a Distancia a $1 enemigo equivalente al <color=#fffc40>$2%</color> del Ataque.
-      1 MÁS: Inflige daño de Arma a Distancia a $3 enemigo.
-
   - r: "^Deal Gun damage to (\\d+) foe equal to <color=#FFFC40>([\\d\\.]+)%</color> of Attack\\. (\\d+)% chance to inflict Marked for (\\d+) turns\\.\\s*Marked: Decrease Defense by <color=#FFFC40>([\\d\\.]+)%</color>\\.\\s*<b><size=28><color=#024068>The firing pin strikes the bullet, igniting its gunpowder for a deadly blow that deals ailment damage\\. Increase damage when a foe has Marked\\.</color></size></b>$"
     t: |-
       Inflige daño de Arma a Distancia a $1 enemigo equivalente al <color=#FFFC40>$2%</color> del Ataque. $3% de probabilidad de infligir Marcado durante $4 turnos.
@@ -2440,11 +2436,6 @@ entradas:
     t: |-
       Inflige daño de Fuego a 1 enemigo igual al <color=#fffc40>$1%</color> del Ataque ($2 golpes) e inflige Tribulaciones Ascéticas durante $3 turnos.
       Tribulaciones Ascéticas: cada vez que se recibe 1 golpe de daño de Fuego, aumenta el daño crítico recibido un $4%. Se acumula hasta $5 veces.
-
-  - r: "^Highlight：Deal Fire damage to 1 foe equal to <color=#fffc40>([\\d\\.]+)%</color> of Attack\\.\\n1 MORE：Deal Fire damage to 1 foe\\.$"
-    t: |-
-      Highlight: Inflige daño de Fuego a 1 enemigo igual al <color=#fffc40>$1%</color> del Ataque.
-      1 MORE: Inflige daño de Fuego a 1 enemigo.
 
   - r: "^Increase Atk ([\\d.]+)%\\. When using skill on ally, gain (\\d+) Commandment\\. When allies deal skill dmg, spend (\\d+) Commandment to increase that skill's Atk ([\\d.]+)% and dmg ([\\d.]+)% \\((\\d+) turn\\)\\.$"
     t: "Aumenta el Ataque un $1%. Al usar una habilidad sobre un aliado, obtienes $2 Mandamientos. Cuando los aliados infligen daño de habilidad, consumes $3 Mandamiento para aumentar el Ataque de esa habilidad un $4% y el daño un $5% ($6 turno)."

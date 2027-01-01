@@ -54,14 +54,19 @@ entradas:
   - r: "^Synergy \\+([0-9]+)<color=(.*?)><color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color></color>\\nPreferred \\+([0-9]+)<color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color>\\n<color=(.*?)>First-Time Preferred \\+([0-9]+)</color>$"
     t: "Sinergia +$1<color=$2><color=$3>(<size=40><sprite=1></size>+$4)</color></color>\nPreferido +$5<color=$6>(<size=40><sprite=1></size>+$7)</color>\n<color=$8>Primera vez +$9</color>"
 
+  #Tanaka
+  - r: "^This present is liked by all of your accomplices\\.\\nBase Synergy \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\), with an extra \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
+    t: "Este regalo le gusta a todos tus cómplices.\nSinergia Base +$1(<size=40><sprite=1></size>+$2), con +$3(<size=40><sprite=1></size>+$4) adicional para regalos preferidos y un +$5 adicional para regalos preferidos por primera vez."
+  
+  - r: "^([^,]+) might like this present\\.\\nBase Synergy \\+([0-9]+), with an extra \\+([0-9]+) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
+    t: "A $1 le podría gustar este regalo.\nSinergia Base +$2, con un +$3 adicional por regalos preferidos y +$4 adicional para regalos preferidos por primera vez."
 
-  #En Tanaka Probar
+  - r: "^([^,]+) might like this present\\.\\nBase Synergy \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\), with an extra \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
+    t: "A $1 le podría gustar este regalo.\nSinergia Base +$2(<size=40><sprite=1></size>+$3), con un +$4(<size=40><sprite=1></size>+$5) adicional para regalos preferidos y +$6 adicional para regalos preferidos por primera vez."
 
-  - r: "^This present is liked by all of your accomplices\\.\\nBase Synergy \\+([0-9]+)<color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color>, with an extra \\+([0-9]+)<color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color> for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
-    t: "Este regalo gusta a todos tus cómplices.\nSinergia Base +$1<color=$2>(<size=40><sprite=1></size>+$3)</color>, con +$4<color=$5>(<size=40><sprite=1></size>+$6)</color> adicional para regalos preferidos y +$7 adicional para regalos preferidos por primera vez."
+  - r: "Base Synergy \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\), with an extra \\+([0-9]+)\\(<size=40><sprite=1></size>\\+([0-9]+)\\) for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
+    t: "Sinergia Base +$1(<size=40><sprite=1></size>+$2), con un +$3(<size=40><sprite=1></size>+$4) adicional para regalos preferidos y +$5 adicional para regalos preferidos por primera vez."
 
-  - r: "^(.*?) might like this present\\.\\nBase Synergy \\+([0-9]+)<color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color>, with an extra \\+([0-9]+)<color=(.*?)>\\(<size=40><sprite=1></size>\\+([0-9]+)\\)</color> for preferred gifts, and an extra \\+([0-9]+) for first-time preferred gifts\\.$"
-    t: "A $1 le puede gustar este regalo.\nSinergia Base +$2<color=$3>(<size=40><sprite=1></size>+$4)</color>, con +$5<color=$6>(<size=40><sprite=1></size>+$7)</color> adicional para regalos preferidos y +$8 adicional para regalos preferidos por primera vez."
 
 
 #Mensajes Sinergias
@@ -120,6 +125,17 @@ entradas:
 # Mayumi Hashimoto
 
   # Habilidades de Rango-----------------------------
+  - o: "Gain Synergy with <color=#FFC000>{{A}} </color>: \nIncrease rate of winning plushies from the small crane game."
+    t: "Sinergia con <color=#FFC000>{{A}}</color>: Aumenta la tasa de peluches ganados en la Máquina de Gancho pequeña."
+  - o: "<color=#FFC000>Rank 3</color>: Increase plushie win rate (medium crane game)."
+    t: "<color=#FFC000>Rango 3</color>: Aumenta la tasa de peluches ganados en la Máquina de Gancho mediana."
+  - o: "<color=#FFC000>Rank 9</color>: \nNew items added to the crane games."
+    t: "<color=#FFC000>Rango 9</color>: Nuevos objetos agregados a las Máquinas de Gancho."
+  - o: "<color=#FFC000>Rank 13</color>: Increase super-rare plushie win rate (small crane game)."
+    t: "<color=#FFC000>Rango 13</color>: Aumenta la tasa de peluches súper raros ganados en la Máquina de Gancho pequeña."
+  - o: "<color=#FFC000>Rank 17</color>: \nIncrease super-rare plushie win rate (medium crane game)."
+    t: "<color=#FFC000>Rango 17</color>: Aumenta la tasa de peluches súper raros ganados en la Máquina de Gancho mediana."
+
   # Emotes y Marcos----------------------------------
 
   # Profile--------------------------------------------------
@@ -707,7 +723,6 @@ entradas:
     t: "<color=#FFC000>Rango 20</color>: Consigue el Atuendo Escolar."
   
   # Emotes y Marcos----------------------------------
-
   # Profile--------------------------------------------------
   # History--------------------------------------------------
   # Voice--------------------------------------------------
@@ -1419,15 +1434,12 @@ entradas:
 # Kotone Montagne
 
   # Habilidades de Rango-----------------------------
-
   - o: "Love and Longing"
     t: "Amor y anhelo"
   - o: "Instantly complete tasks.\n(Up to 3 times per week.) "
     t: |-
       Completa tareas al instante.
       (Hasta 3 veces por semana.)
-
-
 
   # Emotes y Marcos----------------------------------
 
@@ -2129,11 +2141,9 @@ entradas:
       La vi hace mucho tiempo con mis padres.
       Pero... ¿que está haciendo ahí ahora?
   - o: "Oh, I see. They're doing a re-release of the\ndigital remastered version."
-    t: |-
-      Oh, ya veo. Están haciendo un relanzamiento de la versión digital remasterizada.
+    t: "Oh, ya veo. Están haciendo un relanzamiento de la versión digital remasterizada."
   - o: "Then, it's decided! I'm going to come here\nagain to watch that movie!"
-    t: |-
-      Entonces, ¡está decidido! ¡Voy a venir de nuevo aquí a ver de nuevo esa película!
+    t: "Entonces, ¡está decidido! ¡Voy a venir de nuevo aquí a ver de nuevo esa película!"
   - o: "If you're free, I'd love you to join me next\ntime, too."
     t: |-
       Si estás libre, me encantaría que vieneras conmigo
@@ -2151,6 +2161,7 @@ entradas:
     t: |-
       Manaka y yo fuimos al cine.
       Manaka se emocionó hasta las lágrimas al final.
+
   - o: "Manaka and I went to the\nmovies. Manaka was moved to\ntears at the end."
     t: |-
       Manaka y yo fuimos al cine.
@@ -2158,7 +2169,6 @@ entradas:
 
   - o: "Manaka and I went to the\nmovies. I think our eyes met\nseveral times in the dark..."
     t: "Manaka y yo fuimos al cine.\nCreo que nuestras miradas se cruzaron\nvarias veces en la oscuridad..."
-
 
   # Akihabara   -------------------------------------------------------------------------------
   - o: "Wow, I just love the interior!"
@@ -11769,6 +11779,11 @@ entradas:
   - o: "Costume Filter"
     t: "Filtro de Atuendos"
 
+  - o: "Outfit Log"
+    t: "Registro de Atuendos"
+  - o: "<color=#FFD145>Outfit Log</color>\nThe costumes that you have acquired are recorded in the Outfit Log.\nYou can earn rewards based on your Outfit Log completion progress.\nCertain limited costumes will not be recorded in the Outfit Log."
+    t: "<color=#FFD145>Registro de Atuendos</color>\nLos atuendos que has adquirido se registran en el Registro de Atuendos.\nPuedes ganar recompensas según el progreso de finalización de tu Registro de Atuendos.\nCiertos atuendos limitados no se registrarán en el Registro de Atuendos."
+
   #Menu Armario Presets
 
   - o: "Registered Outfit"
@@ -11869,6 +11884,13 @@ entradas:
     t: |-
       El tomate puede esperar hasta la próxima.
       ¡Deberías unirte a mí otra vez, {{A}}!
+
+  - o: "Let's find a bite to eat somewhere around\nShibuya. Come along, {{A}}!"
+    t: "Busquemos algo para comer en algún lugar cerca de Shibuya. ¡Vamos, {{A}}!"
+  - o: "I had beef bowls in Shibuya\nwith Shoki. They were\ndelicious with extra sauce..."
+    t: "Comí unos tazones de gyudon\nen Shibuya con Shoki.\nEstaban deliciosos con salsa extra..."
+
+
 
   # Inokashira Park   -------------------------------------------------------------------------------
   - o: "My next role is actually a character who has\na hobby of birdwatching."
@@ -12424,10 +12446,309 @@ entradas:
 
 
   # Rank 7-------------------------------------------------------------------------------
+  - o: "A fan recognized Shoki in the lobby of the movie theater and followed him for pictures. A man who was nearby got startled..."
+    t: "Una fan reconoció a Shoki en el vestíbulo del cine y lo siguió para tomar fotografías. Un hombre que estaba cerca se sobresaltó..."
 
+  - o: "Heroic Boy"
+    t: "Chico Heroico"
+  - o: "This means... the shark is traveling through everyone's pencil\ncases... It's a Pencil Case Shark!"
+    t: "Esto significa que... el tiburón está recorriendo los estuches de todos...\n¡Es un Tiburón Estuche!"
+  - o: "Strong-Willed Girl"
+    t: "Chica de Voluntad Fuerte"
+  - o: "No... It can't be... That's why the class\npresident had the most bite wounds!"
+    t: "No... No puede ser...\n¡Por eso el presidente de la clase tenía más mordeduras!"
+  - o: "Yes... His pencil case has six different pockets! Which means\nhe was attacked by six sharks!"
+    t: "Sí... ¡Su estuche tiene seis bolsillos diferentes!\n¡Lo que significa que fue atacado por seis tiburones!"
+  - o: "Wow! I thought it would be an utterly\nridiculous B-movie, but it had some\nsurprisingly exciting twists!"
+    t: "¡Guau! Pensé que sería una película de serie B absolutamente ridícula, ¡pero tuvo algunos giros sorprendentemente emocionantes!"
+  - o: "The showdown against the shark in the\ndarkened elementary school had me on the\nedge of my seat..."
+    t: "El enfrentamiento contra el tiburón en la escuela primaria a oscuras me tenía al borde de mi asiento..."
+  - o: "Hey! Aren't you Shoki Ikenami!?"
+    t: "¡Hey! ¿¡No eres Shoki Ikenami!?"
+  - o: "It is you! Whoa, you're so tall! And such a\nbaby-face! God, you're so cool!"
+    t: "¡Eres tú! ¡Vaya, eres tan alto!\n¡Y qué cara de bebé! ¡Dios, eres tan genial!"
+  - o: "Ah, let me take a photo real quick!"
+    t: "¡Ah, déjame tomar una foto muy rápido!"
+  - o: "Hey, wait!"
+    t: "¡Oye, espera!"
+  - o: "What do you think you're doing? You should\nget permission before someone's photo..."
+    t: "¿Qué crees que estás haciendo? Deberías obtener permiso antes de tomarle foto a alguien..."
+  - o: "Man with Long Bangs"
+    t: "Hombre con Flequillo Largo"
+  - o: "N-No... photos..."
+    t: "N-no... fotos..."
+  - o: "Hey...! A-Are you okay?"
+    t: "¡Ey...! ¿E-estás bien?"
+  - o: "Huh? What's with that guy? Weirdo."
+    t: "¿Eh? ¿Qué pasa con ese tipo? Bicho raro."
+  - o: "You're being a nuisance! Some people don't\nlike having their photo taken!"
+    t: "¡Estás siendo una molestia! ¡A algunas personas no les gusta que les tomen fotos!"
+  - o: "Whaaat? But you're Shoki Ikenami. I just\nwanted a picture with you."
+    t: "¿Quuué? Pero eres Shoki Ikenami.\nSólo quería una foto contigo."
+  - o: "How about it? Just a quick pic! Me and you!"
+    t: "¿Qué tal? ¡Solo una foto rápida! ¡Tú y yo!"
+  - o: "Sorry, {{A}}! Could you go check on that\nman real quick?"
+    t: "¡Lo siento, {{A}}! ¿Podrías ir a ver a ese hombre rápidamente?"
+  - o: "Fine then, we can take a picture together.\nBut please delete the one with the other\nperson in it..."
+    t: "Bien, podemos tomarnos una foto juntos.\nPero por favor borra el que tiene a la otra persona en él..."
+  - o: "Terribly sorry, {{A}}!"
+    t: "¡Lo siento mucho, {{A}}!"
+  - o: "I'm extremely sorry about that. Are you\nfeeling okay?"
+    t: "Lo siento mucho por eso. ¿Te sientes bien?"
+  - o: "Oh... Yeah, I'm sorry if I startled you too.\nI'm fine now."
+    t: "Oh... Sí, lo siento si te asusté a ti también.\nEstoy bien ahora."
+  - o: "I'm just... not very good with photos."
+    t: "Es que... no soy muy bueno con las fotos."
+  - o: "I really am sorry. I made sure she deleted\nit."
+    t: "Realmente lo siento. Me aseguré de que ella la borrara."
+  - o: "Really...? That's good, then."
+    t: "¿De verdad...? Entonces está bien."
+  - o: "It, uh... must be tough. Being famous, and\nall."
+    t: "Esto, eh... debe ser duro. Ser famoso y todo eso."
+  - o: "Oh? Ah, well, I wouldn't say I'm all that\nfamous, but I am an actor... My name is Shoki\nIkenami."
+    t: "¿Oh? Ah, bueno, no diría que soy tan famoso, pero soy actor... Mi nombre es Shoki Ikenami."
+  - o: "Shoki... Ikenami-san... Sorry, I'm not up to\ndate on celebrities..."
+    t: "Shoki... Ikenami-san... Lo siento, no estoy actualizado sobre celebridades..."
+  - o: "Haha, don't worry about it. I'm really nobody\nspecial yet."
+    t: "Jaja, no te preocupes por eso.\nRealmente no soy nadie especial todavía."
+  - o: "But still... Someone just ran up and took\nyour picture like that..."
+    t: "Pero aun así... Alguien corrió y te tomó una foto..."
+  - o: "It can't be easy being famous... I could\nnever deal with that..."
+    t: "No puede ser fácil ser famoso...\nNunca podría lidiar con eso..."
+  - o: "It certainly startled me. And I'm really\nsorry for all the trouble."
+    t: "Ciertamente me sorprendió. Y realmente lamento todos los problemas."
+  - o: "No, you really don't have to worry. I'm okay\nnow, so I'll be going home."
+    t: "No, realmente no tienes que preocuparte.\nYa estoy bien, así que me iré a casa."
+  - o: "Well then, excuse me."
+    t: "Pues bien, discúlpeme."
+  - o: "Sorry to you too, {{A}}. I also made sure\nthat she deleted any photos of you as well."
+    t: "Lo siento por ti también, {{A}}. También me aseguré de que ella borrara todas las fotos tuyas."
+  
+  #C1
+  - o: "Really? Thank you."
+    t: "¿De verdad? Gracias."
+  - o: "But today's been quite exhausting. I ended up\ncausing trouble for a complete stranger..."
+    t: "Pero hoy ha sido bastante agotador. Terminé causándole problemas a un completo desconocido..."
+
+  #C2
+  - o: "I wanted a picture with you."
+    t: "Quería una foto contigo."
+  - o: "Haha, then we can take a proper one, instead\nof some unflattering candid."
+    t: "Jaja, entonces podemos tomarnos una como es debido, en lugar de una foto espontánea en la que no salimos favorecidos."
+  - o: "You know, you can take a photo with me just\nabout any time you want."
+    t: "Sabes, puedes tomarte una foto conmigo cuando quieras."
+
+  #C3
+  - o: "It's hard being popular."
+    t: "Es difícil ser popular."
+  - o: "Popular, huh... I suppose this will only\nhappen more often, the more popular I get."
+    t: "Popular, eh... Supongo que esto sólo sucederá más a menudo, cuanto más popular me vuelva."
+  
+  - o: "...Maybe the life of an actor really is too\nmuch for me to handle."
+    t: "...Tal vez la vida de un actor es realmente demasiado para mí."
+  - o: "Ah, sorry! There's no need to give me that\nlook."
+    t: "Ah, ¡lo siento! No es necesario que me mires así."
+  - o: "You really helped me out by coming along\ntoday."
+    t: "Realmente me ayudaste al venir hoy."
+  - o: "Now, let's go find something to eat!"
+    t: "¡Ahora vamos a buscar algo para comer!"
+  - o: "Shoki and I ate dinner and\ndiscussed our thoughts on the\nmovie, then headed home..."
+    t: "Shoki y yo cenamos, discutimos\nnuestros pensamientos sobre la película\ny luego nos fuímos a casa..."
 
 
   # Rank 9-------------------------------------------------------------------------------
+  - o: "While talking to Shoki after the movie, we saw the man who got caught in the camera incident from before. Shoki approached him to apologize..."
+    t: "Mientras hablaba con Shoki después de la película, vimos al hombre que quedó atrapado en el incidente de la cámara de antes. Shoki se acercó a él para disculparse..."
+
+  - o: "No... We defeated every pencil case shark... We even got rid of\nevery pencil case in the whole city..."
+    t: "No... Derrotamos a todos los tiburones de los estuches...\nIncluso nos deshicimos de todos los estuches de toda la ciudad..."
+  - o: "Student on Lunch Duty"
+    t: "Estudiante a Cargo del Almuerzo"
+  - o: "EEEEEEK! My forehead... Something pinched my forehead!"
+    t: "¡EEEEEEK! Mi frente... ¡Algo me pellizcó la frente!"
+  - o: "Now it's crabs!? Crabs that only live inside\nschool lunch duty hair nets!?"
+    t: "¿¡Ahora son cangrejos!? ¿¡Cangrejos que solo viven dentro\nde las redecillas para el cabello de los encargados del almuerzo escolar!?"
+  - o: "That was actually rather scary... I'm going\nto be thinking of that the next time I'm on\nlunch duty..."
+    t: "En realidad, eso fue bastante aterrador... Voy a pensar en eso la próxima vez que esté en la hora del almuerzo..."
+  - o: "Um, sorry again for the other day! How have\nyou been holding up?"
+    t: "¡Perdón de nuevo por lo del otro día!\n¿Cómo lo has estado llevando?"
+  - o: "Oh, you're... Shoki Ikenami-san, wasn't it?"
+    t: "Oh, eres... Shoki Ikenami-san, ¿cierto?"
+  - o: "Ah, you remember me. I'm honored."
+    t: "Ah, te acuerdas de mí. Me siento honrado."
+  - o: "Rui"
+    t: "Rui"
+  - o: "I, um... Well... You can call me... \n<color=#FF423F>Rui</color>."
+    t: "Yo, um... Bueno... Puedes llamarme... <color=#FF423F>Rui</color>."
+  - o: "Rui-san, then. It's a pleasure to meet you.\nThis is my friend, {{A}}."
+    t: "Entonces Rui-san. Es un placer conocerte.\nEste es mi amigo, {{A}}."
+  - o: "I really feel bad about what happened the\nother day. Afterwards, I even made a post on\nmy public account..."
+    t: "Realmente me siento mal por lo que pasó el otro día. Después, incluso hice una publicación en mi cuenta pública..."
+  - o: "I reminded everyone that taking photos\nwithout permission, especially including\nother people, is prohibited..."
+    t: "Les recordé a todos que está prohibido tomar fotografías sin permiso, especialmente incluyendo a otras personas..."
+  - o: "I hope that will prevent any similar\nincidents. I really am sorry about what\nhappened."
+    t: "Espero que esto evite incidentes similares.\nRealmente lamento lo que pasó."
+  - o: "It's fine. It wasn't your fault. I just got\nstartled, that's all..."
+    t: "Está bien. No fue tu culpa.\nMe sobresalté, eso es todo..."
+  - o: "But still, I'm surprised to run into you\nagain here..."
+    t: "Pero aún así, me sorprende volver a encontrarme contigo aquí..."
+  - o: "By any chance, are you... a fellow cinephile?"
+    t: "Por casualidad, ¿eres... un compañero cinéfilo?"
+  - o: "This place shows plenty of classic or niche\nfilms, so I come by quite often."
+    t: "Este lugar muestra muchas películas clásicas o de nicho, por lo que vengo con bastante frecuencia."
+  - o: "Ah... Well, not really..."
+    t: "Ah... Bueno, en realidad no..."
+  - o: "But those crabs were really scary, weren't\nthey? Pencil Case Shark was quite good too..."
+    t: "Pero esos cangrejos daban mucho miedo, ¿no?\nTiburón de Estuche también era bastante bueno..."
+  - o: "Oh, um... Sorry! I really wasn't paying that\nmuch attention..."
+    t: "Oh, um... ¡Lo siento! Realmente no estaba prestando mucha atención..."
+  - o: "I... I really just come to this theater to\npass some time..."
+    t: "Yo... realmente sólo vengo a este teatro para pasar el rato..."
+  - o: "I mean, there's no limit on entry here, so\nyou can stay as long as you want."
+    t: "Quiero decir, aquí no hay límite de entrada, así que puedes quedarte todo el tiempo que quieras."
+  - o: "So I just zone out, and don't really remember\nthe movies at all..."
+    t: "Así que simplemente me distraigo y realmente no recuerdo las películas en absoluto..."
+  - o: "S-Sorry. That must sound really rude to\nsomeone who loves movies so much..."
+    t: "L-lo siento. Eso debe sonar muy grosero para alguien que ama tanto las películas..."
+  - o: "Ah, no, it's fine. Everyone has their own way\nof spending their time!"
+    t: "Ah, no, está bien. ¡Cada uno tiene su propia manera de pasar el tiempo!"
+  - o: "But it's a shame... That movie was quite\nentertaining."
+    t: "Pero es una pena...\nEsa película fue bastante entretenida."
+  - o: "Oh, was it...?"
+    t: "Ah, ¿lo fue...?"
+  - o: "It certainly was! Ah, it's the continuation\nof Pencil Case Shark, which was just\nplaying..."
+    t: "¡Ciertamente lo fue! Ah, es la continuación de Tiburón de Estuche, que recién estaba proyectándose..."
+  - o: "Shoki launched into an\nimpassioned retelling of the\nmovie..."
+    t: "Shoki se lanzó una\napasionada narración\nde la película..."
+  - o: "...Then, when they enter the classroom...\nThere's the school bully, covered in blood!"
+    t: "...Entonces, cuando entran al salón de clases...\n¡Ahí está el matón de la escuela, cubierto de sangre!"
+  - o: "\"WH-WHAAAAT! What happened, Yamada!? Your\nhead is bleeding...!\""
+    t: "\"¡QU-QUUUUÉ! ¿¡Qué pasó, Yamada!?\n¡Tu cabeza está sangrando...!\""
+  - o: "It's an incredibly detailed\nreenactment..."
+    t: "Es una recreación\nincreíblemente detallada..."
+  - o: "Passersby are stopping to\nwatch..."
+    t: "Los transeúntes\nse detienen a mirar..."
+  - o: "Then, the hero... Oh, uh, I guess saying any\nmore would be a spoiler..."
+    t: "Entonces, el héroe...\nOh, uh, supongo que decir más sería un spoiler..."
+  - o: "Heh..."
+    t: "Je..."
+  - o: "You already went on for quite a while, but...\nit really does sound like a good movie."
+    t: "Ya estuviste bastante tiempo, pero...\nRealmente suena como una buena película."
+  - o: "I feel like I should go watch it again..."
+    t: "Siento que debería volver a verla..."
+  - o: "Yes, of course! Although I already told you\nhalf of what happens..."
+    t: "¡Sí, claro! Aunque ya te conté la mitad de lo que pasa..."
+  - o: "But hearing me describe it is nothing\ncompared to seeing the movie itself!"
+    t: "¡Pero oírme describirlo no es nada comparado con ver la película en sí!"
+  - o: "No, your retelling was amazing. You really\nare an actor. I felt like I was watching the\nreal thing."
+    t: "No, tu resumen fue increíble. Realmente eres un actor. Sentí que estaba viendo la de verdad."
+  - o: "Ah, r-really? I feel a bit self-conscious\nnow..."
+    t: "Ah, ¿e-en serio?\nMe siento un poco avergonzado ahora..."
+  - o: "Shoki Ikenami-kun... Your parents were both\nactors too... Is that right?"
+    t: "Shoki Ikenami-kun... Tus padres también eran actores... ¿Es correcto?"
+  - o: "Oh, uh... Yes, they were..."
+    t: "Oh, uh... Sí, eran..."
+  - o: "After we talked the other day, I looked you\nup..."
+    t: "Después de que hablamos el otro día, te busqué..."
+  - o: "It must have been hard... Your family falling\napart after your mother's affair..."
+    t: "Debe haber sido duro... Tu familia se desmoronó después de la aventura de tu madre..."
+  - o: "After all of that, you still chose to follow\nin your parents' footsteps... You seem like a\nvery strong person."
+    t: "Después de todo eso, todavía elegiste seguir los pasos de tus padres... Pareces una persona muy fuerte."
+  - o: "That article was nothing but lies! My mother\nwas never unfaithful!"
+    t: "¡Ese artículo no era más que mentiras!\n¡Mi madre nunca fue infiel!"
+  - o: "That old version of the story is still\nfloating around online, even though they\nalready posted corrections...!"
+    t: "¡Esa versión antigua de la historia todavía está por ahí en línea, a pesar de que ya publicaron correcciones...!"
+  - o: "Yes, the person who wrote that article bore a\npersonal grudge against my parents..."
+    t: "Sí, la persona que escribió ese artículo guardaba rencor personal contra mis padres..."
+  - o: "Is that so... That's terrible. But..."
+    t: "¿Es así? Eso es terrible. Pero..."
+  - o: "Didn't you hate it? Having someone spread\nthose awful lies about your family?"
+    t: "¿No lo odiaste? ¿Que alguien difunda esas horribles mentiras sobre tu familia?"
+  - o: "You were just a child then, right? Didn't you\nresent your parents for putting you through\nthat...?"
+    t: "Entonces eras sólo un niño, ¿verdad? ¿No estabas resentido con tus padres por hacerte pasar por eso...?"
+  - o: "What...!?"
+    t: "¿¡Qué...!?"
+  
+  #C1
+  - o: "Shoki loves his parents."
+    t: "Shoki ama a sus padres."
+  - o: "That's right. My parents are very dear to me,\nbut..."
+    t: "Así es. Mis padres son muy queridos para mí, pero..."
+  - o: "...why did you have to say it in such an\nembarrassing way, {{A}}!?"
+    t: "...¿¡Por qué tuviste que decirlo de una manera tan vergonzosa, {{A}}!?"
+  - o: "Still, it's like he said. I have nothing but\nrespect for my parents."
+    t: "Aún así, es como él dijo. No tengo nada más que respeto por mis padres."
+
+  #C2
+  - o: "His family can get through anything."
+    t: "Su familia puede superar cualquier cosa."
+  - o: "Yes, it's true, I faced a lot of hardship as\na child..."
+    t: "Sí, es verdad, pasé por muchas dificultades cuando era niño..."
+  - o: "...but my parents always put me first, and\nthe three of us managed to find the life we\nhave now."
+    t: "...pero mis padres siempre me pusieron a mí primero y los tres logramos encontrar la vida que tenemos ahora."
+  - o: "I have nothing but respect for my parents,\nand I could never hate them."
+    t: "No tengo nada más que respeto por mis padres y nunca podría odiarlos."
+
+  #C3
+  - o: "It's none of your concern."
+    t: "No es de tu incumbencia."
+  - o: "I've gotten used to people talking to me\nafter seeing that article, but..."
+    t: "Me he acostumbrado a que la gente me hable después de ver ese artículo, pero..."
+  - o: "I don't resent my parents at all. I've had\nnothing but respect for them, now and always."
+    t: "No resiento a mis padres en absoluto. No he tenido más que respeto por ellos, ahora y siempre."
+
+  - o: "It makes sense. If the article was false,\nthen your parents had nothing to do with\nit..."
+    t: "Tiene sentido. Si el artículo era falso, entonces tus padres no tuvieron nada que ver con eso..."
+  - o: "Me, on the other hand... My older brother was\nas bad as everyone said..."
+    t: "Yo en cambio... Mi hermano mayor era tan malo como todos decían..."
+  - o: "Yeah... My brother was a criminal... Or maybe\nhe was actually the victim. Hard to say."
+    t: "Sí... Mi hermano era un criminal... O tal vez en realidad fue la víctima. Es difícil de decir."
+  - o: "He's dead now, but it turns out he did some\nawful things behind the scenes."
+    t: "Ahora está muerto, pero resulta que hizo cosas horribles detrás de escena."
+  - o: "Because of that, my family's been getting\nhounded by the press, even though we never\ndid anything."
+    t: "Por eso, mi familia ha sido perseguida por la prensa, aunque nunca hicimos nada."
+  - o: "I-Is that so..."
+    t: "¿E-es eso así...?"
+  - o: "I constantly feel like I'm being watched, so\nI haven't been able to go to classes or my\npart-time job..."
+    t: "Constantemente siento que me están observando, por eso no he podido ir a clases ni a mi trabajo de medio tiempo..."
+  - o: "Even if I'm sitting at home or a manga café,\nI just have all these awful thoughts."
+    t: "Incluso si estoy sentado en casa o en un manga café, tengo todos esos pensamientos horribles."
+  - o: "So this place is perfect for me."
+    t: "Entonces este lugar es perfecto para mí."
+  - o: "It's not too loud, I can just stare at the\nscreen, and the hours fly by..."
+    t: "No hay demasiado ruido, puedo simplemente mirar la pantalla y las horas pasan volando..."
+  - o: "Rui-san..."
+    t: "Rui-san..."
+  - o: "Sorry, I know how it sounds. But..."
+    t: "Lo siento, sé cómo suena. Pero..."
+  - o: "I know it's none of my concern, but try to\nstay out of trouble. Fame can be a curse..."
+    t: "Sé que no es de mi incumbencia, pero trata de no meterte en problemas. La fama puede ser una maldición..."
+  
+  #C1
+  - o: "Hm? Ah, yeah... I'm fine. But hearing about\nRui-san's situation caught me off guard."
+    t: "¿Mmm? Ah, sí... estoy bien. Pero escuchar sobre la situación de Rui-san me tomó por sorpresa."
+  
+  #C2
+  - o: "That was quite a shock."
+    t: "Eso fue un gran shock."
+  - o: "Yes, Rui-san's situation..."
+    t: "Sí, la situación de Rui-san..."
+  
+  - o: "That's something neither of us ever could\nhave imagined... It sounds simply terrible..."
+    t: "Es algo que ninguno de nosotros podría haber imaginado... Suena simplemente terrible..."
+  - o: "And that's why he comes to the movie theater\nsimply to let the hours pass by."
+    t: "Y por eso viene al cine, simplemente para dejar pasar las horas."
+  - o: "Oh, and I appreciate you standing up for me,\nas well."
+    t: "Ah, y también aprecio que me defendieras."
+  - o: "It meant a lot to hear you say that."
+    t: "Significó mucho oírte decir eso."
+  - o: "It was such a good movie, but now the\natmosphere has gotten quite heavy..."
+    t: "Era una película muy buena, pero ahora el ambiente se ha vuelto bastante pesado..."
+  - o: "Let's have some fun before we go home!\nPerhaps stop by the arcade?"
+    t: "¡Divirtámonos un poco antes de irnos a casa!\n¿Y si vamos al arcade?"
+  - o: "Shoki and I had fun at the\narcade together, then parted\nways..."
+    t: "Shoki y yo nos divertimos\njuntos en el arcade,\nluego nos separamos..."
+  
 
 
 
@@ -12455,9 +12776,163 @@ entradas:
 
 
 #Mio Natsukawa
+  - o: "Shion Wakayama"
+    t: "Shion Wakayama"
 
   #Habilidades de Rango-----------------------------
+  - o: "Shady Commodities"
+    t: "Negocios Turbios"
+  - o: "Unlock the use of Shady Commodities.\nUnlock the ability to purchase products from Shibuya using Shady Commodities."
+    t: "Desbloquea el uso de Negocios Turbios. Desbloquea la capacidad de comprar productos en Shibuya usando Negocios Turbios."
+
+  - o: "Zoshigaya Anywhere"
+    t: "Zoshigaya a Domicilio"
+  - o: "Unlock the ability to purchase products from Zoshigaya using Shady Commodities."
+    t: "Desbloquea la habilidad de comprar productos de Zoshigaya usando Negocios Turbios."
+
+  - o: "Yongen-Jaya Anywhere"
+    t: "Yongen-Jaya a Domicilio"
+  - o: "Unlock the ability to purchase products from Yongenjaya using Shady Commodities."
+    t: "Desbloquea la habilidad de comprar productos de Yongen-Jaya usando Negocios Turbios."
+
+  - o: "Kichijoji Anywhere"
+    t: "Kichijoji a Domicilio"
+  - o: "Unlock the ability to purchase products from Kichijoji using Shady Commodities."
+    t: "Desbloquea la habilidad de comprar productos de Kichijoji usando Negocios Turbios."
+
+  - o: "Shinjuku Anywhere"
+    t: "Shinjuku a Domicilio"
+  - o: "Unlock the ability to purchase products from Shinjuku using Shady Commodities."
+    t: "Desbloquea la habilidad de comprar productos de Shinjuku usando Negocios Turbios."
+
+  - o: "Akihabara Anywhere"
+    t: "Akihabara a Domicilio"
+  - o: "Unlock the ability to purchase products from Akihabara using Shady Commodities."
+    t: "Desbloquea la capacidad de comprar productos de Akihabara usando Negocios Turbios."
+
+  - o: "Gain Synergy with <color=#FFC000>Mio Natsukawa</color>: Unlock the use of Shady Commodities.\nUnlock the ability to purchase products from Shibuya using Shady Commodities."
+    t: "Sinergia con <color=#FFC000>Mio Natsukawa</color>: Desbloquea el uso de Negocios Turbios. Desbloquea la capacidad de comprar productos de Shibuya usando Negocios Turbios."
+  - o: "<color=#FFC000>Rank 5</color>: Unlock the ability to purchase products from Zoshigaya using Shady Commodities."
+    t: "<color=#FFC000>Rango 5</color>: Desbloquea la habilidad de comprar productos de Zoshigaya usando Negocios Turbios."
+  - o: "<color=#FFC000>Rank 7</color>: Unlock the ability to purchase products from Yongenjaya using Shady Commodities."
+    t: "<color=#FFC000>Rango 7</color>: Desbloquea la capacidad de comprar productos de Yongenjaya usando Negocios Turbios."
+  - o: "<color=#FFC000>Rank 11</color>: Unlock the ability to purchase products from Kichijoji using Shady Commodities."
+    t: "<color=#FFC000>Rango 11</color>: Desbloquea la habilidad de comprar productos de Kichijoji usando Negocios Turbios."
+  - o: "<color=#FFC000>Rank 13</color>: Unlock the ability to purchase products from Shinjuku using Shady Commodities."
+    t: "<color=#FFC000>Rango 13</color>: Desbloquea la capacidad de comprar productos de Shinjuku usando Negocios Turbios."
+  - o: "<color=#FFC000>Rank 17</color>: Unlock the ability to purchase products from Akihabara using Shady Commodities."
+    t: "<color=#FFC000>Rango 17</color>: Desbloquea la habilidad de comprar productos de Akihabara usando Negocios Turbios."
+
+  #Negocios Turbios
+  - o: "Heheheh... Welcome to the alluring world of Shady Commodities!"
+    t: "Jejejeje... ¡Bienvenido al seductor mundo de Negocios Turbios!"
+  - o: "Care to peruse the super rare goods we have for you today?"
+    t: "¿Te interesa revisar los productos súper raros que tenemos para ti hoy?"
+  - o: "Welcome! This is Shady Commodities!"
+    t: "¡Bienvenido! Esto es Negocios Turbios."
+  - o: "Hello! This is Shady Commodities Tanaka!\nI repeat, I'm Shady Commodities\nTanakaaa!"
+    t: "¡Hola! ¡Aquí Tanaka, de Negocios Turbios! ¡Repito, soy Tanakaaa, de Negocios Turbiooos!"
+  - o: "You've opened the door to possibilities that normal people can only dream of!"
+    t: "¡Has abierto la puerta a posibilidades con las que la gente normal solo puede soñar!"
+  - o: "Curious about something? You've got access! Want something? You've got access!"
+    t: "¿Curioso por algo? ¡Tienes acceso! ¿Quieres algo? ¡Tienes acceso!"
+  - o: "Buy items with complete anonymity!"
+    t: "¡Compra artículos con total anonimato!"
+  - o: "Forget any silly doubts or skepticism you\nmight have, and enjoy shopping!"
+    t: "Olvida cualquier duda o escepticismo tonto que puedas tener, ¡y disfruta comprando!"
+
+
+  - o: "Sale"
+    t: "Venta"
+  - o: "Gifts"
+    t: "Regalos"
+  - o: "Ingredients"
+    t: "Ingredientes"
+  - o: "Flowers"
+    t: "Flores"
+  - o: "Books"
+    t: "Libros"
+  - o: "Materials"
+    t: "Materiales"
+  - o: "Outfits"
+    t: "Atuendos"
+    
+  - o: "Limit: "
+    t: "Límite:"
+  - o: "No purchase limit"
+    t: "Sin límite de compra"
+  - o: "Shipping from: Shady Commodities"
+    t: "Envío desde: Negocios Turbios"
+
+
+  - o: "Shipping location: Shibuya-Taiheido Bookstore"
+    t: "Lugar de envío: Shibuya-Librería Taiheido"
+  - o: "Shipping location: Shibuya-Triple Seven"
+    t: "Lugar de envío: Shibuya-Triple Seven"
+  - o: "Shipping location: Shibuya-Rafflesia"
+    t: "Lugar de envío: Shibuya-Rafflesia"
+  - o: "Shipping location: Shibuya-Lovely Melody"
+    t: "Lugar de envío: Shibuya-Melodía Encantadora"
+  - o: "Shipping location: Shibuya-High Sense"
+    t: "Lugar de envío: Shibuya-High Sense"
+  - o: "Shipping location: Shibuya-Rocinante"
+    t: "Lugar de envío: Shibuya-Rocinante"
+  - o: "Shipping location: Shibuya-Taisho Store"
+    t: "Lugar de envío: Shibuya-Tienda Taisho"
+  - o: "Shipping location: Shibuya-Tsurukame Diamond"
+    t: "Lugar de envío: Shibuya-Tsurukame Diamond"
+  - o: "Shipping location: Shibuya-The Body Store"
+    t: "Lugar de envío: Shibuya-The Body Store"
+
+  - o: "Shipping location: Kichijoji-Stationery Store"
+    t: "Lugar de envío: Kichijoji-Papelería"
+  - o: "Shipping location: Kichijoji-Crystal Healing"
+    t: "Lugar de envío: Kichijoji-Cristal Curativo"
+
+  - o: "Shipping location: Shinjuku-Triple Seven"
+    t: "Lugar de envío: Shinjuku-Triple Seven"
+  - o: "Shipping location: Shinjuku-Kyouryuu Jewelry"
+    t: "Lugar de envío: Shinjuku-Joyería Kyouryuu"
+  - o: "Shipping location: Shinjuku-Flower Shop Sukebe"
+    t: "Lugar de envío: Shinjuku-Floristería Sukebe"
+
+  - o: "Shipping location: Akihabara-Tokobushiya"
+    t: "Lugar de envío: Akihabara-Tokobushiya"
+  - o: "Shipping location: Akihabara-Super Baron"
+    t: "Lugar de envío: Akihabara-Super Baron"
+  - o: "Shipping location: Akihabara-Akindo"
+    t: "Lugar de envío: Akihabara-Akindo"
+
+  - o: "Shipping location: Yongen-Jaya-Super Muramasa"
+    t: "Lugar de envío: Yongen-Jaya-Super Muramasa"
+    
+  - o: "Shipping location: {{A}}-{{B}} Mart"
+    t: "Lugar de envío: {{A}}-Mercado de {{B}}"
+
+  - o: "Shipping location: Shibuya-Aohige"
+    t: "Lugar de envío: Shibuya-Aohige"
+  - o: "Shipping location: Shibuya-37 Degrees Celsius"
+    t: "Lugar de envío: Shibuya-37 Degrees Celsius"
+
+
   #Emotes y Marcos----------------------------------
+  - o: "Smell what?"
+    t: "¿Oler qué?"
+  - o: "Water on!"
+    t: "¡Agua abierta!"
+  - o: "Conflicted Hearts"
+    t: "Corazones en Conflicto"
+  - o: "It's a promise!"
+    t: "¡Es una promesa!"
+  - o: "There, there."
+    t: "Ahí, ahí."
+  - o: "Watch your spending!"
+    t: "¡Cuida tus gastos!"
+  - o: "Fighter of Flames"
+    t: "Combatiente de Llamas"
+  - o: "Heart's Undying Embers"
+    t: "Brasas Imperecederas del Corazón"
+
 
   #Profile--------------------------------------------------
   #History--------------------------------------------------
@@ -12490,6 +12965,9 @@ entradas:
 
   - o: "Natsukawa and I went to\nCentral Street. She seemed\ncurious about the sports gym."
     t: "Natsukawa y yo fuimos a la\nCalle Central. Parecía sentir\ncuriosidad por el gimnasio."
+
+  - o: "Natsukawa and I went to\nCentral Street. We bought emergency\nsupplies at the discount store..."
+    t: "Natsukawa y yo fuimos a la\nCalle Central. Compramos suministros\nde emergencia en la tienda de descuento..."
 
   #yongen-yaga   -------------------------------------------------------------------------------
   #motomachi   -------------------------------------------------------------------------------

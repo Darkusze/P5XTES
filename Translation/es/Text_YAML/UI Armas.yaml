@@ -149,7 +149,6 @@ entradas:
   - r: "^When attacking a foe with Evil Eye, increase Atk by ([\\d\\.]+)%\\.$"
     t: "Al atacar a un enemigo con Mal de Ojo, el ATQ aumenta un $1%."
 
-
   - o: "Ice Age Shard"
     t: "Fragmento de Edad de Hielo"
   - o: "A special crystal used to forge Ice Age."
@@ -777,7 +776,11 @@ entradas:
 
   - r: "Decrease damage taken from <link=(.+?)><u>Frozen</u></link> foes by <color=#2899FF>([\\d.]+)%</color>\\."
     t: "Reduce el daño recibido de enemigos <link=$1><u>Congelados</u></link> en un <color=#2899FF>$2%</color>."
-
+  
+  - o: "[Arm of the Soul]"
+    t: "[Brazo del Alma]"
+  - o: "Arm of the Soul"
+    t: "Brazo del Alma"
 
   - o: "[Arm of the Soul]"
     t: "[Brazo del Alma]"

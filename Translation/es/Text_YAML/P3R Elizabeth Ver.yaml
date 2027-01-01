@@ -3612,20 +3612,9 @@ entradas:
     t: "La oferta termina el $1"
 
     ## Evento Aniversario 1.5
-
-  - o: "You do not have enough Special Exchange Ticket 2 to purchase this product."
-    t: "No tienes suficientes Boleto de Intercambio Especial 2 para comprar este producto."
-  - o: "Special Exchange Ticket 2\nObtainable from 1.5 Year Anniversary Present. Can be exchanged for various items at the Exchange Shop."
-    t: "Boleto de Intercambio Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
-  - o: "Special Invitation Ticket 2\nObtainable from 1.5 Year Anniversary Present. Can be exchanged for various items at the Exchange Shop."
-    t: "Boleto de Invitación Especial 2\nSe obtiene en el Regalo del 1.5 Aniversario. Se puede canjear por diversos objetos en la Tienda de intercambio."
   - o: "Celebratory Popper\nParticipate in an event."
     t: "Lanzaconfetis de celebración\nParticipa en un evento."
 
-  - o: "Special Exchange Ticket 2"
-    t: "Boleto de Canje Especial 2"
-  - o: "Special Invitation Ticket 2"
-    t: "Boleto de Invitación Especial 2"
 
 
   # --- Misiones de Inicio de Sesión ---
@@ -3637,9 +3626,9 @@ entradas:
 
   # --- Misiones de Tareas ---
   - r: '^Complete a task\.? (\(.*\))$'
-    t: "Completa una tarea $1"
+    t: "Completa un encargo $1"
   - r: '^Complete (\d+) tasks\.? (\(.*\))$'
-    t: "Completa $1 tareas $2"
+    t: "Completa $1 encargos $2"
 
   # --- Misiones de estamina y Puntos de Acción ---
   - r: '^Use ([\d,]+) stamina\.? (\(.*\))$'
