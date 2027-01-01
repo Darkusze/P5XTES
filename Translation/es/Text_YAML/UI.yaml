@@ -115,8 +115,8 @@ entradas:
   - r: "^Unlocked\\s+after\\s+(\\d+)\\s+m\\.\\s*$"
     t: "Desbloqueado tras $1 m."
 
-  - r: "^Time\\s+Left:\\s+(\\d+)\\s+d\\s+(\\d+)\\s+h\\s+(\\d+)\\s+min\\s*$"
-    t: "Tiempo restante: $1 d $2 h $3 min"
+  - r: "^Time\\s*Left:\\s*(.+)$"
+    t: "Tiempo restante: $1"
 
   - r: "^Claim\\s+until:\\s+(\\d{4}-\\d{1,2}-\\d{1,2})\\s*$"
     t: "Reclamar hasta: $1"
@@ -1489,13 +1489,13 @@ entradas:
     t: |-
       © Perfect World adaptado de Persona 5 © ATLUS. © SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.4
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.5
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^©Perfect World Adapted from Persona5 ©ATLUS\\. ©SEGA\\.\\nSpecial Thanks: Fontworks Inc\\. and SHOWASHOTAI Co\\., Ltd\\.\\nClient Version: ([\\d.]+) Game Version: ([\\d.]+) Resource No\\.: (.*)\\s*$"
     t: |-
       ©Perfect World Adaptado de Persona5 ©ATLUS. ©SEGA.
       Agradecimientos especiales: Fontworks Inc. y SHOWASHOTAI Co., Ltd.
-      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.4
+      Traducción al Español por Shinoesp Versión del P5XTES: 3.1.5
       Versión del cliente: $1 Versión del juego: $2 Nº de recurso: $3
   - r: "^Fusion\\s+will\\s+produce\\s+(\\d+)\\s+<color=#FF423F>(.+?)'s\\s+Seal</color>\\.\\s*\\s*$"
     t: "La fusión producirá $1 <color=#FF423F>Sello de $2</color>."
@@ -2559,6 +2559,12 @@ entradas:
   - o: "You cannot save a party formation that includes any <color=#FFF000>Trial</color> or <color=#FFF000>Assist</color> Phantom Thieves."
     t: "No puedes guardar una formación de equipo que incluya Ladrones Fantasma <color=#FFF000>de Prueba</color> o <color=#FFF000>de Asistencia</color>."
 
+  - o: "You do not have enough Tycoon Point to purchase this product."
+    t: "No tienes suficientes Puntos Tycoon para comprar este producto."
+
+  - o: "Press to close"
+    t: "Presiona para cerrar"
+
   # ==========================================
   # Categoría
   # ==========================================
@@ -3218,6 +3224,17 @@ entradas:
     t: "Recompensa de Wonder-llosa Navidad"
   - o: "On Dec 30, 2026, you had some unclaimed rewards from Wonder-ful Christmastime. They have been delivered directly to you via this message."
     t: "El 30 de diciembre de 2026, tenías algunas recompensas sin reclamar de la Wonder-llosa Navidad. Te las enviamos directamente con este mensaje."
+
+  - r: "^New Year's Presents: Day (\\d+)$"
+    t: "Regalos de Año Nuevo: Día $1"
+  - o: "Thank you for playing Persona5: The Phantom X.\n\nPlease enjoy this Wonder-ful gift!\n\nWe hope you continue to enjoy Persona5: The Phantom X."
+    t: |-
+      Gracias por jugar Persona5: The Phantom X.
+
+      ¡Disfruta de este regalo Wonder-llosa!
+
+      Esperamos que sigas disfrutando de Persona5: The Phantom X.
+
 
 
   # ==========================================
@@ -4128,6 +4145,33 @@ entradas:
       "la jack": "la jota"
       "comodín red": "comodín rojo"
       "comodín black": "comodín negro"
+
+  - r: "^Selected: (\\d+)/(\\d+)$"
+    t: "Seleccionado: $1/$2"
+  - r: "^Play a pair (\\d+) times\\.\\s*$"
+    t: "Juega una pareja $1 veces."
+
+  - O: "You have exceeded the maximum limit."
+    t: "Has superado el límite máximo."
+
+  - r: "^Complete a game in any mode (\\d+) times\\.\\s*(?:\\((\\d+/\\d+)\\))?$"
+    t: "Completa una partida en cualquier modo $1 veces.${2:+ ($2)}"
+  - r: "^Play three cards (\\d+) times in one round\\. \\((\\d+/\\d+)\\)$"
+    t: "Juega un trío de cartas $1 veces en una ronda. ($2)"
+  - r: "^Reach Ordinarily Common rank in the current season of Tycoon\\. \\((\\d+/\\d+)\\)$"
+    t: "Alcanza el rango Ordinariamente Común en la temporada actual de Tycoon. ($1)"
+  - r: "^Become Tycoon using (.+?) (\\d+) times\\.\\s*\\((\\d+/\\d+)\\)$"
+    t: "Conviértete en Tycoon usando a $1 $2 veces. ($3)"
+  - r: "^Become Tycoon in a game using (.+?) (\\d+) times\\.\\s*\\((\\d+/\\d+)\\)$"
+    t: "Conviértete en Tycoon en una partida usando a $1 $2 veces. ($3)"
+  - r: "^Play against (.+?) and become Tycoon (\\d+) times\\.\\s*\\((\\d+/\\d+)\\)$"
+    t: "Juega contra $1 y conviértete en Tycoon $2 veces. ($3)"
+  - r: "^Play a Joker (\\d+) times\\. \\((\\d+/\\d+)\\)$"
+    t: "Juega un comodín $1 veces. ($2)"
+  - r: "^Trigger a Revolution or Counter Revolution (\\d+) times in one round \\(completed after (\\d+) times\\)\\. \\((\\d+/\\d+)\\)$"
+    t: "Provoca una Revolución o Contrarrevolución $1 veces en una misma ronda (se completa tras $2 veces). ($3)"
+  - r: "^Play three cards (\\d+) times in one round \\(completed after (\\d+) times\\)\\. \\((\\d+/\\d+)\\)$"
+    t: "Juega un trío de cartas $1 veces en una misma ronda (se completa tras $2 veces). ($3)"
 
   # ==========================================
   # UI Habitación Terciopelo
@@ -8856,6 +8900,10 @@ entradas:
   - o: "During battle, for each different type of attribute damage dealt by allies, all allies gain 1 Sparkling Prism. When allies deal Highlight or Theurgy damage, all allies gain 1 Sparkling Prism. Stacks up to 5 times (can gain up to 1 stack for each attribute).\nSparkling Prism: Increase final damage by 8% for 2 turns."
     t: "Durante la batalla, por cada tipo distinto de daño de atributo que inflijan los aliados, todos los aliados ganan 1 Prisma Centelleante. Cuando los aliados infligen daño de Highlight o Teúrgia, todos los aliados ganan 1 Prisma Centelleante. Se acumula hasta 5 veces (se puede obtener hasta 1 acumulación por cada atributo).\nPrisma Centelleante: Aumenta el daño final un 8% durante 2 turnos."
 
+  - o: "Ally Electric/Almighty Attack Score"
+    t: "Puntuación de ataque Eléctrico/Todopoderoso de aliado"
+  - o: "Ally Bless/Almighty Attack Score"
+    t: "Puntuación de ataque Bendición/Todopoderoso de aliado"
 
   # ==========================================
   # Portal del Cazapesadillas

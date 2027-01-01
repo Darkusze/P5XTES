@@ -120987,8 +120987,11 @@ entradas:
   # Compra Marthym
   # =================================================
   
-  - r: "Do you want to spend \\[\\$([0-9]+)\\.([0-9]+)\\] to get \\[Marthym's Rewards Card\\]\\?"
-    t: "¿Quieres gastar [$ $1,$2] para obtener la [Tarjeta de Recompensas de Marthym]?"
+  - r: "^Do you want to spend \\[([$€]\\d+(?:\\.\\d+)?)\\] to get \\[Marthym's Rewards Card\\]\\?$"
+    t: "¿Quieres gastar [$1] para obtener la [Tarjeta de Recompensas de Marthym]?"
+
+  - r: "^Do you want to spend \\[([$€]\\d+(?:\\.\\d+)?)\\] to get \\[Ltd\\. Illustration Set 2\\]\\?$"
+    t: "¿Quieres gastar [$1] para obtener el [Conjunto de Ilustraciones Lim. 2]?"
 
   # =================================================
   # Adelantos de Tiempo

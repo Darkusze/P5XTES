@@ -445,11 +445,11 @@ entradas:
     t: "Maletín de Armas 5★ de Regalo"
 
   - o: "5★ Cognitite Case"
-    t: "Maletín de Cognitita 5★"
+    t: "Maletín de Cognitivo 5★"
   - o: "Gift 5★ Cognitite Case"
-    t: "Maletín de Cognitita 5★ de Regalo"
+    t: "Maletín de Cognitivo 5★ de Regalo"
   - o: "Anni 5★ Cognitite Case"
-    t: "Maletín de Cognitita 5★ de Aniversario"
+    t: "Maletín de Cognitivo 5★ de Aniversario"
 
   - o: "Thief's Cognitite Shard"
     t: "Fragmento Cognitivo de Ladrón"

@@ -1379,16 +1379,82 @@ entradas:
   - o: "Born from a Dream"
     t: "Nacido de un Sueño"
 
+  - o: "A space between dream and reality, mind and matter. The younger brother speaks to his recently-awakened older sister..."
+    t: "Un espacio entre el sueño y la realidad, la mente y la materia. El hermano menor le habla a su hermana mayor, recién despierta..."
 
-
+  - o: "...Oh dear, this is very unlike me. It seems\nthat I drifted off into a slumber."
+    t: "...Oh, cielos, esto no es propio de mí. Parece que me quedé profundamente dormida."
+  - o: "What is this strange feeling that I have been\nimbued with...?"
+    t: "¿Qué es esta extraña sensación de la que me he visto impregnada...?"
+  - o: "Sister!"
+    t: "¡Hermana!"
+  - o: "Ah, Theo. What is the matter? You seem\nstartled."
+    t: "Ah, Theo. ¿Qué ocurre? Pareces sobresaltado."
+  - o: "That's certainly one way of putting it... I\ncouldn't find you anywhere, sister."
+    t: "Esa es sin duda una forma de decirlo... No lograba encontrarte por ninguna parte, hermana."
+  - o: "More precisely, it was as if... your very\npresence had vanished...? In any case, it\nfelt very strange."
+    t: "Para ser más exactos, fue como si... ¿tu propia presencia se hubiera desvanecido...? En cualquier caso, fue una sensación muy extraña."
+  - o: "I feared something might have happened to\nyou, so I came as soon as I could."
+    t: "Temía que te hubiera ocurrido algo, así que vine en cuanto pude."
+  - o: "Oh my... I am delighted to have such a\ndevoted younger brother."
+    t: "Vaya... Me complace enormemente tener un hermano menor tan devoto."
+  - o: "But as you can see, I am perfectly fine..."
+    t: "Pero como puedes ver, me encuentro perfectamente..."
+  - o: "I, too, was just experiencing a\nstrange feeling."
+    t: "Yo también acababa de experimentar una extraña sensación."
+  - o: "A... strange feeling?"
+    t: "¿Una... extraña sensación?"
+  - o: "Indeed. Something light and airy... Warm and\ncomforting..."
+    t: "En efecto. Algo ligero y etéreo... Cálido y reconfortante..."
+  - o: "Like happiness, like fun... and somehow...\nexcitement!"
+    t: "Como la felicidad, como la diversión... ¡y, de algún modo... emoción!"
+  - o: "I do not remember in the slightest what\nhappened, yet I feel an inexplicable sense of\nsatisfaction."
+    t: "No recuerdo en lo más mínimo lo sucedido, mas siento una inexplicable satisfacción."
+  - o: "If I were to summarize it in a single\nphrase... it feels as though I experienced a\nmeaningful moment."
+    t: "Si tuviera que resumirlo en una sola frase... diría que he vivido un momento lleno de significado."
+  - o: "Is that appropriate to say, I wonder?"
+    t: "Me pregunto si será apropiado expresarlo así."
+  - o: "I understand... or, perhaps I don't..."
+    t: "Comprendo... o tal vez no..."
+  - o: "Nevertheless... recently, you've been, well..."
+    t: "Sin embargo... últimamente habías estado, bueno..."
+  - o: "You've been quite sullen as of late."
+    t: "Habías estado bastante sombría últimamente."
+  - o: "Even if you do not remember it, if something\noccurred that felt meaningful to you..."
+    t: "Aunque no lo recuerdes, si ha ocurrido algo que sentiste lleno de significado para ti..."
+  - o: "Then I think that is wonderful. I'm glad to\nsee you've regained at least a little of your\nspirits."
+    t: "Entonces creo que es maravilloso. Me alegra ver que has recobrado, al menos un poco, el ánimo."
+  - o: "...In this room, nothing happens without\nmeaning."
+    t: "...En esta estancia, nada ocurre sin motivo."
+  - o: "Therefore, this feeling I have gained must\nitself hold some meaning."
+    t: "Por lo tanto, esta sensación que he adquirido debe de entrañar algún significado en sí misma."
+  - o: "...Yes. I believe you're right, sister."
+    t: "...Sí. Creo que tienes razón, hermana."
+  - o: "Hehe. Perhaps something like this may happen\nto you someday as well, Theo."
+    t: "Je, je. Tal vez algo así te suceda a ti también algún día, Theo."
+  - o: "When that time comes, I hope that something\nexciting, funky, unique, and tropical..."
+    t: "Cuando llegue ese momento, espero que algo emocionante, peculiar, único y tropical..."
+  - o: "...is there to welcome you with open arms."
+    t: "...esté allí para recibirte con los brazos abiertos."
+  - o: "...Tropical?"
+    t: "...¿Tropical?"
+  - o: "Haha... Whatever the case, I'm glad to know\nthat you are safe, sister. Now, if you'll\nexcuse me."
+    t: "Ja, ja... Sea como fuere, me alegra saber que estás a salvo, hermana. Ahora, si me disculpas."
+  - o: "I... I promise you, I'll..."
+    t: "Yo... Te prometo que..."
+  - o: "I promise..."
+    t: "Te lo prometo..."
 
 
   - o: "Request from the Metaverse"
     t: "Petición del Metaverso"
 
-
   - o: "Past Events"
     t: "Eventos Pasados"
+
+  #Logro
+  - o: "Journey to the End"
+    t: "Viaje hacia el final"
 
 #- Merry Merry Christmas (al momento de comprar el Conjunto Navideño)
 
@@ -3470,6 +3536,19 @@ entradas:
   - o: "Used to decorate your room."
     t: "Se usa para decorar tu habitación."
 
+  - o: "Clear a specific mission in Visions in Velvet."
+    t: "Completa una misión específica en Visiones de Terciopelo."
+
+  #- Wonder SEES
+  - o: "SEES Uniform Avatar"
+    t: "Avatar de Uniforme SEES"
+  - o: "Gekkoukan High School"
+    t: "Instituto Gekkoukan"
+  - o: "Dark Hour Operator"
+    t: "Operador de la Hora Oscura"
+
+
+
   #- Tutorial
   - o: "Visions in Velvet"
     t: "Visiones en Terciopelo"
@@ -3486,6 +3565,16 @@ entradas:
     t: "Completa Tártaro: Torre de la Noche Eterna en Dificultad $1 ($2/$3)"
   - r: '^Clear chapter (\d+) of Crushing Blade \((\d+)/(\d+)\)$'
     t: "Completa el capítulo $1 de Hoja Aplastante ($2/$3)"
+
+  ## Fortuna de nuevo cominezo
+
+  - o: "Good conditions\nWishes: No obstacles\nRelationships: Someone is close\nAcademics: Do not rush to success\nWork: Things seem bright"
+    t: |-
+      Buenas condiciones
+      Deseos: Sin obstáculos
+      Relaciones: Alguien cercano a ti
+      Estudios: No te apresures hacia el éxito
+      Trabajo: El panorama parece prometedor
 
   ## Wonder-llosa Navidad 
   - o: "Select 1."
@@ -3732,6 +3821,42 @@ entradas:
   - o: "<color=#0F69CA><size=36>New Most Wanted Phantom Idol Contract: Casting Call</size></color>\n\nThe new Casting Call features several exclusive 5★ Phantom Thieves, including Tempest Riko and {{A}}!\nSelect 3 Most Wanted Phantom Thieves from the lineup, and draw Most Wanted Idol Contracts for each of the Phantom Thieves.\nThe 3 Thieves you select will be shared between both Targeted and Chance contract systems.\n\nWhat's more, a special Silent Pistol Arms Deal has also been added, featuring exclusive 5★ weapons for the Phantom Thieves included in the Most Wanted Casting Call lineup!\nOnly the Chance draw system is available for this Silent Pistol Arms Deal.\n*The new Phantom Idol Casting Call and special Silent Pistol Arms Deal will be available even for customers who have the standard Phantom Idol Casting Call and special Silent Pistol Arms Deal, so be sure to check the Phantom Thieves and weapons carefully when selecting."
     t: "<color=#0F69CA><size=36>Nuevo Contrato de Idol Fantasma Más Buscado: Convocatoria</size></color>\n\n¡La nueva Convocatoria incluye varios Ladrones Fantasma exclusivos de 5★, entre ellos Riko Tempestad y {{A}}!\nSelecciona 3 Ladrones Fantasma Más Buscados de la lista y realiza tiradas en Contratos de Idol Más Buscado para cada uno de ellos.\nLos 3 Ladrones que elijas se compartirán entre los sistemas de contrato Dirigido y Aleatorio.\n\nAdemás, ¡se ha añadido un Trato de Armas de Pistola Silenciosa especial con armas exclusivas de 5★ para los Ladrones Fantasma incluidos en la lista de Más Buscada Convocatoria!\nSolo el sistema de obtención Aleatorio está disponible para este Trato de Armas de Pistola Silenciosa.\n*La nueva Convocatoria de Idol Fantasma y el Trato de Armas de Pistola Silenciosa especial estarán disponibles incluso para quienes ya tengan la Convocatoria de Ídolo Fantasma estándar y el Trato de Armas de Pistola Silenciosa especial, así que asegúrate de revisar bien a los Ladrones Fantasma y las armas al seleccionarlos."
 
+  - o: "Fresh Start Fortunes"
+    t: "Fortunas de Nuevo Comienzo"
+  - o: "<color=#0F69CA><size=36>Fresh Start Fortunes</size></color>\n\nLog in during the event period to draw 1 fortune per day, up to 7 times.\nDepending on the fortune you draw, you can earn rewards such as Meta Jewels and training materials, and if you draw a Great Luck fortune, you can earn a Platinum Ticket and Unknown Orange Revelation S.\n\nWhat's more, the New Year's Ticket Set and New Year's Milicoin Sets are now available!\nBoth packs contain Marthym's Stamps as a bonus item. Please check the Shop for further details.\n*For more details on Marthym's Stamps, please go to the Anniversary screen and then Purchase Rewards."
+    t: |-
+      <color=#0F69CA><size=36>Fortunas de Nuevo Comienzo</size></color>
+
+      Inicia sesión durante el periodo del evento para sacar 1 fortuna al día, hasta 7 veces.
+      Según la fortuna que saques, podrás obtener recompensas como Meta joyas y materiales de entrenamiento, y si sacas una fortuna de Gran Suerte, podrás ganar un Tickets Platino y una Revelación Naranja Desconocida S.
+
+      ¡Además, ya están disponibles el Conjunto de Boletos de Año Nuevo y los Conjuntos de Milicoins de Año Nuevo!
+      Ambos paquetes incluyen Sellos de Marthym como objeto adicional. Consulta la Tienda para ver más detalles.
+      *Para obtener más detalles sobre los Sellos de Marthym, ve a la pantalla de Aniversario y luego a Recompensas de Compra.
+
+  - o: "<color=#0F69CA><size=36>New Puzzle Now Available!</size></color>\n\nComplete daily missions and season missions to earn puzzle pieces and complete the puzzle.\nEarn Meta Jewels and Fortune Revelations as you make progress on the puzzle."
+    t: |-
+      <color=#0F69CA><size=36>¡Nuevo rompecabezas disponible!</size></color>
+
+      Completa misiones diarias y misiones de temporada para obtener piezas de rompecabezas y completarlo.
+      Gana Meta joyas y Revelaciones de la Fortuna a medida que avances en el rompecabezas.
+
+
+  - o: "Blitz Returns"
+    t: "Regreso de Blitz"
+  - o: "<color=#0F69CA><size=36>Most Wanted Idol Contract: Ride the Lightning</size></color>\n\nThe exclusive 5★ Phantom Thief {{A}} has returned!\nThe {{B}}-only 5★ weapon Lightning Riders has also been made available again in Most Wanted Silent Pistol Arms Deals.\n\nAlso, from the version 4.14.0 update, the Targeted draw system has been added to Silent Pistol Arms Deals.\nThe previous draw system has been renamed to Chance arms deals.\nFor more details on each draw system, press [Info] on the arms deal screen.\n*The Most Wanted weapons among the 3 weapons you select in Chance arms deals will be the same as in Targeted arms deals."
+    t: |-
+      <color=#0F69CA><size=36>Contrato de Ídolo Más Buscado: Monta el Relámpago</size></color>
+
+      ¡El Ladrón Fantasma exclusivo de 5★ {{A}} ha regresado!
+      El arma de 5★ exclusiva de {{B}}, Jinetes del Rayo, también vuelve a estar disponible en Tratos de Armas de Pistola Silenciosa Más Buscados.
+
+      Además, a partir de la actualización de la versión 4.14.0, se ha añadido el sistema de extracción Dirigida a los Tratos de Armas de Pistola Silenciosa.
+      El sistema de extracción anterior ha pasado a llamarse Tratos de Armas al Azar.
+      Para más detalles sobre cada sistema de extracción, presiona [Info] en la pantalla de Tratos de Armas.
+      *Las armas Más Buscadas entre las 3 armas que selecciones en Tratos de Armas al Azar serán las mismas que en Tratos de Armas Dirigidos.
+
+
 
   # ==========================================
   # Tienda
@@ -3763,10 +3888,12 @@ entradas:
     t: "¡<color=#f7d305>Guía ultramar garantizada</color> en 95 contratos!"
 
 
-  # ==========================================
-  # Regalos por correo Navidad 2026
-  # ==========================================
+  # ================================================
+  # Regalos por correo Navidad 2026 y Año Nuevo 2027
+  # ================================================
 
-  
   - o: "Christmas 2026"
     t: "Navidad 2026"
+
+  - o: "New Year's 2027"
+    t: "Año Nuevo 2027"

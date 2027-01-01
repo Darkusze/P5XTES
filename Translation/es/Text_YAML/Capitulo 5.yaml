@@ -9633,6 +9633,9 @@ entradas:
   - r: "^Stop the mastermind's plot \\((\\d+/\\d+)\\)$"
     t: "Detén el plan de la mente maestra ($1)"
 
+  - o: "Clear 4 City Adventure missions to claim rewards."
+    t: "Completa 4 misiones de Aventura Urbana para reclamar recompensas."
+
     ## Reglas
   - o: "About Bring to Light"
     t: "Acerca de Revela la Luz"
